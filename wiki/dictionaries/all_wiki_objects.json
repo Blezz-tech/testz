@@ -3,7 +3,7 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 355,
+  "total_entries": 356,
   "counts_by_type": {
     "artifact": 21,
     "character": 183,
@@ -11,7 +11,7 @@
     "cultivation": 12,
     "faction": 43,
     "idiom": 11,
-    "location": 63,
+    "location": 64,
     "media": 2
   },
   "entries": [
@@ -1425,6 +1425,7 @@
         "loc.dragon-tail-commandery",
         "loc.eastern-treasured-vial-continent",
         "loc.efuguan-pass",
+        "loc.fengya-county",
         "loc.fortune-street",
         "loc.great-li-capital",
         "loc.hengshan-mountain",
@@ -9960,6 +9961,7 @@
         "char.liu-yu",
         "char.scarlet-censer-boy",
         "char.xuhua-river-god",
+        "loc.fengya-county",
         "loc.fushui-bay",
         "loc.post-station-pillow"
       ],
@@ -11514,7 +11516,8 @@
       "zh": "老蛟",
       "zh_aliases": [
         "古稀老人",
-        "黄庭国前户部侍郎"
+        "黄庭国前户部侍郎",
+        "程水东"
       ],
       "unindexed_zh_aliases": [],
       "pinyin": "Lao Jiao",
@@ -11522,16 +11525,17 @@
       "ru": "Старый цзяо",
       "ru_aliases": [
         "старый дракон",
-        "старик в семьдесят лет"
+        "старик в семьдесят лет",
+        "Чэн Шуйдун"
       ],
-      "first_chapter": 145,
+      "first_chapter": 135,
       "gender": "male",
       "subtype": null,
       "parent": null,
       "needs_endnote": null,
       "scan_skip": false,
       "scan_hints": [
-        "`老蛟` — безымянный старый водяной дракон; в тексте его маска — «старик лет семидесяти, бывший помощник министра податей Жёлтого Двора».",
+        "`老蛟` — старый водяной дракон; имя его мирского обличья — Чэн Шуйдун (глава 178); в тексте его маска — «старик лет семидесяти, бывший помощник министра податей Жёлтого Двора».",
         "В 142 `老蛟砚` — грубый шлифованный камень с крошечным драконом: это ДРУГОЙ объект, карточка не эта."
       ],
       "tags": [
@@ -11549,7 +11553,9 @@
         "loc.hanshi-river",
         "loc.piyun-mountain"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "loc.fengya-county"
+      ],
       "card": "wiki/characters/old-flood-dragon.md"
     },
     {
@@ -12887,6 +12893,43 @@
       "card": "wiki/characters/wu-yuan.md"
     },
     {
+      "id": "loc.fengya-county",
+      "type": "location",
+      "zh": "风雅县",
+      "zh_aliases": [
+        "风雅镇"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fengya Xian",
+      "palladius": "Фэнъя",
+      "ru": "Уезд Фэнъя",
+      "ru_aliases": [
+        "городок Фэнъя"
+      ],
+      "first_chapter": 178,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "уезд",
+        "город",
+        "великая ли"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Фэнъя** — название уезда и городка. Не путать со столицей Южного Ручья [Фэнъяном](fengyang-city.md), название которой пишется иначе.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.old-flood-dragon",
+        "fac.great-li-empire",
+        "loc.chundan-river",
+        "loc.fengyang-city"
+      ],
+      "referenced_by": [],
+      "card": "wiki/locations/fengya-county.md"
+    },
+    {
       "id": "loc.sword-water-manor",
       "type": "location",
       "zh": "剑水山庄",
@@ -13225,7 +13268,9 @@
         "char.wei-jin",
         "fac.southern-stream-nation"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "loc.fengya-county"
+      ],
       "card": "wiki/locations/fengyang-city.md"
     },
     {
@@ -15975,6 +16020,7 @@
         "loc.daoxuan-mountain",
         "loc.eastern-treasured-vial-continent",
         "loc.efuguan-pass",
+        "loc.fengya-county",
         "loc.hengshan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.luopo-mountain",

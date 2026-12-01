@@ -5,7 +5,7 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 355.**
+**Всего статей: 356.**
 
 ## Персонажи (183)
 
@@ -105,7 +105,7 @@
 | [Старик Яо](characters/old-man-yao.md) | `姚老头 / 老姚 / 姚师傅` | 1 |
 | [Старый Глухой](characters/old-deaf-sword-immortal.md) | `老聋儿` | 598 |
 | [Старый Слепец](characters/old-blind-man.md) | `老瞎子` | 123 |
-| [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎` | 145 |
+| [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎 / 程水东` | 135 |
 | [Су Цзя](characters/su-jia.md) | `苏稼 / 苏仙子 / 苏稼苏仙子` | 65 |
 | [Суй Бинь](characters/sui-bin.md) | `隋彬 / 河伯文士 / 儒衫军师` | 141 |
 | [Суй Цзинчэн](characters/sui-jingcheng.md) | `隋景澄 / 斗笠女子` | 520 |
@@ -260,7 +260,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (63)
+## Миры, континенты и локации (64)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -323,6 +323,7 @@
 | [Столица Белого Нефрита](locations/white-jade-capital.md) | `白玉京` | 208 |
 | [Столица Великой Ли](locations/great-li-capital.md) | `大骊京城` | 41 |
 | [Тридцать шесть малых грот-небес](locations/small-grotto-heavens.md) | `三十六小洞天 / 小洞天` | 65 |
+| [Уезд Фэнъя](locations/fengya-county.md) | `风雅县 / 风雅镇` | 178 |
 | [Усадьба Мечевых Вод](locations/sword-water-manor.md) | `剑水山庄` | 237 |
 | [Фуяо](locations/fuyao-continent.md) | `扶摇洲` | 259 |
 | [Фэнъян](locations/fengyang-city.md) | `丰阳 / 丰阳城` | 176 |
