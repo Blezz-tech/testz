@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 352,
+  "total_entries": 355,
   "counts_by_type": {
     "artifact": 21,
-    "character": 182,
+    "character": 183,
     "concept": 20,
     "cultivation": 12,
     "faction": 43,
     "idiom": 11,
-    "location": 61,
+    "location": 63,
     "media": 2
   },
   "entries": [
@@ -1038,6 +1038,37 @@
         "media.novel"
       ],
       "card": "wiki/locations/lotus-root-blessed-land.md"
+    },
+    {
+      "id": "loc.qingtan-blessed-land",
+      "type": "location",
+      "zh": "清潭福地",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qingtan Fudi",
+      "palladius": "Цинтань фуди",
+      "ru": "Блаженная земля Чистого Омута",
+      "ru_aliases": [],
+      "first_chapter": 176,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "блаженная земля",
+        "даосизм",
+        "южный ручей"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Блаженная земля Чистого Омута** — название места; не путать с другими омутами.",
+      "links_to": [
+        "char.qi-zhen",
+        "fac.divine-edict-sect",
+        "fac.southern-stream-nation"
+      ],
+      "referenced_by": [],
+      "card": "wiki/locations/qingtan-blessed-land.md"
     },
     {
       "id": "char.sui-mountain-god",
@@ -2097,6 +2128,7 @@
         "cult.militarians",
         "cult.sword-cultivator",
         "fac.wind-snow-temple",
+        "loc.fengyang-city",
         "loc.longji-mountain"
       ],
       "card": "wiki/characters/wei-jin.md"
@@ -10655,8 +10687,10 @@
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.qi-zhen",
         "char.yu-xuan",
-        "loc.dragon-tiger-mountain"
+        "loc.dragon-tiger-mountain",
+        "loc.qingtan-blessed-land"
       ],
       "card": "wiki/factions/divine-edict-sect.md"
     },
@@ -13163,6 +13197,38 @@
       "card": "wiki/media/author.md"
     },
     {
+      "id": "loc.fengyang-city",
+      "type": "location",
+      "zh": "丰阳",
+      "zh_aliases": [
+        "丰阳城"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fengyang",
+      "palladius": "Фэнъян",
+      "ru": "Фэнъян",
+      "ru_aliases": [],
+      "first_chapter": 176,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "город",
+        "столица",
+        "южный ручей"
+      ],
+      "translation_rule": "## Правила перевода\n\n- Название столицы передаётся **Фэнъян**.",
+      "links_to": [
+        "char.wei-jin",
+        "fac.southern-stream-nation"
+      ],
+      "referenced_by": [],
+      "card": "wiki/locations/fengyang-city.md"
+    },
+    {
       "id": "fac.wind-snow-temple",
       "type": "faction",
       "zh": "风雪庙",
@@ -13309,6 +13375,7 @@
       "referenced_by": [
         "char.chen-pingan",
         "char.lu-chen",
+        "char.qi-zhen",
         "char.wei-jin",
         "char.yu-xuan",
         "cult.daoism",
@@ -13766,7 +13833,10 @@
         "fac.sects-compendium",
         "loc.eastern-treasured-vial-continent"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "loc.fengyang-city",
+        "loc.qingtan-blessed-land"
+      ],
       "card": "wiki/factions/southern-stream-nation.md"
     },
     {
@@ -14173,6 +14243,39 @@
         "loc.piyun-mountain"
       ],
       "card": "wiki/characters/qi-jingchun.md"
+    },
+    {
+      "id": "char.qi-zhen",
+      "type": "character",
+      "zh": "祁真",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qi Zhen",
+      "palladius": "Ци Чжэнь",
+      "ru": "Ци Чжэнь",
+      "ru_aliases": [],
+      "first_chapter": 176,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосы",
+        "глава секты",
+        "истинный владыка"
+      ],
+      "translation_rule": "## Правила перевода и речи\n\n- Имя передаётся **Ци Чжэнь**; не путать с Ци Цзинчунем.",
+      "links_to": [
+        "char.he-xiaoliang",
+        "char.yu-xuan",
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": [
+        "loc.qingtan-blessed-land"
+      ],
+      "card": "wiki/characters/qi-zhen.md"
     },
     {
       "id": "char.qi-shou",
@@ -16911,6 +17014,7 @@
         "fac.divine-edict-sect"
       ],
       "referenced_by": [
+        "char.qi-zhen",
         "fac.divine-edict-sect"
       ],
       "card": "wiki/characters/yu-xuan.md"
