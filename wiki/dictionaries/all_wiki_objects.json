@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 347,
+  "total_entries": 352,
   "counts_by_type": {
     "artifact": 21,
-    "character": 178,
+    "character": 182,
     "concept": 20,
     "cultivation": 12,
     "faction": 43,
     "idiom": 11,
-    "location": 60,
+    "location": 61,
     "media": 2
   },
   "entries": [
@@ -743,6 +743,7 @@
         "loc.savage-world"
       ],
       "referenced_by": [
+        "char.qing-ying",
         "char.xie-gou",
         "loc.moon-supporting-mountain"
       ],
@@ -2340,6 +2341,38 @@
         "loc.mountains-near-town"
       ],
       "card": "wiki/locations/longji-mountain.md"
+    },
+    {
+      "id": "location.tieshu-mountain",
+      "type": "location",
+      "zh": "铁树山",
+      "zh_aliases": [
+        "铁树山"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Tieshu Shan",
+      "palladius": "Тэшуэшань",
+      "ru": "Гора Железного Дерева",
+      "ru_aliases": [
+        "Гора Железного Дерева",
+        "Тэшуэшань"
+      ],
+      "first_chapter": 162,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "гора",
+        "секта",
+        "Срединный Божественный материк"
+      ],
+      "translation_rule": "",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/locations/tieshu-mountain.md"
     },
     {
       "id": "fac.zhengyang-mountain",
@@ -4361,6 +4394,36 @@
       "card": "wiki/characters/dong-huafu.md"
     },
     {
+      "id": "character.dong-jing",
+      "type": "character",
+      "zh": "董静",
+      "zh_aliases": [
+        "董静"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dong Jing",
+      "palladius": "Дун Цзин",
+      "ru": "Дун Цзин",
+      "ru_aliases": [
+        "Дун Цзин"
+      ],
+      "first_chapter": 162,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "конфуцианцы",
+        "академия"
+      ],
+      "translation_rule": "",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/dong-jing.md"
+    },
+    {
       "id": "char.dong-shuijing",
       "type": "character",
       "zh": "董水井",
@@ -6316,6 +6379,37 @@
         "loc.red-candle-town"
       ],
       "card": "wiki/characters/li-jin.md"
+    },
+    {
+      "id": "character.li-changying",
+      "type": "character",
+      "zh": "李长英",
+      "zh_aliases": [
+        "李长英"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Li Changying",
+      "palladius": "Ли Чанъин",
+      "ru": "Ли Чанъин",
+      "ru_aliases": [
+        "Ли Чанъин"
+      ],
+      "first_chapter": 165,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "академия",
+        "конфуцианцы",
+        "Великая Суй"
+      ],
+      "translation_rule": "",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/li-changying.md"
     },
     {
       "id": "char.li-er",
@@ -13225,6 +13319,37 @@
       "card": "wiki/characters/he-xiaoliang.md"
     },
     {
+      "id": "character.cai-jingshen",
+      "type": "character",
+      "zh": "蔡京神",
+      "zh_aliases": [
+        "蔡京神"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Cai Jingshen",
+      "palladius": "Цай Цзиншэнь",
+      "ru": "Цай Цзиншэнь",
+      "ru_aliases": [
+        "Цай Цзиншэнь"
+      ],
+      "first_chapter": 167,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "Великая Суй",
+        "практики ци",
+        "злодей"
+      ],
+      "translation_rule": "",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/cai-jingshen.md"
+    },
+    {
       "id": "char.cai-jinjian",
       "type": "character",
       "zh": "蔡金简",
@@ -14085,6 +14210,36 @@
         "char.pang-yuanji"
       ],
       "card": "wiki/characters/qi-shou.md"
+    },
+    {
+      "id": "char.qing-ying",
+      "type": "character",
+      "zh": "青婴",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qing Ying",
+      "palladius": "Цинъин",
+      "ru": "Цинъин",
+      "ru_aliases": [],
+      "first_chapter": 175,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "лисы-демоны",
+        "служанка",
+        "совершенствование"
+      ],
+      "translation_rule": "## Правила перевода и речи\n\n- **Цинъин** — истинное имя лисы-демона. В главе 175 её также называют женщиной в дворцовом платье и служанкой господина Бая.",
+      "links_to": [
+        "char.bai-ze",
+        "char.chen-pingan"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/qing-ying.md"
     },
     {
       "id": "char.cui-dongshan",
@@ -15642,6 +15797,7 @@
         "char.qi-jinglong",
         "char.qi-shou",
         "char.qing-niangniang",
+        "char.qing-ying",
         "char.river-hag",
         "char.ruan-xiu",
         "char.scholarly-sage",
