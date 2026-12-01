@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 352,
+  "total_entities": 355,
   "counts_by_type": {
     "artifact": 21,
-    "character": 182,
+    "character": 183,
     "concept": 20,
     "cultivation": 12,
     "faction": 43,
     "idiom": 11,
-    "location": 61,
+    "location": 63,
     "media": 2
   },
   "entities": {
@@ -3729,6 +3729,7 @@
       "referenced_by": [
         "char.chen-pingan",
         "char.lu-chen",
+        "char.qi-zhen",
         "char.wei-jin",
         "char.yu-xuan",
         "cult.daoism",
@@ -6414,6 +6415,37 @@
         "fac.dragon-elephant-sword-sect"
       ]
     },
+    "char.qi-zhen": {
+      "id": "char.qi-zhen",
+      "type": "character",
+      "zh": "祁真",
+      "zh_aliases": [],
+      "pinyin": "Qi Zhen",
+      "palladius": "Ци Чжэнь",
+      "ru": "Ци Чжэнь",
+      "ru_aliases": [],
+      "first_chapter": 176,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосы",
+        "глава секты",
+        "истинный владыка"
+      ],
+      "path": "wiki/characters/qi-zhen.md",
+      "links_to": [
+        "char.he-xiaoliang",
+        "char.yu-xuan",
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": [
+        "loc.qingtan-blessed-land"
+      ]
+    },
     "char.qing-niangniang": {
       "id": "char.qing-niangniang",
       "type": "character",
@@ -7737,6 +7769,7 @@
         "cult.militarians",
         "cult.sword-cultivator",
         "fac.wind-snow-temple",
+        "loc.fengyang-city",
         "loc.longji-mountain"
       ]
     },
@@ -8554,6 +8587,7 @@
         "fac.divine-edict-sect"
       ],
       "referenced_by": [
+        "char.qi-zhen",
         "fac.divine-edict-sect"
       ]
     },
@@ -11584,8 +11618,10 @@
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.qi-zhen",
         "char.yu-xuan",
-        "loc.dragon-tiger-mountain"
+        "loc.dragon-tiger-mountain",
+        "loc.qingtan-blessed-land"
       ]
     },
     "fac.dragon-elephant-sword-sect": {
@@ -12663,7 +12699,10 @@
         "fac.sects-compendium",
         "loc.eastern-treasured-vial-continent"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "loc.fengyang-city",
+        "loc.qingtan-blessed-land"
+      ]
     },
     "fac.taihui-sword-sect": {
       "id": "fac.taihui-sword-sect",
@@ -14111,6 +14150,36 @@
       "referenced_by": [
         "concept.seasonal-hunts"
       ]
+    },
+    "loc.fengyang-city": {
+      "id": "loc.fengyang-city",
+      "type": "location",
+      "zh": "丰阳",
+      "zh_aliases": [
+        "丰阳城"
+      ],
+      "pinyin": "Fengyang",
+      "palladius": "Фэнъян",
+      "ru": "Фэнъян",
+      "ru_aliases": [],
+      "first_chapter": 176,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "город",
+        "столица",
+        "южный ручей"
+      ],
+      "path": "wiki/locations/fengyang-city.md",
+      "links_to": [
+        "char.wei-jin",
+        "fac.southern-stream-nation"
+      ],
+      "referenced_by": []
     },
     "loc.five-colored-world": {
       "id": "loc.five-colored-world",
@@ -15649,6 +15718,35 @@
         "char.madam-xu"
       ]
     },
+    "loc.qingtan-blessed-land": {
+      "id": "loc.qingtan-blessed-land",
+      "type": "location",
+      "zh": "清潭福地",
+      "zh_aliases": [],
+      "pinyin": "Qingtan Fudi",
+      "palladius": "Цинтань фуди",
+      "ru": "Блаженная земля Чистого Омута",
+      "ru_aliases": [],
+      "first_chapter": 176,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "блаженная земля",
+        "даосизм",
+        "южный ручей"
+      ],
+      "path": "wiki/locations/qingtan-blessed-land.md",
+      "links_to": [
+        "char.qi-zhen",
+        "fac.divine-edict-sect",
+        "fac.southern-stream-nation"
+      ],
+      "referenced_by": []
+    },
     "loc.qingxia-island": {
       "id": "loc.qingxia-island",
       "type": "location",
@@ -16965,6 +17063,9 @@
     "浩然正气": [
       "cult.confucianism"
     ],
+    "清潭福地": [
+      "loc.qingtan-blessed-land"
+    ],
     "温其如玉": [
       "idiom.yan-sheng-yu-kuan"
     ],
@@ -17204,6 +17305,9 @@
     ],
     "中五境": [
       "cult.realms-overview"
+    ],
+    "丰阳城": [
+      "loc.fengyang-city"
     ],
     "书简湖": [
       "loc.bamboo-scroll-lake"
@@ -18111,6 +18215,9 @@
     "中土": [
       "loc.middle-earth-continent"
     ],
+    "丰阳": [
+      "loc.fengyang-city"
+    ],
     "于玄": [
       "char.yu-xuan"
     ],
@@ -18599,6 +18706,9 @@
     ],
     "礼圣": [
       "char.li-sheng"
+    ],
+    "祁真": [
+      "char.qi-zhen"
     ],
     "祖荫": [
       "concept.ancestral-shade-leaves"

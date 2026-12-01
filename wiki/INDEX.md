@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 352.**
+**Всего статей: 355.**
 
-## Персонажи (182)
+## Персонажи (183)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -146,6 +146,7 @@
 | [Ци Тинцзи](characters/qi-tingji.md) | `齐廷济` | 593 |
 | [Ци Цзинлун](characters/qi-jinglong.md) | `齐景龙 / 刘景龙 / 陆地蛟龙` | 526 |
 | [Ци Цзинчунь](characters/qi-jingchun.md) | `齐静春 / 齐先生 / 齐师 / 小齐` | 11 |
+| [Ци Чжэнь](characters/qi-zhen.md) | `祁真` | 176 |
 | [Ци Шоу](characters/qi-shou.md) | `齐狩` | 578 |
 | [Цинъин](characters/qing-ying.md) | `青婴` | 175 |
 | [Цуй Дуншань](characters/cui-dongshan.md) | `崔东山 / 崔公子 / 东山` | 131 |
@@ -259,12 +260,13 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (61)
+## Миры, континенты и локации (63)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
 | [Арка на двенадцати опорах](locations/twelve-legged-archway.md) | `十二脚牌坊楼 / 牌坊楼 / 牌坊` | 23 |
 | [Благословенная земля Цветка Лотоса](locations/lotus-root-blessed-land.md) | `藕花福地 / 莲藕福地` | 315 |
+| [Блаженная земля Чистого Омута](locations/qingtan-blessed-land.md) | `清潭福地` | 176 |
 | [Великая стена мечевой ци](locations/sword-qi-great-wall.md) | `剑气长城` | 112 |
 | [Восточный материк Драгоценного Сосуда](locations/eastern-treasured-vial-continent.md) | `东宝瓶洲 / 宝瓶洲` | 13 |
 | [Гора Даосюань](locations/daoxuan-mountain.md) | `倒悬山` | 16 |
@@ -323,6 +325,7 @@
 | [Тридцать шесть малых грот-небес](locations/small-grotto-heavens.md) | `三十六小洞天 / 小洞天` | 65 |
 | [Усадьба Мечевых Вод](locations/sword-water-manor.md) | `剑水山庄` | 237 |
 | [Фуяо](locations/fuyao-continent.md) | `扶摇洲` | 259 |
+| [Фэнъян](locations/fengyang-city.md) | `丰阳 / 丰阳城` | 176 |
 | [Южный Посо](locations/southern-posha-continent.md) | `南婆娑洲` | 184 |
 
 ## Концепты и устройство мира (20)
