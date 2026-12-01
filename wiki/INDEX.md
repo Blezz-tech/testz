@@ -152,7 +152,7 @@
 | [Цуй Дуншань](characters/cui-dongshan.md) | `崔东山 / 崔公子 / 东山` | 131 |
 | [Цуй Минхуан](characters/cui-minghuang.md) | `崔明皇 / 崔先生` | 45 |
 | [Цуй Чань](characters/cui-chan.md) | `崔瀺` | 81 |
-| [Цуй Чэн](characters/cui-cheng.md) | `崔诚 / 崔老爷子 / 武疯子` | 467 |
+| [Цуй Чэн](characters/cui-cheng.md) | `崔诚 / 崔老爷子 / 武疯子` | 177 |
 | [Чёрная змея и белая питонша](characters/black-snake-and-white-python.md) | `黑蛇白蟒 / 墨蛟 / 白蟒 / 孽畜` | 98 |
 | [Чжан Шаньфэн](characters/zhang-shanfeng.md) | `张山峰 / 张道人` | 218 |
 | [Чжао Луань](characters/zhao-luan.md) | `赵鸾` | 471 |
