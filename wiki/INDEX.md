@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 358.**
+**Всего статей: 361.**
 
-## Персонажи (184)
+## Персонажи (185)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -152,6 +152,7 @@
 | [Цинъин](characters/qing-ying.md) | `青婴` | 175 |
 | [Цуй Дуншань](characters/cui-dongshan.md) | `崔东山 / 崔公子 / 东山` | 131 |
 | [Цуй Минхуан](characters/cui-minghuang.md) | `崔明皇 / 崔先生` | 45 |
+| [Цуй Цы](characters/cui-ci.md) | `崔赐` | 189 |
 | [Цуй Чань](characters/cui-chan.md) | `崔瀺` | 81 |
 | [Цуй Чэн](characters/cui-cheng.md) | `崔诚 / 崔老爷子 / 武疯子` | 177 |
 | [Чёрная змея и белая питонша](characters/black-snake-and-white-python.md) | `黑蛇白蟒 / 墨蛟 / 白蟒 / 孽畜` | 98 |
@@ -213,11 +214,12 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (43)
+## Фракции, империи и секты (45)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
 | [Академия Горного Обрыва](factions/mountain-cliff-academy.md) | `山崖书院` | 13 |
+| [Академия Лесного Оленя](factions/deer-forest-academy.md) | `林鹿书院` | 188 |
 | [Академия Созерцания Озера](factions/lake-view-academy.md) | `观湖书院` | 41 |
 | [Беседка Бамбукового Листа](factions/bamboo-leaf-pavilion.md) | `竹叶亭 / 甲字高手 / 谍子` | 93 |
 | [Беседка Зелёного Бамбука](factions/green-bamboo-pavilion.md) | `绿竹亭 / 大骊绿竹亭 / 丙等死士` | 131 |
@@ -232,6 +234,7 @@
 | [Жёлтый Двор](factions/yellow-court-nation.md) | `黄庭国` | 133 |
 | [Императорский двор (Нынешняя династия)](factions/imperial-court.md) | `朝廷 / 本朝 / 言官 / 清流` | 1 |
 | [Кланы и великие роды](factions/clans-compendium.md) | `世家 / 家族` | 5 |
+| [Лавка дорожного узла](factions/travel-bundle-shop.md) | `包袱斋` | 188 |
 | [Палата астрономии](factions/astronomical-bureau.md) | `钦天监 / 钦天监衙门` | 118 |
 | [Род Чэнь](factions/chen-clan.md) | `陈氏 / 陈家族` | 1 |
 | [Сад Ветра и Грома](factions/wind-thunder-garden.md) | `风雷园` | 44 |
