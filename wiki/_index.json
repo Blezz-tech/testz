@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 365,
+  "total_entities": 366,
   "counts_by_type": {
     "artifact": 23,
-    "character": 187,
+    "character": 188,
     "concept": 20,
     "cultivation": 12,
     "faction": 45,
@@ -648,6 +648,7 @@
         "char.chen-pingan",
         "char.master-ruan",
         "char.qi-jingchun",
+        "char.wei-bo",
         "char.wei-jin",
         "cult.sword-cultivator"
       ],
@@ -2130,6 +2131,7 @@
         "char.sui-jingcheng",
         "char.sui-mountain-god",
         "char.sun-jiashu",
+        "char.sun-shujian",
         "char.sword-spirit",
         "char.wei-bo",
         "char.wei-jin",
@@ -2804,6 +2806,7 @@
         "char.cui-chan",
         "char.cui-dongshan",
         "char.pei-qian",
+        "char.sun-shujian",
         "char.wei-bo",
         "cult.martial-arts",
         "cult.realms-overview",
@@ -2814,6 +2817,7 @@
         "char.chen-pingan",
         "char.cui-chan",
         "char.pei-qian",
+        "char.sun-shujian",
         "cult.martial-arts",
         "cult.realms-overview"
       ]
@@ -5410,6 +5414,7 @@
         "char.ma-kuxuan",
         "char.old-man-yang",
         "char.wei-bo",
+        "char.yang-hua",
         "char.zhigui",
         "concept.natal-porcelain",
         "concept.qiyun",
@@ -6137,6 +6142,7 @@
       "path": "wiki/characters/old-flood-dragon.md",
       "links_to": [
         "char.cui-minghuang",
+        "char.wei-bo",
         "cult.confucianism",
         "fac.yellow-court-nation",
         "loc.hanshi-river",
@@ -7669,6 +7675,36 @@
         "loc.old-dragon-city"
       ]
     },
+    "char.sun-shujian": {
+      "id": "char.sun-shujian",
+      "type": "character",
+      "zh": "孙叔坚",
+      "zh_aliases": [],
+      "pinyin": "Sun Shujian",
+      "palladius": "Сунь Шуцзянь",
+      "ru": "Сунь Шуцзянь",
+      "ru_aliases": [],
+      "first_chapter": 200,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "воин",
+        "род-цуй",
+        "шестой-предел"
+      ],
+      "path": "wiki/characters/sun-shujian.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.cui-cheng"
+      ],
+      "referenced_by": [
+        "char.cui-cheng"
+      ]
+    },
     "char.sword-spirit": {
       "id": "char.sword-spirit",
       "type": "character",
@@ -7906,6 +7942,7 @@
       "referenced_by": [
         "art.cloud-ringing-book",
         "art.hero-gall",
+        "art.sword-nurturing-gourd",
         "art.xiangfu-blade",
         "char.aliang",
         "char.black-snake-and-white-python",
@@ -7917,6 +7954,7 @@
         "char.lady-chu",
         "char.liu-yu",
         "char.ma-lanhua",
+        "char.old-flood-dragon",
         "char.scarlet-censer-boy",
         "char.song-yuzhang",
         "char.wei-jin",
@@ -8497,6 +8535,7 @@
         "art.talisman-sword",
         "char.great-li-empress",
         "char.liu-baqiao",
+        "char.ma-lanhua",
         "char.wang-yifu",
         "char.wei-bo",
         "char.xu-hunran",
@@ -17834,6 +17873,9 @@
     ],
     "孙公子": [
       "char.sun-jiashu"
+    ],
+    "孙叔坚": [
+      "char.sun-shujian"
     ],
     "孙嘉树": [
       "char.sun-jiashu"

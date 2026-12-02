@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 365,
+  "total_entries": 366,
   "counts_by_type": {
     "artifact": 23,
-    "character": 187,
+    "character": 188,
     "concept": 20,
     "cultivation": 12,
     "faction": 45,
@@ -2036,6 +2036,7 @@
       "referenced_by": [
         "art.cloud-ringing-book",
         "art.hero-gall",
+        "art.sword-nurturing-gourd",
         "art.xiangfu-blade",
         "char.aliang",
         "char.black-snake-and-white-python",
@@ -2047,6 +2048,7 @@
         "char.lady-chu",
         "char.liu-yu",
         "char.ma-lanhua",
+        "char.old-flood-dragon",
         "char.scarlet-censer-boy",
         "char.song-yuzhang",
         "char.wei-jin",
@@ -2934,6 +2936,7 @@
         "char.chen-pingan",
         "char.master-ruan",
         "char.qi-jingchun",
+        "char.wei-bo",
         "char.wei-jin",
         "cult.sword-cultivator"
       ],
@@ -7669,6 +7672,7 @@
         "char.ma-kuxuan",
         "char.old-man-yang",
         "char.wei-bo",
+        "char.yang-hua",
         "char.zhigui",
         "concept.natal-porcelain",
         "concept.qiyun",
@@ -11731,6 +11735,7 @@
       "translation_rule": "## Правила перевода и речи\n\n- **`老蛟` → старый цзяо** (в скобках при первом появлении — «водяной дракон»); в спокойном повествовании — «старый цзяо», «дракон цзяо».\n- **Речь:** степенная, усталая, с долей раскаяния — на возвышении он осознаёт: «драконы и цзяо несли Дао вместо Неба, а пали от честолюбия сами».\n- На публике — всегда маска старика-книжника; раскрывается лишь «под протекцией» великолиского двора.",
       "links_to": [
         "char.cui-minghuang",
+        "char.wei-bo",
         "cult.confucianism",
         "fac.yellow-court-nation",
         "loc.hanshi-river",
@@ -12531,6 +12536,38 @@
         "loc.old-dragon-city"
       ],
       "card": "wiki/characters/sun-jiashu.md"
+    },
+    {
+      "id": "char.sun-shujian",
+      "type": "character",
+      "zh": "孙叔坚",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Sun Shujian",
+      "palladius": "Сунь Шуцзянь",
+      "ru": "Сунь Шуцзянь",
+      "ru_aliases": [],
+      "first_chapter": 200,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "воин",
+        "род-цуй",
+        "шестой-предел"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Сунь Шуцзянь** — фамилия Сунь, имя Шуцзянь. Не путать с представителями рода Цуй, у которого он состоит почётным стражем.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.cui-cheng"
+      ],
+      "referenced_by": [
+        "char.cui-cheng"
+      ],
+      "card": "wiki/characters/sun-shujian.md"
     },
     {
       "id": "char.mohist-gatekeeper",
@@ -14947,6 +14984,7 @@
         "char.cui-chan",
         "char.cui-dongshan",
         "char.pei-qian",
+        "char.sun-shujian",
         "char.wei-bo",
         "cult.martial-arts",
         "cult.realms-overview",
@@ -14957,6 +14995,7 @@
         "char.chen-pingan",
         "char.cui-chan",
         "char.pei-qian",
+        "char.sun-shujian",
         "cult.martial-arts",
         "cult.realms-overview"
       ],
@@ -16268,6 +16307,7 @@
         "char.sui-jingcheng",
         "char.sui-mountain-god",
         "char.sun-jiashu",
+        "char.sun-shujian",
         "char.sword-spirit",
         "char.wei-bo",
         "char.wei-jin",
@@ -17525,6 +17565,7 @@
         "art.talisman-sword",
         "char.great-li-empress",
         "char.liu-baqiao",
+        "char.ma-lanhua",
         "char.wang-yifu",
         "char.wei-bo",
         "char.xu-hunran",
