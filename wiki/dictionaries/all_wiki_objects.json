@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 361,
+  "total_entries": 363,
   "counts_by_type": {
-    "artifact": 21,
-    "character": 185,
+    "artifact": 22,
+    "character": 186,
     "concept": 20,
     "cultivation": 12,
     "faction": 45,
@@ -1656,6 +1656,38 @@
         "loc.mirage-city"
       ],
       "card": "wiki/factions/great-quan-empire.md"
+    },
+    {
+      "id": "artifact.fengxue-xiaozhui",
+      "type": "artifact",
+      "zh": "风雪小锥",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fengxue Xiaozhui",
+      "palladius": "Фэнсюэ сяочжуй",
+      "ru": "Ветер и снег — малое шило",
+      "ru_aliases": [],
+      "first_chapter": 192,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "кисть",
+        "талисманы",
+        "каллиграфия"
+      ],
+      "translation_rule": "## Правила перевода\n\n- Название кисти — **«Ветер и снег — малое шило»**. Надпись на нижней части стержня: «Кистью водит дух» (下笔有神).",
+      "links_to": [
+        "char.chen-pingan",
+        "char.li-xisheng"
+      ],
+      "referenced_by": [
+        "char.li-xisheng"
+      ],
+      "card": "wiki/artifacts/fengxue-xiaozhui.md"
     },
     {
       "id": "char.xuhua-river-god",
@@ -6353,6 +6385,7 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Ли Сишэн** — имя склоняется (*Ли Сишэна, Ли Сишэну*).",
       "links_to": [
+        "artifact.fengxue-xiaozhui",
         "char.cui-ci",
         "char.li-baoping",
         "char.li-baozhen",
@@ -6363,6 +6396,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "artifact.fengxue-xiaozhui",
         "char.cao-jun",
         "char.cui-ci",
         "char.li-baozhen",
@@ -16059,6 +16093,7 @@
         "art.yuchong-flute",
         "art.zebei-scroll",
         "art.zhen-yao-bell",
+        "artifact.fengxue-xiaozhui",
         "char.aliang",
         "char.bai-jing",
         "char.bai-lianshuang",
@@ -16688,6 +16723,33 @@
         "fac.chen-clan"
       ],
       "card": "wiki/characters/chen-gong.md"
+    },
+    {
+      "id": "char.chen-zhenrong",
+      "type": "character",
+      "zh": "陈真容",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chen Zhenrong",
+      "palladius": "Чэнь Чжэньжун",
+      "ru": "Чэнь Чжэньжун",
+      "ru_aliases": [],
+      "first_chapter": 193,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "конфуцианство",
+        "южный-континент-посо",
+        "учитель"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Чэнь Чжэньжун**. Его имя означает «истинный облик»; в главе 193 он шутит, что ему пора называться Цзяжун — «ложный облик».\n- Не смешивать род истинных конфуцианцев Чэнь с Южного континента Посо и местные ветви Чэнь: старик признаёт, что они с ним не связаны.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/chen-zhenrong.md"
     },
     {
       "id": "char.chen-mu",

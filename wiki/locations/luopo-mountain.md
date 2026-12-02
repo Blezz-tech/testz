@@ -69,3 +69,7 @@ parent_location: loc.dragon-spring-prefecture
 - [Горы близ городка](mountains-near-town.md) · [Префектура Драконьего Родника](dragon-spring-prefecture.md)
 - [Чжу Лянь](../characters/zhu-lian.md) · [Чэнь Нуаньшу](../characters/chen-nuanshu.md) · [Пэй Цянь](../characters/pei-qian.md)
 - [Денежная система](../concepts/currency.md) · [Судьбоносная удача](../concepts/qiyun.md)
+
+### Глава 192
+
+После того как Ли Сишэн написал на бамбуковом доме строки и талисманы, гора за ночь осела больше чем на чи. [Вэй Бо](../characters/wei-bo.md) наблюдал это с соседней вершины.
