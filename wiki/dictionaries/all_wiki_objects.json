@@ -3,13 +3,13 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 374,
+  "total_entries": 378,
   "counts_by_type": {
     "artifact": 24,
-    "character": 192,
+    "character": 195,
     "concept": 21,
     "cultivation": 12,
-    "faction": 47,
+    "faction": 48,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -1008,6 +1008,38 @@
         "char.yu-lu"
       ],
       "card": "wiki/factions/green-bamboo-pavilion.md"
+    },
+    {
+      "id": "char.han-immortal",
+      "type": "character",
+      "zh": "韩仙师",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Han Xianshi",
+      "palladius": "Бессмертный наставник Хань",
+      "ru": "Бессмертный наставник Хань",
+      "ru_aliases": [
+        "наставник Хань"
+      ],
+      "first_chapter": 209,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "мечник"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Бессмертный наставник Хань** — обращение по фамилии; личное имя в главе 209 не названо.",
+      "links_to": [
+        "char.chunshui",
+        "char.qiushi",
+        "faction.dajiao-mountain"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/han-immortal.md"
     },
     {
       "id": "loc.lotus-root-blessed-land",
@@ -2409,6 +2441,7 @@
       "referenced_by": [
         "artifact.kun-ship",
         "char.chunshui",
+        "char.han-immortal",
         "faction.huangliang-pavilion"
       ],
       "card": "wiki/factions/dajiao-mountain.md"
@@ -2440,9 +2473,12 @@
         "char.zhang-shanfeng",
         "cult.daoism",
         "fac.divine-edict-sect",
+        "faction.green-prayers-sect",
         "loc.middle-earth-continent"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "faction.green-prayers-sect"
+      ],
       "card": "wiki/locations/dragon-tiger-mountain.md"
     },
     {
@@ -6188,6 +6224,8 @@
       "referenced_by": [
         "char.chen-pingan",
         "char.chunshui",
+        "char.liu-pockmarked",
+        "char.ma-steward",
         "char.qiushi",
         "concept.time-cicada",
         "faction.dajiao-mountain",
@@ -7361,6 +7399,36 @@
         "cult.qi-refinement"
       ],
       "card": "wiki/characters/liu-laocheng.md"
+    },
+    {
+      "id": "char.liu-pockmarked",
+      "type": "character",
+      "zh": "刘大麻子",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Damazi",
+      "palladius": "Лю Рябой",
+      "ru": "Лю Рябой",
+      "ru_aliases": [],
+      "first_chapter": 210,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "торговец",
+        "оружие",
+        "корабль-кунь"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Лю Рябой** — фамилия с прозвищем; личное имя в главе 210 не названо.",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.qiushi"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/liu-pockmarked.md"
     },
     {
       "id": "char.liu-xianyang",
@@ -11077,6 +11145,37 @@
       "card": "wiki/factions/rain-dragon-sect.md"
     },
     {
+      "id": "faction.green-prayers-sect",
+      "type": "faction",
+      "zh": "青词宗",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qingci Zong",
+      "palladius": "Цинцы цзун",
+      "ru": "Секта Зелёных Молитв",
+      "ru_aliases": [],
+      "first_chapter": 211,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосизм",
+        "цзюйлу",
+        "гора-дракона-и-тигра"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Секта Зелёных Молитв** — название даосской секты; не смешивать с Сектой Осенних Вод.",
+      "links_to": [
+        "loc.dragon-tiger-mountain"
+      ],
+      "referenced_by": [
+        "loc.dragon-tiger-mountain"
+      ],
+      "card": "wiki/factions/green-prayers-sect.md"
+    },
+    {
       "id": "fac.true-realm-sect",
       "type": "faction",
       "zh": "真境宗",
@@ -13364,6 +13463,39 @@
       "card": "wiki/locations/fengya-county.md"
     },
     {
+      "id": "char.ma-steward",
+      "type": "character",
+      "zh": "马管事",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Ma Guanshi",
+      "palladius": "Управляющий Ма",
+      "ru": "Управляющий Ма",
+      "ru_aliases": [
+        "Ма"
+      ],
+      "first_chapter": 209,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "корабль-кунь",
+        "управляющий"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Управляющий Ма** — фамилия и должность, личное имя в главе 209 не названо.",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.chunshui",
+        "char.qiushi"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/ma-steward.md"
+    },
+    {
       "id": "loc.sword-water-manor",
       "type": "location",
       "zh": "剑水山庄",
@@ -15223,11 +15355,15 @@
       "links_to": [
         "artifact.kun-ship",
         "char.aliang",
+        "char.chen-pingan",
         "char.chunshui",
         "char.xie-shi"
       ],
       "referenced_by": [
         "char.chunshui",
+        "char.han-immortal",
+        "char.liu-pockmarked",
+        "char.ma-steward",
         "faction.dajiao-mountain"
       ],
       "card": "wiki/characters/qiushi.md"
@@ -15400,14 +15536,17 @@
       "type": "character",
       "zh": "张山峰",
       "zh_aliases": [
-        "张道人"
+        "张道人",
+        "张山"
       ],
       "unindexed_zh_aliases": [],
       "pinyin": "Zhang Shanfeng",
       "palladius": "Чжан Шаньфэн",
       "ru": "Чжан Шаньфэн",
-      "ru_aliases": [],
-      "first_chapter": 218,
+      "ru_aliases": [
+        "Чжан Шань"
+      ],
+      "first_chapter": 209,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -15420,7 +15559,7 @@
         "щедрость",
         "скромность"
       ],
-      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Чжан Шаньфэн** — имя склоняется (*Чжан Шаньфэна, Чжан Шаньфэну*).",
+      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Чжан Шаньфэн** — имя склоняется (*Чжан Шаньфэна, Чжан Шаньфэну*). До раскрытия полного имени в главе 219 называет себя **Чжан Шань**; не раскрывать полное имя в переводе раньше времени.",
       "links_to": [
         "char.chen-pingan",
         "char.lu-chen",
@@ -16163,6 +16302,8 @@
         "faction.dajiao-mountain"
       ],
       "referenced_by": [
+        "char.han-immortal",
+        "char.ma-steward",
         "char.qiushi",
         "faction.dajiao-mountain"
       ],
@@ -16567,6 +16708,7 @@
         "char.qi-shou",
         "char.qing-niangniang",
         "char.qing-ying",
+        "char.qiushi",
         "char.river-hag",
         "char.ruan-xiu",
         "char.scholarly-sage",

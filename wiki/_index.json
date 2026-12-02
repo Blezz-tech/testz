@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "total_entities": 374,
+  "total_entities": 378,
   "counts_by_type": {
     "artifact": 24,
-    "character": 192,
+    "character": 195,
     "concept": 21,
     "cultivation": 12,
-    "faction": 47,
+    "faction": 48,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -1027,6 +1027,8 @@
       "referenced_by": [
         "char.chen-pingan",
         "char.chunshui",
+        "char.liu-pockmarked",
+        "char.ma-steward",
         "char.qiushi",
         "concept.time-cicada",
         "faction.dajiao-mountain",
@@ -2200,6 +2202,7 @@
         "char.qi-shou",
         "char.qing-niangniang",
         "char.qing-ying",
+        "char.qiushi",
         "char.river-hag",
         "char.ruan-xiu",
         "char.scholarly-sage",
@@ -2792,6 +2795,8 @@
         "faction.dajiao-mountain"
       ],
       "referenced_by": [
+        "char.han-immortal",
+        "char.ma-steward",
         "char.qiushi",
         "faction.dajiao-mountain"
       ]
@@ -3927,6 +3932,36 @@
         "loc.sword-qi-great-wall"
       ]
     },
+    "char.han-immortal": {
+      "id": "char.han-immortal",
+      "type": "character",
+      "zh": "韩仙师",
+      "zh_aliases": [],
+      "pinyin": "Han Xianshi",
+      "palladius": "Бессмертный наставник Хань",
+      "ru": "Бессмертный наставник Хань",
+      "ru_aliases": [
+        "наставник Хань"
+      ],
+      "first_chapter": 209,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "мечник"
+      ],
+      "path": "wiki/characters/han-immortal.md",
+      "links_to": [
+        "char.chunshui",
+        "char.qiushi",
+        "faction.dajiao-mountain"
+      ],
+      "referenced_by": []
+    },
     "char.han-langzhong": {
       "id": "char.han-langzhong",
       "type": "character",
@@ -5019,6 +5054,34 @@
         "cult.qi-refinement"
       ]
     },
+    "char.liu-pockmarked": {
+      "id": "char.liu-pockmarked",
+      "type": "character",
+      "zh": "刘大麻子",
+      "zh_aliases": [],
+      "pinyin": "Liu Damazi",
+      "palladius": "Лю Рябой",
+      "ru": "Лю Рябой",
+      "ru_aliases": [],
+      "first_chapter": 210,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "торговец",
+        "оружие",
+        "корабль-кунь"
+      ],
+      "path": "wiki/characters/liu-pockmarked.md",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.qiushi"
+      ],
+      "referenced_by": []
+    },
     "char.liu-shiliu": {
       "id": "char.liu-shiliu",
       "type": "character",
@@ -5550,6 +5613,37 @@
         "concept.qiyun",
         "loc.apricot-blossom-alley"
       ]
+    },
+    "char.ma-steward": {
+      "id": "char.ma-steward",
+      "type": "character",
+      "zh": "马管事",
+      "zh_aliases": [],
+      "pinyin": "Ma Guanshi",
+      "palladius": "Управляющий Ма",
+      "ru": "Управляющий Ма",
+      "ru_aliases": [
+        "Ма"
+      ],
+      "first_chapter": 209,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "корабль-кунь",
+        "управляющий"
+      ],
+      "path": "wiki/characters/ma-steward.md",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.chunshui",
+        "char.qiushi"
+      ],
+      "referenced_by": []
     },
     "char.ma-zhan": {
       "id": "char.ma-zhan",
@@ -6852,11 +6946,15 @@
       "links_to": [
         "artifact.kun-ship",
         "char.aliang",
+        "char.chen-pingan",
         "char.chunshui",
         "char.xie-shi"
       ],
       "referenced_by": [
         "char.chunshui",
+        "char.han-immortal",
+        "char.liu-pockmarked",
+        "char.ma-steward",
         "faction.dajiao-mountain"
       ]
     },
@@ -9123,13 +9221,16 @@
       "type": "character",
       "zh": "张山峰",
       "zh_aliases": [
-        "张道人"
+        "张道人",
+        "张山"
       ],
       "pinyin": "Zhang Shanfeng",
       "palladius": "Чжан Шаньфэн",
       "ru": "Чжан Шаньфэн",
-      "ru_aliases": [],
-      "first_chapter": 218,
+      "ru_aliases": [
+        "Чжан Шань"
+      ],
+      "first_chapter": 209,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -13618,6 +13719,7 @@
       "referenced_by": [
         "artifact.kun-ship",
         "char.chunshui",
+        "char.han-immortal",
         "faction.huangliang-pavilion"
       ]
     },
@@ -13650,6 +13752,35 @@
         "loc.piyun-mountain"
       ],
       "referenced_by": []
+    },
+    "faction.green-prayers-sect": {
+      "id": "faction.green-prayers-sect",
+      "type": "faction",
+      "zh": "青词宗",
+      "zh_aliases": [],
+      "pinyin": "Qingci Zong",
+      "palladius": "Цинцы цзун",
+      "ru": "Секта Зелёных Молитв",
+      "ru_aliases": [],
+      "first_chapter": 211,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосизм",
+        "цзюйлу",
+        "гора-дракона-и-тигра"
+      ],
+      "path": "wiki/factions/green-prayers-sect.md",
+      "links_to": [
+        "loc.dragon-tiger-mountain"
+      ],
+      "referenced_by": [
+        "loc.dragon-tiger-mountain"
+      ]
     },
     "faction.huangliang-pavilion": {
       "id": "faction.huangliang-pavilion",
@@ -14635,9 +14766,12 @@
         "char.zhang-shanfeng",
         "cult.daoism",
         "fac.divine-edict-sect",
+        "faction.green-prayers-sect",
         "loc.middle-earth-continent"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "faction.green-prayers-sect"
+      ]
     },
     "loc.eastern-treasured-vial-continent": {
       "id": "loc.eastern-treasured-vial-continent",
@@ -17540,6 +17674,9 @@
     "兵家祖庭": [
       "cult.militarians"
     ],
+    "刘大麻子": [
+      "char.liu-pockmarked"
+    ],
     "前任主人": [
       "char.sword-spirit"
     ],
@@ -18830,6 +18967,12 @@
     "青神山": [
       "loc.bamboo-sea-grotto-heaven"
     ],
+    "青词宗": [
+      "faction.green-prayers-sect"
+    ],
+    "韩仙师": [
+      "char.han-immortal"
+    ],
     "韩郎中": [
       "char.han-langzhong"
     ],
@@ -18862,6 +19005,9 @@
     ],
     "马婆婆": [
       "char.ma-lanhua"
+    ],
+    "马管事": [
+      "char.ma-steward"
     ],
     "马苦玄": [
       "char.ma-kuxuan"
@@ -19204,6 +19350,9 @@
     ],
     "开门": [
       "concept.entry-thresholds"
+    ],
+    "张山": [
+      "char.zhang-shanfeng"
     ],
     "心相": [
       "concept.mountain-seals"
