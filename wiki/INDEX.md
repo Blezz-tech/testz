@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 378.**
+**Всего статей: 390.**
 
-## Персонажи (195)
+## Персонажи (203)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -34,6 +34,7 @@
 | [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 17 |
 | [Госпожа Сюй](characters/madam-xu.md) | `许夫人 / 清风城算计夫人` | 44 |
 | [Госпожа Цин](characters/qing-niangniang.md) | `青姑娘 / 青娘娘 / 青娘娘庙的鬼魅` | 134 |
+| [Госпожа Цингу](characters/lady-qinggu.md) | `青骨夫人` | 213 |
 | [Госпожа Чу](characters/lady-chu.md) | `楚夫人 / 嫁衣女鬼` | 124 |
 | [Гу Цань](characters/gu-can.md) | `顾璨 / 小璨 / 顾小子` | 243 |
 | [Дин Ин](characters/ding-ying.md) | `丁婴 / 丁老魔` | 310 |
@@ -53,11 +54,14 @@
 | [Инь Чэнь](characters/yin-chen.md) | `殷沉 / 殷老哥 / 元婴老剑修` | 653 |
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
 | [Истинный человек Огненный Дракон](characters/fire-dragon-zhiren.md) | `火龙真人` | 219 |
+| [Книжник Лю](characters/scholar-liu.md) | `刘姓书生 / 刘兄` | 214 |
+| [Книжник Чу](characters/scholar-chu.md) | `楚姓书生 / 楚兄` | 214 |
 | [Ланчжун Хань](characters/han-langzhong.md) | `韩郎中 / 老灯笼 / 青衫老人 / 礼部郎中` | 124 |
 | [Ли Баопин](characters/li-baoping.md) | `李宝瓶 / 宝瓶` | 71 |
 | [Ли Баочжэнь](characters/li-baozhen.md) | `李宝箴 / 宝箴` | 127 |
 | [Ли Лю](characters/li-liu.md) | `李柳 / 柳儿` | 73 |
 | [Ли Сишэн](characters/li-xisheng.md) | `李希圣 / 希圣` | 127 |
+| [Ли Туаньцзин](characters/li-tuanjing.md) | `李抟景` | 213 |
 | [Ли Хуай](characters/li-huai.md) | `李槐 / 槐儿` | 67 |
 | [Ли Хун](characters/li-hun.md) | `李虹` | 127 |
 | [Ли Цзинь](characters/li-jin.md) | `李锦 / 年轻店主 / 年轻公子哥 / 书铺主人` | 106 |
@@ -86,6 +90,7 @@
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
+| [Мечевой Кувшин](characters/sword-urn.md) | `剑瓮` | 213 |
 | [Ми Юй](characters/mi-yu.md) | `米裕 / 泥瓶巷米裕` | 610 |
 | [Налань Есин](characters/nalan-yexing.md) | `纳兰夜行 / 纳兰爷爷 / 老管事` | 576 |
 | [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 15 |
@@ -134,7 +139,9 @@
 | [Фу Наньхуа](characters/fu-nanhua.md) | `苻南华 / 苻公子` | 9 |
 | [Фу Юй](characters/fu-yu.md) | `傅玉 / 傅大人 / 小傅` | 131 |
 | [Фэн Сюэтао](characters/feng-xuetao.md) | `冯雪涛 / 青秘` | 799 |
+| [Хуан Хэ](characters/huang-he-swordsman.md) | `黄河` | 213 |
 | [Хуань Юнь](characters/huan-yun.md) | `桓云` | 542 |
+| [Хулюй Иньцзы](characters/hulyu-yinzi.md) | `斛律银子` | 213 |
 | [Хэ Сяолян](characters/he-xiaoliang.md) | `贺小凉 / 贺仙子 / 小凉` | 40 |
 | [Цай Цзиншэнь](characters/cai-jingshen.md) | `蔡京神 / 蔡京神` | 167 |
 | [Цай Цзиньцзянь](characters/cai-jinjian.md) | `蔡金简 / 蔡仙子 / 金简` | 9 |
@@ -169,6 +176,7 @@
 | [Чжигуй](characters/zhigui.md) | `稚圭 / 王朱 / 朱珠` | 1 |
 | [Чжоу Ми](characters/zhou-mi.md) | `周密 / 老书虫` | 626 |
 | [Чжоу Мили](characters/zhou-mili.md) | `周米粒 / 小米粒 / 卖报小姑娘` | 514 |
+| [Чжоу Хэ](characters/zhou-he-swordsman.md) | `周鹤` | 213 |
 | [Чжу Лу](characters/zhu-lu.md) | `朱鹿 / 鹿儿` | 87 |
 | [Чжу Лянь](characters/zhu-lian.md) | `朱敛 / 武疯子朱敛 / 老厨子` | 315 |
 | [Чжу Хэ](characters/zhu-he.md) | `朱河 / 朱师傅` | 87 |
@@ -224,7 +232,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (48)
+## Фракции, империи и секты (49)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -240,6 +248,7 @@
 | [Гора Истинного Солнца](factions/zhengyang-mountain.md) | `正阳山` | 7 |
 | [Гора Чжэньу](factions/zhenwu-mountain.md) | `真武山 / 真武` | 88 |
 | [Гора Яолин](factions/mount-yaoling.md) | `摇铃山 / 丰城楚家` | 94 |
+| [Государство Гуюй](factions/guyu-nation.md) | `古榆国` | 214 |
 | [Гоцзыцзянь](factions/guozijian.md) | `国子监 / 国子监` | 131 |
 | [Двор Пурпурного Солнца](factions/ziyang-manor.md) | `紫阳府` | 143 |
 | [Жёлтый Двор](factions/yellow-court-nation.md) | `黄庭国` | 133 |
@@ -373,7 +382,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (24)
+## Артефакты и снаряжение (27)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -384,18 +393,21 @@
 | [«Свиток, осеняющий благостью духов и чудищ»](artifacts/zebei-scroll.md) | `泽被精怪图 / 《泽被精怪图》` | 133 |
 | [Белая чаша](artifacts/white-bowl.md) | `白碗 / 大白碗` | 18 |
 | [Ветер и снег — малое шило](artifacts/fengxue-xiaozhui.md) | `风雪小锥` | 192 |
+| [Вспышка молнии](artifacts/lightning-flash-sword.md) | `电掣` | 213 |
 | [Горлянка для взращивания меча](artifacts/sword-nurturing-gourd.md) | `养剑葫 / 葫芦` | 57 |
 | [Двенадцать летающих мечей Столицы Белого Нефрита](artifacts/twelve-flying-swords.md) | `十二柄飞剑 / 白玉京飞剑 / 镇国重器` | 113 |
 | [Дудка «рыб и насекомых»](artifacts/yuchong-flute.md) | `鱼虫笛 / 竹笛 / 卢氏王朝的宫中秘藏` | 133 |
 | [Зелёная нефритовая шпилька и печати](artifacts/jade-hairpin-and-seals.md) | `碧玉簪 / 簪子 / 印章` | 24 |
 | [Канон Дунсюань](artifacts/dongxuan-canon.md) | `洞玄经` | 199 |
 | [Колокольчик, что отпугивает нечисть](artifacts/zhen-yao-bell.md) | `震妖铃 / 铜铃 / 红色铃铛 / 篆文铜铃` | 93 |
+| [Колокольчик, чующий чудовищ](artifacts/demon-detecting-bell.md) | `听妖铃` | 214 |
 | [Корабль-кунь](artifacts/kun-ship.md) | `鲲船 / 鲲鱼` | 205 |
 | [Меч «Талисман»](artifacts/talisman-sword.md) | `符箓 / 京城符剑 / 符箓剑` | 117 |
 | [Мечи «Птаха в Клетке» и «Луна в Колодце»](artifacts/chen-pingans-swords.md) | `笼中雀 / 井中月 / 笼中雀 / 井中月` | 273 |
 | [Нефритовый кулон «Старый дракон проливает дождь»](artifacts/old-dragon-rain-pendant.md) | `老龙布雨 / 老龙佩` | 9 |
 | [Переправа «Остров Османтуса»](artifacts/osmanthus-island-ferry.md) | `桂花岛` | 253 |
 | [Пилюля «Желчь героя»](artifacts/hero-gall.md) | `英雄胆 / 英雄胆` | 104 |
+| [Рисунки Бай Цзэ](artifacts/bai-ze-illustrations.md) | `白泽图` | 189 |
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
