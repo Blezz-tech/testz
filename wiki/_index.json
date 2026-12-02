@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "total_entities": 358,
+  "total_entities": 361,
   "counts_by_type": {
     "artifact": 21,
-    "character": 184,
+    "character": 185,
     "concept": 20,
     "cultivation": 12,
-    "faction": 43,
+    "faction": 45,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -2114,6 +2114,7 @@
         "fac.green-duckweed-sword-sect",
         "fac.mountain-cliff-academy",
         "fac.yellow-millet-school",
+        "faction.travel-bundle-shop",
         "idiom.bu-ping-ze-ming",
         "idiom.daoli-and-benxin",
         "idiom.good-things-fragile",
@@ -2724,6 +2725,37 @@
         "char.pei-qian",
         "cult.martial-arts",
         "cult.realms-overview"
+      ]
+    },
+    "char.cui-ci": {
+      "id": "char.cui-ci",
+      "type": "character",
+      "zh": "崔赐",
+      "zh_aliases": [],
+      "pinyin": "Cui Ci",
+      "palladius": "Цуй Цы",
+      "ru": "Цуй Цы",
+      "ru_aliases": [],
+      "first_chapter": 189,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "ученик",
+        "городок",
+        "род-юань"
+      ],
+      "path": "wiki/characters/cui-ci.md",
+      "links_to": [
+        "char.li-xisheng",
+        "loc.luopo-mountain",
+        "loc.nine-bastion-towers"
+      ],
+      "referenced_by": [
+        "char.li-xisheng"
       ]
     },
     "char.cui-dongshan": {
@@ -4447,6 +4479,7 @@
       ],
       "path": "wiki/characters/li-xisheng.md",
       "links_to": [
+        "char.cui-ci",
         "char.li-baoping",
         "char.li-baozhen",
         "char.li-hun",
@@ -4457,6 +4490,7 @@
       ],
       "referenced_by": [
         "char.cao-jun",
+        "char.cui-ci",
         "char.li-baozhen",
         "char.li-hun",
         "char.zhu-he",
@@ -7190,9 +7224,11 @@
         "char.qi-jingchun",
         "char.song-jixin",
         "char.wang-yifu",
+        "char.wei-bo",
         "char.wu-yuan",
         "concept.imperial-kilns",
         "faction.imperial-court",
+        "loc.luopo-mountain",
         "loc.small-town"
       ],
       "referenced_by": [
@@ -7748,6 +7784,7 @@
         "char.liu-yu",
         "char.ma-lanhua",
         "char.scarlet-censer-boy",
+        "char.song-yuzhang",
         "char.wei-jin",
         "char.yang-hua",
         "char.yin-god",
@@ -7757,6 +7794,8 @@
         "concept.mountain-seals",
         "concept.qiyun",
         "fac.zhenwu-mountain",
+        "faction.deer-forest-academy",
+        "faction.travel-bundle-shop",
         "loc.bamboo-sea-grotto-heaven",
         "loc.chundan-river",
         "loc.fushui-bay",
@@ -12283,7 +12322,8 @@
       "referenced_by": [
         "char.ma-zhan",
         "fac.great-li-empire",
-        "fac.mountain-cliff-academy"
+        "fac.mountain-cliff-academy",
+        "faction.deer-forest-academy"
       ]
     },
     "fac.lingyun-school": {
@@ -12425,6 +12465,7 @@
         "fac.great-sui-nation",
         "fac.guozijian",
         "fac.lake-view-academy",
+        "faction.deer-forest-academy",
         "loc.bamboo-scroll-lake",
         "loc.efuguan-pass",
         "loc.middle-earth-continent",
@@ -13152,6 +13193,36 @@
         "fac.fulong-temple"
       ]
     },
+    "faction.deer-forest-academy": {
+      "id": "faction.deer-forest-academy",
+      "type": "faction",
+      "zh": "林鹿书院",
+      "zh_aliases": [],
+      "pinyin": "Linlu Shuyuan",
+      "palladius": "Линьлу шуъюань",
+      "ru": "Академия Лесного Оленя",
+      "ru_aliases": [],
+      "first_chapter": 188,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "конфуцианство",
+        "академия",
+        "великая-ли"
+      ],
+      "path": "wiki/factions/deer-forest-academy.md",
+      "links_to": [
+        "char.wei-bo",
+        "fac.lake-view-academy",
+        "fac.mountain-cliff-academy",
+        "loc.piyun-mountain"
+      ],
+      "referenced_by": []
+    },
     "faction.imperial-court": {
       "id": "faction.imperial-court",
       "type": "faction",
@@ -13213,6 +13284,37 @@
         "loc.great-li-capital",
         "loc.lizhu-grotto-heaven",
         "loc.mirage-city",
+        "loc.mountains-near-town"
+      ]
+    },
+    "faction.travel-bundle-shop": {
+      "id": "faction.travel-bundle-shop",
+      "type": "faction",
+      "zh": "包袱斋",
+      "zh_aliases": [],
+      "pinyin": "Baofu Zhai",
+      "palladius": "Баофучжай",
+      "ru": "Лавка дорожного узла",
+      "ru_aliases": [],
+      "first_chapter": 188,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "торговля",
+        "древности",
+        "ломбард"
+      ],
+      "path": "wiki/factions/travel-bundle-shop.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.wei-bo",
+        "loc.luopo-mountain"
+      ],
+      "referenced_by": [
         "loc.mountains-near-town"
       ]
     },
@@ -15040,6 +15142,7 @@
         "char.chen-nuanshu",
         "char.chen-pingan",
         "char.cui-cheng",
+        "char.cui-ci",
         "char.cui-dongshan",
         "char.die-zhang",
         "char.du-mao",
@@ -15048,6 +15151,7 @@
         "char.old-man-yang",
         "char.pei-qian",
         "char.ruan-xiu",
+        "char.song-yuzhang",
         "char.sun-jiashu",
         "char.wei-bo",
         "char.zhou-mili",
@@ -15056,6 +15160,7 @@
         "concept.mountain-seals",
         "concept.qiyun",
         "cult.demon-tribe",
+        "faction.travel-bundle-shop",
         "loc.bamboo-sea-grotto-heaven",
         "loc.eastern-treasured-vial-continent",
         "loc.mountains-near-town",
@@ -15302,6 +15407,7 @@
         "concept.mountain-seals",
         "concept.qiyun",
         "faction.imperial-court",
+        "faction.travel-bundle-shop",
         "loc.bamboo-sea-grotto-heaven",
         "loc.lizhu-grotto-heaven",
         "loc.longji-mountain",
@@ -15364,7 +15470,9 @@
       "links_to": [
         "char.cao-xi"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.cui-ci"
+      ]
     },
     "loc.niping-alley": {
       "id": "loc.niping-alley",
@@ -15703,6 +15811,7 @@
         "char.ruan-xiu",
         "fac.great-li-empire",
         "fac.lake-view-academy",
+        "faction.deer-forest-academy",
         "loc.lizhu-grotto-heaven",
         "loc.luopo-mountain",
         "loc.mountains-near-town",
@@ -17141,6 +17250,9 @@
     "枕头驿馆": [
       "loc.post-station-pillow"
     ],
+    "林鹿书院": [
+      "faction.deer-forest-academy"
+    ],
     "梁上君子": [
       "char.aliang"
     ],
@@ -17503,6 +17615,9 @@
     ],
     "功德竹": [
       "loc.bamboo-sea-grotto-heaven"
+    ],
+    "包袱斋": [
+      "faction.travel-bundle-shop"
     ],
     "十五境": [
       "cult.realms-overview"
@@ -18574,6 +18689,9 @@
     ],
     "崔诚": [
       "char.cui-cheng"
+    ],
+    "崔赐": [
+      "char.cui-ci"
     ],
     "嶽字": [
       "concept.mountain-opening-talismans"
