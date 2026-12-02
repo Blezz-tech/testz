@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "total_entities": 368,
+  "total_entities": 374,
   "counts_by_type": {
     "artifact": 24,
-    "character": 188,
-    "concept": 20,
+    "character": 192,
+    "concept": 21,
     "cultivation": 12,
-    "faction": 46,
+    "faction": 47,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -1018,13 +1018,19 @@
       ],
       "path": "wiki/artifacts/kun-ship.md",
       "links_to": [
+        "char.aliang",
         "char.chen-pingan",
+        "concept.time-cicada",
         "faction.dajiao-mountain",
         "loc.mountains-near-town"
       ],
       "referenced_by": [
         "char.chen-pingan",
+        "char.chunshui",
+        "char.qiushi",
+        "concept.time-cicada",
         "faction.dajiao-mountain",
+        "faction.huangliang-pavilion",
         "faction.travel-bundle-shop",
         "loc.mountains-near-town"
       ]
@@ -1091,6 +1097,7 @@
         "art.sword-nurturing-gourd",
         "art.twelve-flying-swords",
         "art.xiangfu-blade",
+        "artifact.kun-ship",
         "char.bai-lianshuang",
         "char.black-snake-and-white-python",
         "char.chen-pingan",
@@ -1101,6 +1108,7 @@
         "char.chen-qingdu",
         "char.chen-qingliu",
         "char.chen-sanqiu",
+        "char.chunshui",
         "char.cui-chan",
         "char.dong-huafu",
         "char.eternal-spring-elder",
@@ -1114,6 +1122,7 @@
         "char.ning-yao.history",
         "char.ning-yao.relationships",
         "char.pang-yuanji",
+        "char.qiushi",
         "char.river-hag",
         "char.scholarly-sage",
         "char.song-changjing",
@@ -1734,6 +1743,35 @@
         "loc.peach-leaf-alley"
       ]
     },
+    "char.chen-chunan": {
+      "id": "char.chen-chunan",
+      "type": "character",
+      "zh": "陈淳安",
+      "zh_aliases": [],
+      "pinyin": "Chen Chunan",
+      "palladius": "Чэнь Чуньань",
+      "ru": "Чэнь Чуньань",
+      "ru_aliases": [],
+      "first_chapter": 206,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "конфуцианство",
+        "инъинь-чэни",
+        "посо"
+      ],
+      "path": "wiki/characters/chen-chunan.md",
+      "links_to": [
+        "char.liu-xianyang"
+      ],
+      "referenced_by": [
+        "char.liu-xianyang"
+      ]
+    },
     "char.chen-dui": {
       "id": "char.chen-dui",
       "type": "character",
@@ -2109,6 +2147,7 @@
         "char.chen-pingan.techniques",
         "char.chen-qingdu",
         "char.chen-songfeng",
+        "char.chunshui",
         "char.cui-chan",
         "char.cui-cheng",
         "char.cui-dongshan",
@@ -2721,6 +2760,40 @@
         "concept.seasonal-hunts",
         "loc.fushui-bay",
         "loc.post-station-pillow"
+      ]
+    },
+    "char.chunshui": {
+      "id": "char.chunshui",
+      "type": "character",
+      "zh": "春水",
+      "zh_aliases": [],
+      "pinyin": "Chunshui",
+      "palladius": "Чуньшуй",
+      "ru": "Чуньшуй",
+      "ru_aliases": [],
+      "first_chapter": 207,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "корабль-кунь",
+        "служанка"
+      ],
+      "path": "wiki/characters/chunshui.md",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.aliang",
+        "char.chen-pingan",
+        "char.qiushi",
+        "faction.dajiao-mountain"
+      ],
+      "referenced_by": [
+        "char.qiushi",
+        "faction.dajiao-mountain"
       ]
     },
     "char.cui-chan": {
@@ -3745,7 +3818,8 @@
         "char.liu-zhimao",
         "concept.ancestral-shade-leaves",
         "loc.bamboo-scroll-lake",
-        "loc.niping-alley"
+        "loc.niping-alley",
+        "loc.qingxia-island"
       ],
       "referenced_by": [
         "art.white-bowl",
@@ -4301,6 +4375,7 @@
         "char.lin-shouyi",
         "char.old-man-yang",
         "char.song-changjing",
+        "char.tang-xiufeng",
         "char.yin-god",
         "char.zheng-dafeng",
         "cult.martial-arts",
@@ -4316,6 +4391,7 @@
         "char.ma-kuxuan",
         "char.old-man-yang",
         "char.song-changjing",
+        "char.tang-xiufeng",
         "char.yin-god",
         "char.zheng-dafeng",
         "cult.martial-arts",
@@ -4998,6 +5074,7 @@
       ],
       "path": "wiki/characters/liu-xianyang.md",
       "links_to": [
+        "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
         "char.master-ruan",
@@ -5016,6 +5093,7 @@
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
         "char.chen-pingan.history",
@@ -5225,6 +5303,7 @@
         "char.ning-yao",
         "char.ning-yao.cultivation",
         "char.ning-yao.relationships",
+        "char.song-zhengchun",
         "char.zhang-shanfeng",
         "char.zhigui",
         "cult.daoism",
@@ -6748,6 +6827,39 @@
         "char.red-fox-cao-jun"
       ]
     },
+    "char.qiushi": {
+      "id": "char.qiushi",
+      "type": "character",
+      "zh": "秋实",
+      "zh_aliases": [],
+      "pinyin": "Qiushi",
+      "palladius": "Цюши",
+      "ru": "Цюши",
+      "ru_aliases": [],
+      "first_chapter": 207,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "корабль-кунь",
+        "служанка"
+      ],
+      "path": "wiki/characters/qiushi.md",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.aliang",
+        "char.chunshui",
+        "char.xie-shi"
+      ],
+      "referenced_by": [
+        "char.chunshui",
+        "faction.dajiao-mountain"
+      ]
+    },
     "char.red-fox-cao-jun": {
       "id": "char.red-fox-cao-jun",
       "type": "character",
@@ -7458,6 +7570,7 @@
         "char.aliang",
         "char.cui-chan",
         "char.li-baoping",
+        "char.lu-chen",
         "char.song-changjing",
         "char.song-jixin",
         "fac.great-li-empire",
@@ -7833,6 +7946,35 @@
         "loc.hanshi-river"
       ],
       "referenced_by": []
+    },
+    "char.tang-xiufeng": {
+      "id": "char.tang-xiufeng",
+      "type": "character",
+      "zh": "唐休风",
+      "zh_aliases": [],
+      "pinyin": "Tang Xiufeng",
+      "palladius": "Тан Сюфэн",
+      "ru": "Тан Сюфэн",
+      "ru_aliases": [],
+      "first_chapter": 206,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "цзюйлу",
+        "мечник",
+        "корабль"
+      ],
+      "path": "wiki/characters/tang-xiufeng.md",
+      "links_to": [
+        "char.li-er"
+      ],
+      "referenced_by": [
+        "char.li-er"
+      ]
     },
     "char.tao-zi": {
       "id": "char.tao-zi",
@@ -8369,6 +8511,7 @@
       "referenced_by": [
         "char.cao-xi",
         "char.mohist-gatekeeper",
+        "char.qiushi",
         "char.zhigui",
         "cult.daoism",
         "fac.clans-compendium",
@@ -10739,6 +10882,37 @@
         "cultivation.thunder-magic"
       ],
       "referenced_by": []
+    },
+    "concept.time-cicada": {
+      "id": "concept.time-cicada",
+      "type": "concept",
+      "zh": "光阴蝉",
+      "zh_aliases": [],
+      "pinyin": "Guangyin Chan",
+      "palladius": "Гуанъинь чань",
+      "ru": "Цикада времени",
+      "ru_aliases": [
+        "цикады времени"
+      ],
+      "first_chapter": 208,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "духовные-существа",
+        "наблюдение",
+        "корабль-кунь"
+      ],
+      "path": "wiki/concepts/time-cicada.md",
+      "links_to": [
+        "artifact.kun-ship"
+      ],
+      "referenced_by": [
+        "artifact.kun-ship"
+      ]
     },
     "concept.yasheng": {
       "id": "concept.yasheng",
@@ -13437,10 +13611,14 @@
       "path": "wiki/factions/dajiao-mountain.md",
       "links_to": [
         "artifact.kun-ship",
+        "char.chunshui",
+        "char.qiushi",
         "char.wei-bo"
       ],
       "referenced_by": [
-        "artifact.kun-ship"
+        "artifact.kun-ship",
+        "char.chunshui",
+        "faction.huangliang-pavilion"
       ]
     },
     "faction.deer-forest-academy": {
@@ -13470,6 +13648,34 @@
         "fac.lake-view-academy",
         "fac.mountain-cliff-academy",
         "loc.piyun-mountain"
+      ],
+      "referenced_by": []
+    },
+    "faction.huangliang-pavilion": {
+      "id": "faction.huangliang-pavilion",
+      "type": "faction",
+      "zh": "黄粱阁",
+      "zh_aliases": [],
+      "pinyin": "Huangliang Ge",
+      "palladius": "Хуанлян гэ",
+      "ru": "Павильон Жёлтого проса",
+      "ru_aliases": [],
+      "first_chapter": 207,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "цзюйлу",
+        "искусства",
+        "музыка"
+      ],
+      "path": "wiki/factions/huangliang-pavilion.md",
+      "links_to": [
+        "artifact.kun-ship",
+        "faction.dajiao-mountain"
       ],
       "referenced_by": []
     },
@@ -16253,7 +16459,9 @@
         "fac.true-realm-sect",
         "loc.bamboo-scroll-lake"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.gu-can"
+      ]
     },
     "loc.red-candle-town": {
       "id": "loc.red-candle-town",
@@ -17836,6 +18044,9 @@
     "傅大人": [
       "char.fu-yu"
     ],
+    "光阴蝉": [
+      "concept.time-cicada"
+    ],
     "入山箓": [
       "concept.mountain-opening-talismans"
     ],
@@ -17913,6 +18124,9 @@
     ],
     "周米粒": [
       "char.zhou-mili"
+    ],
+    "唐休风": [
+      "char.tang-xiufeng"
     ],
     "国子监": [
       "fac.guozijian"
@@ -18571,6 +18785,9 @@
     "陈松风": [
       "char.chen-songfeng"
     ],
+    "陈淳安": [
+      "char.chen-chunan"
+    ],
     "陈清流": [
       "char.chen-qingliu"
     ],
@@ -18675,6 +18892,9 @@
     ],
     "黄粱派": [
       "fac.yellow-millet-school"
+    ],
+    "黄粱阁": [
+      "faction.huangliang-pavilion"
     ],
     "黄衣芸": [
       "char.ye-yunyun"
@@ -19018,6 +19238,9 @@
     "斥候": [
       "concept.seasonal-hunts"
     ],
+    "春水": [
+      "char.chunshui"
+    ],
     "春蒐": [
       "concept.seasonal-hunts"
     ],
@@ -19239,6 +19462,9 @@
     ],
     "秀秀": [
       "char.ruan-xiu"
+    ],
+    "秋实": [
+      "char.qiushi"
     ],
     "种秋": [
       "char.zhong-qiu"

@@ -3,13 +3,13 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 368,
+  "total_entries": 374,
   "counts_by_type": {
     "artifact": 24,
-    "character": 188,
-    "concept": 20,
+    "character": 192,
+    "concept": 21,
     "cultivation": 12,
-    "faction": 46,
+    "faction": 47,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -391,6 +391,7 @@
         "art.sword-nurturing-gourd",
         "art.twelve-flying-swords",
         "art.xiangfu-blade",
+        "artifact.kun-ship",
         "char.bai-lianshuang",
         "char.black-snake-and-white-python",
         "char.chen-pingan",
@@ -401,6 +402,7 @@
         "char.chen-qingdu",
         "char.chen-qingliu",
         "char.chen-sanqiu",
+        "char.chunshui",
         "char.cui-chan",
         "char.dong-huafu",
         "char.eternal-spring-elder",
@@ -414,6 +416,7 @@
         "char.ning-yao.history",
         "char.ning-yao.relationships",
         "char.pang-yuanji",
+        "char.qiushi",
         "char.river-hag",
         "char.scholarly-sage",
         "char.song-changjing",
@@ -2399,10 +2402,14 @@
       "translation_rule": "## Правила перевода\n\n- **Гора Дацзяо** — название школы северного континента Цзюйлу, не переводить как описание обряда.",
       "links_to": [
         "artifact.kun-ship",
+        "char.chunshui",
+        "char.qiushi",
         "char.wei-bo"
       ],
       "referenced_by": [
-        "artifact.kun-ship"
+        "artifact.kun-ship",
+        "char.chunshui",
+        "faction.huangliang-pavilion"
       ],
       "card": "wiki/factions/dajiao-mountain.md"
     },
@@ -3947,7 +3954,8 @@
         "char.liu-zhimao",
         "concept.ancestral-shade-leaves",
         "loc.bamboo-scroll-lake",
-        "loc.niping-alley"
+        "loc.niping-alley",
+        "loc.qingxia-island"
       ],
       "referenced_by": [
         "art.white-bowl",
@@ -6171,13 +6179,19 @@
       ],
       "translation_rule": "## Правила перевода\n\n- **Корабль-кунь** — переправочное судно, построенное на спине живой исполинской рыбы куня. При первом появлении объяснить мифологическое название в примечании.",
       "links_to": [
+        "char.aliang",
         "char.chen-pingan",
+        "concept.time-cicada",
         "faction.dajiao-mountain",
         "loc.mountains-near-town"
       ],
       "referenced_by": [
         "char.chen-pingan",
+        "char.chunshui",
+        "char.qiushi",
+        "concept.time-cicada",
         "faction.dajiao-mountain",
+        "faction.huangliang-pavilion",
         "faction.travel-bundle-shop",
         "loc.mountains-near-town"
       ],
@@ -6749,6 +6763,7 @@
         "char.lin-shouyi",
         "char.old-man-yang",
         "char.song-changjing",
+        "char.tang-xiufeng",
         "char.yin-god",
         "char.zheng-dafeng",
         "cult.martial-arts",
@@ -6764,6 +6779,7 @@
         "char.ma-kuxuan",
         "char.old-man-yang",
         "char.song-changjing",
+        "char.tang-xiufeng",
         "char.yin-god",
         "char.zheng-dafeng",
         "cult.martial-arts",
@@ -7190,6 +7206,7 @@
         "char.ning-yao",
         "char.ning-yao.cultivation",
         "char.ning-yao.relationships",
+        "char.song-zhengchun",
         "char.zhang-shanfeng",
         "char.zhigui",
         "cult.daoism",
@@ -7372,6 +7389,7 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Лю Сяньян** — фамилия *Лю* неизменяема, имя *Сяньян* склоняется по твёрдому мужскому типу (*Лю Сяньяна, Лю Сяньяну, с Лю Сяньяном*).\n- **Речь:** громкая, весёлая, с постоянными подначками; он единственный, кто может безнаказанно подтрунивать над [Чэнь Пинъанем](chen-pingan.md).\n- **Обращения:** к Чэнь Пинъаню — *«Пинъань»*, *«братец»*; к [старику Яо](old-man-yao.md) — *«мастер»* с лёгкой фамильярностью.",
       "links_to": [
+        "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
         "char.master-ruan",
@@ -7390,6 +7408,7 @@
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
         "char.chen-pingan.history",
@@ -9022,8 +9041,40 @@
         "fac.true-realm-sect",
         "loc.bamboo-scroll-lake"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.gu-can"
+      ],
       "card": "wiki/locations/qingxia-island.md"
+    },
+    {
+      "id": "faction.huangliang-pavilion",
+      "type": "faction",
+      "zh": "黄粱阁",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Huangliang Ge",
+      "palladius": "Хуанлян гэ",
+      "ru": "Павильон Жёлтого проса",
+      "ru_aliases": [],
+      "first_chapter": 207,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "цзюйлу",
+        "искусства",
+        "музыка"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Павильон Жёлтого проса** — школа континента Цзюйлу, дружески связанная с [Горой Дацзяо](dajiao-mountain.md).",
+      "links_to": [
+        "artifact.kun-ship",
+        "faction.dajiao-mountain"
+      ],
+      "referenced_by": [],
+      "card": "wiki/factions/huangliang-pavilion.md"
     },
     {
       "id": "fac.astronomical-bureau",
@@ -10775,6 +10826,7 @@
       "referenced_by": [
         "char.cao-xi",
         "char.mohist-gatekeeper",
+        "char.qiushi",
         "char.zhigui",
         "cult.daoism",
         "fac.clans-compendium",
@@ -12467,6 +12519,7 @@
         "char.aliang",
         "char.cui-chan",
         "char.li-baoping",
+        "char.lu-chen",
         "char.song-changjing",
         "char.song-jixin",
         "fac.great-li-empire",
@@ -12866,6 +12919,37 @@
         "idiom.ghost-wall"
       ],
       "card": "wiki/artifacts/barrier-breaking-talisman.md"
+    },
+    {
+      "id": "char.tang-xiufeng",
+      "type": "character",
+      "zh": "唐休风",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Tang Xiufeng",
+      "palladius": "Тан Сюфэн",
+      "ru": "Тан Сюфэн",
+      "ru_aliases": [],
+      "first_chapter": 206,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "цзюйлу",
+        "мечник",
+        "корабль"
+      ],
+      "translation_rule": "",
+      "links_to": [
+        "char.li-er"
+      ],
+      "referenced_by": [
+        "char.li-er"
+      ],
+      "card": "wiki/characters/tang-xiufeng.md"
     },
     {
       "id": "char.tang-jiang",
@@ -14745,6 +14829,39 @@
       "card": "wiki/characters/qi-shou.md"
     },
     {
+      "id": "concept.time-cicada",
+      "type": "concept",
+      "zh": "光阴蝉",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Guangyin Chan",
+      "palladius": "Гуанъинь чань",
+      "ru": "Цикада времени",
+      "ru_aliases": [
+        "цикады времени"
+      ],
+      "first_chapter": 208,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "духовные-существа",
+        "наблюдение",
+        "корабль-кунь"
+      ],
+      "translation_rule": "",
+      "links_to": [
+        "artifact.kun-ship"
+      ],
+      "referenced_by": [
+        "artifact.kun-ship"
+      ],
+      "card": "wiki/concepts/time-cicada.md"
+    },
+    {
       "id": "char.qing-ying",
       "type": "character",
       "zh": "青婴",
@@ -15079,6 +15196,41 @@
         "cult.realms-overview"
       ],
       "card": "wiki/characters/cui-cheng.md"
+    },
+    {
+      "id": "char.qiushi",
+      "type": "character",
+      "zh": "秋实",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qiushi",
+      "palladius": "Цюши",
+      "ru": "Цюши",
+      "ru_aliases": [],
+      "first_chapter": 207,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "корабль-кунь",
+        "служанка"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Цюши** — имя не склоняется; младшая сестра-близнец [Чуньшуй](chunshui.md). В главе 208 в одном предложении встречается ошибочное написание `谢实`; далее снова `秋实`. Не путать с [Се Ши](xie-shi.md).",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.aliang",
+        "char.chunshui",
+        "char.xie-shi"
+      ],
+      "referenced_by": [
+        "char.chunshui",
+        "faction.dajiao-mountain"
+      ],
+      "card": "wiki/characters/qiushi.md"
     },
     {
       "id": "art.shanxiao-pot",
@@ -15981,6 +16133,42 @@
       "card": "wiki/artifacts/chuyi-and-shiwu.md"
     },
     {
+      "id": "char.chunshui",
+      "type": "character",
+      "zh": "春水",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chunshui",
+      "palladius": "Чуньшуй",
+      "ru": "Чуньшуй",
+      "ru_aliases": [],
+      "first_chapter": 207,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "дацзяо",
+        "корабль-кунь",
+        "служанка"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Чуньшуй** — имя не склоняется; старшая сестра-близнец [Цюши](qiushi.md).",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.aliang",
+        "char.chen-pingan",
+        "char.qiushi",
+        "faction.dajiao-mountain"
+      ],
+      "referenced_by": [
+        "char.qiushi",
+        "faction.dajiao-mountain"
+      ],
+      "card": "wiki/characters/chunshui.md"
+    },
+    {
       "id": "char.cheng-sheng",
       "type": "character",
       "zh": "程昇",
@@ -16326,6 +16514,7 @@
         "char.chen-pingan.techniques",
         "char.chen-qingdu",
         "char.chen-songfeng",
+        "char.chunshui",
         "char.cui-chan",
         "char.cui-cheng",
         "char.cui-dongshan",
@@ -16960,6 +17149,37 @@
       "links_to": [],
       "referenced_by": [],
       "card": "wiki/characters/chen-zhenrong.md"
+    },
+    {
+      "id": "char.chen-chunan",
+      "type": "character",
+      "zh": "陈淳安",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chen Chunan",
+      "palladius": "Чэнь Чуньань",
+      "ru": "Чэнь Чуньань",
+      "ru_aliases": [],
+      "first_chapter": 206,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "конфуцианство",
+        "инъинь-чэни",
+        "посо"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Чэнь Чуньань** — имя склоняется: *Чэнь Чуньаня, Чэнь Чуньаню*.",
+      "links_to": [
+        "char.liu-xianyang"
+      ],
+      "referenced_by": [
+        "char.liu-xianyang"
+      ],
+      "card": "wiki/characters/chen-chunan.md"
     },
     {
       "id": "char.chen-mu",
