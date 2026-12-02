@@ -92,5 +92,5 @@ subtype: empire
 
 ## Перекрёстные ссылки
 - [Императорский двор](imperial-court.md) · [Академия Горного Обрыва](mountain-cliff-academy.md)
-- [Цуй Чань](../characters/cui-chan.md) · [Сун Чанцзин](../characters/song-changjing.md) · [Сун Хэ](../characters/song-he.md) · [Цао Си](../characters/cao-xi.md)
+- [Цуй Чань](../characters/cui-chan.md) · [Сун Чанцзин](../characters/song-changjing.md) · [Сун Хэ](../characters/song-he.md) · [Госпожа Великой Ли](../characters/great-li-empress.md)
 - [Судьбоносная удача](../concepts/qiyun.md) · [Натальный фарфор](../concepts/natal-porcelain.md)

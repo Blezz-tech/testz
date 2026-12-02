@@ -74,4 +74,4 @@ tags: ["великая-ли", "боевые-искусства", "высоком
 ## Перекрёстные ссылки
 - Государство: [Великая Ли](../factions/great-li-empire.md) · [Императорский двор](../factions/imperial-court.md)
 - Путь: [Чистые мастера боевых искусств](../cultivation/martial-arts.md)
-- Связанные: [Сун Хэ](song-he.md) · [Цао Си](cao-xi.md) · [Сун Цзисинь](song-jixin.md) · [Чэнь Пинъань](chen-pingan.md)
+- Связанные: [Сун Хэ](song-he.md) · [Сун Цзисинь](song-jixin.md) · [Чэнь Пинъань](chen-pingan.md)
