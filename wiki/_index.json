@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 356,
+  "total_entities": 357,
   "counts_by_type": {
     "artifact": 21,
-    "character": 183,
+    "character": 184,
     "concept": 20,
     "cultivation": 12,
     "faction": 43,
@@ -1516,6 +1516,39 @@
         "char.wu-yuan"
       ]
     },
+    "char.cao-jun": {
+      "id": "char.cao-jun",
+      "type": "character",
+      "zh": "曹峻",
+      "zh_aliases": [],
+      "pinyin": "Cao Jun",
+      "palladius": "Цао Цзюнь",
+      "ru": "Цао Цзюнь",
+      "ru_aliases": [],
+      "first_chapter": 182,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечники",
+        "род-цао",
+        "южный-континент-посо"
+      ],
+      "path": "wiki/characters/cao-jun.md",
+      "links_to": [
+        "char.cao-xi",
+        "char.chen-pingan",
+        "char.li-xisheng",
+        "char.master-ruan",
+        "loc.small-town"
+      ],
+      "referenced_by": [
+        "char.cao-xi"
+      ]
+    },
     "char.cao-qinglang": {
       "id": "char.cao-qinglang",
       "type": "character",
@@ -1562,42 +1595,36 @@
       "id": "char.cao-xi",
       "type": "character",
       "zh": "曹曦",
-      "zh_aliases": [
-        "曹曦娘娘",
-        "曹氏"
-      ],
+      "zh_aliases": [],
       "pinyin": "Cao Xi",
       "palladius": "Цао Си",
       "ru": "Цао Си",
       "ru_aliases": [],
       "first_chapter": 24,
-      "gender": "female",
+      "gender": "male",
       "subtype": null,
       "parent": null,
       "needs_endnote": null,
       "scan_skip": false,
       "scan_hints": [],
       "tags": [
-        "великая-ли",
-        "императрица",
-        "политика"
+        "мечники",
+        "род-цао",
+        "личжу"
       ],
       "path": "wiki/characters/cao-xi.md",
       "links_to": [
-        "char.cui-chan",
-        "char.song-he",
+        "char.cao-jun",
+        "char.master-ruan",
         "char.song-jixin",
-        "concept.natal-porcelain",
-        "fac.great-li-empire",
-        "faction.imperial-court",
+        "char.wei-bo",
+        "char.xie-shi",
+        "char.zhigui",
         "loc.small-town"
       ],
       "referenced_by": [
-        "char.li-baozhen",
-        "char.song-changjing",
-        "char.song-he",
+        "char.cao-jun",
         "char.xie-shi",
-        "fac.great-li-empire",
         "loc.peach-leaf-alley"
       ]
     },
@@ -1957,6 +1984,7 @@
         "char.blind-daoist",
         "char.cai-jinjian",
         "char.cao-ci",
+        "char.cao-jun",
         "char.cao-qinglang",
         "char.chen-dui",
         "char.chen-gong",
@@ -2613,7 +2641,6 @@
         "art.jade-hairpin-and-seals",
         "char.aliang",
         "char.cao-ji",
-        "char.cao-xi",
         "char.chen-pingan",
         "char.cui-cheng",
         "char.cui-dongshan",
@@ -3508,6 +3535,7 @@
         "concept.imperial-kilns",
         "concept.three-mountains-nine-lords",
         "fac.bamboo-leaf-pavilion",
+        "fac.great-li-empire",
         "loc.small-town"
       ]
     },
@@ -4050,7 +4078,6 @@
       ],
       "path": "wiki/characters/li-baozhen.md",
       "links_to": [
-        "char.cao-xi",
         "char.li-baoping",
         "char.li-hun",
         "char.li-xisheng",
@@ -4425,6 +4452,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "char.cao-jun",
         "char.li-baozhen",
         "char.li-hun",
         "char.zhu-he",
@@ -5456,6 +5484,8 @@
         "art.sword-nurturing-gourd",
         "art.talisman-sword",
         "char.aliang",
+        "char.cao-jun",
+        "char.cao-xi",
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
         "char.chen-pingan.items",
@@ -6913,7 +6943,6 @@
         "art.xiangfu-blade",
         "char.aliang",
         "char.cao-ci",
-        "char.cao-xi",
         "char.chen-dui",
         "char.chen-pingan",
         "char.li-er",
@@ -6994,7 +7023,6 @@
       ],
       "path": "wiki/characters/song-he.md",
       "links_to": [
-        "char.cao-xi",
         "char.cui-chan",
         "char.song-changjing",
         "char.song-jixin",
@@ -7003,7 +7031,6 @@
         "faction.imperial-court"
       ],
       "referenced_by": [
-        "char.cao-xi",
         "char.song-changjing",
         "char.song-jixin",
         "fac.great-li-empire",
@@ -7703,6 +7730,7 @@
         "art.xiangfu-blade",
         "char.aliang",
         "char.black-snake-and-white-python",
+        "char.cao-xi",
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.chen-pingan.relationships",
@@ -8073,6 +8101,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "char.cao-xi",
         "char.zhigui",
         "cult.daoism",
         "fac.clans-compendium",
@@ -8914,6 +8943,7 @@
         "loc.white-jade-capital"
       ],
       "referenced_by": [
+        "char.cao-xi",
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.eternal-spring-elder",
@@ -10097,7 +10127,6 @@
       ],
       "referenced_by": [
         "char.cai-jinjian",
-        "char.cao-xi",
         "char.chen-gong",
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
@@ -11822,10 +11851,10 @@
       "path": "wiki/factions/great-li-empire.md",
       "links_to": [
         "char.aliang",
-        "char.cao-xi",
         "char.chen-pingan",
         "char.cui-chan",
         "char.dong-hu",
+        "char.great-li-empress",
         "char.master-ruan",
         "char.qi-jingchun",
         "char.song-changjing",
@@ -11863,7 +11892,6 @@
         "char.bai-jing",
         "char.cao-gengxin",
         "char.cao-ji",
-        "char.cao-xi",
         "char.chen-pingan",
         "char.cui-chan",
         "char.dong-hu",
@@ -13147,7 +13175,6 @@
         "loc.lizhu-grotto-heaven"
       ],
       "referenced_by": [
-        "char.cao-xi",
         "char.dong-hu",
         "char.great-li-empress",
         "char.li-baozhen",
@@ -16011,6 +16038,7 @@
       ],
       "referenced_by": [
         "char.cai-jinjian",
+        "char.cao-jun",
         "char.cao-xi",
         "char.chen-dui",
         "char.chen-mu",
@@ -17049,9 +17077,6 @@
     ],
     "无根浮萍": [
       "concept.mean-households"
-    ],
-    "曹曦娘娘": [
-      "char.cao-xi"
     ],
     "曹氏子弟": [
       "char.cao-ji"
@@ -18562,13 +18587,13 @@
     "暖树": [
       "char.chen-nuanshu"
     ],
+    "曹峻": [
+      "char.cao-jun"
+    ],
     "曹慈": [
       "char.cao-ci"
     ],
     "曹曦": [
-      "char.cao-xi"
-    ],
-    "曹氏": [
       "char.cao-xi"
     ],
     "曹茂": [

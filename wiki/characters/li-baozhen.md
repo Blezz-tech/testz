@@ -52,4 +52,4 @@ tags: ["фортуна-стрит", "амбиции", "младший-сын"]
 ## Перекрёстные ссылки
 - Род: [Кланы и великие роды](../factions/clans-compendium.md) · [Род Ли](../factions/chen-clan.md)
 - Место: [Проспект Фортуны](../locations/small-town.md) · [Императорский двор](../factions/imperial-court.md)
-- Связанные: [Ли Сишэн](li-xisheng.md) · [Ли Баопин](li-baoping.md) · [Цао Си](cao-xi.md)
+- Связанные: [Ли Сишэн](li-xisheng.md) · [Ли Баопин](li-baoping.md)

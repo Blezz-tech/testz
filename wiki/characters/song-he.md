@@ -49,4 +49,4 @@ tags: ["великая-ли", "политика", "учтивость", "нас�
 
 ## Перекрёстные ссылки
 - Государство: [Великая Ли](../factions/great-li-empire.md) · [Императорский двор](../factions/imperial-court.md)
-- Связанные: [Сун Чанцзин](song-changjing.md) · [Цао Си](cao-xi.md) · [Цуй Чань](cui-chan.md)
+- Связанные: [Сун Чанцзин](song-changjing.md) · [Цуй Чань](cui-chan.md)

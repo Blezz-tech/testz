@@ -68,6 +68,6 @@
 
 ## Держава и двор
 
-[Сун Чанцзин](song-changjing.md) · [Сун Хэ](song-he.md) · [Цао Си](cao-xi.md) · [Гао Сюань](gao-xuan.md) · [Яо Чжэнь](yao-zhen.md) · [Сюй Юанься](xu-yuanxia.md) · [Тао Цзы](tao-zi.md) · [Дун Ху](dong-hu.md) · [Сун Юйчжан](song-yuzhang.md) · [Бай Юань](mountain-moving-ape.md) · [Вэй Цзинь](wei-jin.md) · [Ци Цзинлун](qi-jinglong.md) · [Вэй Сянь](wei-xian.md) · [Се Линъюэ](xie-lingyue.md) · [Юй Лу](yu-lu.md) · [Лу Тай](lu-tai.md) · [Чэнь Сунфэн](chen-songfeng.md) · [Госпожа Великой Ли](great-li-empress.md) · [Ван Ифу](wang-yifu.md) · [Сюй Хуньжань](xu-hunran.md) · [Ланчжун Хань](han-langzhong.md) · [Ли Хун](li-hun.md) · [Ли Сишэн](li-xisheng.md) · [Ли Баочжэнь](li-baozhen.md)
+[Сун Чанцзин](song-changjing.md) · [Сун Хэ](song-he.md) · [Гао Сюань](gao-xuan.md) · [Яо Чжэнь](yao-zhen.md) · [Сюй Юанься](xu-yuanxia.md) · [Тао Цзы](tao-zi.md) · [Дун Ху](dong-hu.md) · [Сун Юйчжан](song-yuzhang.md) · [Бай Юань](mountain-moving-ape.md) · [Вэй Цзинь](wei-jin.md) · [Ци Цзинлун](qi-jinglong.md) · [Вэй Сянь](wei-xian.md) · [Се Линъюэ](xie-lingyue.md) · [Юй Лу](yu-lu.md) · [Лу Тай](lu-tai.md) · [Чэнь Сунфэн](chen-songfeng.md) · [Госпожа Великой Ли](great-li-empress.md) · [Ван Ифу](wang-yifu.md) · [Сюй Хуньжань](xu-hunran.md) · [Ланчжун Хань](han-langzhong.md) · [Ли Хун](li-hun.md) · [Ли Сишэн](li-xisheng.md) · [Ли Баочжэнь](li-baozhen.md)
 
 > **Проверить полноту всегда можно командой:** `python3 scripts/wiki_tool.py index` — указатель генерируется из карточек, а не пишется руками.

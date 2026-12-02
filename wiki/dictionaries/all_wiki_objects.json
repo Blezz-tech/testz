@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 356,
+  "total_entries": 357,
   "counts_by_type": {
     "artifact": 21,
-    "character": 183,
+    "character": 184,
     "concept": 20,
     "cultivation": 12,
     "faction": 43,
@@ -1324,10 +1324,10 @@
       "translation_rule": "## Правила перевода\n\n- **Передача:** `大骊` — **Великая Ли** (`骊` — «вороной конь», входит в имя династии). Не «Дали»: транслитерация «Дали» создаёт ложную ассоциацию с южнокитайским городом.\n- **Титулы:** `国师` — **государственный наставник**; `督造官` — **надзиратель за печами** (не «инспектор»); `山君` — **горный бог/владыка горы**.\n- **Слово `大`:** в названии державы **не переводить** как «великий» отдельно — «Великая Ли» уже включает его.\n\n## Правило для переводчика\n\nРечь имперских чиновников — **канцелярская**, с формулами («по докладу», «согласно уложению»). Речь военных — короткая и грубая. Не смешивать эти два регистра: в романе они чётко разделены и характеризуют персонажей.\n\n### Главы 112–114\n- Глава 112: тайный указ государя — все боги гор и вод в тысяче ли вокруг [Городка Красных Свечей](../locations/red-candle-town.md) обязаны перехватить и убить [А-Ляна](../characters/aliang.md); ослушавшихся ждут разбитое золотое тело и вычеркивание из уездных хроник. За дело берутся начальник Управления жертвоприношений, начальник Управления отбора военных и [первейшая старейшина Дворца Вечной Весны](../factions/sects-compendium.md).\n- Глава 113: государь поднимается по ярусам [Столицы Белого Нефрита](../locations/white-jade-capital.md) — двенадцать мечей, по одному на ярус; говорит, что все доходы рода Сун с грот-неба вложены в эту башню, и напоминает о притче «за тысячу золота купить кости коня».\n- Глава 114: формула, которой держава объявляет себя всему [Восточному Драгоценному Сосуду](../locations/eastern-treasured-vial-continent.md): **«Всё, что ниже тринадцатого предела, можно убить»**.\n\n### Главы 115–118\n- Глава 115: подсчёт потерь — двадцать лет удачи державы, шесть мечей, жизнь государя (десять, от силы пятнадцать лет). Право **надзирать за державой** отдано [Сун Чанцзину](../characters/song-changjing.md).\n- Глава 116: государственная линия [Сун Чжэнчуня](../characters/song-zhengchun.md) в его собственных словах: «люди с гор, добрые или злые, должны быть заперты в клетку», а держава обязана уметь вернуть справедливость даже за последнего человека с рынка.\n- Глава 117: выясняется, что облава была нужна ещё и для того, чтобы горные небожители «сами попробовали, остёр ли великолиский тесак»; [Беседка Бамбукового Листа](../factions/bamboo-leaf-pavilion.md) переходит к [Цуй Чаню](../characters/cui-chan.md), а госпожа Великой Ли уходит в [Дворец Вечной Весны](sects-compendium.md).\n- Глава 118: разделение рек и «золотая голова» горного бога на горе Лопо — Сун Юйчжан, «умерший от болезни» и пожалованный посмертно.",
       "links_to": [
         "char.aliang",
-        "char.cao-xi",
         "char.chen-pingan",
         "char.cui-chan",
         "char.dong-hu",
+        "char.great-li-empress",
         "char.master-ruan",
         "char.qi-jingchun",
         "char.song-changjing",
@@ -1365,7 +1365,6 @@
         "char.bai-jing",
         "char.cao-gengxin",
         "char.cao-ji",
-        "char.cao-xi",
         "char.chen-pingan",
         "char.cui-chan",
         "char.dong-hu",
@@ -1970,6 +1969,7 @@
         "art.xiangfu-blade",
         "char.aliang",
         "char.black-snake-and-white-python",
+        "char.cao-xi",
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.chen-pingan.relationships",
@@ -3071,6 +3071,7 @@
       ],
       "referenced_by": [
         "char.cai-jinjian",
+        "char.cao-jun",
         "char.cao-xi",
         "char.chen-dui",
         "char.chen-mu",
@@ -3370,6 +3371,7 @@
         "concept.imperial-kilns",
         "concept.three-mountains-nine-lords",
         "fac.bamboo-leaf-pavilion",
+        "fac.great-li-empire",
         "loc.small-town"
       ],
       "card": "wiki/characters/great-li-empress.md"
@@ -4836,6 +4838,8 @@
         "art.sword-nurturing-gourd",
         "art.talisman-sword",
         "char.aliang",
+        "char.cao-jun",
+        "char.cao-xi",
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
         "char.chen-pingan.items",
@@ -5334,7 +5338,6 @@
         "loc.lizhu-grotto-heaven"
       ],
       "referenced_by": [
-        "char.cao-xi",
         "char.dong-hu",
         "char.great-li-empress",
         "char.li-baozhen",
@@ -6156,7 +6159,6 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Ли Баочжэнь** — имя склоняется (*Ли Баочжэня, Ли Баочжэню*).",
       "links_to": [
-        "char.cao-xi",
         "char.li-baoping",
         "char.li-hun",
         "char.li-xisheng",
@@ -6249,6 +6251,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "char.cao-jun",
         "char.li-baozhen",
         "char.li-hun",
         "char.zhu-he",
@@ -8257,7 +8260,6 @@
       ],
       "referenced_by": [
         "char.cai-jinjian",
-        "char.cao-xi",
         "char.chen-gong",
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
@@ -10513,6 +10515,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "char.cao-xi",
         "char.zhigui",
         "cult.daoism",
         "fac.clans-compendium",
@@ -11982,7 +11985,6 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Сун Хэ** — имя склоняется (*Сун Хэ, Сун Хэ*; в проекте **не склоняется**).",
       "links_to": [
-        "char.cao-xi",
         "char.cui-chan",
         "char.song-changjing",
         "char.song-jixin",
@@ -11991,7 +11993,6 @@
         "faction.imperial-court"
       ],
       "referenced_by": [
-        "char.cao-xi",
         "char.song-changjing",
         "char.song-jixin",
         "fac.great-li-empire",
@@ -12113,7 +12114,6 @@
         "art.xiangfu-blade",
         "char.aliang",
         "char.cao-ci",
-        "char.cao-xi",
         "char.chen-dui",
         "char.chen-pingan",
         "char.li-er",
@@ -13555,43 +13555,37 @@
       "id": "char.cao-xi",
       "type": "character",
       "zh": "曹曦",
-      "zh_aliases": [
-        "曹曦娘娘",
-        "曹氏"
-      ],
+      "zh_aliases": [],
       "unindexed_zh_aliases": [],
       "pinyin": "Cao Xi",
       "palladius": "Цао Си",
       "ru": "Цао Си",
       "ru_aliases": [],
       "first_chapter": 24,
-      "gender": "female",
+      "gender": "male",
       "subtype": null,
       "parent": null,
       "needs_endnote": null,
       "scan_skip": false,
       "scan_hints": [],
       "tags": [
-        "великая-ли",
-        "императрица",
-        "политика"
+        "мечники",
+        "род-цао",
+        "личжу"
       ],
-      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Цао Си** — имя не склоняется (*у Цао Си, к Цао Си*).\n- **Речь:** мягкая, обволакивающая, с точными ударами в нужное место; она никогда не повышает голос.",
+      "translation_rule": "## Правила перевода и речи\n\n- Имя передаётся **Цао Си** и не склоняется.\n- Не путать мечевого бессмертного с императрицей Великой Ли: прежняя версия карточки ошибочно объединила их.",
       "links_to": [
-        "char.cui-chan",
-        "char.song-he",
+        "char.cao-jun",
+        "char.master-ruan",
         "char.song-jixin",
-        "concept.natal-porcelain",
-        "fac.great-li-empire",
-        "faction.imperial-court",
+        "char.wei-bo",
+        "char.xie-shi",
+        "char.zhigui",
         "loc.small-town"
       ],
       "referenced_by": [
-        "char.li-baozhen",
-        "char.song-changjing",
-        "char.song-he",
+        "char.cao-jun",
         "char.xie-shi",
-        "fac.great-li-empire",
         "loc.peach-leaf-alley"
       ],
       "card": "wiki/characters/cao-xi.md"
@@ -13673,6 +13667,41 @@
         "char.wu-yuan"
       ],
       "card": "wiki/characters/cao-ji.md"
+    },
+    {
+      "id": "char.cao-jun",
+      "type": "character",
+      "zh": "曹峻",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Cao Jun",
+      "palladius": "Цао Цзюнь",
+      "ru": "Цао Цзюнь",
+      "ru_aliases": [],
+      "first_chapter": 182,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечники",
+        "род-цао",
+        "южный-континент-посо"
+      ],
+      "translation_rule": "## Правила перевода и речи\n\n- Имя передаётся **Цао Цзюнь**, склоняется: *Цао Цзюня, Цао Цзюню*.\n- Постоянно улыбается; говорит мягко и насмешливо, но угроза в его словах вполне реальна.",
+      "links_to": [
+        "char.cao-xi",
+        "char.chen-pingan",
+        "char.li-xisheng",
+        "char.master-ruan",
+        "loc.small-town"
+      ],
+      "referenced_by": [
+        "char.cao-xi"
+      ],
+      "card": "wiki/characters/cao-jun.md"
     },
     {
       "id": "char.cao-qinglang",
@@ -14571,7 +14600,6 @@
         "art.jade-hairpin-and-seals",
         "char.aliang",
         "char.cao-ji",
-        "char.cao-xi",
         "char.chen-pingan",
         "char.cui-cheng",
         "char.cui-dongshan",
@@ -14981,6 +15009,7 @@
         "loc.white-jade-capital"
       ],
       "referenced_by": [
+        "char.cao-xi",
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.eternal-spring-elder",
@@ -15881,6 +15910,7 @@
         "char.blind-daoist",
         "char.cai-jinjian",
         "char.cao-ci",
+        "char.cao-jun",
         "char.cao-qinglang",
         "char.chen-dui",
         "char.chen-gong",
