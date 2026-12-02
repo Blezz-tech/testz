@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 363,
+  "total_entries": 364,
   "counts_by_type": {
     "artifact": 22,
-    "character": 186,
+    "character": 187,
     "concept": 20,
     "cultivation": 12,
     "faction": 45,
@@ -618,16 +618,19 @@
       ],
       "translation_rule": "## Правила перевода\n\n- **`牌坊`** — *пайфан*, парадная арка в честь добродетели или заслуг рода; по-русски — **арка** (не «ворота» и не «обелиск»).\n- **`十二脚`** — «двенадцать ног», то есть двенадцать каменных столпов; в тексте — **арка на двенадцати опорах**.\n- Таблицы с надписями (`匾额`) — **таблицы** или **доски с надписями**, не «вывески».",
       "links_to": [
+        "char.old-man-yang",
         "char.song-jixin",
         "char.zhao-yao",
         "char.zhigui",
         "loc.fortune-street",
+        "loc.nine-bastion-towers",
         "loc.niping-alley",
         "loc.small-town"
       ],
       "referenced_by": [
         "char.dong-hu",
-        "fac.great-li-empire"
+        "fac.great-li-empire",
+        "loc.nine-bastion-towers"
       ],
       "card": "wiki/locations/twelve-legged-archway.md"
     },
@@ -2039,6 +2042,7 @@
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.chen-pingan.relationships",
+        "char.cui-cheng",
         "char.lady-chu",
         "char.liu-yu",
         "char.ma-lanhua",
@@ -4123,10 +4127,13 @@
       ],
       "translation_rule": "## Правила перевода\n\n- **Башня Усмирения Моря** — `镇海楼`; на Южном континенте Посо, у моря, поблизости от дома [Цао Си](../characters/cao-xi.md).\n- Перечень в главе 185: башни Усмирения Гор, Государства, Моря, Демонов, Нечисти, Бессмертных, Мечей и Драконов. Название девятой Цао Си не успевает произнести; в главе 189 оно раскрыто как **«Усмиряющая Бай Цзэ»** (`镇白泽`).",
       "links_to": [
-        "char.cao-xi"
+        "char.cao-xi",
+        "char.old-man-yang",
+        "loc.twelve-legged-archway"
       ],
       "referenced_by": [
-        "char.cui-ci"
+        "char.cui-ci",
+        "loc.twelve-legged-archway"
       ],
       "card": "wiki/locations/nine-bastion-towers.md"
     },
@@ -8737,6 +8744,39 @@
       "card": "wiki/characters/ning-yao/relationships.md"
     },
     {
+      "id": "char.red-fox-cao-jun",
+      "type": "character",
+      "zh": "火红狐狸",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Huohong Huli",
+      "palladius": "Огненно-рыжая лисица",
+      "ru": "Огненно-рыжая лисица Цао Цзюня",
+      "ru_aliases": [
+        "красная лисица Цао Цзюня"
+      ],
+      "first_chapter": 184,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "лисы-демоны",
+        "южный-континент-посо",
+        "род-цао"
+      ],
+      "translation_rule": "## Правила перевода\n\nВ главах 184–195 её имя не названо: употреблять **рыжая лисица** или **красная лисица**, не приписывая ей имени без подтверждения. Не путать её с младшей сестрой [Цинъин](qing-ying.md).",
+      "links_to": [
+        "char.cao-jun",
+        "char.cao-xi",
+        "char.qing-ying"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/red-fox-cao-jun.md"
+    },
+    {
       "id": "loc.bamboo-scroll-lake",
       "type": "location",
       "zh": "书简湖",
@@ -11413,6 +11453,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "art.chuyi-and-shiwu",
         "art.jade-hairpin-and-seals",
         "char.chen-pingan",
         "char.cui-chan",
@@ -11436,8 +11477,10 @@
         "loc.lizhu-grotto-heaven",
         "loc.luopo-mountain",
         "loc.mountains-near-town",
+        "loc.nine-bastion-towers",
         "loc.piyun-mountain",
-        "loc.small-town"
+        "loc.small-town",
+        "loc.twelve-legged-archway"
       ],
       "card": "wiki/characters/old-man-yang.md"
     },
@@ -13742,6 +13785,7 @@
       "referenced_by": [
         "char.cao-jun",
         "char.mohist-gatekeeper",
+        "char.red-fox-cao-jun",
         "char.xie-shi",
         "loc.nine-bastion-towers",
         "loc.peach-leaf-alley"
@@ -13857,7 +13901,9 @@
         "loc.small-town"
       ],
       "referenced_by": [
-        "char.cao-xi"
+        "char.cao-xi",
+        "char.qing-ying",
+        "char.red-fox-cao-jun"
       ],
       "card": "wiki/characters/cao-jun.md"
     },
@@ -14571,9 +14617,12 @@
       "translation_rule": "## Правила перевода и речи\n\n- **Цинъин** — истинное имя лисы-демона. В главе 175 её также называют женщиной в дворцовом платье и служанкой господина Бая.",
       "links_to": [
         "char.bai-ze",
+        "char.cao-jun",
         "char.chen-pingan"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.red-fox-cao-jun"
+      ],
       "card": "wiki/characters/qing-ying.md"
     },
     {
@@ -14862,6 +14911,7 @@
         "char.cui-chan",
         "char.cui-dongshan",
         "char.pei-qian",
+        "char.wei-bo",
         "cult.martial-arts",
         "cult.realms-overview",
         "loc.eastern-treasured-vial-continent",
@@ -15746,7 +15796,7 @@
       "ru_aliases": [
         "первые два меча"
       ],
-      "first_chapter": 273,
+      "first_chapter": 185,
       "gender": null,
       "subtype": "sword",
       "parent": null,
@@ -15764,6 +15814,7 @@
         "art.chen-pingans-swords",
         "art.sword-nurturing-gourd",
         "char.chen-pingan",
+        "char.old-man-yang",
         "cult.sword-cultivator"
       ],
       "referenced_by": [

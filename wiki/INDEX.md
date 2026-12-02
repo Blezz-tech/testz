@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 363.**
+**Всего статей: 364.**
 
-## Персонажи (186)
+## Персонажи (187)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -90,6 +90,7 @@
 | [Нин Яо](characters/ning-yao/cultivation.md) | `宁姚` | 15 |
 | [Нин Яо](characters/ning-yao/history.md) | `宁姚` | 15 |
 | [Нин Яо](characters/ning-yao/relationships.md) | `宁姚` | 15 |
+| [Огненно-рыжая лисица Цао Цзюня](characters/red-fox-cao-jun.md) | `火红狐狸` | 184 |
 | [Пан Юаньцзи](characters/pang-yuanji.md) | `庞元济` | 578 |
 | [Первейшая старейшина Дворца Вечной Весны](characters/eternal-spring-elder.md) | `长春宫太上长老 / 太上长老 / 妇人` | 110 |
 | [Пэй Цянь](characters/pei-qian.md) | `裴钱 / 裴丫头 / 钱儿 / 大师姐` | 328 |
@@ -384,7 +385,7 @@
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
-| [Чуи и Шиу](artifacts/chuyi-and-shiwu.md) | `初一 / 十五 / 初一 / 十五 / 飞剑初一十五` | 273 |
+| [Чуи и Шиу](artifacts/chuyi-and-shiwu.md) | `初一 / 十五 / 初一 / 十五 / 飞剑初一十五` | 185 |
 | [Шкатулка-тайник](artifacts/fangcun-storage.md) | `方寸物 / 方寸宝物 / 方寸物里头 / 那个方寸物` | 152 |
 
 ## Идиомы, обычаи и аллюзии (11)
