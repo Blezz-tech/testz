@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 390,
+  "total_entities": 394,
   "counts_by_type": {
-    "artifact": 27,
-    "character": 203,
+    "artifact": 29,
+    "character": 205,
     "concept": 21,
     "cultivation": 12,
     "faction": 49,
@@ -960,6 +960,36 @@
         "char.chen-pingan"
       ]
     },
+    "artifact.armor-pill": {
+      "id": "artifact.armor-pill",
+      "type": "artifact",
+      "zh": "甲丸",
+      "zh_aliases": [
+        "光明铠"
+      ],
+      "pinyin": "Jiawan",
+      "palladius": "Цзявань",
+      "ru": "Доспешная пилюля",
+      "ru_aliases": [
+        "доспешная пилюля",
+        "сияющие доспехи"
+      ],
+      "first_chapter": 217,
+      "gender": null,
+      "subtype": "armor",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "доспехи",
+        "школа-военных",
+        "артефакт"
+      ],
+      "path": "wiki/artifacts/armor-pill.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "artifact.bai-ze-illustrations": {
       "id": "artifact.bai-ze-illustrations",
       "type": "artifact",
@@ -984,6 +1014,33 @@
         "справочник"
       ],
       "path": "wiki/artifacts/bai-ze-illustrations.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "artifact.cinnabar-writing-manual": {
+      "id": "artifact.cinnabar-writing-manual",
+      "type": "artifact",
+      "zh": "丹书真迹",
+      "zh_aliases": [],
+      "pinyin": "Danshu Zhenji",
+      "palladius": "Даньшу чжэньцзи",
+      "ru": "Подлинные начертания киноварного письма",
+      "ru_aliases": [
+        "Подлинные начертания киноварного письма"
+      ],
+      "first_chapter": 205,
+      "gender": null,
+      "subtype": "book",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "книга",
+        "талисманы",
+        "даосизм"
+      ],
+      "path": "wiki/artifacts/cinnabar-writing-manual.md",
       "links_to": [],
       "referenced_by": []
     },
@@ -6160,6 +6217,33 @@
         "char.xuhua-river-god"
       ]
     },
+    "char.mountain-god-qin": {
+      "id": "char.mountain-god-qin",
+      "type": "character",
+      "zh": "秦山神",
+      "zh_aliases": [
+        "淫祠山神"
+      ],
+      "pinyin": "Qin Shanshen",
+      "palladius": "Горный бог Цинь",
+      "ru": "Горный бог Цинь",
+      "ru_aliases": [],
+      "first_chapter": 216,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "горный-бог",
+        "самочинное-святилище",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/characters/mountain-god-qin.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.mountain-moving-ape": {
       "id": "char.mountain-moving-ape",
       "type": "character",
@@ -7369,14 +7453,16 @@
     "char.scholar-liu": {
       "id": "char.scholar-liu",
       "type": "character",
-      "zh": "刘姓书生",
+      "zh": "刘臻",
       "zh_aliases": [
-        "刘兄"
+        "刘兄",
+        "刘姓书生"
       ],
-      "pinyin": "Liu Xingshusheng",
-      "palladius": "Книжник Лю",
-      "ru": "Книжник Лю",
+      "pinyin": "Liu Zhen",
+      "palladius": "Лю Чжэнь",
+      "ru": "Лю Чжэнь",
       "ru_aliases": [
+        "книжник Лю",
         "брат Лю"
       ],
       "first_chapter": 214,
@@ -8680,6 +8766,33 @@
         "loc.lotus-root-blessed-land"
       ]
     },
+    "char.white-deer-daoist": {
+      "id": "char.white-deer-daoist",
+      "type": "character",
+      "zh": "白鹿道人",
+      "zh_aliases": [],
+      "pinyin": "Bailu Daoren",
+      "palladius": "Даос Белого Оленя",
+      "ru": "Даос Белого Оленя",
+      "ru_aliases": [
+        "даос Белого Оленя"
+      ],
+      "first_chapter": 216,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даос",
+        "самочинное-святилище",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/characters/white-deer-daoist.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.wu-shuangjiang": {
       "id": "char.wu-shuangjiang",
       "type": "character",
@@ -8958,7 +9071,7 @@
       "palladius": "Сюй Юанься",
       "ru": "Сюй Юанься",
       "ru_aliases": [],
-      "first_chapter": 216,
+      "first_chapter": 215,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -8976,8 +9089,7 @@
         "char.chen-pingan",
         "char.song-changjing",
         "char.yao-zhen",
-        "cult.martial-arts",
-        "loc.parasol-leaf-continent"
+        "cult.martial-arts"
       ],
       "referenced_by": [
         "char.yao-zhen"
@@ -16658,7 +16770,6 @@
         "char.du-mao",
         "char.jiang-shangzhen",
         "char.li-er",
-        "char.xu-yuanxia",
         "char.ye-yunyun",
         "cult.buddhism",
         "fac.fuji-sect",
@@ -17991,6 +18102,9 @@
     "丰城楚家": [
       "fac.mount-yaoling"
     ],
+    "丹书真迹": [
+      "artifact.cinnabar-writing-manual"
+    ],
     "书铺主人": [
       "char.li-jin"
     ],
@@ -18252,6 +18366,9 @@
     "浩然正气": [
       "cult.confucianism"
     ],
+    "淫祠山神": [
+      "char.mountain-god-qin"
+    ],
     "清潭福地": [
       "loc.qingtan-blessed-land"
     ],
@@ -18287,6 +18404,9 @@
     ],
     "白衣老翁": [
       "char.wei-bo"
+    ],
+    "白鹿道人": [
+      "char.white-deer-daoist"
     ],
     "监造大人": [
       "concept.imperial-kilns"
@@ -18545,6 +18665,9 @@
     ],
     "傅大人": [
       "char.fu-yu"
+    ],
+    "光明铠": [
+      "artifact.armor-pill"
     ],
     "光阴蝉": [
       "concept.time-cicada"
@@ -19038,6 +19161,9 @@
     "福鹿街": [
       "loc.fortune-street"
     ],
+    "秦山神": [
+      "char.mountain-god-qin"
+    ],
     "程水东": [
       "char.old-flood-dragon"
     ],
@@ -19524,6 +19650,9 @@
     "刘狱": [
       "char.liu-yu"
     ],
+    "刘臻": [
+      "char.scholar-liu"
+    ],
     "初一": [
       "art.chuyi-and-shiwu"
     ],
@@ -19943,6 +20072,9 @@
     ],
     "王朱": [
       "char.zhigui"
+    ],
+    "甲丸": [
+      "artifact.armor-pill"
     ],
     "电掣": [
       "artifact.lightning-flash-sword"

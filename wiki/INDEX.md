@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 390.**
+**Всего статей: 394.**
 
-## Персонажи (203)
+## Персонажи (205)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -30,6 +30,7 @@
 | [Вэй Цзинь](characters/wei-jin.md) | `魏晋 / 剑仙魏晋` | 88 |
 | [Гао Сюань](characters/gao-xuan.md) | `高煊 / 高公子` | 159 |
 | [Го Чжуцзю](characters/guo-zhujiu.md) | `郭竹酒 / 竹酒` | 584 |
+| [Горный бог Цинь](characters/mountain-god-qin.md) | `秦山神 / 淫祠山神` | 216 |
 | [Госпожа Великой Ли](characters/great-li-empress.md) | `大骊娘娘 / 娘娘 / 宋睦之母` | 89 |
 | [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 17 |
 | [Госпожа Сюй](characters/madam-xu.md) | `许夫人 / 清风城算计夫人` | 44 |
@@ -37,6 +38,7 @@
 | [Госпожа Цингу](characters/lady-qinggu.md) | `青骨夫人` | 213 |
 | [Госпожа Чу](characters/lady-chu.md) | `楚夫人 / 嫁衣女鬼` | 124 |
 | [Гу Цань](characters/gu-can.md) | `顾璨 / 小璨 / 顾小子` | 243 |
+| [Даос Белого Оленя](characters/white-deer-daoist.md) | `白鹿道人` | 216 |
 | [Дин Ин](characters/ding-ying.md) | `丁婴 / 丁老魔` | 310 |
 | [Ду Мао](characters/du-mao.md) | `杜懋 / 杜懋老祖` | 367 |
 | [Дун Буде](characters/dong-bude.md) | `董不得` | 575 |
@@ -54,7 +56,6 @@
 | [Инь Чэнь](characters/yin-chen.md) | `殷沉 / 殷老哥 / 元婴老剑修` | 653 |
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
 | [Истинный человек Огненный Дракон](characters/fire-dragon-zhiren.md) | `火龙真人` | 219 |
-| [Книжник Лю](characters/scholar-liu.md) | `刘姓书生 / 刘兄` | 214 |
 | [Книжник Чу](characters/scholar-chu.md) | `楚姓书生 / 楚兄` | 214 |
 | [Ланчжун Хань](characters/han-langzhong.md) | `韩郎中 / 老灯笼 / 青衫老人 / 礼部郎中` | 124 |
 | [Ли Баопин](characters/li-baoping.md) | `李宝瓶 / 宝瓶` | 71 |
@@ -81,6 +82,7 @@
 | [Лю Сяньян](characters/liu-xianyang.md) | `刘羡阳 / 羡阳` | 1 |
 | [Лю Цзяхуэй](characters/liu-jiahui.md) | `刘嘉卉 / 刘夫人 / 嘉卉` | 138 |
 | [Лю Чжимао](characters/liu-zhimao.md) | `刘志茂 / 截江真君 / 刘真君 / 说书先生` | 17 |
+| [Лю Чжэнь](characters/scholar-liu.md) | `刘臻 / 刘兄 / 刘姓书生` | 214 |
 | [Лю Чичэн](characters/liu-chicheng.md) | `柳赤诚` | 226 |
 | [Лю Шилю](characters/liu-shiliu.md) | `刘十六` | 708 |
 | [Лю Юй](characters/liu-yu.md) | `刘狱 / 刘彧` | 119 |
@@ -127,7 +129,7 @@
 | [Сунь Шуцзянь](characters/sun-shujian.md) | `孙叔坚` | 200 |
 | [Сюй Жо](characters/mohist-gatekeeper.md) | `许弱 / 墨家游侠 / 年轻剑客 / 京城守门人` | 119 |
 | [Сюй Хуньжань](characters/xu-hunran.md) | `徐浑然 / 大骊第一剑师` | 89 |
-| [Сюй Юанься](characters/xu-yuanxia.md) | `徐远霞 / 徐大侠` | 216 |
+| [Сюй Юанься](characters/xu-yuanxia.md) | `徐远霞 / 徐大侠` | 215 |
 | [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
@@ -382,7 +384,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (27)
+## Артефакты и снаряжение (29)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -396,6 +398,7 @@
 | [Вспышка молнии](artifacts/lightning-flash-sword.md) | `电掣` | 213 |
 | [Горлянка для взращивания меча](artifacts/sword-nurturing-gourd.md) | `养剑葫 / 葫芦` | 57 |
 | [Двенадцать летающих мечей Столицы Белого Нефрита](artifacts/twelve-flying-swords.md) | `十二柄飞剑 / 白玉京飞剑 / 镇国重器` | 113 |
+| [Доспешная пилюля](artifacts/armor-pill.md) | `甲丸 / 光明铠` | 217 |
 | [Дудка «рыб и насекомых»](artifacts/yuchong-flute.md) | `鱼虫笛 / 竹笛 / 卢氏王朝的宫中秘藏` | 133 |
 | [Зелёная нефритовая шпилька и печати](artifacts/jade-hairpin-and-seals.md) | `碧玉簪 / 簪子 / 印章` | 24 |
 | [Канон Дунсюань](artifacts/dongxuan-canon.md) | `洞玄经` | 199 |
@@ -407,6 +410,7 @@
 | [Нефритовый кулон «Старый дракон проливает дождь»](artifacts/old-dragon-rain-pendant.md) | `老龙布雨 / 老龙佩` | 9 |
 | [Переправа «Остров Османтуса»](artifacts/osmanthus-island-ferry.md) | `桂花岛` | 253 |
 | [Пилюля «Желчь героя»](artifacts/hero-gall.md) | `英雄胆 / 英雄胆` | 104 |
+| [Подлинные начертания киноварного письма](artifacts/cinnabar-writing-manual.md) | `丹书真迹` | 205 |
 | [Рисунки Бай Цзэ](artifacts/bai-ze-illustrations.md) | `白泽图` | 189 |
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |

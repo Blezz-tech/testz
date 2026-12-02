@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 390,
+  "total_entries": 394,
   "counts_by_type": {
-    "artifact": 27,
-    "character": 203,
+    "artifact": 29,
+    "character": 205,
     "concept": 21,
     "cultivation": 12,
     "faction": 49,
@@ -3061,6 +3061,35 @@
       "card": "wiki/artifacts/sword-nurturing-gourd.md"
     },
     {
+      "id": "char.mountain-god-qin",
+      "type": "character",
+      "zh": "秦山神",
+      "zh_aliases": [
+        "淫祠山神"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qin Shanshen",
+      "palladius": "Горный бог Цинь",
+      "ru": "Горный бог Цинь",
+      "ru_aliases": [],
+      "first_chapter": 216,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "горный-бог",
+        "самочинное-святилище",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Горный бог Цинь** — фамилию раскрывают в главе 217; в главе 216 он появляется без имени. Его святилище не признано двором Царства Цветных Одежд.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/mountain-god-qin.md"
+    },
+    {
       "id": "loc.white-emperor-city",
       "type": "location",
       "zh": "白帝城",
@@ -4109,6 +4138,35 @@
       "card": "wiki/characters/gu-can.md"
     },
     {
+      "id": "char.white-deer-daoist",
+      "type": "character",
+      "zh": "白鹿道人",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Bailu Daoren",
+      "palladius": "Даос Белого Оленя",
+      "ru": "Даос Белого Оленя",
+      "ru_aliases": [
+        "даос Белого Оленя"
+      ],
+      "first_chapter": 216,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даос",
+        "самочинное-святилище",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Даос Белого Оленя** — прозвание, названное в конце главы 216. В ранней сцене он описан лишь как даос средних лет; не вкладывать в неё ещё не произнесённое имя.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/white-deer-daoist.md"
+    },
+    {
       "id": "cult.daoism",
       "type": "cultivation",
       "zh": "道家",
@@ -4501,6 +4559,38 @@
         "fac.pima-sect"
       ],
       "card": "wiki/locations/ghost-devils-valley.md"
+    },
+    {
+      "id": "artifact.armor-pill",
+      "type": "artifact",
+      "zh": "甲丸",
+      "zh_aliases": [
+        "光明铠"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jiawan",
+      "palladius": "Цзявань",
+      "ru": "Доспешная пилюля",
+      "ru_aliases": [
+        "доспешная пилюля",
+        "сияющие доспехи"
+      ],
+      "first_chapter": 217,
+      "gender": null,
+      "subtype": "armor",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "доспехи",
+        "школа-военных",
+        "артефакт"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Доспешная пилюля** — шарик, превращающийся в броню при наполнении истинной ци. Не путать с лекарственной пилюлей; конкретный образец книжника Чу создаёт **сияющие доспехи**.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/armor-pill.md"
     },
     {
       "id": "char.du-mao",
@@ -6056,39 +6146,6 @@
         "loc.southern-posha-continent"
       ],
       "card": "wiki/factions/clans-compendium.md"
-    },
-    {
-      "id": "char.scholar-liu",
-      "type": "character",
-      "zh": "刘姓书生",
-      "zh_aliases": [
-        "刘兄"
-      ],
-      "unindexed_zh_aliases": [],
-      "pinyin": "Liu Xingshusheng",
-      "palladius": "Книжник Лю",
-      "ru": "Книжник Лю",
-      "ru_aliases": [
-        "брат Лю"
-      ],
-      "first_chapter": 214,
-      "gender": "male",
-      "subtype": null,
-      "parent": null,
-      "needs_endnote": null,
-      "scan_skip": false,
-      "scan_hints": [],
-      "tags": [
-        "книжник",
-        "путешествие",
-        "царство-цветных-одежд"
-      ],
-      "translation_rule": "## Правила перевода\n\n**Книжник Лю** или **брат Лю**; в главе 214 известна только фамилия. Не путать с Лю Бацяо и Лю Сяньяном.",
-      "links_to": [
-        "char.scholar-chu"
-      ],
-      "referenced_by": [],
-      "card": "wiki/characters/scholar-liu.md"
     },
     {
       "id": "char.scholar-chu",
@@ -7835,6 +7892,41 @@
       "card": "wiki/characters/liu-zhimao.md"
     },
     {
+      "id": "char.scholar-liu",
+      "type": "character",
+      "zh": "刘臻",
+      "zh_aliases": [
+        "刘兄",
+        "刘姓书生"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Zhen",
+      "palladius": "Лю Чжэнь",
+      "ru": "Лю Чжэнь",
+      "ru_aliases": [
+        "книжник Лю",
+        "брат Лю"
+      ],
+      "first_chapter": 214,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "книжник",
+        "путешествие",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Лю Чжэнь**; в главе 214 известна только фамилия, а полное имя он произносит в главе 215. До этого — **книжник Лю** или **брат Лю**. Не путать с Лю Бацяо и Лю Сяньяном.",
+      "links_to": [
+        "char.scholar-chu"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/scholar-liu.md"
+    },
+    {
       "id": "char.liu-chicheng",
       "type": "character",
       "zh": "柳赤诚",
@@ -8359,7 +8451,6 @@
         "char.du-mao",
         "char.jiang-shangzhen",
         "char.li-er",
-        "char.xu-yuanxia",
         "char.ye-yunyun",
         "cult.buddhism",
         "fac.fuji-sect",
@@ -9898,6 +9989,35 @@
         "loc.savage-world"
       ],
       "card": "wiki/cultivation/demon-tribe.md"
+    },
+    {
+      "id": "artifact.cinnabar-writing-manual",
+      "type": "artifact",
+      "zh": "丹书真迹",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Danshu Zhenji",
+      "palladius": "Даньшу чжэньцзи",
+      "ru": "Подлинные начертания киноварного письма",
+      "ru_aliases": [
+        "Подлинные начертания киноварного письма"
+      ],
+      "first_chapter": 205,
+      "gender": null,
+      "subtype": "book",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "книга",
+        "талисманы",
+        "даосизм"
+      ],
+      "translation_rule": "## Правила перевода\n\n**«Подлинные начертания киноварного письма»** — название даосской вводной книги о талисманах. Саму книгу Чэнь Пинъань получил ранее, её название раскрыто в главе 216.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/cinnabar-writing-manual.md"
     },
     {
       "id": "loc.majestic-world",
@@ -13196,7 +13316,7 @@
       "palladius": "Сюй Юанься",
       "ru": "Сюй Юанься",
       "ru_aliases": [],
-      "first_chapter": 216,
+      "first_chapter": 215,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -13214,8 +13334,7 @@
         "char.chen-pingan",
         "char.song-changjing",
         "char.yao-zhen",
-        "cult.martial-arts",
-        "loc.parasol-leaf-continent"
+        "cult.martial-arts"
       ],
       "referenced_by": [
         "char.yao-zhen"
