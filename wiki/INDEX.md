@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 374.**
+**Всего статей: 378.**
 
-## Персонажи (192)
+## Персонажи (195)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -17,6 +17,7 @@
 | [Бай Цзэ](characters/bai-ze.md) | `白泽 / 白老爷` | 175 |
 | [Бай Шоу](characters/bai-shou.md) | `白首 / 小剑仙` | 539 |
 | [Бай Юань](characters/mountain-moving-ape.md) | `搬山猿 / 老畜生` | 43 |
+| [Бессмертный наставник Хань](characters/han-immortal.md) | `韩仙师` | 209 |
 | [Бог Суйшаня](characters/sui-mountain-god.md) | `穗山山神 / 穗山正神 / 穗山大神 / 金甲神人` | 151 |
 | [Ван Ифу](characters/wang-yifu.md) | `王毅甫 / 卢氏王朝头号猛将 / 上柱国` | 89 |
 | [Водяной бог Вышитого Цветка](characters/xuhua-river-god.md) | `绣花江水神 / 江水正神 / 江神` | 126 |
@@ -72,6 +73,7 @@
 | [Луань Чанъе](characters/luan-changye.md) | `栾长野 / 栾巨子 / 巨子栾` | 113 |
 | [Лю Бацяо](characters/liu-baqiao.md) | `刘灞桥 / 灞桥` | 45 |
 | [Лю Лаочэн](characters/liu-laocheng.md) | `刘老成 / 蜂尾渡刘老成` | 416 |
+| [Лю Рябой](characters/liu-pockmarked.md) | `刘大麻子` | 210 |
 | [Лю Сяньян](characters/liu-xianyang.md) | `刘羡阳 / 羡阳` | 1 |
 | [Лю Цзяхуэй](characters/liu-jiahui.md) | `刘嘉卉 / 刘夫人 / 嘉卉` | 138 |
 | [Лю Чжимао](characters/liu-zhimao.md) | `刘志茂 / 截江真君 / 刘真君 / 说书先生` | 17 |
@@ -126,6 +128,7 @@
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
 | [У Шуанцзян](characters/wu-shuangjiang.md) | `吴霜降` | 682 |
 | [У Юань](characters/wu-yuan.md) | `吴鸢 / 小吴大人 / 督造官` | 75 |
+| [Управляющий Ма](characters/ma-steward.md) | `马管事` | 209 |
 | [Фан Эр](characters/fan-er.md) | `范二 / 范二郎` | 256 |
 | [Фань Цзюньмао](characters/fan-junmao.md) | `范峻茂 / 范大小姐` | 257 |
 | [Фу Наньхуа](characters/fu-nanhua.md) | `苻南华 / 苻公子` | 9 |
@@ -160,7 +163,7 @@
 | [Цуй Чэн](characters/cui-cheng.md) | `崔诚 / 崔老爷子 / 武疯子` | 177 |
 | [Цюши](characters/qiushi.md) | `秋实` | 207 |
 | [Чёрная змея и белая питонша](characters/black-snake-and-white-python.md) | `黑蛇白蟒 / 墨蛟 / 白蟒 / 孽畜` | 98 |
-| [Чжан Шаньфэн](characters/zhang-shanfeng.md) | `张山峰 / 张道人` | 218 |
+| [Чжан Шаньфэн](characters/zhang-shanfeng.md) | `张山峰 / 张道人 / 张山` | 209 |
 | [Чжао Луань](characters/zhao-luan.md) | `赵鸾` | 471 |
 | [Чжао Яо](characters/zhao-yao.md) | `赵繇 / 繇儿` | 6 |
 | [Чжигуй](characters/zhigui.md) | `稚圭 / 王朱 / 朱珠` | 1 |
@@ -221,7 +224,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (47)
+## Фракции, империи и секты (48)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -252,6 +255,7 @@
 | [Секта Божественного Эдикта](factions/divine-edict-sect.md) | `神诰宗` | 176 |
 | [Секта Водяного Дракона](factions/water-dragon-sect.md) | `水龙宗` | 543 |
 | [Секта Дождевого Дракона](factions/rain-dragon-sect.md) | `雨龙宗` | 623 |
+| [Секта Зелёных Молитв](factions/green-prayers-sect.md) | `青词宗` | 211 |
 | [Секта Истинного Предела](factions/true-realm-sect.md) | `真境宗` | 533 |
 | [Секта Меча Дракона и Слона](factions/dragon-elephant-sword-sect.md) | `龙象剑宗` | 784 |
 | [Секта Меча Драконьего Источника](factions/dragon-spring-sword-sect.md) | `龙泉剑宗` | 284 |
