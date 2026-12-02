@@ -3,13 +3,13 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 378,
+  "total_entries": 390,
   "counts_by_type": {
-    "artifact": 24,
-    "character": 195,
+    "artifact": 27,
+    "character": 203,
     "concept": 21,
     "cultivation": 12,
-    "faction": 48,
+    "faction": 49,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -1890,6 +1890,35 @@
       "card": "wiki/idioms/yan-sheng-yu-kuan.md"
     },
     {
+      "id": "artifact.lightning-flash-sword",
+      "type": "artifact",
+      "zh": "电掣",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dianche",
+      "palladius": "Дяньчэ",
+      "ru": "Вспышка молнии",
+      "ru_aliases": [
+        "меч Вспышка молнии"
+      ],
+      "first_chapter": 213,
+      "gender": null,
+      "subtype": "sword",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "летящий-меч",
+        "цзюйлу",
+        "скорость"
+      ],
+      "translation_rule": "## Правила перевода\n\n**«Вспышка молнии»** — имя летящего меча; не смешивать с поясным мечом прежнего владельца «Тигр и носорог».",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/lightning-flash-sword.md"
+    },
+    {
       "id": "char.li-second-master",
       "type": "character",
       "zh": "李家二公子",
@@ -2586,14 +2615,17 @@
       "translation_rule": "## Правила перевода\n\n- **Гора Истинного Солнца** (`正阳山`). Не путать с похожими названиями гор и с Садом Ветра и Грома, её историческим противником.",
       "links_to": [
         "char.liu-xianyang",
+        "char.su-jia",
         "fac.sects-compendium",
         "fac.wind-thunder-garden",
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.li-tuanjing",
         "char.liu-baqiao",
         "char.qi-jingchun",
         "char.su-jia",
+        "char.zhou-he-swordsman",
         "fac.bamboo-branch-school",
         "fac.wind-thunder-garden",
         "loc.piyun-mountain"
@@ -3673,6 +3705,32 @@
       "card": "wiki/characters/qing-niangniang.md"
     },
     {
+      "id": "char.lady-qinggu",
+      "type": "character",
+      "zh": "青骨夫人",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qinggu Furen",
+      "palladius": "Госпожа Цингу",
+      "ru": "Госпожа Цингу",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "воин",
+        "цзюйлу"
+      ],
+      "translation_rule": "## Правила перевода\n\nПередавать как **Госпожа Цингу**; придерживаться названий школ и пределов, принятых в проекте.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/lady-qinggu.md"
+    },
+    {
       "id": "char.lady-chu",
       "type": "character",
       "zh": "楚夫人",
@@ -3727,6 +3785,40 @@
         "idiom.ghost-wall"
       ],
       "card": "wiki/characters/lady-chu.md"
+    },
+    {
+      "id": "faction.guyu-nation",
+      "type": "faction",
+      "zh": "古榆国",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Guyu Guo",
+      "palladius": "Гуюй го",
+      "ru": "Государство Гуюй",
+      "ru_aliases": [
+        "Гуюй",
+        "Государство Древнего Вяза"
+      ],
+      "first_chapter": 214,
+      "gender": null,
+      "subtype": "nation",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "держава",
+        "драгоценная-бутыль",
+        "род-чу"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Государство Гуюй** — название не смешивать с фамилией правящего рода Чу. Его буквальное значение — «государство Древнего Вяза».",
+      "links_to": [
+        "char.chen-pingan"
+      ],
+      "referenced_by": [
+        "fac.azure-phoenix-nation"
+      ],
+      "card": "wiki/factions/guyu-nation.md"
     },
     {
       "id": "fac.guozijian",
@@ -5966,6 +6058,72 @@
       "card": "wiki/factions/clans-compendium.md"
     },
     {
+      "id": "char.scholar-liu",
+      "type": "character",
+      "zh": "刘姓书生",
+      "zh_aliases": [
+        "刘兄"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Xingshusheng",
+      "palladius": "Книжник Лю",
+      "ru": "Книжник Лю",
+      "ru_aliases": [
+        "брат Лю"
+      ],
+      "first_chapter": 214,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "книжник",
+        "путешествие",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Книжник Лю** или **брат Лю**; в главе 214 известна только фамилия. Не путать с Лю Бацяо и Лю Сяньяном.",
+      "links_to": [
+        "char.scholar-chu"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/scholar-liu.md"
+    },
+    {
+      "id": "char.scholar-chu",
+      "type": "character",
+      "zh": "楚姓书生",
+      "zh_aliases": [
+        "楚兄"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chu Xingshusheng",
+      "palladius": "Книжник Чу",
+      "ru": "Книжник Чу",
+      "ru_aliases": [
+        "брат Чу"
+      ],
+      "first_chapter": 214,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "книжник",
+        "путешествие",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Книжник Чу** или **брат Чу**, когда его называет так спутник. В главе 214 назван только по фамилии: не добавлять личное имя и не раскрывать будущие сведения.",
+      "links_to": [],
+      "referenced_by": [
+        "char.scholar-liu"
+      ],
+      "card": "wiki/characters/scholar-chu.md"
+    },
+    {
       "id": "concept.reading-seed",
       "type": "concept",
       "zh": "读书种子",
@@ -6092,6 +6250,35 @@
         "char.chen-pingan"
       ],
       "card": "wiki/artifacts/zhen-yao-bell.md"
+    },
+    {
+      "id": "artifact.demon-detecting-bell",
+      "type": "artifact",
+      "zh": "听妖铃",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Tingyao Ling",
+      "palladius": "Тинъяо лин",
+      "ru": "Колокольчик, чующий чудовищ",
+      "ru_aliases": [
+        "колокольчик, чующий чудовищ"
+      ],
+      "first_chapter": 214,
+      "gender": null,
+      "subtype": "tool",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "колокольчик",
+        "даосизм",
+        "чудовища"
+      ],
+      "translation_rule": "## Правила перевода\n\nПередавать описательно: **колокольчик, чующий чудовищ**. Не делать из него оружие, автоматически уничтожающее нечисть.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/demon-detecting-bell.md"
     },
     {
       "id": "cult.confucianism",
@@ -6579,6 +6766,42 @@
         "loc.fortune-street"
       ],
       "card": "wiki/characters/li-xisheng.md"
+    },
+    {
+      "id": "char.li-tuanjing",
+      "type": "character",
+      "zh": "李抟景",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Li Tuanjing",
+      "palladius": "Ли Туаньцзин",
+      "ru": "Ли Туаньцзин",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "сад-ветра-и-грома"
+      ],
+      "translation_rule": "## Правила перевода\n\nПередавать как **Ли Туаньцзин**; придерживаться названий школ и пределов, принятых в проекте.",
+      "links_to": [
+        "char.huang-he-swordsman",
+        "char.liu-baqiao",
+        "fac.wind-thunder-garden",
+        "fac.zhengyang-mountain"
+      ],
+      "referenced_by": [
+        "char.huang-he-swordsman",
+        "char.liu-baqiao",
+        "char.zhou-he-swordsman",
+        "fac.wind-thunder-garden"
+      ],
+      "card": "wiki/characters/li-tuanjing.md"
     },
     {
       "id": "char.li-huai",
@@ -7334,6 +7557,7 @@
         "char.chen-pingan",
         "char.chen-songfeng",
         "char.cui-minghuang",
+        "char.li-tuanjing",
         "char.liu-xianyang",
         "char.mountain-moving-ape",
         "char.ning-yao",
@@ -7351,6 +7575,7 @@
         "char.chen-songfeng",
         "char.cui-chan",
         "char.cui-minghuang",
+        "char.li-tuanjing",
         "char.mountain-moving-ape",
         "char.ning-yao",
         "char.song-changjing",
@@ -8195,6 +8420,32 @@
         "char.yang-hua"
       ],
       "card": "wiki/artifacts/talisman-sword.md"
+    },
+    {
+      "id": "char.sword-urn",
+      "type": "character",
+      "zh": "剑瓮",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jianweng",
+      "palladius": "Мечевой Кувшин",
+      "ru": "Мечевой Кувшин",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "цзюйлу"
+      ],
+      "translation_rule": "## Правила перевода\n\nПередавать как **Мечевой Кувшин**; придерживаться названий школ и пределов, принятых в проекте.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/sword-urn.md"
     },
     {
       "id": "art.chen-pingans-swords",
@@ -10391,6 +10642,35 @@
       "card": "wiki/characters/river-hag.md"
     },
     {
+      "id": "artifact.bai-ze-illustrations",
+      "type": "artifact",
+      "zh": "白泽图",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Bai Ze Tu",
+      "palladius": "Байцзэ ту",
+      "ru": "Рисунки Бай Цзэ",
+      "ru_aliases": [
+        "Рисунки Бай Цзэ"
+      ],
+      "first_chapter": 189,
+      "gender": null,
+      "subtype": "scroll",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "свиток",
+        "чудовища",
+        "справочник"
+      ],
+      "translation_rule": "## Правила перевода\n\n**«Рисунки Бай Цзэ»** — принятое в главе 189 название свода изображений и описаний нечисти. Не путать с подаренным слепым даосом «Свитком обыска гор».",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/bai-ze-illustrations.md"
+    },
+    {
       "id": "fac.chen-clan",
       "type": "faction",
       "zh": "陈氏",
@@ -10500,12 +10780,16 @@
       ],
       "translation_rule": "## Правила перевода\n\n- **Сад Ветра и Грома**. `园` сохранять как «сад», не заменять на «школу» или «секту» в названии.",
       "links_to": [
+        "char.huang-he-swordsman",
+        "char.li-tuanjing",
         "char.liu-baqiao",
         "cult.sword-cultivator",
         "fac.zhengyang-mountain",
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.huang-he-swordsman",
+        "char.li-tuanjing",
         "char.su-jia",
         "fac.zhengyang-mountain",
         "loc.dragon-tail-commandery"
@@ -12160,12 +12444,14 @@
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Су Цзя** — не склоняется.\n- **Этимология:** `稼` — «хлеб в колосе», «налившееся зерно»; имя простое, деревенское, и это нарочитый контраст с титулом «бессмертная дева».\n- **Титул:** `苏仙子` — **бессмертная дева Су**; `仙子` в устах влюблённого — не чин, а вздох.\n- **Речь:** в главе 133 она только в чужих словах; собственной речи пока нет.",
       "links_to": [
         "char.chen-songfeng",
+        "char.huang-he-swordsman",
         "char.liu-baqiao",
         "fac.wind-thunder-garden",
         "fac.zhengyang-mountain"
       ],
       "referenced_by": [
-        "char.liu-baqiao"
+        "char.liu-baqiao",
+        "fac.zhengyang-mountain"
       ],
       "card": "wiki/characters/su-jia.md"
     },
@@ -13917,6 +14203,39 @@
       "card": "wiki/factions/fulong-temple.md"
     },
     {
+      "id": "char.huang-he-swordsman",
+      "type": "character",
+      "zh": "黄河",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Huang He",
+      "palladius": "Хуан Хэ",
+      "ru": "Хуан Хэ",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "сад-ветра-и-грома"
+      ],
+      "translation_rule": "## Правила перевода\n\nПередавать как **Хуан Хэ**; придерживаться названий школ и пределов, принятых в проекте.",
+      "links_to": [
+        "char.li-tuanjing",
+        "fac.wind-thunder-garden"
+      ],
+      "referenced_by": [
+        "char.li-tuanjing",
+        "char.su-jia",
+        "fac.wind-thunder-garden"
+      ],
+      "card": "wiki/characters/huang-he-swordsman.md"
+    },
+    {
       "id": "char.huan-yun",
       "type": "character",
       "zh": "桓云",
@@ -13946,6 +14265,33 @@
       ],
       "referenced_by": [],
       "card": "wiki/characters/huan-yun.md"
+    },
+    {
+      "id": "char.hulyu-yinzi",
+      "type": "character",
+      "zh": "斛律银子",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Hulu Yinzi",
+      "palladius": "Хулюй Иньцзы",
+      "ru": "Хулюй Иньцзы",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "цзюйлу",
+        "род-хулюй"
+      ],
+      "translation_rule": "## Правила перевода\n\nПередавать как **Хулюй Иньцзы**; придерживаться названий школ и пределов, принятых в проекте.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/hulyu-yinzi.md"
     },
     {
       "id": "char.he-xiaoliang",
@@ -14436,6 +14782,7 @@
         "char.shi-rou",
         "cult.buddhism",
         "cult.daoism",
+        "faction.guyu-nation",
         "loc.eastern-treasured-vial-continent",
         "loc.old-dragon-city"
       ],
@@ -15805,6 +16152,35 @@
       "card": "wiki/characters/zhou-mili.md"
     },
     {
+      "id": "char.zhou-he-swordsman",
+      "type": "character",
+      "zh": "周鹤",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhou He",
+      "palladius": "Чжоу Хэ",
+      "ru": "Чжоу Хэ",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "гора-истинного-солнца"
+      ],
+      "translation_rule": "## Правила перевода\n\nПередавать как **Чжоу Хэ**; придерживаться названий школ и пределов, принятых в проекте.",
+      "links_to": [
+        "char.li-tuanjing",
+        "fac.zhengyang-mountain"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/zhou-he-swordsman.md"
+    },
+    {
       "id": "char.zhu-lu",
       "type": "character",
       "zh": "朱鹿",
@@ -16771,6 +17147,7 @@
         "fac.green-duckweed-sword-sect",
         "fac.mountain-cliff-academy",
         "fac.yellow-millet-school",
+        "faction.guyu-nation",
         "faction.travel-bundle-shop",
         "idiom.bu-ping-ze-ming",
         "idiom.daoli-and-benxin",

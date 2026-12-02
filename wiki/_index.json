@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "total_entities": 378,
+  "total_entities": 390,
   "counts_by_type": {
-    "artifact": 24,
-    "character": 195,
+    "artifact": 27,
+    "character": 203,
     "concept": 21,
     "cultivation": 12,
-    "faction": 48,
+    "faction": 49,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -960,6 +960,60 @@
         "char.chen-pingan"
       ]
     },
+    "artifact.bai-ze-illustrations": {
+      "id": "artifact.bai-ze-illustrations",
+      "type": "artifact",
+      "zh": "白泽图",
+      "zh_aliases": [],
+      "pinyin": "Bai Ze Tu",
+      "palladius": "Байцзэ ту",
+      "ru": "Рисунки Бай Цзэ",
+      "ru_aliases": [
+        "Рисунки Бай Цзэ"
+      ],
+      "first_chapter": 189,
+      "gender": null,
+      "subtype": "scroll",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "свиток",
+        "чудовища",
+        "справочник"
+      ],
+      "path": "wiki/artifacts/bai-ze-illustrations.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "artifact.demon-detecting-bell": {
+      "id": "artifact.demon-detecting-bell",
+      "type": "artifact",
+      "zh": "听妖铃",
+      "zh_aliases": [],
+      "pinyin": "Tingyao Ling",
+      "palladius": "Тинъяо лин",
+      "ru": "Колокольчик, чующий чудовищ",
+      "ru_aliases": [
+        "колокольчик, чующий чудовищ"
+      ],
+      "first_chapter": 214,
+      "gender": null,
+      "subtype": "tool",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "колокольчик",
+        "даосизм",
+        "чудовища"
+      ],
+      "path": "wiki/artifacts/demon-detecting-bell.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "artifact.fengxue-xiaozhui": {
       "id": "artifact.fengxue-xiaozhui",
       "type": "artifact",
@@ -1036,6 +1090,33 @@
         "faction.travel-bundle-shop",
         "loc.mountains-near-town"
       ]
+    },
+    "artifact.lightning-flash-sword": {
+      "id": "artifact.lightning-flash-sword",
+      "type": "artifact",
+      "zh": "电掣",
+      "zh_aliases": [],
+      "pinyin": "Dianche",
+      "palladius": "Дяньчэ",
+      "ru": "Вспышка молнии",
+      "ru_aliases": [
+        "меч Вспышка молнии"
+      ],
+      "first_chapter": 213,
+      "gender": null,
+      "subtype": "sword",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "летящий-меч",
+        "цзюйлу",
+        "скорость"
+      ],
+      "path": "wiki/artifacts/lightning-flash-sword.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.aliang": {
       "id": "char.aliang",
@@ -2265,6 +2346,7 @@
         "fac.green-duckweed-sword-sect",
         "fac.mountain-cliff-academy",
         "fac.yellow-millet-school",
+        "faction.guyu-nation",
         "faction.travel-bundle-shop",
         "idiom.bu-ping-ze-ming",
         "idiom.daoli-and-benxin",
@@ -4079,6 +4161,62 @@
       ],
       "referenced_by": []
     },
+    "char.huang-he-swordsman": {
+      "id": "char.huang-he-swordsman",
+      "type": "character",
+      "zh": "黄河",
+      "zh_aliases": [],
+      "pinyin": "Huang He",
+      "palladius": "Хуан Хэ",
+      "ru": "Хуан Хэ",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "сад-ветра-и-грома"
+      ],
+      "path": "wiki/characters/huang-he-swordsman.md",
+      "links_to": [
+        "char.li-tuanjing",
+        "fac.wind-thunder-garden"
+      ],
+      "referenced_by": [
+        "char.li-tuanjing",
+        "char.su-jia",
+        "fac.wind-thunder-garden"
+      ]
+    },
+    "char.hulyu-yinzi": {
+      "id": "char.hulyu-yinzi",
+      "type": "character",
+      "zh": "斛律银子",
+      "zh_aliases": [],
+      "pinyin": "Hulu Yinzi",
+      "palladius": "Хулюй Иньцзы",
+      "ru": "Хулюй Иньцзы",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "цзюйлу",
+        "род-хулюй"
+      ],
+      "path": "wiki/characters/hulyu-yinzi.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.jiang-shangzhen": {
       "id": "char.jiang-shangzhen",
       "type": "character",
@@ -4248,6 +4386,30 @@
         "fac.mount-yaoling",
         "idiom.ghost-wall"
       ]
+    },
+    "char.lady-qinggu": {
+      "id": "char.lady-qinggu",
+      "type": "character",
+      "zh": "青骨夫人",
+      "zh_aliases": [],
+      "pinyin": "Qinggu Furen",
+      "palladius": "Госпожа Цингу",
+      "ru": "Госпожа Цингу",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "воин",
+        "цзюйлу"
+      ],
+      "path": "wiki/characters/lady-qinggu.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.li-baoping": {
       "id": "char.li-baoping",
@@ -4702,6 +4864,40 @@
         "loc.sui-mountain"
       ]
     },
+    "char.li-tuanjing": {
+      "id": "char.li-tuanjing",
+      "type": "character",
+      "zh": "李抟景",
+      "zh_aliases": [],
+      "pinyin": "Li Tuanjing",
+      "palladius": "Ли Туаньцзин",
+      "ru": "Ли Туаньцзин",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "сад-ветра-и-грома"
+      ],
+      "path": "wiki/characters/li-tuanjing.md",
+      "links_to": [
+        "char.huang-he-swordsman",
+        "char.liu-baqiao",
+        "fac.wind-thunder-garden",
+        "fac.zhengyang-mountain"
+      ],
+      "referenced_by": [
+        "char.huang-he-swordsman",
+        "char.liu-baqiao",
+        "char.zhou-he-swordsman",
+        "fac.wind-thunder-garden"
+      ]
+    },
     "char.li-xisheng": {
       "id": "char.li-xisheng",
       "type": "character",
@@ -4917,6 +5113,7 @@
         "char.chen-pingan",
         "char.chen-songfeng",
         "char.cui-minghuang",
+        "char.li-tuanjing",
         "char.liu-xianyang",
         "char.mountain-moving-ape",
         "char.ning-yao",
@@ -4934,6 +5131,7 @@
         "char.chen-songfeng",
         "char.cui-chan",
         "char.cui-minghuang",
+        "char.li-tuanjing",
         "char.mountain-moving-ape",
         "char.ning-yao",
         "char.song-changjing",
@@ -7137,6 +7335,68 @@
         "loc.chundan-river"
       ]
     },
+    "char.scholar-chu": {
+      "id": "char.scholar-chu",
+      "type": "character",
+      "zh": "楚姓书生",
+      "zh_aliases": [
+        "楚兄"
+      ],
+      "pinyin": "Chu Xingshusheng",
+      "palladius": "Книжник Чу",
+      "ru": "Книжник Чу",
+      "ru_aliases": [
+        "брат Чу"
+      ],
+      "first_chapter": 214,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "книжник",
+        "путешествие",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/characters/scholar-chu.md",
+      "links_to": [],
+      "referenced_by": [
+        "char.scholar-liu"
+      ]
+    },
+    "char.scholar-liu": {
+      "id": "char.scholar-liu",
+      "type": "character",
+      "zh": "刘姓书生",
+      "zh_aliases": [
+        "刘兄"
+      ],
+      "pinyin": "Liu Xingshusheng",
+      "palladius": "Книжник Лю",
+      "ru": "Книжник Лю",
+      "ru_aliases": [
+        "брат Лю"
+      ],
+      "first_chapter": 214,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "книжник",
+        "путешествие",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/characters/scholar-liu.md",
+      "links_to": [
+        "char.scholar-chu"
+      ],
+      "referenced_by": []
+    },
     "char.scholarly-sage": {
       "id": "char.scholarly-sage",
       "type": "character",
@@ -7719,12 +7979,14 @@
       "path": "wiki/characters/su-jia.md",
       "links_to": [
         "char.chen-songfeng",
+        "char.huang-he-swordsman",
         "char.liu-baqiao",
         "fac.wind-thunder-garden",
         "fac.zhengyang-mountain"
       ],
       "referenced_by": [
-        "char.liu-baqiao"
+        "char.liu-baqiao",
+        "fac.zhengyang-mountain"
       ]
     },
     "char.sui-bin": {
@@ -8007,6 +8269,30 @@
         "char.golden-clad-girl",
         "idiom.one-sword-credo"
       ]
+    },
+    "char.sword-urn": {
+      "id": "char.sword-urn",
+      "type": "character",
+      "zh": "剑瓮",
+      "zh_aliases": [],
+      "pinyin": "Jianweng",
+      "palladius": "Мечевой Кувшин",
+      "ru": "Мечевой Кувшин",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "цзюйлу"
+      ],
+      "path": "wiki/characters/sword-urn.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.tang-jiang": {
       "id": "char.tang-jiang",
@@ -9590,6 +9876,33 @@
         "fac.southern-garden-nation",
         "loc.lotus-root-blessed-land"
       ]
+    },
+    "char.zhou-he-swordsman": {
+      "id": "char.zhou-he-swordsman",
+      "type": "character",
+      "zh": "周鹤",
+      "zh_aliases": [],
+      "pinyin": "Zhou He",
+      "palladius": "Чжоу Хэ",
+      "ru": "Чжоу Хэ",
+      "ru_aliases": [],
+      "first_chapter": 213,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "гора-истинного-солнца"
+      ],
+      "path": "wiki/characters/zhou-he-swordsman.md",
+      "links_to": [
+        "char.li-tuanjing",
+        "fac.zhengyang-mountain"
+      ],
+      "referenced_by": []
     },
     "char.zhou-mi": {
       "id": "char.zhou-mi",
@@ -11965,6 +12278,7 @@
         "char.shi-rou",
         "cult.buddhism",
         "cult.daoism",
+        "faction.guyu-nation",
         "loc.eastern-treasured-vial-continent",
         "loc.old-dragon-city"
       ],
@@ -13478,12 +13792,16 @@
       ],
       "path": "wiki/factions/wind-thunder-garden.md",
       "links_to": [
+        "char.huang-he-swordsman",
+        "char.li-tuanjing",
         "char.liu-baqiao",
         "cult.sword-cultivator",
         "fac.zhengyang-mountain",
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.huang-he-swordsman",
+        "char.li-tuanjing",
         "char.su-jia",
         "fac.zhengyang-mountain",
         "loc.dragon-tail-commandery"
@@ -13592,14 +13910,17 @@
       "path": "wiki/factions/zhengyang-mountain.md",
       "links_to": [
         "char.liu-xianyang",
+        "char.su-jia",
         "fac.sects-compendium",
         "fac.wind-thunder-garden",
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.li-tuanjing",
         "char.liu-baqiao",
         "char.qi-jingchun",
         "char.su-jia",
+        "char.zhou-he-swordsman",
         "fac.bamboo-branch-school",
         "fac.wind-thunder-garden",
         "loc.piyun-mountain"
@@ -13780,6 +14101,38 @@
       ],
       "referenced_by": [
         "loc.dragon-tiger-mountain"
+      ]
+    },
+    "faction.guyu-nation": {
+      "id": "faction.guyu-nation",
+      "type": "faction",
+      "zh": "古榆国",
+      "zh_aliases": [],
+      "pinyin": "Guyu Guo",
+      "palladius": "Гуюй го",
+      "ru": "Государство Гуюй",
+      "ru_aliases": [
+        "Гуюй",
+        "Государство Древнего Вяза"
+      ],
+      "first_chapter": 214,
+      "gender": null,
+      "subtype": "nation",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "держава",
+        "драгоценная-бутыль",
+        "род-чу"
+      ],
+      "path": "wiki/factions/guyu-nation.md",
+      "links_to": [
+        "char.chen-pingan"
+      ],
+      "referenced_by": [
+        "fac.azure-phoenix-nation"
       ]
     },
     "faction.huangliang-pavilion": {
@@ -17677,6 +18030,9 @@
     "刘大麻子": [
       "char.liu-pockmarked"
     ],
+    "刘姓书生": [
+      "char.scholar-liu"
+    ],
     "前任主人": [
       "char.sword-spirit"
     ],
@@ -17824,6 +18180,9 @@
     "斗笠女子": [
       "char.sui-jingcheng"
     ],
+    "斛律银子": [
+      "char.hulyu-yinzi"
+    ],
     "断水大崖": [
       "art.shuduan-cliff"
     ],
@@ -17859,6 +18218,9 @@
     ],
     "梁上君子": [
       "char.aliang"
+    ],
+    "楚姓书生": [
+      "char.scholar-chu"
     ],
     "横山山巅": [
       "loc.hengshan-mountain"
@@ -18088,6 +18450,9 @@
     "青衫老人": [
       "char.han-langzhong"
     ],
+    "青骨夫人": [
+      "char.lady-qinggu"
+    ],
     "顾璨他娘": [
       "char.gu-shi"
     ],
@@ -18250,11 +18615,17 @@
     "压胜钱": [
       "concept.currency"
     ],
+    "古榆国": [
+      "faction.guyu-nation"
+    ],
     "叶芸芸": [
       "char.ye-yunyun"
     ],
     "吉祥钱": [
       "concept.currency"
+    ],
+    "听妖铃": [
+      "artifact.demon-detecting-bell"
     ],
     "吴霜降": [
       "char.wu-shuangjiang"
@@ -18496,6 +18867,9 @@
     "李希圣": [
       "char.li-xisheng"
     ],
+    "李抟景": [
+      "char.li-tuanjing"
+    ],
     "李长英": [
       "character.li-changying"
     ],
@@ -18612,6 +18986,9 @@
     ],
     "白帝城": [
       "loc.white-emperor-city"
+    ],
+    "白泽图": [
+      "artifact.bai-ze-illustrations"
     ],
     "白炼霜": [
       "char.bai-lianshuang"
@@ -19138,6 +19515,9 @@
     "农家": [
       "cult.hundred-schools"
     ],
+    "刘兄": [
+      "char.scholar-liu"
+    ],
     "刘彧": [
       "char.liu-yu"
     ],
@@ -19167,6 +19547,9 @@
     ],
     "剑灵": [
       "char.sword-spirit"
+    ],
+    "剑瓮": [
+      "char.sword-urn"
     ],
     "化形": [
       "cult.demon-tribe"
@@ -19209,6 +19592,9 @@
     ],
     "周肥": [
       "char.jiang-shangzhen"
+    ],
+    "周鹤": [
+      "char.zhou-he-swordsman"
     ],
     "唐疆": [
       "char.tang-jiang"
@@ -19486,6 +19872,9 @@
     "桓云": [
       "char.huan-yun"
     ],
+    "楚兄": [
+      "char.scholar-chu"
+    ],
     "槐儿": [
       "char.li-huai"
     ],
@@ -19554,6 +19943,9 @@
     ],
     "王朱": [
       "char.zhigui"
+    ],
+    "电掣": [
+      "artifact.lightning-flash-sword"
     ],
     "登堂": [
       "concept.entry-thresholds"
@@ -19899,6 +20291,9 @@
     ],
     "鹿儿": [
       "char.zhu-lu"
+    ],
+    "黄河": [
+      "char.huang-he-swordsman"
     ],
     "齐师": [
       "char.qi-jingchun"
