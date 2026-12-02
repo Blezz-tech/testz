@@ -5,7 +5,7 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 357.**
+**Всего статей: 358.**
 
 ## Персонажи (184)
 
@@ -84,7 +84,6 @@
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
-| [Мечник-моист](characters/mohist-gatekeeper.md) | `墨家游侠 / 年轻剑客 / 京城守门人` | 119 |
 | [Ми Юй](characters/mi-yu.md) | `米裕 / 泥瓶巷米裕` | 610 |
 | [Налань Есин](characters/nalan-yexing.md) | `纳兰夜行 / 纳兰爷爷 / 老管事` | 576 |
 | [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 15 |
@@ -117,6 +116,7 @@
 | [Сун Юйчжан](characters/song-yuzhang.md) | `宋煜章 / 督造官宋大人` | 83 |
 | [Сун Юйшао](characters/song-yushao.md) | `宋雨烧` | 237 |
 | [Сунь Цзяшу](characters/sun-jiashu.md) | `孙嘉树 / 孙公子` | 251 |
+| [Сюй Жо](characters/mohist-gatekeeper.md) | `许弱 / 墨家游侠 / 年轻剑客 / 京城守门人` | 119 |
 | [Сюй Хуньжань](characters/xu-hunran.md) | `徐浑然 / 大骊第一剑师` | 89 |
 | [Сюй Юанься](characters/xu-yuanxia.md) | `徐远霞 / 徐大侠` | 216 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
@@ -261,7 +261,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (64)
+## Миры, континенты и локации (65)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -288,6 +288,7 @@
 | [Горы близ городка](locations/mountains-near-town.md) | `小镇附近的山 / 群山 / 棋墩山 / 云遮山` | 43 |
 | [Грот-небеса Бамбукового моря](locations/bamboo-sea-grotto-heaven.md) | `竹海洞天 / 竹海 / 青神山 / 道德林` | 102 |
 | [Грот-небеса Личжу](locations/lizhu-grotto-heaven.md) | `骊珠洞天` | 1 |
+| [Девять башен-оплотов](locations/nine-bastion-towers.md) | `雄镇楼 / 镇海楼` | 185 |
 | [Десять больших грот-небес](locations/ten-great-grotto-heavens.md) | `十大洞天 / 大洞天` | 70 |
 | [Долина Призрачных Тварей](locations/ghost-devils-valley.md) | `鬼蜮谷` | 488 |
 | [Заводь Фушуй](locations/fushui-bay.md) | `敷水湾 / 月牙状河湾` | 105 |

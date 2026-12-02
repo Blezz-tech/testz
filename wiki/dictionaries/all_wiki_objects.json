@@ -3,7 +3,7 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 357,
+  "total_entries": 358,
   "counts_by_type": {
     "artifact": 21,
     "character": 184,
@@ -11,7 +11,7 @@
     "cultivation": 12,
     "faction": 43,
     "idiom": 11,
-    "location": 64,
+    "location": 65,
     "media": 2
   },
   "entries": [
@@ -4022,6 +4022,39 @@
       "card": "wiki/factions/ziyang-manor.md"
     },
     {
+      "id": "loc.nine-bastion-towers",
+      "type": "location",
+      "zh": "雄镇楼",
+      "zh_aliases": [
+        "镇海楼"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Xiongzhenlou",
+      "palladius": "Сюнчжэньлоу",
+      "ru": "Девять башен-оплотов",
+      "ru_aliases": [
+        "Башня Усмирения Моря"
+      ],
+      "first_chapter": 185,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "башни",
+        "удача",
+        "поднебесная"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Башня Усмирения Моря** — `镇海楼`; на Южном континенте Посо, у моря, поблизости от дома [Цао Си](../characters/cao-xi.md).\n- Перечень в главе 185: башни Усмирения Гор, Государства, Моря, Демонов, Нечисти, Бессмертных, Мечей и Драконов. Название девятой Цао Си не успевает произнести.",
+      "links_to": [
+        "char.cao-xi"
+      ],
+      "referenced_by": [],
+      "card": "wiki/locations/nine-bastion-towers.md"
+    },
+    {
       "id": "concept.currency",
       "type": "concept",
       "zh": "神仙钱",
@@ -5173,6 +5206,7 @@
         "char.chen-pingan",
         "char.cui-chan",
         "char.ma-kuxuan",
+        "char.old-man-yang",
         "char.sword-spirit"
       ],
       "referenced_by": [],
@@ -7980,52 +8014,6 @@
       "card": "wiki/cultivation/sword-cultivator.md"
     },
     {
-      "id": "char.mohist-gatekeeper",
-      "type": "character",
-      "zh": "墨家游侠",
-      "zh_aliases": [
-        "年轻剑客",
-        "京城守门人"
-      ],
-      "unindexed_zh_aliases": [],
-      "pinyin": "Mojia youxia",
-      "palladius": "Моцзя юся",
-      "ru": "Мечник-моист",
-      "ru_aliases": [
-        "молодой мечник",
-        "страж столичных ворот"
-      ],
-      "first_chapter": 119,
-      "gender": "male",
-      "subtype": null,
-      "parent": null,
-      "needs_endnote": true,
-      "scan_skip": false,
-      "scan_hints": [],
-      "tags": [
-        "великая-ли",
-        "школа-мо",
-        "меч",
-        "страж"
-      ],
-      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **мечник-моист** (в тексте — «молодой мечник», «страж ворот»). Имя до поры не даётся — так и переводить, без домыслов.\n- **Речь:** ровная, вежливая, с лёгкой насмешкой; он не угрожает, а ставит условия. Знает придворную меру и цену каждому слову.\n- **⚠️ Сноска:** **школа Мо** (`墨家`) — учение Мо-цзы о всеобщей любви и защите слабых; из его «мечников-странников» в Великой Ли выходят стражи и тайные служители двора.",
-      "links_to": [
-        "char.han-langzhong",
-        "char.lady-chu",
-        "char.wei-jin",
-        "cult.hundred-schools",
-        "fac.great-li-empire"
-      ],
-      "referenced_by": [
-        "char.han-langzhong",
-        "char.liu-yu",
-        "char.wei-bo",
-        "char.wei-jin",
-        "char.xuhua-river-god"
-      ],
-      "card": "wiki/characters/mohist-gatekeeper.md"
-    },
-    {
       "id": "char.mi-yu",
       "type": "character",
       "zh": "米裕",
@@ -10516,6 +10504,7 @@
       ],
       "referenced_by": [
         "char.cao-xi",
+        "char.mohist-gatekeeper",
         "char.zhigui",
         "cult.daoism",
         "fac.clans-compendium",
@@ -11316,6 +11305,7 @@
         "char.cui-chan",
         "char.cui-dongshan",
         "char.cui-minghuang",
+        "char.golden-clad-girl",
         "char.li-er",
         "char.li-liu",
         "char.lin-shouyi",
@@ -12348,6 +12338,57 @@
         "loc.old-dragon-city"
       ],
       "card": "wiki/characters/sun-jiashu.md"
+    },
+    {
+      "id": "char.mohist-gatekeeper",
+      "type": "character",
+      "zh": "许弱",
+      "zh_aliases": [
+        "墨家游侠",
+        "年轻剑客",
+        "京城守门人"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Xu Ruo",
+      "palladius": "Сюй Жо",
+      "ru": "Сюй Жо",
+      "ru_aliases": [
+        "мечник-моист",
+        "молодой мечник",
+        "страж столичных ворот"
+      ],
+      "first_chapter": 119,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": true,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-ли",
+        "школа-мо",
+        "меч",
+        "страж"
+      ],
+      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Сюй Жо**; имя раскрывается в главе 187. До этого — «мечник-моист», «молодой мечник» или «страж ворот», без преждевременного называния имени.\n- **Речь:** ровная, вежливая, с лёгкой насмешкой; он не угрожает, а ставит условия. Знает придворную меру и цену каждому слову.\n- **⚠️ Сноска:** **школа Мо** (`墨家`) — учение Мо-цзы о всеобщей любви и защите слабых; из его «мечников-странников» в Великой Ли выходят стражи и тайные служители двора.",
+      "links_to": [
+        "char.cao-xi",
+        "char.chen-pingan",
+        "char.han-langzhong",
+        "char.lady-chu",
+        "char.wei-jin",
+        "char.xie-shi",
+        "cult.hundred-schools",
+        "fac.great-li-empire"
+      ],
+      "referenced_by": [
+        "char.han-langzhong",
+        "char.liu-yu",
+        "char.wei-bo",
+        "char.wei-jin",
+        "char.xuhua-river-god"
+      ],
+      "card": "wiki/characters/mohist-gatekeeper.md"
     },
     {
       "id": "char.xu-hunran",
@@ -13585,7 +13626,9 @@
       ],
       "referenced_by": [
         "char.cao-jun",
+        "char.mohist-gatekeeper",
         "char.xie-shi",
+        "loc.nine-bastion-towers",
         "loc.peach-leaf-alley"
       ],
       "card": "wiki/characters/cao-xi.md"
@@ -15962,6 +16005,7 @@
         "char.madam-xu",
         "char.master-ruan",
         "char.mi-yu",
+        "char.mohist-gatekeeper",
         "char.nalan-yexing",
         "char.ning-yao",
         "char.ning-yao.cultivation",

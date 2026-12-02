@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "total_entities": 357,
+  "total_entities": 358,
   "counts_by_type": {
     "artifact": 21,
     "character": 184,
@@ -8,7 +8,7 @@
     "cultivation": 12,
     "faction": 43,
     "idiom": 11,
-    "location": 64,
+    "location": 65,
     "media": 2
   },
   "entities": {
@@ -1624,7 +1624,9 @@
       ],
       "referenced_by": [
         "char.cao-jun",
+        "char.mohist-gatekeeper",
         "char.xie-shi",
+        "loc.nine-bastion-towers",
         "loc.peach-leaf-alley"
       ]
     },
@@ -2036,6 +2038,7 @@
         "char.madam-xu",
         "char.master-ruan",
         "char.mi-yu",
+        "char.mohist-gatekeeper",
         "char.nalan-yexing",
         "char.ning-yao",
         "char.ning-yao.cultivation",
@@ -3471,6 +3474,7 @@
         "char.chen-pingan",
         "char.cui-chan",
         "char.ma-kuxuan",
+        "char.old-man-yang",
         "char.sword-spirit"
       ],
       "referenced_by": []
@@ -5563,15 +5567,17 @@
     "char.mohist-gatekeeper": {
       "id": "char.mohist-gatekeeper",
       "type": "character",
-      "zh": "墨家游侠",
+      "zh": "许弱",
       "zh_aliases": [
+        "墨家游侠",
         "年轻剑客",
         "京城守门人"
       ],
-      "pinyin": "Mojia youxia",
-      "palladius": "Моцзя юся",
-      "ru": "Мечник-моист",
+      "pinyin": "Xu Ruo",
+      "palladius": "Сюй Жо",
+      "ru": "Сюй Жо",
       "ru_aliases": [
+        "мечник-моист",
         "молодой мечник",
         "страж столичных ворот"
       ],
@@ -5590,9 +5596,12 @@
       ],
       "path": "wiki/characters/mohist-gatekeeper.md",
       "links_to": [
+        "char.cao-xi",
+        "char.chen-pingan",
         "char.han-langzhong",
         "char.lady-chu",
         "char.wei-jin",
+        "char.xie-shi",
         "cult.hundred-schools",
         "fac.great-li-empire"
       ],
@@ -6066,6 +6075,7 @@
         "char.cui-chan",
         "char.cui-dongshan",
         "char.cui-minghuang",
+        "char.golden-clad-girl",
         "char.li-er",
         "char.li-liu",
         "char.lin-shouyi",
@@ -8102,6 +8112,7 @@
       ],
       "referenced_by": [
         "char.cao-xi",
+        "char.mohist-gatekeeper",
         "char.zhigui",
         "cult.daoism",
         "fac.clans-compendium",
@@ -15324,6 +15335,37 @@
         "loc.small-town"
       ]
     },
+    "loc.nine-bastion-towers": {
+      "id": "loc.nine-bastion-towers",
+      "type": "location",
+      "zh": "雄镇楼",
+      "zh_aliases": [
+        "镇海楼"
+      ],
+      "pinyin": "Xiongzhenlou",
+      "palladius": "Сюнчжэньлоу",
+      "ru": "Девять башен-оплотов",
+      "ru_aliases": [
+        "Башня Усмирения Моря"
+      ],
+      "first_chapter": 185,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "башни",
+        "удача",
+        "поднебесная"
+      ],
+      "path": "wiki/locations/nine-bastion-towers.md",
+      "links_to": [
+        "char.cao-xi"
+      ],
+      "referenced_by": []
+    },
     "loc.niping-alley": {
       "id": "loc.niping-alley",
       "type": "location",
@@ -18086,6 +18128,9 @@
     "铁树山": [
       "location.tieshu-mountain"
     ],
+    "镇海楼": [
+      "loc.nine-bastion-towers"
+    ],
     "长生桥": [
       "concept.mountain-seals"
     ],
@@ -18151,6 +18196,9 @@
     ],
     "隋景澄": [
       "char.sui-jingcheng"
+    ],
+    "雄镇楼": [
+      "loc.nine-bastion-towers"
     ],
     "雨龙宗": [
       "fac.rain-dragon-sect"
@@ -18901,6 +18949,9 @@
     ],
     "言官": [
       "faction.imperial-court"
+    ],
+    "许弱": [
+      "char.mohist-gatekeeper"
     ],
     "诰命": [
       "concept.mean-households"
