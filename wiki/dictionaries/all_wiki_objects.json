@@ -3,9 +3,9 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 364,
+  "total_entries": 365,
   "counts_by_type": {
-    "artifact": 22,
+    "artifact": 23,
     "character": 187,
     "concept": 20,
     "cultivation": 12,
@@ -2021,6 +2021,7 @@
         "char.chen-pingan",
         "char.liu-yu",
         "char.mohist-gatekeeper",
+        "char.song-yuzhang",
         "char.yang-hua",
         "char.zhu-he",
         "char.zhu-lu",
@@ -5782,6 +5783,38 @@
         "loc.longji-mountain"
       ],
       "card": "wiki/concepts/cloud-root-stone.md"
+    },
+    {
+      "id": "art.dongxuan-canon",
+      "type": "artifact",
+      "zh": "洞玄经",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dongxuan Jing",
+      "palladius": "Дунсюань цзин",
+      "ru": "Канон Дунсюань",
+      "ru_aliases": [
+        "Канон Дунсюань"
+      ],
+      "first_chapter": 199,
+      "gender": null,
+      "subtype": "book",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосизм",
+        "книга",
+        "канон"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **«Канон Дунсюань»** — название даосского сочинения. Не смешивать книгу с наименованием высшей секты, которая владеет ею и в главе 199 не названа.",
+      "links_to": [
+        "char.qi-zhen",
+        "fac.sects-compendium"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/dongxuan-canon.md"
     },
     {
       "id": "fac.clans-compendium",
@@ -10374,6 +10407,7 @@
         "loc.parasol-leaf-continent"
       ],
       "referenced_by": [
+        "art.dongxuan-canon",
         "char.cai-jinjian",
         "char.du-mao",
         "char.eternal-spring-elder",
@@ -12414,6 +12448,7 @@
         "char.great-li-empress",
         "char.song-jixin",
         "char.wang-yifu",
+        "char.wei-bo",
         "concept.imperial-kilns",
         "fac.great-li-empire"
       ],
@@ -14551,6 +14586,7 @@
         "fac.divine-edict-sect"
       ],
       "referenced_by": [
+        "art.dongxuan-canon",
         "loc.qingtan-blessed-land"
       ],
       "card": "wiki/characters/qi-zhen.md"
