@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
-  "total_entities": 364,
+  "total_entities": 365,
   "counts_by_type": {
-    "artifact": 22,
+    "artifact": 23,
     "character": 187,
     "concept": 20,
     "cultivation": 12,
@@ -219,6 +219,36 @@
         "char.lin-shouyi",
         "cultivation.thunder-magic"
       ]
+    },
+    "art.dongxuan-canon": {
+      "id": "art.dongxuan-canon",
+      "type": "artifact",
+      "zh": "洞玄经",
+      "zh_aliases": [],
+      "pinyin": "Dongxuan Jing",
+      "palladius": "Дунсюань цзин",
+      "ru": "Канон Дунсюань",
+      "ru_aliases": [
+        "Канон Дунсюань"
+      ],
+      "first_chapter": 199,
+      "gender": null,
+      "subtype": "book",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосизм",
+        "книга",
+        "канон"
+      ],
+      "path": "wiki/artifacts/dongxuan-canon.md",
+      "links_to": [
+        "char.qi-zhen",
+        "fac.sects-compendium"
+      ],
+      "referenced_by": []
     },
     "art.fangcun-storage": {
       "id": "art.fangcun-storage",
@@ -6588,6 +6618,7 @@
         "fac.divine-edict-sect"
       ],
       "referenced_by": [
+        "art.dongxuan-canon",
         "loc.qingtan-blessed-land"
       ]
     },
@@ -7336,6 +7367,7 @@
         "char.great-li-empress",
         "char.song-jixin",
         "char.wang-yifu",
+        "char.wei-bo",
         "concept.imperial-kilns",
         "fac.great-li-empire"
       ]
@@ -7859,6 +7891,7 @@
         "char.chen-pingan",
         "char.liu-yu",
         "char.mohist-gatekeeper",
+        "char.song-yuzhang",
         "char.yang-hua",
         "char.zhu-he",
         "char.zhu-lu",
@@ -12765,6 +12798,7 @@
         "loc.parasol-leaf-continent"
       ],
       "referenced_by": [
+        "art.dongxuan-canon",
         "char.cai-jinjian",
         "char.du-mao",
         "char.eternal-spring-elder",
@@ -18052,6 +18086,9 @@
     ],
     "泥瓶巷": [
       "loc.niping-alley"
+    ],
+    "洞玄经": [
+      "art.dongxuan-canon"
     ],
     "流霞洲": [
       "loc.flowing-glow-continent"
