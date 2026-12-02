@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 368.**
+**Всего статей: 374.**
 
-## Персонажи (188)
+## Персонажи (192)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -121,6 +121,7 @@
 | [Сюй Жо](characters/mohist-gatekeeper.md) | `许弱 / 墨家游侠 / 年轻剑客 / 京城守门人` | 119 |
 | [Сюй Хуньжань](characters/xu-hunran.md) | `徐浑然 / 大骊第一剑师` | 89 |
 | [Сюй Юанься](characters/xu-yuanxia.md) | `徐远霞 / 徐大侠` | 216 |
+| [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
 | [У Шуанцзян](characters/wu-shuangjiang.md) | `吴霜降` | 682 |
@@ -157,6 +158,7 @@
 | [Цуй Цы](characters/cui-ci.md) | `崔赐` | 189 |
 | [Цуй Чань](characters/cui-chan.md) | `崔瀺` | 81 |
 | [Цуй Чэн](characters/cui-cheng.md) | `崔诚 / 崔老爷子 / 武疯子` | 177 |
+| [Цюши](characters/qiushi.md) | `秋实` | 207 |
 | [Чёрная змея и белая питонша](characters/black-snake-and-white-python.md) | `黑蛇白蟒 / 墨蛟 / 白蟒 / 孽畜` | 98 |
 | [Чжан Шаньфэн](characters/zhang-shanfeng.md) | `张山峰 / 张道人` | 218 |
 | [Чжао Луань](characters/zhao-luan.md) | `赵鸾` | 471 |
@@ -171,6 +173,7 @@
 | [Чжун Цю](characters/zhong-qiu.md) | `种秋 / 南苑国国师 / 天下第一手` | 104 |
 | [Чжэн Дафэн](characters/zheng-dafeng.md) | `郑大风` | 50 |
 | [Чжэн Цзюйчжун](characters/zheng-juzhong.md) | `郑居中 / 怀仙` | 692 |
+| [Чуньшуй](characters/chunshui.md) | `春水` | 207 |
 | [Чэн Шэн](characters/cheng-sheng.md) | `程昇 / 老程 / 程驿丞 / 驿丞` | 105 |
 | [Чэнь Дуй](characters/chen-dui.md) | `陈对` | 50 |
 | [Чэнь Линцзюнь](characters/chen-lingjun.md) | `陈灵均 / 青衣小童 / 水蛇` | 470 |
@@ -188,6 +191,7 @@
 | [Чэнь Цинлю](characters/chen-qingliu.md) | `陈清流` | 849 |
 | [Чэнь Цюань](characters/chen-gong.md) | `陈全 / 陈平安的父亲 / 陈父` | 1 |
 | [Чэнь Чжэньжун](characters/chen-zhenrong.md) | `陈真容` | 193 |
+| [Чэнь Чуньань](characters/chen-chunan.md) | `陈淳安` | 206 |
 | [Чэнь Шу](characters/chen-mu.md) | `陈淑 / 陈平安他娘` | 1 |
 | [Шао Юньянь](characters/shao-yunyan.md) | `邵云岩` | 599 |
 | [Ши Жоу](characters/shi-rou.md) | `石柔 / 石柔姐姐` | 386 |
@@ -217,7 +221,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (46)
+## Фракции, империи и секты (47)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -239,6 +243,7 @@
 | [Императорский двор (Нынешняя династия)](factions/imperial-court.md) | `朝廷 / 本朝 / 言官 / 清流` | 1 |
 | [Кланы и великие роды](factions/clans-compendium.md) | `世家 / 家族` | 5 |
 | [Лавка дорожного узла](factions/travel-bundle-shop.md) | `包袱斋` | 188 |
+| [Павильон Жёлтого проса](factions/huangliang-pavilion.md) | `黄粱阁` | 207 |
 | [Палата астрономии](factions/astronomical-bureau.md) | `钦天监 / 钦天监衙门` | 118 |
 | [Род Чэнь](factions/chen-clan.md) | `陈氏 / 陈家族` | 1 |
 | [Сад Ветра и Грома](factions/wind-thunder-garden.md) | `风雷园` | 44 |
@@ -338,7 +343,7 @@
 | [Фэнъян](locations/fengyang-city.md) | `丰阳 / 丰阳城` | 176 |
 | [Южный Посо](locations/southern-posha-continent.md) | `南婆娑洲` | 184 |
 
-## Концепты и устройство мира (20)
+## Концепты и устройство мира (21)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -361,6 +366,7 @@
 | [Река Времени](concepts/river-of-time.md) | `光阴长河` | 24 |
 | [Сезонные облавы и сигнальные башни](concepts/seasonal-hunts.md) | `春蒐夏苗秋狝冬狩 / 春蒐 / 烽燧 / 太平火` | 105 |
 | [Судьбоносная удача и благовония веры](concepts/qiyun.md) | `气运 / 香火 / 山水神灵 / 金身` | 0 |
+| [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
 ## Артефакты и снаряжение (24)
