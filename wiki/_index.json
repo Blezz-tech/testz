@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 454,
+  "total_entities": 460,
   "counts_by_type": {
-    "artifact": 38,
-    "character": 244,
+    "artifact": 40,
+    "character": 246,
     "concept": 24,
     "cultivation": 12,
-    "faction": 52,
+    "faction": 53,
     "idiom": 11,
-    "location": 71,
+    "location": 72,
     "media": 2
   },
   "entities": {
@@ -1078,6 +1078,32 @@
       "links_to": [],
       "referenced_by": []
     },
+    "artifact.eight-liang-qi-talisman": {
+      "id": "artifact.eight-liang-qi-talisman",
+      "type": "artifact",
+      "zh": "真气八两符",
+      "zh_aliases": [],
+      "pinyin": "Zhenqi Baliang Fu",
+      "palladius": "Талисман восьми лянов истинной ци",
+      "ru": "Талисман восьми лянов истинной ци",
+      "ru_aliases": [],
+      "first_chapter": 250,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "path": "wiki/artifacts/eight-liang-qi-talisman.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.old-man-yang"
+      ],
+      "referenced_by": []
+    },
     "artifact.fengxue-xiaozhui": {
       "id": "artifact.fengxue-xiaozhui",
       "type": "artifact",
@@ -1233,6 +1259,7 @@
         "faction.dajiao-mountain",
         "faction.huangliang-pavilion",
         "faction.travel-bundle-shop",
+        "loc.gaoyu-ferry",
         "loc.mountains-near-town"
       ]
     },
@@ -1399,6 +1426,32 @@
       "links_to": [
         "char.song-yushao",
         "loc.sword-water-manor"
+      ],
+      "referenced_by": []
+    },
+    "artifact.zhenwu-sword": {
+      "id": "artifact.zhenwu-sword",
+      "type": "artifact",
+      "zh": "真武法剑",
+      "zh_aliases": [],
+      "pinyin": "Zhenwu",
+      "palladius": "Чжэньу",
+      "ru": "Чжэньу",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "path": "wiki/artifacts/zhenwu-sword.md",
+      "links_to": [
+        "char.zhang-shanfeng",
+        "faction.qingfu-shop"
       ],
       "referenced_by": []
     },
@@ -2512,6 +2565,7 @@
         "art.yuchong-flute",
         "art.zebei-scroll",
         "art.zhen-yao-bell",
+        "artifact.eight-liang-qi-talisman",
         "artifact.fengxue-xiaozhui",
         "artifact.kun-ship",
         "char.aliang",
@@ -2541,6 +2595,7 @@
         "char.cui-chan",
         "char.cui-cheng",
         "char.cui-dongshan",
+        "char.cuiying-qingfu",
         "char.die-zhang",
         "char.ding-ying",
         "char.dong-hu",
@@ -2669,6 +2724,7 @@
         "loc.eastern-treasured-vial-continent",
         "loc.efuguan-pass",
         "loc.fengya-county",
+        "loc.gaoyu-ferry",
         "loc.hengshan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.luopo-mountain",
@@ -3535,6 +3591,34 @@
         "fac.lake-view-academy",
         "fac.mountain-cliff-academy",
         "loc.piyun-mountain"
+      ]
+    },
+    "char.cuiying-qingfu": {
+      "id": "char.cuiying-qingfu",
+      "type": "character",
+      "zh": "翠莹",
+      "zh_aliases": [],
+      "pinyin": "Cuiying",
+      "palladius": "Цуйин",
+      "ru": "Цуйин",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "path": "wiki/characters/cuiying-qingfu.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.hong-yangbo"
+      ],
+      "referenced_by": [
+        "faction.qingfu-shop"
       ]
     },
     "char.die-zhang": {
@@ -4713,6 +4797,35 @@
         "fac.divine-edict-sect",
         "fac.sects-compendium",
         "fac.southern-stream-nation"
+      ]
+    },
+    "char.hong-yangbo": {
+      "id": "char.hong-yangbo",
+      "type": "character",
+      "zh": "洪扬波",
+      "zh_aliases": [],
+      "pinyin": "Hong Yangbo",
+      "palladius": "Хун Янбо",
+      "ru": "Хун Янбо",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "path": "wiki/characters/hong-yangbo.md",
+      "links_to": [
+        "char.xu-yuanxia",
+        "char.zhang-shanfeng"
+      ],
+      "referenced_by": [
+        "char.cuiying-qingfu",
+        "faction.qingfu-shop"
       ]
     },
     "char.huan-yun": {
@@ -7431,6 +7544,7 @@
       "referenced_by": [
         "art.chuyi-and-shiwu",
         "art.jade-hairpin-and-seals",
+        "artifact.eight-liang-qi-talisman",
         "char.chen-pingan",
         "char.cui-chan",
         "char.cui-dongshan",
@@ -10226,6 +10340,7 @@
         "cult.martial-arts"
       ],
       "referenced_by": [
+        "char.hong-yangbo",
         "char.yao-zhen"
       ]
     },
@@ -10877,7 +10992,9 @@
         "cult.daoism"
       ],
       "referenced_by": [
+        "artifact.zhenwu-sword",
         "char.fire-dragon-zhiren",
+        "char.hong-yangbo",
         "cult.daoism",
         "loc.dragon-tiger-mountain"
       ]
@@ -15837,6 +15954,34 @@
       "links_to": [],
       "referenced_by": []
     },
+    "faction.qingfu-shop": {
+      "id": "faction.qingfu-shop",
+      "type": "faction",
+      "zh": "青蚨坊",
+      "zh_aliases": [],
+      "pinyin": "Qingfu Fang",
+      "palladius": "Цинфуфан",
+      "ru": "Цинфуфан",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "path": "wiki/factions/qingfu-shop.md",
+      "links_to": [
+        "char.cuiying-qingfu",
+        "char.hong-yangbo"
+      ],
+      "referenced_by": [
+        "artifact.zhenwu-sword"
+      ]
+    },
     "faction.shushui-four-calamities": {
       "id": "faction.shushui-four-calamities",
       "type": "faction",
@@ -17213,6 +17358,32 @@
       "referenced_by": [
         "loc.majestic-world"
       ]
+    },
+    "loc.gaoyu-ferry": {
+      "id": "loc.gaoyu-ferry",
+      "type": "location",
+      "zh": "膏腴渡口",
+      "zh_aliases": [],
+      "pinyin": "Gaoyu Dukou",
+      "palladius": "Переправа Гаоюй",
+      "ru": "Переправа Гаоюй",
+      "ru_aliases": [],
+      "first_chapter": 250,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "path": "wiki/locations/gaoyu-ferry.md",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.chen-pingan"
+      ],
+      "referenced_by": []
     },
     "loc.ghost-devils-valley": {
       "id": "loc.ghost-devils-valley",
@@ -19737,6 +19908,9 @@
     "白玉京飞剑": [
       "art.twelve-flying-swords"
     ],
+    "真气八两符": [
+      "artifact.eight-liang-qi-talisman"
+    ],
     "礼部右侍郎": [
       "char.dong-hu"
     ],
@@ -20145,6 +20319,9 @@
     "目盲道人": [
       "char.blind-daoist"
     ],
+    "真武法剑": [
+      "artifact.zhenwu-sword"
+    ],
     "督造大人": [
       "concept.imperial-kilns"
     ],
@@ -20210,6 +20387,9 @@
     ],
     "老龙布雨": [
       "art.old-dragon-rain-pendant"
+    ],
+    "膏腴渡口": [
+      "loc.gaoyu-ferry"
     ],
     "至圣先师": [
       "char.zhisheng-xianshi"
@@ -20856,6 +21036,9 @@
     "洞玄经": [
       "art.dongxuan-canon"
     ],
+    "洪扬波": [
+      "char.hong-yangbo"
+    ],
     "流霞洲": [
       "loc.flowing-glow-continent"
     ],
@@ -21305,6 +21488,9 @@
     ],
     "青神山": [
       "loc.bamboo-sea-grotto-heaven"
+    ],
+    "青蚨坊": [
+      "faction.qingfu-shop"
     ],
     "青词宗": [
       "faction.green-prayers-sect"
@@ -22097,6 +22283,9 @@
     ],
     "群山": [
       "loc.mountains-near-town"
+    ],
+    "翠莹": [
+      "char.cuiying-qingfu"
     ],
     "耀灵": [
       "char.xie-gou"
