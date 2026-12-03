@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 464,
+  "total_entries": 469,
   "counts_by_type": {
     "artifact": 40,
-    "character": 247,
+    "character": 252,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
@@ -620,6 +620,8 @@
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.fan-gaoshui",
+        "char.xiaohe-pharmacy",
         "char.zheng-dafeng"
       ],
       "card": "wiki/locations/huichen-pharmacy.md"
@@ -5168,7 +5170,7 @@
       "ru_aliases": [
         "Уголёк"
       ],
-      "first_chapter": 575,
+      "first_chapter": 254,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -6349,6 +6351,38 @@
         "loc.hengshan-mountain"
       ],
       "card": "wiki/characters/yin-god.md"
+    },
+    {
+      "id": "char.yin-spirit-zhao",
+      "type": "character",
+      "zh": "赵先生",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhao xing yinshen",
+      "palladius": "Иньский дух Чжао",
+      "ru": "Иньский дух Чжао",
+      "ru_aliases": [
+        "господин Чжао"
+      ],
+      "first_chapter": 254,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "иньский-дух",
+        "главы-254-256"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Иньский дух Чжао**, при обращении — **господин Чжао**. Источник пока называет только фамилию; не смешивать с другими персонажами по фамилии Чжао.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.old-man-yang",
+        "char.zheng-dafeng"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/yin-spirit-zhao.md"
     },
     {
       "id": "char.fire-dragon-zhiren",
@@ -13238,6 +13272,7 @@
         "char.song-changjing",
         "char.wu-yuan",
         "char.yin-god",
+        "char.yin-spirit-zhao",
         "char.zheng-dafeng",
         "char.zhigui",
         "loc.lizhu-grotto-heaven",
@@ -13482,6 +13517,7 @@
         "art.old-dragon-rain-pendant",
         "art.shanxiao-pot",
         "char.fan-er",
+        "char.fan-gaoshui",
         "char.fan-junmao",
         "char.fu-nanhua",
         "char.fu-qi",
@@ -14506,6 +14542,7 @@
       "referenced_by": [
         "art.osmanthus-island-ferry",
         "char.fan-er",
+        "char.fu-donghai",
         "char.fu-nanhua",
         "concept.currency",
         "loc.huichen-pharmacy",
@@ -14711,6 +14748,35 @@
         "char.yao-zhen"
       ],
       "card": "wiki/characters/xu-yuanxia.md"
+    },
+    {
+      "id": "char.xiaohe-pharmacy",
+      "type": "character",
+      "zh": "小荷",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Xiao He",
+      "palladius": "Сяохэ",
+      "ru": "Сяохэ",
+      "ru_aliases": [],
+      "first_chapter": 254,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "аптека-серой-пыли",
+        "главы-254-256"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Сяохэ** — имя служанки аптеки Серой Пыли; не склоняется.",
+      "links_to": [
+        "char.zheng-dafeng",
+        "loc.huichen-pharmacy"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/xiaohe-pharmacy.md"
     },
     {
       "id": "artifact.eight-liang-qi-talisman",
@@ -15468,6 +15534,36 @@
       "card": "wiki/characters/fan-er.md"
     },
     {
+      "id": "char.fan-gaoshui",
+      "type": "character",
+      "zh": "范高水",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fan Gaoshui",
+      "palladius": "Фань Гаошуй",
+      "ru": "Фань Гаошуй",
+      "ru_aliases": [],
+      "first_chapter": 255,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-254-256"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Фань Гаошуй** — имя не склоняется. Фамилия `范` передаётся **Фань**.",
+      "links_to": [
+        "char.zheng-dafeng",
+        "loc.huichen-pharmacy",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/fan-gaoshui.md"
+    },
+    {
       "id": "char.fan-junmao",
       "type": "character",
       "zh": "范峻茂",
@@ -15505,6 +15601,38 @@
         "loc.old-dragon-city"
       ],
       "card": "wiki/characters/fan-junmao.md"
+    },
+    {
+      "id": "char.fu-donghai",
+      "type": "character",
+      "zh": "苻东海",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fu Donghai",
+      "palladius": "Фу Дунхай",
+      "ru": "Фу Дунхай",
+      "ru_aliases": [],
+      "first_chapter": 255,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-254-256"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Фу Дунхай** — старший сын Фу Ци и претендент на драконий халат.",
+      "links_to": [
+        "char.fu-chunhua",
+        "char.fu-qi",
+        "char.sun-jiashu"
+      ],
+      "referenced_by": [
+        "char.fu-chunhua"
+      ],
+      "card": "wiki/characters/fu-donghai.md"
     },
     {
       "id": "char.fu-nanhua",
@@ -15547,6 +15675,7 @@
         "art.shanxiao-pot",
         "char.cai-jinjian",
         "char.chen-pingan",
+        "char.fu-chunhua",
         "char.fu-qi",
         "char.fu-yu",
         "char.great-li-empress",
@@ -15586,9 +15715,43 @@
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.fu-chunhua",
+        "char.fu-donghai",
         "loc.old-dragon-city"
       ],
       "card": "wiki/characters/fu-qi.md"
+    },
+    {
+      "id": "char.fu-chunhua",
+      "type": "character",
+      "zh": "苻春花",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fu Chunhua",
+      "palladius": "Фу Чуньхуа",
+      "ru": "Фу Чуньхуа",
+      "ru_aliases": [],
+      "first_chapter": 255,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-254-256"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Фу Чуньхуа** — имя не склоняется. Не путать с Фу Наньхуа.",
+      "links_to": [
+        "char.fu-donghai",
+        "char.fu-nanhua",
+        "char.fu-qi"
+      ],
+      "referenced_by": [
+        "char.fu-donghai"
+      ],
+      "card": "wiki/characters/fu-chunhua.md"
     },
     {
       "id": "char.fu-yu",
@@ -18499,8 +18662,11 @@
       "referenced_by": [
         "char.chen-pingan",
         "char.fan-er",
+        "char.fan-gaoshui",
         "char.li-er",
         "char.old-man-yang",
+        "char.xiaohe-pharmacy",
+        "char.yin-spirit-zhao",
         "char.zhu-lian",
         "cult.martial-arts",
         "cult.realms-overview",
@@ -19191,6 +19357,7 @@
         "char.yao-zhen",
         "char.yin-chen",
         "char.yin-god",
+        "char.yin-spirit-zhao",
         "char.yu-lu",
         "char.zeng-ye",
         "char.zhang-shanfeng",

@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 464,
+  "total_entities": 469,
   "counts_by_type": {
     "artifact": 40,
-    "character": 247,
+    "character": 252,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
@@ -2671,6 +2671,7 @@
         "char.yao-zhen",
         "char.yin-chen",
         "char.yin-god",
+        "char.yin-spirit-zhao",
         "char.yu-lu",
         "char.zeng-ye",
         "char.zhang-shanfeng",
@@ -3796,7 +3797,7 @@
       "ru_aliases": [
         "Уголёк"
       ],
-      "first_chapter": 575,
+      "first_chapter": 254,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -4045,6 +4046,34 @@
         "loc.old-dragon-city"
       ]
     },
+    "char.fan-gaoshui": {
+      "id": "char.fan-gaoshui",
+      "type": "character",
+      "zh": "范高水",
+      "zh_aliases": [],
+      "pinyin": "Fan Gaoshui",
+      "palladius": "Фань Гаошуй",
+      "ru": "Фань Гаошуй",
+      "ru_aliases": [],
+      "first_chapter": 255,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-254-256"
+      ],
+      "path": "wiki/characters/fan-gaoshui.md",
+      "links_to": [
+        "char.zheng-dafeng",
+        "loc.huichen-pharmacy",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": []
+    },
     "char.fan-junmao": {
       "id": "char.fan-junmao",
       "type": "character",
@@ -4173,6 +4202,66 @@
       "links_to": [],
       "referenced_by": []
     },
+    "char.fu-chunhua": {
+      "id": "char.fu-chunhua",
+      "type": "character",
+      "zh": "苻春花",
+      "zh_aliases": [],
+      "pinyin": "Fu Chunhua",
+      "palladius": "Фу Чуньхуа",
+      "ru": "Фу Чуньхуа",
+      "ru_aliases": [],
+      "first_chapter": 255,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-254-256"
+      ],
+      "path": "wiki/characters/fu-chunhua.md",
+      "links_to": [
+        "char.fu-donghai",
+        "char.fu-nanhua",
+        "char.fu-qi"
+      ],
+      "referenced_by": [
+        "char.fu-donghai"
+      ]
+    },
+    "char.fu-donghai": {
+      "id": "char.fu-donghai",
+      "type": "character",
+      "zh": "苻东海",
+      "zh_aliases": [],
+      "pinyin": "Fu Donghai",
+      "palladius": "Фу Дунхай",
+      "ru": "Фу Дунхай",
+      "ru_aliases": [],
+      "first_chapter": 255,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-254-256"
+      ],
+      "path": "wiki/characters/fu-donghai.md",
+      "links_to": [
+        "char.fu-chunhua",
+        "char.fu-qi",
+        "char.sun-jiashu"
+      ],
+      "referenced_by": [
+        "char.fu-chunhua"
+      ]
+    },
     "char.fu-nanhua": {
       "id": "char.fu-nanhua",
       "type": "character",
@@ -4213,6 +4302,7 @@
         "art.shanxiao-pot",
         "char.cai-jinjian",
         "char.chen-pingan",
+        "char.fu-chunhua",
         "char.fu-qi",
         "char.fu-yu",
         "char.great-li-empress",
@@ -4250,6 +4340,8 @@
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.fu-chunhua",
+        "char.fu-donghai",
         "loc.old-dragon-city"
       ]
     },
@@ -7594,6 +7686,7 @@
         "char.song-changjing",
         "char.wu-yuan",
         "char.yin-god",
+        "char.yin-spirit-zhao",
         "char.zheng-dafeng",
         "char.zhigui",
         "loc.lizhu-grotto-heaven",
@@ -9449,6 +9542,7 @@
       "referenced_by": [
         "art.osmanthus-island-ferry",
         "char.fan-er",
+        "char.fu-donghai",
         "char.fu-nanhua",
         "concept.currency",
         "loc.huichen-pharmacy",
@@ -10113,6 +10207,33 @@
         "loc.small-town"
       ]
     },
+    "char.xiaohe-pharmacy": {
+      "id": "char.xiaohe-pharmacy",
+      "type": "character",
+      "zh": "小荷",
+      "zh_aliases": [],
+      "pinyin": "Xiao He",
+      "palladius": "Сяохэ",
+      "ru": "Сяохэ",
+      "ru_aliases": [],
+      "first_chapter": 254,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "аптека-серой-пыли",
+        "главы-254-256"
+      ],
+      "path": "wiki/characters/xiaohe-pharmacy.md",
+      "links_to": [
+        "char.zheng-dafeng",
+        "loc.huichen-pharmacy"
+      ],
+      "referenced_by": []
+    },
     "char.xie-gou": {
       "id": "char.xie-gou",
       "type": "character",
@@ -10742,6 +10863,36 @@
         "loc.hengshan-mountain"
       ]
     },
+    "char.yin-spirit-zhao": {
+      "id": "char.yin-spirit-zhao",
+      "type": "character",
+      "zh": "赵先生",
+      "zh_aliases": [],
+      "pinyin": "Zhao xing yinshen",
+      "palladius": "Иньский дух Чжао",
+      "ru": "Иньский дух Чжао",
+      "ru_aliases": [
+        "господин Чжао"
+      ],
+      "first_chapter": 254,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "иньский-дух",
+        "главы-254-256"
+      ],
+      "path": "wiki/characters/yin-spirit-zhao.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.old-man-yang",
+        "char.zheng-dafeng"
+      ],
+      "referenced_by": []
+    },
     "char.yingying": {
       "id": "char.yingying",
       "type": "character",
@@ -11233,8 +11384,11 @@
       "referenced_by": [
         "char.chen-pingan",
         "char.fan-er",
+        "char.fan-gaoshui",
         "char.li-er",
         "char.old-man-yang",
+        "char.xiaohe-pharmacy",
+        "char.yin-spirit-zhao",
         "char.zhu-lian",
         "cult.martial-arts",
         "cult.realms-overview",
@@ -17770,6 +17924,8 @@
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.fan-gaoshui",
+        "char.xiaohe-pharmacy",
         "char.zheng-dafeng"
       ]
     },
@@ -18569,6 +18725,7 @@
         "art.old-dragon-rain-pendant",
         "art.shanxiao-pot",
         "char.fan-er",
+        "char.fan-gaoshui",
         "char.fan-junmao",
         "char.fu-nanhua",
         "char.fu-qi",
@@ -21389,17 +21546,26 @@
     "英雄胆": [
       "art.hero-gall"
     ],
+    "苻东海": [
+      "char.fu-donghai"
+    ],
     "苻公子": [
       "char.fu-nanhua"
     ],
     "苻南华": [
       "char.fu-nanhua"
     ],
+    "苻春花": [
+      "char.fu-chunhua"
+    ],
     "范二郎": [
       "char.fan-er"
     ],
     "范峻茂": [
       "char.fan-junmao"
+    ],
+    "范高水": [
+      "char.fan-gaoshui"
     ],
     "茅先生": [
       "char.mao-xiaodong"
@@ -21472,6 +21638,9 @@
     ],
     "走水篇": [
       "concept.mountain-opening-talismans"
+    ],
+    "赵先生": [
+      "char.yin-spirit-zhao"
     ],
     "赵树下": [
       "char.zhao-shuxia"
@@ -22012,6 +22181,9 @@
     ],
     "小璨": [
       "char.gu-can"
+    ],
+    "小荷": [
+      "char.xiaohe-pharmacy"
     ],
     "小镇": [
       "loc.small-town"

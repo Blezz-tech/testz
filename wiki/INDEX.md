@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 464.**
+**Всего статей: 469.**
 
-## Персонажи (247)
+## Персонажи (252)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -50,7 +50,7 @@
 | [Ду Мао](characters/du-mao.md) | `杜懋 / 杜懋老祖` | 367 |
 | [Дун Буде](characters/dong-bude.md) | `董不得` | 575 |
 | [Дун Ху](characters/dong-hu.md) | `董湖 / 董侍郎 / 礼部右侍郎` | 83 |
-| [Дун Хуафу](characters/dong-huafu.md) | `董画符 / 董炭 / 炭儿` | 575 |
+| [Дун Хуафу](characters/dong-huafu.md) | `董画符 / 董炭 / 炭儿` | 254 |
 | [Дун Цзин](characters/dong-jing.md) | `董静 / 董静` | 162 |
 | [Дун Шуйцзин](characters/dong-shuijing.md) | `董水井 / 水井` | 72 |
 | [Дух меча](characters/sword-spirit.md) | `剑灵 / 白衣女子 / 高大女子 / 前任主人` | 78 |
@@ -63,6 +63,7 @@
 | [Инъин](characters/yingying.md) | `莺莺` | 216 |
 | [Инь Чэнь](characters/yin-chen.md) | `殷沉 / 殷老哥 / 元婴老剑修` | 653 |
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
+| [Иньский дух Чжао](characters/yin-spirit-zhao.md) | `赵先生` | 254 |
 | [Истинный человек Огненный Дракон](characters/fire-dragon-zhiren.md) | `火龙真人` | 219 |
 | [Книжник Чу](characters/scholar-chu.md) | `楚姓书生 / 楚兄` | 214 |
 | [Костяная красавица-призрак](characters/rouge-white-ghost.md) | `枯骨艳鬼` | 222 |
@@ -158,6 +159,7 @@
 | [Сюй Жо](characters/mohist-gatekeeper.md) | `许弱 / 墨家游侠 / 年轻剑客 / 京城守门人` | 119 |
 | [Сюй Хуньжань](characters/xu-hunran.md) | `徐浑然 / 大骊第一剑师` | 89 |
 | [Сюй Юанься](characters/xu-yuanxia.md) | `徐远霞 / 徐大侠` | 215 |
+| [Сяохэ](characters/xiaohe-pharmacy.md) | `小荷` | 254 |
 | [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
@@ -166,9 +168,12 @@
 | [У Юань](characters/wu-yuan.md) | `吴鸢 / 小吴大人 / 督造官` | 75 |
 | [Управляющий Ма](characters/ma-steward.md) | `马管事` | 209 |
 | [Фан Эр](characters/fan-er.md) | `范二 / 范二郎` | 256 |
+| [Фань Гаошуй](characters/fan-gaoshui.md) | `范高水` | 255 |
 | [Фань Цзюньмао](characters/fan-junmao.md) | `范峻茂 / 范大小姐` | 257 |
+| [Фу Дунхай](characters/fu-donghai.md) | `苻东海` | 255 |
 | [Фу Наньхуа](characters/fu-nanhua.md) | `苻南华 / 苻公子` | 9 |
 | [Фу Ци](characters/fu-qi.md) | `苻畦` | 252 |
+| [Фу Чуньхуа](characters/fu-chunhua.md) | `苻春花` | 255 |
 | [Фу Юй](characters/fu-yu.md) | `傅玉 / 傅大人 / 小傅` | 131 |
 | [Фэн Сюэтао](characters/feng-xuetao.md) | `冯雪涛 / 青秘` | 799 |
 | [Хань Юаньсюэ](characters/han-yuanxue-shushui.md) | `韩元学` | 242 |
