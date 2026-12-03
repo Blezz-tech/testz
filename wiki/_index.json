@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0",
-  "total_entities": 400,
+  "total_entities": 403,
   "counts_by_type": {
     "artifact": 29,
-    "character": 211,
-    "concept": 21,
+    "character": 213,
+    "concept": 22,
     "cultivation": 12,
     "faction": 49,
     "idiom": 11,
@@ -457,7 +457,9 @@
         "char.fu-nanhua",
         "loc.old-dragon-city"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "concept.artifact-tiers"
+      ]
     },
     "art.osmanthus-island-ferry": {
       "id": "art.osmanthus-island-ferry",
@@ -566,7 +568,9 @@
         "char.song-jixin",
         "loc.old-dragon-city"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "concept.artifact-tiers"
+      ]
     },
     "art.shuduan-cliff": {
       "id": "art.shuduan-cliff",
@@ -660,6 +664,7 @@
         "char.chen-pingan",
         "char.li-baoping",
         "char.qi-jingchun",
+        "concept.artifact-tiers",
         "cult.sword-cultivator"
       ]
     },
@@ -5289,9 +5294,41 @@
         "loc.white-emperor-city"
       ],
       "referenced_by": [
+        "char.liu-gaohua-sister",
         "char.zheng-juzhong",
         "loc.white-emperor-city"
       ]
+    },
+    "char.liu-gaohua-sister": {
+      "id": "char.liu-gaohua-sister",
+      "type": "character",
+      "zh": "刘姑娘",
+      "zh_aliases": [
+        "刘高华姐姐"
+      ],
+      "pinyin": "Liu Guniang",
+      "palladius": "Госпожа Лю",
+      "ru": "Старшая сестра Лю Гаохуа",
+      "ru_aliases": [
+        "госпожа Лю"
+      ],
+      "first_chapter": 224,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство-цветных-одежд",
+        "префектура-румян"
+      ],
+      "path": "wiki/characters/liu-gaohua-sister.md",
+      "links_to": [
+        "char.liu-chicheng",
+        "char.scholar-liu"
+      ],
+      "referenced_by": []
     },
     "char.liu-jiahui": {
       "id": "char.liu-jiahui",
@@ -7377,6 +7414,33 @@
         "loc.mountains-near-town"
       ]
     },
+    "char.rouge-prefecture-general-ma": {
+      "id": "char.rouge-prefecture-general-ma",
+      "type": "character",
+      "zh": "马将军",
+      "zh_aliases": [],
+      "pinyin": "Ma Jiangjun",
+      "palladius": "Генерал Ма",
+      "ru": "Генерал Ма префектуры Румян",
+      "ru_aliases": [
+        "генерал Ма"
+      ],
+      "first_chapter": 222,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "военачальник",
+        "царство-цветных-одежд",
+        "префектура-румян"
+      ],
+      "path": "wiki/characters/rouge-prefecture-general-ma.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.ruan-xiu": {
       "id": "char.ruan-xiu",
       "type": "character",
@@ -7545,7 +7609,9 @@
       "links_to": [
         "char.scholar-chu"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.liu-gaohua-sister"
+      ]
     },
     "char.scholarly-sage": {
       "id": "char.scholarly-sage",
@@ -10679,6 +10745,47 @@
         "concept.natal-porcelain",
         "loc.old-locust-tree"
       ]
+    },
+    "concept.artifact-tiers": {
+      "id": "concept.artifact-tiers",
+      "type": "concept",
+      "zh": "法宝品阶",
+      "zh_aliases": [
+        "匠器",
+        "重器",
+        "灵器",
+        "法器",
+        "仙兵"
+      ],
+      "pinyin": "Fabao Pinjie",
+      "palladius": "Разряды артефактов",
+      "ru": "Разряды артефактов",
+      "ru_aliases": [
+        "изделие мастера",
+        "ценное орудие",
+        "духовный артефакт",
+        "магический артефакт",
+        "бессмертное оружие"
+      ],
+      "first_chapter": 225,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакты",
+        "культивация",
+        "иерархия"
+      ],
+      "path": "wiki/concepts/artifact-tiers.md",
+      "links_to": [
+        "art.old-dragon-rain-pendant",
+        "art.shanxiao-pot",
+        "art.sword-nurturing-gourd"
+      ],
+      "referenced_by": []
     },
     "concept.cloud-root-stone": {
       "id": "concept.cloud-root-stone",
@@ -18168,6 +18275,9 @@
     "元婴老剑修": [
       "char.yin-chen"
     ],
+    "刘高华姐姐": [
+      "char.liu-gaohua-sister"
+    ],
     "十二柄飞剑": [
       "art.twelve-flying-swords"
     ],
@@ -18555,6 +18665,9 @@
     "河伯文士": [
       "char.sui-bin"
     ],
+    "法宝品阶": [
+      "concept.artifact-tiers"
+    ],
     "泛黄古籍": [
       "art.cloud-ringing-book"
     ],
@@ -18899,6 +19012,9 @@
     ],
     "刘夫人": [
       "char.liu-jiahui"
+    ],
+    "刘姑娘": [
+      "char.liu-gaohua-sister"
     ],
     "刘志茂": [
       "char.liu-zhimao"
@@ -19716,6 +19832,9 @@
     "马婆婆": [
       "char.ma-lanhua"
     ],
+    "马将军": [
+      "char.rouge-prefecture-general-ma"
+    ],
     "马管事": [
       "char.ma-steward"
     ],
@@ -19824,6 +19943,9 @@
     "亚圣": [
       "char.second-sage"
     ],
+    "仙兵": [
+      "concept.artifact-tiers"
+    ],
     "仙家": [
       "fac.sects-compendium"
     ],
@@ -19892,6 +20014,9 @@
     ],
     "北晋": [
       "fac.northern-jin-nation"
+    ],
+    "匠器": [
+      "concept.artifact-tiers"
     ],
     "十五": [
       "art.chuyi-and-shiwu"
@@ -20256,6 +20381,9 @@
     "河神": [
       "char.river-hag"
     ],
+    "法器": [
+      "concept.artifact-tiers"
+    ],
     "法家": [
       "cult.hundred-schools"
     ],
@@ -20267,6 +20395,9 @@
     ],
     "灞桥": [
       "char.liu-baqiao"
+    ],
+    "灵器": [
+      "concept.artifact-tiers"
     ],
     "炭儿": [
       "char.dong-huafu"
@@ -20510,6 +20641,9 @@
     ],
     "酒儿": [
       "char.jiu-er"
+    ],
+    "重器": [
+      "concept.artifact-tiers"
     ],
     "金刚": [
       "cult.buddhism"

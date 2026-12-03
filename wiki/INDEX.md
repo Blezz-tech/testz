@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 400.**
+**Всего статей: 403.**
 
-## Персонажи (211)
+## Персонажи (213)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -29,6 +29,7 @@
 | [Вэй Сянь](characters/wei-xian.md) | `魏羡 / 南苑国开国皇帝` | 315 |
 | [Вэй Цзинь](characters/wei-jin.md) | `魏晋 / 剑仙魏晋` | 88 |
 | [Гао Сюань](characters/gao-xuan.md) | `高煊 / 高公子` | 159 |
+| [Генерал Ма префектуры Румян](characters/rouge-prefecture-general-ma.md) | `马将军` | 222 |
 | [Го Чжуцзю](characters/guo-zhujiu.md) | `郭竹酒 / 竹酒` | 584 |
 | [Горный бог Цинь](characters/mountain-god-qin.md) | `秦山神 / 淫祠山神` | 216 |
 | [Госпожа Великой Ли](characters/great-li-empress.md) | `大骊娘娘 / 娘娘 / 宋睦之母` | 89 |
@@ -115,6 +116,7 @@
 | [Слепой даос](characters/blind-daoist.md) | `目盲老道 / 目盲道人 / 老道人 / 牛鼻子老道` | 122 |
 | [Старик Ян](characters/old-man-yang.md) | `杨老头 / 杨掌柜 / 药铺杨老头` | 50 |
 | [Старик Яо](characters/old-man-yao.md) | `姚老头 / 老姚 / 姚师傅` | 1 |
+| [Старшая сестра Лю Гаохуа](characters/liu-gaohua-sister.md) | `刘姑娘 / 刘高华姐姐` | 224 |
 | [Старый Глухой](characters/old-deaf-sword-immortal.md) | `老聋儿` | 598 |
 | [Старый Слепец](characters/old-blind-man.md) | `老瞎子` | 123 |
 | [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎 / 程水东` | 135 |
@@ -364,7 +366,7 @@
 | [Фэнъян](locations/fengyang-city.md) | `丰阳 / 丰阳城` | 176 |
 | [Южный Посо](locations/southern-posha-continent.md) | `南婆娑洲` | 184 |
 
-## Концепты и устройство мира (21)
+## Концепты и устройство мира (22)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -384,6 +386,7 @@
 | [Наследственные слуги](concepts/house-born-servants.md) | `家生子 / 扈从 / 世仆` | 92 |
 | [Натальный фарфор](concepts/natal-porcelain.md) | `本命瓷 / 买瓷人 / 碎瓷山` | 17 |
 | [Пороги вхождения и три ступени](concepts/entry-thresholds.md) | `门槛 / 开门 / 登堂 / 入室` | 18 |
+| [Разряды артефактов](concepts/artifact-tiers.md) | `法宝品阶 / 匠器 / 重器 / 灵器` | 225 |
 | [Река Времени](concepts/river-of-time.md) | `光阴长河` | 24 |
 | [Сезонные облавы и сигнальные башни](concepts/seasonal-hunts.md) | `春蒐夏苗秋狝冬狩 / 春蒐 / 烽燧 / 太平火` | 105 |
 | [Судьбоносная удача и благовония веры](concepts/qiyun.md) | `气运 / 香火 / 山水神灵 / 金身` | 0 |
