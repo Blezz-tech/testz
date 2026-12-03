@@ -68,3 +68,7 @@ subtype: academy
 - [Конфуцианство](../cultivation/confucianism.md) · [Великая Суй](great-sui-nation.md) · [Великая Ли](great-li-empire.md)
 - [Ци Цзинчунь](../characters/qi-jingchun.md) · [Мао Сяодун](../characters/mao-xiaodong.md) · [Ли Баопин](../characters/li-baoping.md)
 - [Академия Созерцания Озера](lake-view-academy.md)
+
+### Глава 240
+
+В академии проходит тайная часть союза Великой Ли и Великой Суй. Мао Сяодун добивается, чтобы двор не нарушал обычных занятий; здесь встречаются старый Цуй Чань и Цуй Дуншань.

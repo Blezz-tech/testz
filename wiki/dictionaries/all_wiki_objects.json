@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 435,
+  "total_entries": 441,
   "counts_by_type": {
     "artifact": 36,
-    "character": 229,
+    "character": 233,
     "concept": 24,
     "cultivation": 12,
     "faction": 52,
     "idiom": 11,
-    "location": 69,
+    "location": 71,
     "media": 2
   },
   "entries": [
@@ -1368,6 +1368,35 @@
         "loc.majestic-world"
       ],
       "card": "wiki/cultivation/buddhism.md"
+    },
+    {
+      "id": "char.wang-yiran",
+      "type": "character",
+      "zh": "王毅然",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Wang Yiran",
+      "palladius": "Ван Ижань",
+      "ru": "Ван Ижань",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Ван Ижань** — передача в этой сцене.",
+      "links_to": [
+        "loc.hengdao-manor"
+      ],
+      "referenced_by": [
+        "char.wang-shanhu"
+      ],
+      "card": "wiki/characters/wang-yiran.md"
     },
     {
       "id": "char.wang-yifu",
@@ -3295,7 +3324,8 @@
       ],
       "referenced_by": [
         "char.liu-chicheng",
-        "char.zheng-juzhong"
+        "char.zheng-juzhong",
+        "loc.liuli-pavilion"
       ],
       "card": "wiki/locations/white-emperor-city.md"
     },
@@ -11204,6 +11234,33 @@
       "card": "wiki/concepts/artifact-tiers.md"
     },
     {
+      "id": "char.steward-chu-sword-water",
+      "type": "character",
+      "zh": "楚管事",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chu guanshi",
+      "palladius": "Распорядитель Чу",
+      "ru": "Распорядитель Чу",
+      "ru_aliases": [],
+      "first_chapter": 238,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Распорядитель Чу** — передача в этой сцене.",
+      "links_to": [
+        "loc.sword-water-manor"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/steward-chu-sword-water.md"
+    },
+    {
       "id": "con.river-of-time",
       "type": "concept",
       "zh": "光阴长河",
@@ -13228,6 +13285,33 @@
       "card": "wiki/artifacts/liuli-immortal-cup.md"
     },
     {
+      "id": "loc.liuli-pavilion",
+      "type": "location",
+      "zh": "琉璃阁",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liuli Ge",
+      "palladius": "Люлигэ",
+      "ru": "Стеклянный павильон",
+      "ru_aliases": [],
+      "first_chapter": 239,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Стеклянный павильон** — передача в этой сцене.",
+      "links_to": [
+        "loc.white-emperor-city"
+      ],
+      "referenced_by": [],
+      "card": "wiki/locations/liuli-pavilion.md"
+    },
+    {
       "id": "cult.hundred-schools",
       "type": "cultivation",
       "zh": "诸子百家",
@@ -13622,6 +13706,33 @@
         "loc.lotus-root-blessed-land"
       ],
       "card": "wiki/characters/sui-youbian.md"
+    },
+    {
+      "id": "char.song-fengshan",
+      "type": "character",
+      "zh": "宋凤山",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Song Fengshan",
+      "palladius": "Сун Фэншань",
+      "ru": "Сун Фэншань",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Сун Фэншань** — передача в этой сцене.",
+      "links_to": [
+        "loc.sword-water-manor"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/song-fengshan.md"
     },
     {
       "id": "char.song-he",
@@ -14870,9 +14981,41 @@
       ],
       "referenced_by": [
         "artifact.iron-water-sword",
-        "char.song-yushao"
+        "char.song-fengshan",
+        "char.song-yushao",
+        "char.steward-chu-sword-water",
+        "loc.hengdao-manor"
       ],
       "card": "wiki/locations/sword-water-manor.md"
+    },
+    {
+      "id": "loc.hengdao-manor",
+      "type": "location",
+      "zh": "横刀山庄",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Hengdao Shanzhuang",
+      "palladius": "Хэндао шаньчжуан",
+      "ru": "Усадьба Поперечной Сабли",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Усадьба Поперечной Сабли** — передача в этой сцене.",
+      "links_to": [
+        "loc.sword-water-manor"
+      ],
+      "referenced_by": [
+        "char.wang-yiran"
+      ],
+      "card": "wiki/locations/hengdao-manor.md"
     },
     {
       "id": "char.fan-er",
@@ -19006,6 +19149,33 @@
         "idiom.suisui-pingan"
       ],
       "card": "wiki/characters/chen-mu.md"
+    },
+    {
+      "id": "char.wang-shanhu",
+      "type": "character",
+      "zh": "珊瑚",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Shanhu",
+      "palladius": "Шаньху",
+      "ru": "Шаньху",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Шаньху** — передача в этой сцене.",
+      "links_to": [
+        "char.wang-yiran"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/wang-shanhu.md"
     },
     {
       "id": "char.shao-yunyan",
