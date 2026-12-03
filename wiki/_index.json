@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 477,
+  "total_entities": 485,
   "counts_by_type": {
-    "artifact": 42,
-    "character": 258,
+    "artifact": 45,
+    "character": 262,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
     "idiom": 11,
-    "location": 74,
+    "location": 75,
     "media": 2
   },
   "entities": {
@@ -220,6 +220,36 @@
         "cultivation.thunder-magic"
       ]
     },
+    "art.coolness-bamboo-robe": {
+      "id": "art.coolness-bamboo-robe",
+      "type": "artifact",
+      "zh": "清凉",
+      "zh_aliases": [],
+      "pinyin": "Qingliang",
+      "palladius": "Цинлян",
+      "ru": "Мантия «Прохлада»",
+      "ru_aliases": [
+        "бамбуковая мантия «Прохлада»"
+      ],
+      "first_chapter": 264,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "магическая-одежда",
+        "бамбук",
+        "главы-263-265"
+      ],
+      "path": "wiki/artifacts/coolness-bamboo-robe.md",
+      "links_to": [
+        "art.liangyin-sword",
+        "loc.bamboo-sea-grotto-heaven"
+      ],
+      "referenced_by": []
+    },
     "art.dongxuan-canon": {
       "id": "art.dongxuan-canon",
       "type": "artifact",
@@ -249,6 +279,36 @@
         "fac.sects-compendium"
       ],
       "referenced_by": []
+    },
+    "art.dragon-king-basket": {
+      "id": "art.dragon-king-basket",
+      "type": "artifact",
+      "zh": "龙王篓",
+      "zh_aliases": [],
+      "pinyin": "Longwang lou",
+      "palladius": "Корзина царя драконов",
+      "ru": "Корзина царя драконов",
+      "ru_aliases": [],
+      "first_chapter": 263,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакт",
+        "цзяолуны",
+        "главы-263-265"
+      ],
+      "path": "wiki/artifacts/dragon-king-basket.md",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [
+        "loc.jiaolong-trench"
+      ]
     },
     "art.fangcun-storage": {
       "id": "art.fangcun-storage",
@@ -454,6 +514,7 @@
         "char.ma-zhi"
       ],
       "referenced_by": [
+        "art.coolness-bamboo-robe",
         "char.ma-zhi"
       ]
     },
@@ -524,11 +585,14 @@
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "art.dragon-king-basket",
+        "char.granny-liu-osmanthus",
         "char.gui-osmanthus",
         "char.jiang-beihai",
         "char.jinsu-osmanthus",
         "char.ma-zhi",
-        "char.su-yuting-painter"
+        "char.su-yuting-painter",
+        "loc.jiaolong-trench"
       ]
     },
     "art.purple-qi-book": {
@@ -573,6 +637,37 @@
         "char.zhu-he",
         "char.zhu-lu"
       ]
+    },
+    "art.sever-lock-talisman": {
+      "id": "art.sever-lock-talisman",
+      "type": "artifact",
+      "zh": "斩锁符",
+      "zh_aliases": [
+        "雨师敕令"
+      ],
+      "pinyin": "Zhansuo fu",
+      "palladius": "Талисман рассечения замков",
+      "ru": "Талисман рассечения замков",
+      "ru_aliases": [],
+      "first_chapter": 263,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "талисман",
+        "цзяолуны",
+        "главы-263-265"
+      ],
+      "path": "wiki/artifacts/sever-lock-talisman.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.lu-chen",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": []
     },
     "art.shanxiao-pot": {
       "id": "art.shanxiao-pot",
@@ -2628,6 +2723,7 @@
         "art.heavenly-truths-swords",
         "art.jade-hairpin-and-seals",
         "art.liangyin-sword",
+        "art.sever-lock-talisman",
         "art.shuduan-cliff",
         "art.sword-nurturing-gourd",
         "art.true-swordsmanship-manual",
@@ -2670,10 +2766,12 @@
         "char.dong-hu",
         "char.du-mao",
         "char.fan-er",
+        "char.fan-ferryman",
         "char.fan-junmao",
         "char.fu-nanhua",
         "char.gao-xuan",
         "char.golden-clad-girl",
+        "char.golden-jiao-trench",
         "char.great-li-empress",
         "char.gu-can",
         "char.gu-shi",
@@ -4151,6 +4249,39 @@
         "loc.old-dragon-city"
       ]
     },
+    "char.fan-ferryman": {
+      "id": "char.fan-ferryman",
+      "type": "character",
+      "zh": "舟子老汉",
+      "zh_aliases": [
+        "老舟子"
+      ],
+      "pinyin": "Lao zhouzi",
+      "palladius": "Старый лодочник",
+      "ru": "Старый лодочник Фань",
+      "ru_aliases": [
+        "лодочник острова Османтуса"
+      ],
+      "first_chapter": 263,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "род-фань",
+        "остров-османтуса",
+        "главы-263-265"
+      ],
+      "path": "wiki/characters/fan-ferryman.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.gui-osmanthus",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": []
+    },
     "char.fan-gaoshui": {
       "id": "char.fan-gaoshui",
       "type": "character",
@@ -4593,6 +4724,69 @@
       ],
       "referenced_by": []
     },
+    "char.golden-jiao-trench": {
+      "id": "char.golden-jiao-trench",
+      "type": "character",
+      "zh": "金色老蛟",
+      "zh_aliases": [
+        "金袍老蛟"
+      ],
+      "pinyin": "Jinse laojiao",
+      "palladius": "Золотой старый цзяо",
+      "ru": "Золотой старый цзяо",
+      "ru_aliases": [
+        "старый цзяо в золотом"
+      ],
+      "first_chapter": 263,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "цзяолун",
+        "ров-цзяолунов",
+        "главы-263-265"
+      ],
+      "path": "wiki/characters/golden-jiao-trench.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.gui-osmanthus",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [
+        "loc.jiaolong-trench"
+      ]
+    },
+    "char.granny-liu-osmanthus": {
+      "id": "char.granny-liu-osmanthus",
+      "type": "character",
+      "zh": "柳婆婆",
+      "zh_aliases": [],
+      "pinyin": "Liu popo",
+      "palladius": "Бабушка Лю",
+      "ru": "Бабушка Лю",
+      "ru_aliases": [],
+      "first_chapter": 264,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "айай",
+        "зарождающаяся-душа",
+        "главы-263-265"
+      ],
+      "path": "wiki/characters/granny-liu-osmanthus.md",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": []
+    },
     "char.great-li-empress": {
       "id": "char.great-li-empress",
       "type": "character",
@@ -4855,6 +5049,8 @@
         "char.ma-zhi"
       ],
       "referenced_by": [
+        "char.fan-ferryman",
+        "char.golden-jiao-trench",
         "char.jiang-beihai",
         "char.jinsu-osmanthus"
       ]
@@ -5238,7 +5434,9 @@
         "char.gui-osmanthus",
         "fac.jade-token-sect"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.su-elder-yugui"
+      ]
     },
     "char.jiang-shangzhen": {
       "id": "char.jiang-shangzhen",
@@ -6729,6 +6927,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "art.sever-lock-talisman",
         "char.he-xiaoliang",
         "char.ning-yao",
         "char.ning-yao.cultivation",
@@ -9542,6 +9741,37 @@
       "path": "wiki/characters/steward-chu-sword-water.md",
       "links_to": [
         "loc.sword-water-manor"
+      ],
+      "referenced_by": []
+    },
+    "char.su-elder-yugui": {
+      "id": "char.su-elder-yugui",
+      "type": "character",
+      "zh": "苏老",
+      "zh_aliases": [],
+      "pinyin": "Su lao",
+      "palladius": "Старейшина Су",
+      "ru": "Старейшина Су из Юйгуй",
+      "ru_aliases": [
+        "господин Су"
+      ],
+      "first_chapter": 262,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "секта-юйгуй",
+        "зарождающаяся-душа",
+        "главы-263-265"
+      ],
+      "path": "wiki/characters/su-elder-yugui.md",
+      "links_to": [
+        "char.jiang-beihai",
+        "fac.jade-token-sect",
+        "loc.jiaolong-trench"
       ],
       "referenced_by": []
     },
@@ -15192,6 +15422,7 @@
       "referenced_by": [
         "char.feng-xuetao",
         "char.jiang-beihai",
+        "char.su-elder-yugui",
         "fac.tongye-sect"
       ]
     },
@@ -17091,6 +17322,7 @@
         "loc.small-grotto-heavens"
       ],
       "referenced_by": [
+        "art.coolness-bamboo-robe",
         "char.wei-bo",
         "loc.mountains-near-town"
       ]
@@ -18198,6 +18430,45 @@
         "char.fan-gaoshui",
         "char.xiaohe-pharmacy",
         "char.zheng-dafeng"
+      ]
+    },
+    "loc.jiaolong-trench": {
+      "id": "loc.jiaolong-trench",
+      "type": "location",
+      "zh": "蛟龙沟",
+      "zh_aliases": [],
+      "pinyin": "Jiaolong Gou",
+      "palladius": "Цзяолунгоу",
+      "ru": "Ров цзяолунов",
+      "ru_aliases": [
+        "Ров цзяо"
+      ],
+      "first_chapter": 263,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "море",
+        "остров-османтуса",
+        "цзяолуны",
+        "главы-263-265"
+      ],
+      "path": "wiki/locations/jiaolong-trench.md",
+      "links_to": [
+        "art.dragon-king-basket",
+        "art.osmanthus-island-ferry",
+        "char.golden-jiao-trench"
+      ],
+      "referenced_by": [
+        "art.dragon-king-basket",
+        "art.sever-lock-talisman",
+        "char.fan-ferryman",
+        "char.golden-jiao-trench",
+        "char.granny-liu-osmanthus",
+        "char.su-elder-yugui"
       ]
     },
     "loc.liuli-pavilion": {
@@ -20956,6 +21227,9 @@
     "至圣先师": [
       "char.zhisheng-xianshi"
     ],
+    "舟子老汉": [
+      "char.fan-ferryman"
+    ],
     "范大小姐": [
       "char.fan-junmao"
     ],
@@ -21013,11 +21287,17 @@
     "金精铜钱": [
       "concept.currency"
     ],
+    "金色老蛟": [
+      "char.golden-jiao-trench"
+    ],
     "金衣女童": [
       "char.golden-clad-girl"
     ],
     "金衣童女": [
       "char.golden-clad-girl"
+    ],
+    "金袍老蛟": [
+      "char.golden-jiao-trench"
     ],
     "金身文胆": [
       "concept.scholar-spirit-core"
@@ -21039,6 +21319,9 @@
     ],
     "陈老剑仙": [
       "char.chen-qingdu"
+    ],
+    "雨师敕令": [
+      "art.sever-lock-talisman"
     ],
     "青冥天下": [
       "loc.heavenly-world"
@@ -21478,6 +21761,9 @@
     "斋醮钱": [
       "concept.currency"
     ],
+    "斩锁符": [
+      "art.sever-lock-talisman"
+    ],
     "斩龙台": [
       "loc.longji-mountain"
     ],
@@ -21546,6 +21832,9 @@
     ],
     "林江仙": [
       "char.lin-jiangxian"
+    ],
+    "柳婆婆": [
+      "char.granny-liu-osmanthus"
     ],
     "柳赤诚": [
       "char.liu-chicheng"
@@ -21811,6 +22100,9 @@
     "老聋儿": [
       "char.old-deaf-sword-immortal"
     ],
+    "老舟子": [
+      "char.fan-ferryman"
+    ],
     "老道人": [
       "char.blind-daoist"
     ],
@@ -21885,6 +22177,9 @@
     ],
     "蛇胆石": [
       "concept.snake-gall-stones"
+    ],
+    "蛟龙沟": [
+      "loc.jiaolong-trench"
     ],
     "蜃景城": [
       "loc.mirage-city"
@@ -22200,6 +22495,9 @@
     ],
     "龙泉郡": [
       "loc.dragon-spring-prefecture"
+    ],
+    "龙王篓": [
+      "art.dragon-king-basket"
     ],
     "龙脊山": [
       "loc.longji-mountain"
@@ -22732,6 +23030,9 @@
     "浩然": [
       "loc.majestic-world"
     ],
+    "清凉": [
+      "art.coolness-bamboo-robe"
+    ],
     "清流": [
       "faction.imperial-court"
     ],
@@ -22911,6 +23212,9 @@
     ],
     "苏稼": [
       "char.su-jia"
+    ],
+    "苏老": [
+      "char.su-elder-yugui"
     ],
     "苦玄": [
       "char.ma-kuxuan"

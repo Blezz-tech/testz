@@ -5,13 +5,14 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 477.**
+**Всего статей: 485.**
 
-## Персонажи (258)
+## Персонажи (262)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
 | [А-Лян](characters/aliang.md) | `阿良 / 阿良哥 / 梁上君子` | 87 |
+| [Бабушка Лю](characters/granny-liu-osmanthus.md) | `柳婆婆` | 264 |
 | [Бай Ляньшуан](characters/bai-lianshuang.md) | `白炼霜 / 白婆婆 / 白姥姥` | 576 |
 | [Бай Цзин](characters/bai-jing.md) | `白鲸` | 120 |
 | [Бай Цзэ](characters/bai-ze.md) | `白泽 / 白老爷` | 175 |
@@ -60,6 +61,7 @@
 | [Жуань Сю](characters/ruan-xiu.md) | `阮秀 / 阮姑娘 / 秀秀` | 24 |
 | [Жуань Цюн](characters/master-ruan.md) | `阮邛 / 阮师傅 / 姓阮的外乡老铁匠 / 阮铁匠` | 13 |
 | [Золотая девочка](characters/golden-clad-girl.md) | `金衣女童 / 金衣童女` | 149 |
+| [Золотой старый цзяо](characters/golden-jiao-trench.md) | `金色老蛟 / 金袍老蛟` | 263 |
 | [Инъин](characters/yingying.md) | `莺莺` | 216 |
 | [Инь Чэнь](characters/yin-chen.md) | `殷沉 / 殷老哥 / 元婴老剑修` | 653 |
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
@@ -133,12 +135,14 @@
 | [Сипин](characters/xiping.md) | `熙平` | 218 |
 | [Слепой даос](characters/blind-daoist.md) | `目盲老道 / 目盲道人 / 老道人 / 牛鼻子老道` | 122 |
 | [Советник Сун](characters/song-adviser-rouge.md) | `宋叔叔` | 229 |
+| [Старейшина Су из Юйгуй](characters/su-elder-yugui.md) | `苏老` | 262 |
 | [Старик Ян](characters/old-man-yang.md) | `杨老头 / 杨掌柜 / 药铺杨老头` | 50 |
 | [Старик Яо](characters/old-man-yao.md) | `姚老头 / 老姚 / 姚师傅` | 1 |
 | [Старшая сестра Лю Гаохуа](characters/liu-gaohua-sister.md) | `刘姑娘 / 刘高华姐姐` | 224 |
 | [Старший Хуан из префектуры Румян](characters/huang-immortal-rouge.md) | `黄老 / 老神仙 / 琉璃仙翁 / 陈老儿` | 221 |
 | [Старый Глухой](characters/old-deaf-sword-immortal.md) | `老聋儿` | 598 |
 | [Старый демон Ми](characters/mi-old-demon.md) | `米老魔 / 米掌柜` | 229 |
+| [Старый лодочник Фань](characters/fan-ferryman.md) | `舟子老汉 / 老舟子` | 263 |
 | [Старый Слепец](characters/old-blind-man.md) | `老瞎子` | 123 |
 | [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎 / 程水东` | 135 |
 | [Су Цзя](characters/su-jia.md) | `苏稼 / 苏仙子 / 苏稼苏仙子` | 65 |
@@ -346,7 +350,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (74)
+## Миры, континенты и локации (75)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -407,6 +411,7 @@
 | [Пятицветная Поднебесная](locations/five-colored-world.md) | `五彩天下` | 787 |
 | [Река Ханьши](locations/hanshi-river.md) | `寒食江` | 139 |
 | [Река Чундань](locations/chundan-river.md) | `冲澹江 / 绣花江 / 玉液江 / 馒头山` | 102 |
+| [Ров цзяолунов](locations/jiaolong-trench.md) | `蛟龙沟` | 263 |
 | [Ручей Сокровищ](locations/baoxi-stream.md) | `宝溪` | 4 |
 | [Северный Цзюйлу](locations/northern-juilu-continent.md) | `北俱芦洲` | 189 |
 | [Срединный Божественный материк](locations/middle-earth-continent.md) | `中土神洲 / 中土` | 127 |
@@ -454,7 +459,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (42)
+## Артефакты и снаряжение (45)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -480,6 +485,8 @@
 | [Колокольчик, что отпугивает нечисть](artifacts/zhen-yao-bell.md) | `震妖铃 / 铜铃 / 红色铃铛 / 篆文铜铃` | 93 |
 | [Колокольчик, чующий чудовищ](artifacts/demon-detecting-bell.md) | `听妖铃` | 214 |
 | [Корабль-кунь](artifacts/kun-ship.md) | `鲲船 / 鲲鱼` | 205 |
+| [Корзина царя драконов](artifacts/dragon-king-basket.md) | `龙王篓` | 263 |
+| [Мантия «Прохлада»](artifacts/coolness-bamboo-robe.md) | `清凉` | 264 |
 | [Меч «Талисман»](artifacts/talisman-sword.md) | `符箓 / 京城符剑 / 符箓剑` | 117 |
 | [Мечи «Птаха в Клетке» и «Луна в Колодце»](artifacts/chen-pingans-swords.md) | `笼中雀 / 井中月 / 笼中雀 / 井中月` | 273 |
 | [Несокрушимый](artifacts/yiran-sword.md) | `屹然` | 245 |
@@ -493,6 +500,7 @@
 | [Стеклянная чаша Люли](artifacts/liuli-immortal-cup.md) | `琉璃盏` | 230 |
 | [Талисман восьми лянов истинной ци](artifacts/eight-liang-qi-talisman.md) | `真气八两符` | 250 |
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
+| [Талисман рассечения замков](artifacts/sever-lock-talisman.md) | `斩锁符 / 雨师敕令` | 263 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
 | [Чашечка для кистей Госпожи Скорпион](artifacts/scorpion-brush-washer.md) | `粉瓷笔洗` | 234 |

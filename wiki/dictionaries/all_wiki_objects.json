@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 477,
+  "total_entries": 485,
   "counts_by_type": {
-    "artifact": 42,
-    "character": 258,
+    "artifact": 45,
+    "character": 262,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
     "idiom": 11,
-    "location": 74,
+    "location": 75,
     "media": 2
   },
   "entries": [
@@ -671,6 +671,36 @@
         "loc.nine-bastion-towers"
       ],
       "card": "wiki/locations/twelve-legged-archway.md"
+    },
+    {
+      "id": "char.granny-liu-osmanthus",
+      "type": "character",
+      "zh": "柳婆婆",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu popo",
+      "palladius": "Бабушка Лю",
+      "ru": "Бабушка Лю",
+      "ru_aliases": [],
+      "first_chapter": 264,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "айай",
+        "зарождающаяся-душа",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Бабушка Лю** — пожилая спутница безымянного юного господина в бамбуковой мантии. Не отождествлять с другими женщинами по фамилии Лю без подтверждения.",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/granny-liu-osmanthus.md"
     },
     {
       "id": "char.bai-lianshuang",
@@ -4280,6 +4310,7 @@
         "loc.small-grotto-heavens"
       ],
       "referenced_by": [
+        "art.coolness-bamboo-robe",
         "char.wei-bo",
         "loc.mountains-near-town"
       ],
@@ -6037,6 +6068,43 @@
       "card": "wiki/characters/golden-clad-girl.md"
     },
     {
+      "id": "char.golden-jiao-trench",
+      "type": "character",
+      "zh": "金色老蛟",
+      "zh_aliases": [
+        "金袍老蛟"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jinse laojiao",
+      "palladius": "Золотой старый цзяо",
+      "ru": "Золотой старый цзяо",
+      "ru_aliases": [
+        "старый цзяо в золотом"
+      ],
+      "first_chapter": 263,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "цзяолун",
+        "ров-цзяолунов",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Золотой старый цзяо** — описательное обозначение предводителя Рва, не установленное личное имя. В человеческом облике он старик в золотом халате с длинными бровями.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.gui-osmanthus",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [
+        "loc.jiaolong-trench"
+      ],
+      "card": "wiki/characters/golden-jiao-trench.md"
+    },
+    {
       "id": "cult.realms-overview",
       "type": "cultivation",
       "zh": "修行境界",
@@ -7050,6 +7118,38 @@
         "loc.mountains-near-town"
       ],
       "card": "wiki/artifacts/kun-ship.md"
+    },
+    {
+      "id": "art.dragon-king-basket",
+      "type": "artifact",
+      "zh": "龙王篓",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Longwang lou",
+      "palladius": "Корзина царя драконов",
+      "ru": "Корзина царя драконов",
+      "ru_aliases": [],
+      "first_chapter": 263,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакт",
+        "цзяолуны",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Корзина царя драконов** — ловушка для цзяолунов; не смешивать с рыбачьими корзинами и пространственными вещами.",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [
+        "loc.jiaolong-trench"
+      ],
+      "card": "wiki/artifacts/dragon-king-basket.md"
     },
     {
       "id": "char.rouge-white-ghost",
@@ -8154,6 +8254,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "art.sever-lock-talisman",
         "char.he-xiaoliang",
         "char.ning-yao",
         "char.ning-yao.cultivation",
@@ -9031,6 +9132,38 @@
         "loc.chundan-river"
       ],
       "card": "wiki/characters/scarlet-censer-boy.md"
+    },
+    {
+      "id": "art.coolness-bamboo-robe",
+      "type": "artifact",
+      "zh": "清凉",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qingliang",
+      "palladius": "Цинлян",
+      "ru": "Мантия «Прохлада»",
+      "ru_aliases": [
+        "бамбуковая мантия «Прохлада»"
+      ],
+      "first_chapter": 264,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "магическая-одежда",
+        "бамбук",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Мантия «Прохлада»** — искусно сплетённое бамбуковое одеяние; не путать с мечом Ма Чжи «Прохладная тень».",
+      "links_to": [
+        "art.liangyin-sword",
+        "loc.bamboo-sea-grotto-heaven"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/coolness-bamboo-robe.md"
     },
     {
       "id": "char.mao-xiaodong",
@@ -10589,11 +10722,14 @@
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "art.dragon-king-basket",
+        "char.granny-liu-osmanthus",
         "char.gui-osmanthus",
         "char.jiang-beihai",
         "char.jinsu-osmanthus",
         "char.ma-zhi",
-        "char.su-yuting-painter"
+        "char.su-yuting-painter",
+        "loc.jiaolong-trench"
       ],
       "card": "wiki/artifacts/osmanthus-island-ferry.md"
     },
@@ -11463,6 +11599,7 @@
         "char.ma-zhi"
       ],
       "referenced_by": [
+        "art.coolness-bamboo-robe",
         "char.ma-zhi"
       ],
       "card": "wiki/artifacts/liangyin-sword.md"
@@ -11910,6 +12047,47 @@
       "links_to": [],
       "referenced_by": [],
       "card": "wiki/artifacts/bai-ze-illustrations.md"
+    },
+    {
+      "id": "loc.jiaolong-trench",
+      "type": "location",
+      "zh": "蛟龙沟",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jiaolong Gou",
+      "palladius": "Цзяолунгоу",
+      "ru": "Ров цзяолунов",
+      "ru_aliases": [
+        "Ров цзяо"
+      ],
+      "first_chapter": 263,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "море",
+        "остров-османтуса",
+        "цзяолуны",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Ров цзяолунов** — глубокая морская впадина, населённая многочисленными потомками драконов. Слово `蛟龙` передаётся как **цзяолун**, не как настоящий дракон.",
+      "links_to": [
+        "art.dragon-king-basket",
+        "art.osmanthus-island-ferry",
+        "char.golden-jiao-trench"
+      ],
+      "referenced_by": [
+        "art.dragon-king-basket",
+        "art.sever-lock-talisman",
+        "char.fan-ferryman",
+        "char.golden-jiao-trench",
+        "char.granny-liu-osmanthus",
+        "char.su-elder-yugui"
+      ],
+      "card": "wiki/locations/jiaolong-trench.md"
     },
     {
       "id": "fac.chen-clan",
@@ -13074,6 +13252,7 @@
       "referenced_by": [
         "char.feng-xuetao",
         "char.jiang-beihai",
+        "char.su-elder-yugui",
         "fac.tongye-sect"
       ],
       "card": "wiki/factions/jade-token-sect.md"
@@ -13313,6 +13492,39 @@
         "loc.small-town"
       ],
       "card": "wiki/locations/old-locust-tree.md"
+    },
+    {
+      "id": "char.su-elder-yugui",
+      "type": "character",
+      "zh": "苏老",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Su lao",
+      "palladius": "Старейшина Су",
+      "ru": "Старейшина Су из Юйгуй",
+      "ru_aliases": [
+        "господин Су"
+      ],
+      "first_chapter": 262,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "секта-юйгуй",
+        "зарождающаяся-душа",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Старейшина Су**, **господин Су** — описательное обращение к высокому худому хранителю рода Цзян. Имя пока не раскрыто; не смешивать его с художником Су Юйтином.",
+      "links_to": [
+        "char.jiang-beihai",
+        "fac.jade-token-sect",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/su-elder-yugui.md"
     },
     {
       "id": "char.old-man-yang",
@@ -13648,6 +13860,41 @@
         "media.novel"
       ],
       "card": "wiki/locations/old-dragon-city.md"
+    },
+    {
+      "id": "char.fan-ferryman",
+      "type": "character",
+      "zh": "舟子老汉",
+      "zh_aliases": [
+        "老舟子"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Lao zhouzi",
+      "palladius": "Старый лодочник",
+      "ru": "Старый лодочник Фань",
+      "ru_aliases": [
+        "лодочник острова Османтуса"
+      ],
+      "first_chapter": 263,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "род-фань",
+        "остров-османтуса",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Старый лодочник Фань** — описательное обозначение; не приписывать ему личного имени до раскрытия в тексте.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.gui-osmanthus",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/fan-ferryman.md"
     },
     {
       "id": "char.old-blind-man",
@@ -15035,6 +15282,39 @@
       "card": "wiki/artifacts/barrier-breaking-talisman.md"
     },
     {
+      "id": "art.sever-lock-talisman",
+      "type": "artifact",
+      "zh": "斩锁符",
+      "zh_aliases": [
+        "雨师敕令"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhansuo fu",
+      "palladius": "Талисман рассечения замков",
+      "ru": "Талисман рассечения замков",
+      "ru_aliases": [],
+      "first_chapter": 263,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "талисман",
+        "цзяолуны",
+        "главы-263-265"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Талисман рассечения замков**; надпись `作甚务甚，雨师敕令` — «Делая что-либо, усердствуй. Приказ повелителя дождя». Не считать способность талисмана известной Чэнь Пинъаню заранее.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.lu-chen",
+        "loc.jiaolong-trench"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/sever-lock-talisman.md"
+    },
+    {
       "id": "char.tang-xiufeng",
       "type": "character",
       "zh": "唐休风",
@@ -15233,6 +15513,8 @@
         "char.ma-zhi"
       ],
       "referenced_by": [
+        "char.fan-ferryman",
+        "char.golden-jiao-trench",
         "char.jiang-beihai",
         "char.jinsu-osmanthus"
       ],
@@ -17151,7 +17433,9 @@
         "char.gui-osmanthus",
         "fac.jade-token-sect"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.su-elder-yugui"
+      ],
       "card": "wiki/characters/jiang-beihai.md"
     },
     {
@@ -19530,6 +19814,7 @@
         "art.heavenly-truths-swords",
         "art.jade-hairpin-and-seals",
         "art.liangyin-sword",
+        "art.sever-lock-talisman",
         "art.shuduan-cliff",
         "art.sword-nurturing-gourd",
         "art.true-swordsmanship-manual",
@@ -19572,10 +19857,12 @@
         "char.dong-hu",
         "char.du-mao",
         "char.fan-er",
+        "char.fan-ferryman",
         "char.fan-junmao",
         "char.fu-nanhua",
         "char.gao-xuan",
         "char.golden-clad-girl",
+        "char.golden-jiao-trench",
         "char.great-li-empress",
         "char.gu-can",
         "char.gu-shi",
