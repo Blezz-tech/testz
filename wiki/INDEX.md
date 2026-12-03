@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 435.**
+**Всего статей: 441.**
 
-## Персонажи (229)
+## Персонажи (233)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -19,6 +19,7 @@
 | [Бай Юань](characters/mountain-moving-ape.md) | `搬山猿 / 老畜生` | 43 |
 | [Бессмертный наставник Хань](characters/han-immortal.md) | `韩仙师` | 209 |
 | [Бог Суйшаня](characters/sui-mountain-god.md) | `穗山山神 / 穗山正神 / 穗山大神 / 金甲神人` | 151 |
+| [Ван Ижань](characters/wang-yiran.md) | `王毅然` | 241 |
 | [Ван Ифу](characters/wang-yifu.md) | `王毅甫 / 卢氏王朝头号猛将 / 上柱国` | 89 |
 | [Водяной бог Вышитого Цветка](characters/xuhua-river-god.md) | `绣花江水神 / 江水正神 / 江神` | 126 |
 | [Воин Доу из префектуры Румян](characters/dou-warrior-rouge.md) | `窦姓武人` | 232 |
@@ -115,6 +116,7 @@
 | [Первейшая старейшина Дворца Вечной Весны](characters/eternal-spring-elder.md) | `长春宫太上长老 / 太上长老 / 妇人` | 110 |
 | [Правитель префектуры Румян Лю](characters/rouge-governor-liu.md) | `刘郡守 / 刘太守` | 221 |
 | [Пэй Цянь](characters/pei-qian.md) | `裴钱 / 裴丫头 / 钱儿 / 大师姐` | 328 |
+| [Распорядитель Чу](characters/steward-chu-sword-water.md) | `楚管事` | 238 |
 | [речная хозяйка](characters/river-hag.md) | `河婆 / 河神` | 63 |
 | [Святой Ритуала](characters/li-sheng.md) | `礼圣 / 礼圣老爷` | 147 |
 | [Святой Словесности](characters/scholarly-sage.md) | `文圣 / 老秀才 / 文圣老爷` | 82 |
@@ -136,6 +138,7 @@
 | [Суй Бинь](characters/sui-bin.md) | `隋彬 / 河伯文士 / 儒衫军师` | 141 |
 | [Суй Цзинчэн](characters/sui-jingcheng.md) | `隋景澄 / 斗笠女子` | 520 |
 | [Суй Юбянь](characters/sui-youbian.md) | `隋右边 / 女子剑仙隋右边` | 315 |
+| [Сун Фэншань](characters/song-fengshan.md) | `宋凤山` | 241 |
 | [Сун Хэ](characters/song-he.md) | `宋和 / 大骊太子` | 117 |
 | [Сун Цзисинь](characters/song-jixin.md) | `宋集薪 / 宋公子 / 集薪 / 宋睦` | 1 |
 | [Сун Чанцзин](characters/song-changjing.md) | `宋长镜 / 大骊武神` | 34 |
@@ -227,6 +230,7 @@
 | [Чэнь Чжэньжун](characters/chen-zhenrong.md) | `陈真容` | 193 |
 | [Чэнь Чуньань](characters/chen-chunan.md) | `陈淳安` | 206 |
 | [Чэнь Шу](characters/chen-mu.md) | `陈淑 / 陈平安他娘` | 1 |
+| [Шаньху](characters/wang-shanhu.md) | `珊瑚` | 241 |
 | [Шао Юньянь](characters/shao-yunyan.md) | `邵云岩` | 599 |
 | [Ши Жоу](characters/shi-rou.md) | `石柔 / 石柔姐姐` | 386 |
 | [Ши Чуньцзя](characters/shi-chunjia.md) | `石春嘉 / 小石头` | 71 |
@@ -315,7 +319,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (69)
+## Миры, континенты и локации (71)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -378,11 +382,13 @@
 | [Срединный Божественный материк](locations/middle-earth-continent.md) | `中土神洲 / 中土` | 127 |
 | [Старая софора](locations/old-locust-tree.md) | `老槐树 / 槐树` | 2 |
 | [Старый Драконий Город](locations/old-dragon-city.md) | `老龙城` | 9 |
+| [Стеклянный павильон](locations/liuli-pavilion.md) | `琉璃阁` | 239 |
 | [Столица Белого Нефрита](locations/white-jade-capital.md) | `白玉京` | 208 |
 | [Столица Великой Ли](locations/great-li-capital.md) | `大骊京城` | 41 |
 | [Тридцать шесть малых грот-небес](locations/small-grotto-heavens.md) | `三十六小洞天 / 小洞天` | 65 |
 | [Уезд Фэнъя](locations/fengya-county.md) | `风雅县 / 风雅镇` | 178 |
 | [Усадьба Мечевых Вод](locations/sword-water-manor.md) | `剑水山庄` | 237 |
+| [Усадьба Поперечной Сабли](locations/hengdao-manor.md) | `横刀山庄` | 241 |
 | [Фуяо](locations/fuyao-continent.md) | `扶摇洲` | 259 |
 | [Фэнъян](locations/fengyang-city.md) | `丰阳 / 丰阳城` | 176 |
 | [Царство Лазурного Луана](locations/qingluan-nation.md) | `青鸾国` | 226 |

@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 435,
+  "total_entities": 441,
   "counts_by_type": {
     "artifact": 36,
-    "character": 229,
+    "character": 233,
     "concept": 24,
     "cultivation": 12,
     "faction": 52,
     "idiom": 11,
-    "location": 69,
+    "location": 71,
     "media": 2
   },
   "entities": {
@@ -8474,6 +8474,31 @@
         "loc.piyun-mountain"
       ]
     },
+    "char.song-fengshan": {
+      "id": "char.song-fengshan",
+      "type": "character",
+      "zh": "宋凤山",
+      "zh_aliases": [],
+      "pinyin": "Song Fengshan",
+      "palladius": "Сун Фэншань",
+      "ru": "Сун Фэншань",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "path": "wiki/characters/song-fengshan.md",
+      "links_to": [
+        "loc.sword-water-manor"
+      ],
+      "referenced_by": []
+    },
     "char.song-he": {
       "id": "char.song-he",
       "type": "character",
@@ -8735,6 +8760,31 @@
         "fac.great-li-empire",
         "fac.wind-snow-temple"
       ]
+    },
+    "char.steward-chu-sword-water": {
+      "id": "char.steward-chu-sword-water",
+      "type": "character",
+      "zh": "楚管事",
+      "zh_aliases": [],
+      "pinyin": "Chu guanshi",
+      "palladius": "Распорядитель Чу",
+      "ru": "Распорядитель Чу",
+      "ru_aliases": [],
+      "first_chapter": 238,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "path": "wiki/characters/steward-chu-sword-water.md",
+      "links_to": [
+        "loc.sword-water-manor"
+      ],
+      "referenced_by": []
     },
     "char.su-jia": {
       "id": "char.su-jia",
@@ -9189,6 +9239,31 @@
         "fac.sects-compendium"
       ]
     },
+    "char.wang-shanhu": {
+      "id": "char.wang-shanhu",
+      "type": "character",
+      "zh": "珊瑚",
+      "zh_aliases": [],
+      "pinyin": "Shanhu",
+      "palladius": "Шаньху",
+      "ru": "Шаньху",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "path": "wiki/characters/wang-shanhu.md",
+      "links_to": [
+        "char.wang-yiran"
+      ],
+      "referenced_by": []
+    },
     "char.wang-yifu": {
       "id": "char.wang-yifu",
       "type": "character",
@@ -9240,6 +9315,33 @@
         "char.yu-lu",
         "fac.bamboo-leaf-pavilion",
         "fac.great-li-empire"
+      ]
+    },
+    "char.wang-yiran": {
+      "id": "char.wang-yiran",
+      "type": "character",
+      "zh": "王毅然",
+      "zh_aliases": [],
+      "pinyin": "Wang Yiran",
+      "palladius": "Ван Ижань",
+      "ru": "Ван Ижань",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "path": "wiki/characters/wang-yiran.md",
+      "links_to": [
+        "loc.hengdao-manor"
+      ],
+      "referenced_by": [
+        "char.wang-shanhu"
       ]
     },
     "char.wei-bo": {
@@ -16999,6 +17101,33 @@
         "loc.majestic-world"
       ]
     },
+    "loc.hengdao-manor": {
+      "id": "loc.hengdao-manor",
+      "type": "location",
+      "zh": "横刀山庄",
+      "zh_aliases": [],
+      "pinyin": "Hengdao Shanzhuang",
+      "palladius": "Хэндао шаньчжуан",
+      "ru": "Усадьба Поперечной Сабли",
+      "ru_aliases": [],
+      "first_chapter": 241,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "path": "wiki/locations/hengdao-manor.md",
+      "links_to": [
+        "loc.sword-water-manor"
+      ],
+      "referenced_by": [
+        "char.wang-yiran"
+      ]
+    },
     "loc.hengshan-mountain": {
       "id": "loc.hengshan-mountain",
       "type": "location",
@@ -17047,6 +17176,31 @@
         "char.sui-bin",
         "char.xie-lingyue"
       ]
+    },
+    "loc.liuli-pavilion": {
+      "id": "loc.liuli-pavilion",
+      "type": "location",
+      "zh": "琉璃阁",
+      "zh_aliases": [],
+      "pinyin": "Liuli Ge",
+      "palladius": "Люлигэ",
+      "ru": "Стеклянный павильон",
+      "ru_aliases": [],
+      "first_chapter": 239,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-239-241"
+      ],
+      "path": "wiki/locations/liuli-pavilion.md",
+      "links_to": [
+        "loc.white-emperor-city"
+      ],
+      "referenced_by": []
     },
     "loc.lizhu-grotto-heaven": {
       "id": "loc.lizhu-grotto-heaven",
@@ -18749,7 +18903,10 @@
       ],
       "referenced_by": [
         "artifact.iron-water-sword",
-        "char.song-yushao"
+        "char.song-fengshan",
+        "char.song-yushao",
+        "char.steward-chu-sword-water",
+        "loc.hengdao-manor"
       ]
     },
     "loc.ten-great-grotto-heavens": {
@@ -18865,7 +19022,8 @@
       ],
       "referenced_by": [
         "char.liu-chicheng",
-        "char.zheng-juzhong"
+        "char.zheng-juzhong",
+        "loc.liuli-pavilion"
       ]
     },
     "loc.white-jade-capital": {
@@ -19557,6 +19715,9 @@
     "楚姓书生": [
       "char.scholar-chu"
     ],
+    "横刀山庄": [
+      "loc.hengdao-manor"
+    ],
     "横山山巅": [
       "loc.hengshan-mountain"
     ],
@@ -20085,6 +20246,9 @@
     "宋公子": [
       "char.song-jixin"
     ],
+    "宋凤山": [
+      "char.song-fengshan"
+    ],
     "宋叔叔": [
       "char.song-adviser-rouge"
     ],
@@ -20325,6 +20489,9 @@
     "楚夫人": [
       "char.lady-chu"
     ],
+    "楚管事": [
+      "char.steward-chu-sword-water"
+    ],
     "正阳山": [
       "fac.zhengyang-mountain"
     ],
@@ -20376,11 +20543,17 @@
     "玉璞境": [
       "cult.realms-overview"
     ],
+    "王毅然": [
+      "char.wang-yiran"
+    ],
     "王毅甫": [
       "char.wang-yifu"
     ],
     "琉璃盏": [
       "artifact.liuli-immortal-cup"
+    ],
+    "琉璃阁": [
+      "loc.liuli-pavilion"
     ],
     "琼林宗": [
       "fac.qionglin-sect"
@@ -21425,6 +21598,9 @@
     ],
     "王朱": [
       "char.zhigui"
+    ],
+    "珊瑚": [
+      "char.wang-shanhu"
     ],
     "甲丸": [
       "artifact.armor-pill"
