@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 394,
+  "total_entities": 398,
   "counts_by_type": {
     "artifact": 29,
-    "character": 205,
+    "character": 209,
     "concept": 21,
     "cultivation": 12,
     "faction": 49,
@@ -3752,6 +3752,36 @@
         "concept.currency",
         "loc.old-dragon-city"
       ]
+    },
+    "char.fu-sect-disciple": {
+      "id": "char.fu-sect-disciple",
+      "type": "character",
+      "zh": "傅师叔",
+      "zh_aliases": [
+        "傅姓少女"
+      ],
+      "pinyin": "Fu Shishu",
+      "palladius": "Тётя-наставница Фу",
+      "ru": "Тётя-наставница Фу",
+      "ru_aliases": [
+        "девушка Фу"
+      ],
+      "first_chapter": 219,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечница",
+        "секта-божественного-эдикта"
+      ],
+      "path": "wiki/characters/fu-sect-disciple.md",
+      "links_to": [
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": []
     },
     "char.fu-yu": {
       "id": "char.fu-yu",
@@ -9223,8 +9253,44 @@
         "char.wang-yifu",
         "char.wei-bo",
         "char.xu-hunran",
+        "char.yang-huang",
         "concept.qiyun",
         "fac.great-li-empire"
+      ]
+    },
+    "char.yang-huang": {
+      "id": "char.yang-huang",
+      "type": "character",
+      "zh": "杨晃",
+      "zh_aliases": [],
+      "pinyin": "Yang Huang",
+      "palladius": "Ян Хуан",
+      "ru": "Ян Хуан",
+      "ru_aliases": [
+        "хозяин усадьбы"
+      ],
+      "first_chapter": 216,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "призрак",
+        "царство-цветных-одежд",
+        "секта-божественного-эдикта"
+      ],
+      "path": "wiki/characters/yang-huang.md",
+      "links_to": [
+        "char.yang-hua",
+        "char.yingying",
+        "char.zhao-liu",
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": [
+        "char.yingying",
+        "char.zhao-liu"
       ]
     },
     "char.yao-zhen": {
@@ -9422,6 +9488,36 @@
         "concept.qiyun",
         "idiom.ghost-wall",
         "loc.hengshan-mountain"
+      ]
+    },
+    "char.yingying": {
+      "id": "char.yingying",
+      "type": "character",
+      "zh": "莺莺",
+      "zh_aliases": [],
+      "pinyin": "Yingying",
+      "palladius": "Инъин",
+      "ru": "Инъин",
+      "ru_aliases": [
+        "хозяйка усадьбы"
+      ],
+      "first_chapter": 216,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "древесный-призрак",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/characters/yingying.md",
+      "links_to": [
+        "char.yang-huang"
+      ],
+      "referenced_by": [
+        "char.yang-huang"
       ]
     },
     "char.yu-juanfu": {
@@ -9652,6 +9748,37 @@
         "char.fire-dragon-zhiren",
         "cult.daoism",
         "loc.dragon-tiger-mountain"
+      ]
+    },
+    "char.zhao-liu": {
+      "id": "char.zhao-liu",
+      "type": "character",
+      "zh": "赵鎏",
+      "zh_aliases": [],
+      "pinyin": "Zhao Liu",
+      "palladius": "Чжао Лю",
+      "ru": "Чжао Лю",
+      "ru_aliases": [
+        "старый даос Секты Божественного Эдикта"
+      ],
+      "first_chapter": 218,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даос",
+        "секта-божественного-эдикта"
+      ],
+      "path": "wiki/characters/zhao-liu.md",
+      "links_to": [
+        "char.yang-huang",
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": [
+        "char.yang-huang"
       ]
     },
     "char.zhao-luan": {
@@ -12622,8 +12749,11 @@
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.fu-sect-disciple",
         "char.qi-zhen",
+        "char.yang-huang",
         "char.yu-xuan",
+        "char.zhao-liu",
         "loc.dragon-tiger-mountain",
         "loc.qingtan-blessed-land"
       ]
@@ -18129,6 +18259,9 @@
     "修行境界": [
       "cult.realms-overview"
     ],
+    "傅姓少女": [
+      "char.fu-sect-disciple"
+    ],
     "儒衫军师": [
       "char.sui-bin"
     ],
@@ -18665,6 +18798,9 @@
     ],
     "傅大人": [
       "char.fu-yu"
+    ],
+    "傅师叔": [
+      "char.fu-sect-disciple"
     ],
     "光明铠": [
       "artifact.armor-pill"
@@ -19989,6 +20125,9 @@
     "杜懋": [
       "char.du-mao"
     ],
+    "杨晃": [
+      "char.yang-huang"
+    ],
     "杨花": [
       "char.yang-hua"
     ],
@@ -20214,6 +20353,9 @@
     "范二": [
       "char.fan-er"
     ],
+    "莺莺": [
+      "char.yingying"
+    ],
     "菩萨": [
       "cult.buddhism"
     ],
@@ -20273,6 +20415,9 @@
     ],
     "赵繇": [
       "char.zhao-yao"
+    ],
+    "赵鎏": [
+      "char.zhao-liu"
     ],
     "赵鸾": [
       "char.zhao-luan"

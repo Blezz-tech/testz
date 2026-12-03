@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 394,
+  "total_entries": 398,
   "counts_by_type": {
     "artifact": 29,
-    "character": 205,
+    "character": 209,
     "concept": 21,
     "cultivation": 12,
     "faction": 49,
@@ -5753,6 +5753,38 @@
       "card": "wiki/factions/imperial-court.md"
     },
     {
+      "id": "char.yingying",
+      "type": "character",
+      "zh": "莺莺",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yingying",
+      "palladius": "Инъин",
+      "ru": "Инъин",
+      "ru_aliases": [
+        "хозяйка усадьбы"
+      ],
+      "first_chapter": 216,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "древесный-призрак",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Инъин**; имя звучит в главе 218. Ранее она представлена безымянной хозяйкой усадьбы.",
+      "links_to": [
+        "char.yang-huang"
+      ],
+      "referenced_by": [
+        "char.yang-huang"
+      ],
+      "card": "wiki/characters/yingying.md"
+    },
+    {
       "id": "char.yin-chen",
       "type": "character",
       "zh": "殷沉",
@@ -11475,8 +11507,11 @@
         "loc.eastern-treasured-vial-continent"
       ],
       "referenced_by": [
+        "char.fu-sect-disciple",
         "char.qi-zhen",
+        "char.yang-huang",
         "char.yu-xuan",
+        "char.zhao-liu",
         "loc.dragon-tiger-mountain",
         "loc.qingtan-blessed-land"
       ],
@@ -13590,6 +13625,38 @@
         "char.wei-bo"
       ],
       "card": "wiki/artifacts/xiangfu-blade.md"
+    },
+    {
+      "id": "char.fu-sect-disciple",
+      "type": "character",
+      "zh": "傅师叔",
+      "zh_aliases": [
+        "傅姓少女"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fu Shishu",
+      "palladius": "Тётя-наставница Фу",
+      "ru": "Тётя-наставница Фу",
+      "ru_aliases": [
+        "девушка Фу"
+      ],
+      "first_chapter": 219,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечница",
+        "секта-божественного-эдикта"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Девушка Фу** или **тётя-наставница Фу** в обращении. В главе 219 названа только фамилия. Не путать с Фу Наньхуа, у которого другая китайская фамилия.",
+      "links_to": [
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/fu-sect-disciple.md"
     },
     {
       "id": "cult.three-teachings",
@@ -16074,6 +16141,39 @@
       "card": "wiki/characters/zhao-luan.md"
     },
     {
+      "id": "char.zhao-liu",
+      "type": "character",
+      "zh": "赵鎏",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhao Liu",
+      "palladius": "Чжао Лю",
+      "ru": "Чжао Лю",
+      "ru_aliases": [
+        "старый даос Секты Божественного Эдикта"
+      ],
+      "first_chapter": 218,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даос",
+        "секта-божественного-эдикта"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Чжао Лю**, имя раскрывается в главе 219; не путать с Лю Чжэнем или Лю Бацяо.",
+      "links_to": [
+        "char.yang-huang",
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": [
+        "char.yang-huang"
+      ],
+      "card": "wiki/characters/zhao-liu.md"
+    },
+    {
       "id": "char.zhao-yao",
       "type": "character",
       "zh": "赵繇",
@@ -18510,10 +18610,48 @@
         "char.wang-yifu",
         "char.wei-bo",
         "char.xu-hunran",
+        "char.yang-huang",
         "concept.qiyun",
         "fac.great-li-empire"
       ],
       "card": "wiki/characters/yang-hua.md"
+    },
+    {
+      "id": "char.yang-huang",
+      "type": "character",
+      "zh": "杨晃",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yang Huang",
+      "palladius": "Ян Хуан",
+      "ru": "Ян Хуан",
+      "ru_aliases": [
+        "хозяин усадьбы"
+      ],
+      "first_chapter": 216,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "призрак",
+        "царство-цветных-одежд",
+        "секта-божественного-эдикта"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Ян Хуан**. По имени назван в главе 218; прежде — хозяин усадьбы. Не путать с [Ян Хуа](yang-hua.md).",
+      "links_to": [
+        "char.yang-hua",
+        "char.yingying",
+        "char.zhao-liu",
+        "fac.divine-edict-sect"
+      ],
+      "referenced_by": [
+        "char.yingying",
+        "char.zhao-liu"
+      ],
+      "card": "wiki/characters/yang-huang.md"
     },
     {
       "id": "char.yan-zhuo",
