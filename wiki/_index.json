@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 505,
+  "total_entities": 507,
   "counts_by_type": {
     "artifact": 48,
-    "character": 275,
+    "character": 277,
     "concept": 24,
     "cultivation": 12,
     "faction": 55,
@@ -1826,6 +1826,7 @@
         "char.cui-chan",
         "char.dong-huafu",
         "char.eternal-spring-elder",
+        "char.hidden-official-girl",
         "char.li-baoping",
         "char.li-er",
         "char.li-huai",
@@ -2234,6 +2235,7 @@
       ],
       "referenced_by": [
         "char.chen-pingan.relationships",
+        "char.hidden-official-girl",
         "char.song-changjing",
         "char.tall-martial-goddess",
         "cult.martial-arts",
@@ -2892,6 +2894,7 @@
         "char.gu-shi",
         "char.guo-zhujiu",
         "char.he-xiaoliang",
+        "char.hidden-official-girl",
         "char.jiang-shangzhen",
         "char.lady-chu",
         "char.li-baoping",
@@ -2925,6 +2928,7 @@
         "char.old-man-yao",
         "char.pang-yuanji",
         "char.pei-qian",
+        "char.qi-elder-sword-wall",
         "char.qi-jingchun",
         "char.qi-jinglong",
         "char.qi-shou",
@@ -3301,6 +3305,7 @@
         "char.ning-yao",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
+        "char.qi-elder-sword-wall",
         "char.zuo-you",
         "cult.realms-overview",
         "cult.sword-cultivator",
@@ -5516,6 +5521,41 @@
         "fac.divine-edict-sect",
         "fac.sects-compendium",
         "fac.southern-stream-nation"
+      ]
+    },
+    "char.hidden-official-girl": {
+      "id": "char.hidden-official-girl",
+      "type": "character",
+      "zh": "隐官大人",
+      "zh_aliases": [],
+      "pinyin": "Yinguan daren",
+      "palladius": "Скрытая чиновница",
+      "ru": "Скрытая чиновница Стены",
+      "ru_aliases": [
+        "госпожа Скрытая чиновница"
+      ],
+      "first_chapter": 279,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена-мечевой-ци",
+        "мечник",
+        "главы-278-280"
+      ],
+      "path": "wiki/characters/hidden-official-girl.md",
+      "links_to": [
+        "char.aliang",
+        "char.cao-ci",
+        "char.chen-pingan",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [
+        "char.qi-elder-sword-wall",
+        "loc.sword-qi-great-wall"
       ]
     },
     "char.hong-yangbo": {
@@ -8715,6 +8755,40 @@
         "fac.southern-garden-nation",
         "loc.luopo-mountain"
       ]
+    },
+    "char.qi-elder-sword-wall": {
+      "id": "char.qi-elder-sword-wall",
+      "type": "character",
+      "zh": "齐前辈",
+      "zh_aliases": [
+        "齐姓老人"
+      ],
+      "pinyin": "Qi qianbei",
+      "palladius": "старейшина Ци",
+      "ru": "Старейшина Ци со Стены",
+      "ru_aliases": [
+        "старейшина Ци"
+      ],
+      "first_chapter": 279,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена-мечевой-ци",
+        "мечник",
+        "главы-278-280"
+      ],
+      "path": "wiki/characters/qi-elder-sword-wall.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "char.hidden-official-girl",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": []
     },
     "char.qi-jingchun": {
       "id": "char.qi-jingchun",
@@ -20731,6 +20805,7 @@
         "char.die-zhang",
         "char.dong-huafu",
         "char.guo-zhujiu",
+        "char.hidden-official-girl",
         "char.mi-yu",
         "char.ning-yao",
         "char.pang-yuanji",
@@ -20757,6 +20832,7 @@
         "char.dong-bude",
         "char.dong-huafu",
         "char.guo-zhujiu",
+        "char.hidden-official-girl",
         "char.liu-xianyang",
         "char.lu-zhi",
         "char.master-ruan",
@@ -20767,6 +20843,7 @@
         "char.ning-yao.history",
         "char.old-deaf-sword-immortal",
         "char.pang-yuanji",
+        "char.qi-elder-sword-wall",
         "char.qi-shou",
         "char.qi-tingji",
         "char.shao-yunyan",
@@ -22088,6 +22165,9 @@
     "陈老剑仙": [
       "char.chen-qingdu"
     ],
+    "隐官大人": [
+      "char.hidden-official-girl"
+    ],
     "雨师敕令": [
       "art.sever-lock-talisman"
     ],
@@ -22150,6 +22230,9 @@
     ],
     "黑蛇白蟒": [
       "char.black-snake-and-white-python"
+    ],
+    "齐姓老人": [
+      "char.qi-elder-sword-wall"
     ],
     "龙泉剑宗": [
       "fac.dragon-spring-sword-sect"
@@ -23269,6 +23352,9 @@
     ],
     "齐先生": [
       "char.qi-jingchun"
+    ],
+    "齐前辈": [
+      "char.qi-elder-sword-wall"
     ],
     "齐廷济": [
       "char.qi-tingji"

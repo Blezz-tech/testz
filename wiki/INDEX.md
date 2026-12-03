@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 505.**
+**Всего статей: 507.**
 
-## Персонажи (275)
+## Персонажи (277)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -143,9 +143,11 @@
 | [Се Линъюэ](characters/xie-lingyue.md) | `谢灵越 / 谢谢 / 谢姑娘` | 131 |
 | [Се Ши](characters/xie-shi.md) | `谢实` | 24 |
 | [Сипин](characters/xiping.md) | `熙平` | 218 |
+| [Скрытая чиновница Стены](characters/hidden-official-girl.md) | `隐官大人` | 279 |
 | [Слепой даос](characters/blind-daoist.md) | `目盲老道 / 目盲道人 / 老道人 / 牛鼻子老道` | 122 |
 | [Советник Сун](characters/song-adviser-rouge.md) | `宋叔叔` | 229 |
 | [Старейшина Су из Юйгуй](characters/su-elder-yugui.md) | `苏老` | 262 |
+| [Старейшина Ци со Стены](characters/qi-elder-sword-wall.md) | `齐前辈 / 齐姓老人` | 279 |
 | [Старик Ян](characters/old-man-yang.md) | `杨老头 / 杨掌柜 / 药铺杨老头` | 50 |
 | [Старик Яо](characters/old-man-yao.md) | `姚老头 / 老姚 / 姚师傅` | 1 |
 | [Старшая сестра Лю Гаохуа](characters/liu-gaohua-sister.md) | `刘姑娘 / 刘高华姐姐` | 224 |

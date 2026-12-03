@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 505,
+  "total_entries": 507,
   "counts_by_type": {
     "artifact": 48,
-    "character": 275,
+    "character": 277,
     "concept": 24,
     "cultivation": 12,
     "faction": 55,
@@ -406,6 +406,7 @@
         "char.cui-chan",
         "char.dong-huafu",
         "char.eternal-spring-elder",
+        "char.hidden-official-girl",
         "char.li-baoping",
         "char.li-er",
         "char.li-huai",
@@ -1693,7 +1694,7 @@
         "война",
         "граница"
       ],
-      "translation_rule": "## Правила перевода\n\n- **Передача:** `剑气长城` — **Великая стена мечевой ци**. Не «Стена меча» и не «Великая стена клинков»: `剑气` — именно *ци меча*, технический термин.\n- **Сокращение:** после первого упоминания в главе допустимо **Стена** с заглавной — так её называют сами обитатели.\n- **Должности:** `隐官` — **Скрытый Чиновник**; `隐官大人` — *«господин Скрытый Чиновник»*. `剑仙` — **бессмертный меча**, `大剑仙` — **великий бессмертный меча**.",
+      "translation_rule": "## Правила перевода\n\n- **Передача:** `剑气长城` — **Великая стена мечевой ци**. Не «Стена меча» и не «Великая стена клинков»: `剑气` — именно *ци меча*, технический термин.\n- **Сокращение:** после первого упоминания в главе допустимо **Стена** с заглавной — так её называют сами обитатели.\n- **Должности:** `隐官` — **Скрытый Чиновник**; `隐官大人` — *«господин Скрытый чиновник»*; для женщины в главах 279–280 — *«госпожа Скрытая чиновница»*. `剑仙` — **бессмертный меча**, `大剑仙` — **великий бессмертный меча**.",
       "links_to": [
         "char.aliang",
         "char.chen-pingan",
@@ -1702,6 +1703,7 @@
         "char.die-zhang",
         "char.dong-huafu",
         "char.guo-zhujiu",
+        "char.hidden-official-girl",
         "char.mi-yu",
         "char.ning-yao",
         "char.pang-yuanji",
@@ -1728,6 +1730,7 @@
         "char.dong-bude",
         "char.dong-huafu",
         "char.guo-zhujiu",
+        "char.hidden-official-girl",
         "char.liu-xianyang",
         "char.lu-zhi",
         "char.master-ruan",
@@ -1738,6 +1741,7 @@
         "char.ning-yao.history",
         "char.old-deaf-sword-immortal",
         "char.pang-yuanji",
+        "char.qi-elder-sword-wall",
         "char.qi-shou",
         "char.qi-tingji",
         "char.shao-yunyan",
@@ -13927,6 +13931,43 @@
       "card": "wiki/characters/xiping.md"
     },
     {
+      "id": "char.hidden-official-girl",
+      "type": "character",
+      "zh": "隐官大人",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yinguan daren",
+      "palladius": "Скрытая чиновница",
+      "ru": "Скрытая чиновница Стены",
+      "ru_aliases": [
+        "госпожа Скрытая чиновница"
+      ],
+      "first_chapter": 279,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена-мечевой-ци",
+        "мечник",
+        "главы-278-280"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Скрытый чиновник** — наследственная должность на Великой стене мечевой ци, а не личное имя. Нынешнюю носительницу можно называть **госпожой Скрытой чиновницей**; её личное имя в главах 279–280 не сообщается. Не смешивать персонажа с другими людьми, которые носят или будут носить этот титул.",
+      "links_to": [
+        "char.aliang",
+        "char.cao-ci",
+        "char.chen-pingan",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [
+        "char.qi-elder-sword-wall",
+        "loc.sword-qi-great-wall"
+      ],
+      "card": "wiki/characters/hidden-official-girl.md"
+    },
+    {
       "id": "char.blind-daoist",
       "type": "character",
       "zh": "目盲老道",
@@ -14133,6 +14174,42 @@
       ],
       "referenced_by": [],
       "card": "wiki/characters/su-elder-yugui.md"
+    },
+    {
+      "id": "char.qi-elder-sword-wall",
+      "type": "character",
+      "zh": "齐前辈",
+      "zh_aliases": [
+        "齐姓老人"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qi qianbei",
+      "palladius": "старейшина Ци",
+      "ru": "Старейшина Ци со Стены",
+      "ru_aliases": [
+        "старейшина Ци"
+      ],
+      "first_chapter": 279,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена-мечевой-ци",
+        "мечник",
+        "главы-278-280"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Старейшина Ци** — беловолосый старик с нефритовой шпилькой. В главах 279–280 он называет только фамилию. Не приписывать ему личное имя или конкретное родство с другими Ци без подтверждения в тексте.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "char.hidden-official-girl",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/qi-elder-sword-wall.md"
     },
     {
       "id": "char.old-man-yang",
@@ -17802,6 +17879,7 @@
       ],
       "referenced_by": [
         "char.chen-pingan.relationships",
+        "char.hidden-official-girl",
         "char.song-changjing",
         "char.tall-martial-goddess",
         "cult.martial-arts",
@@ -20620,6 +20698,7 @@
         "char.gu-shi",
         "char.guo-zhujiu",
         "char.he-xiaoliang",
+        "char.hidden-official-girl",
         "char.jiang-shangzhen",
         "char.lady-chu",
         "char.li-baoping",
@@ -20653,6 +20732,7 @@
         "char.old-man-yao",
         "char.pang-yuanji",
         "char.pei-qian",
+        "char.qi-elder-sword-wall",
         "char.qi-jingchun",
         "char.qi-jinglong",
         "char.qi-shou",
@@ -21133,6 +21213,7 @@
         "char.ning-yao",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
+        "char.qi-elder-sword-wall",
         "char.zuo-you",
         "cult.realms-overview",
         "cult.sword-cultivator",
