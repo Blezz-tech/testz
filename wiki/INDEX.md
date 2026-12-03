@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 441.**
+**Всего статей: 450.**
 
-## Персонажи (233)
+## Персонажи (242)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -46,6 +46,7 @@
 | [Даос Белого Оленя](characters/white-deer-daoist.md) | `白鹿道人` | 216 |
 | [Даос Чунмяо](characters/chongmiao-daoist.md) | `崇妙道人 / 崇妙` | 229 |
 | [Дин Ин](characters/ding-ying.md) | `丁婴 / 丁老魔` | 310 |
+| [Доу Ян](characters/dou-yang.md) | `窦阳` | 243 |
 | [Ду Мао](characters/du-mao.md) | `杜懋 / 杜懋老祖` | 367 |
 | [Дун Буде](characters/dong-bude.md) | `董不得` | 575 |
 | [Дун Ху](characters/dong-hu.md) | `董湖 / 董侍郎 / 礼部右侍郎` | 83 |
@@ -90,6 +91,7 @@
 | [Лю Рябой](characters/liu-pockmarked.md) | `刘大麻子` | 210 |
 | [Лю Сяньян](characters/liu-xianyang.md) | `刘羡阳 / 羡阳` | 1 |
 | [Лю Цзяхуэй](characters/liu-jiahui.md) | `刘嘉卉 / 刘夫人 / 嘉卉` | 138 |
+| [Лю Цянь](characters/liu-qian.md) | `柳倩` | 244 |
 | [Лю Чжимао](characters/liu-zhimao.md) | `刘志茂 / 截江真君 / 刘真君 / 说书先生` | 17 |
 | [Лю Чжэнь](characters/scholar-liu.md) | `刘臻 / 刘兄 / 刘姓书生` | 214 |
 | [Лю Чичэн](characters/liu-chicheng.md) | `柳赤诚` | 226 |
@@ -98,6 +100,7 @@
 | [Люй Янь](characters/lu-yan.md) | `吕喦` | 925 |
 | [Ма Кусюань](characters/ma-kuxuan.md) | `马苦玄 / 苦玄` | 40 |
 | [Ма Ланьхуа](characters/ma-lanhua.md) | `马兰花 / 马婆婆` | 59 |
+| [Ма Лу](characters/ma-lu-shushui.md) | `马录` | 242 |
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
@@ -121,6 +124,7 @@
 | [Святой Ритуала](characters/li-sheng.md) | `礼圣 / 礼圣老爷` | 147 |
 | [Святой Словесности](characters/scholarly-sage.md) | `文圣 / 老秀才 / 文圣老爷` | 82 |
 | [Се Гоу](characters/xie-gou.md) | `谢狗 / 白景 / 朝晕 / 耀灵` | 928 |
+| [Се Линци](characters/xie-lingqi.md) | `谢灵气` | 244 |
 | [Се Линъюэ](characters/xie-lingyue.md) | `谢灵越 / 谢谢 / 谢姑娘` | 131 |
 | [Се Ши](characters/xie-shi.md) | `谢实` | 24 |
 | [Сипин](characters/xiping.md) | `熙平` | 218 |
@@ -138,9 +142,11 @@
 | [Суй Бинь](characters/sui-bin.md) | `隋彬 / 河伯文士 / 儒衫军师` | 141 |
 | [Суй Цзинчэн](characters/sui-jingcheng.md) | `隋景澄 / 斗笠女子` | 520 |
 | [Суй Юбянь](characters/sui-youbian.md) | `隋右边 / 女子剑仙隋右边` | 315 |
+| [Сун Гаофэн](characters/song-gaofeng.md) | `宋高风` | 244 |
 | [Сун Фэншань](characters/song-fengshan.md) | `宋凤山` | 241 |
 | [Сун Хэ](characters/song-he.md) | `宋和 / 大骊太子` | 117 |
 | [Сун Цзисинь](characters/song-jixin.md) | `宋集薪 / 宋公子 / 集薪 / 宋睦` | 1 |
+| [Сун Цин](characters/song-qing-spirit.md) | `宋庆` | 244 |
 | [Сун Чанцзин](characters/song-changjing.md) | `宋长镜 / 大骊武神` | 34 |
 | [Сун Чжэнчунь](characters/song-zhengchun.md) | `宋正醇 / 大骊皇帝 / 大骊天子 / 衮服男子` | 113 |
 | [Сун Юйчжан](characters/song-yuzhang.md) | `宋煜章 / 督造官宋大人` | 83 |
@@ -163,6 +169,8 @@
 | [Фу Наньхуа](characters/fu-nanhua.md) | `苻南华 / 苻公子` | 9 |
 | [Фу Юй](characters/fu-yu.md) | `傅玉 / 傅大人 / 小傅` | 131 |
 | [Фэн Сюэтао](characters/feng-xuetao.md) | `冯雪涛 / 青秘` | 799 |
+| [Хань Юаньсюэ](characters/han-yuanxue-shushui.md) | `韩元学` | 242 |
+| [Хань Юаньшань](characters/han-yuanshan-shushui.md) | `韩元善` | 242 |
 | [Хуан Хэ](characters/huang-he-swordsman.md) | `黄河` | 213 |
 | [Хуань Юнь](characters/huan-yun.md) | `桓云` | 542 |
 | [Хулюй Иньцзы](characters/hulyu-yinzi.md) | `斛律银子` | 213 |
@@ -210,6 +218,7 @@
 | [Чжун Цю](characters/zhong-qiu.md) | `种秋 / 南苑国国师 / 天下第一手` | 104 |
 | [Чжэн Дафэн](characters/zheng-dafeng.md) | `郑大风` | 50 |
 | [Чжэн Цзюйчжун](characters/zheng-juzhong.md) | `郑居中 / 怀仙` | 692 |
+| [Чу Хао](characters/chu-hao-shushui.md) | `楚濠` | 244 |
 | [Чуньшуй](characters/chunshui.md) | `春水` | 207 |
 | [Чэн Шэн](characters/cheng-sheng.md) | `程昇 / 老程 / 程驿丞 / 驿丞` | 105 |
 | [Чэнь Дуй](characters/chen-dui.md) | `陈对` | 50 |

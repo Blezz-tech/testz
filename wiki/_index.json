@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 441,
+  "total_entities": 450,
   "counts_by_type": {
     "artifact": 36,
-    "character": 233,
+    "character": 242,
     "concept": 24,
     "cultivation": 12,
     "faction": 52,
@@ -3125,6 +3125,29 @@
       "links_to": [],
       "referenced_by": []
     },
+    "char.chu-hao-shushui": {
+      "id": "char.chu-hao-shushui",
+      "type": "character",
+      "zh": "楚濠",
+      "zh_aliases": [],
+      "pinyin": "Chu Hao",
+      "palladius": "Чу Хао",
+      "ru": "Чу Хао",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/chu-hao-shushui.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.chunshui": {
       "id": "char.chunshui",
       "type": "character",
@@ -3724,6 +3747,29 @@
         "префектура-румян"
       ],
       "path": "wiki/characters/dou-warrior-rouge.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "char.dou-yang": {
+      "id": "char.dou-yang",
+      "type": "character",
+      "zh": "窦阳",
+      "zh_aliases": [],
+      "pinyin": "Dou Yang",
+      "palladius": "Доу Ян",
+      "ru": "Доу Ян",
+      "ru_aliases": [],
+      "first_chapter": 243,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/dou-yang.md",
       "links_to": [],
       "referenced_by": []
     },
@@ -4507,6 +4553,52 @@
         "char.mohist-gatekeeper",
         "char.xuhua-river-god"
       ]
+    },
+    "char.han-yuanshan-shushui": {
+      "id": "char.han-yuanshan-shushui",
+      "type": "character",
+      "zh": "韩元善",
+      "zh_aliases": [],
+      "pinyin": "Han Yuanshan",
+      "palladius": "Хань Юаньшань",
+      "ru": "Хань Юаньшань",
+      "ru_aliases": [],
+      "first_chapter": 242,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/han-yuanshan-shushui.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "char.han-yuanxue-shushui": {
+      "id": "char.han-yuanxue-shushui",
+      "type": "character",
+      "zh": "韩元学",
+      "zh_aliases": [],
+      "pinyin": "Han Yuanxue",
+      "palladius": "Хань Юаньсюэ",
+      "ru": "Хань Юаньсюэ",
+      "ru_aliases": [],
+      "first_chapter": 242,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/han-yuanxue-shushui.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.he-xiaoliang": {
       "id": "char.he-xiaoliang",
@@ -5802,6 +5894,29 @@
       ],
       "referenced_by": []
     },
+    "char.liu-qian": {
+      "id": "char.liu-qian",
+      "type": "character",
+      "zh": "柳倩",
+      "zh_aliases": [],
+      "pinyin": "Liu Qian",
+      "palladius": "Лю Цянь",
+      "ru": "Лю Цянь",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/liu-qian.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.liu-shiliu": {
       "id": "char.liu-shiliu",
       "type": "character",
@@ -6333,6 +6448,29 @@
         "concept.qiyun",
         "loc.apricot-blossom-alley"
       ]
+    },
+    "char.ma-lu-shushui": {
+      "id": "char.ma-lu-shushui",
+      "type": "character",
+      "zh": "马录",
+      "zh_aliases": [],
+      "pinyin": "Ma Lu",
+      "palladius": "Ма Лу",
+      "ru": "Ма Лу",
+      "ru_aliases": [],
+      "first_chapter": 242,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/ma-lu-shushui.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.ma-steward": {
       "id": "char.ma-steward",
@@ -8499,6 +8637,29 @@
       ],
       "referenced_by": []
     },
+    "char.song-gaofeng": {
+      "id": "char.song-gaofeng",
+      "type": "character",
+      "zh": "宋高风",
+      "zh_aliases": [],
+      "pinyin": "Song Gaofeng",
+      "palladius": "Сун Гаофэн",
+      "ru": "Сун Гаофэн",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/song-gaofeng.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.song-he": {
       "id": "char.song-he",
       "type": "character",
@@ -8621,6 +8782,29 @@
         "loc.twelve-legged-archway",
         "loc.white-jade-capital"
       ]
+    },
+    "char.song-qing-spirit": {
+      "id": "char.song-qing-spirit",
+      "type": "character",
+      "zh": "宋庆",
+      "zh_aliases": [],
+      "pinyin": "Song Qing",
+      "palladius": "Сун Цин",
+      "ru": "Сун Цин",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/song-qing-spirit.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.song-yushao": {
       "id": "char.song-yushao",
@@ -9723,6 +9907,29 @@
       "referenced_by": [
         "char.bai-ze"
       ]
+    },
+    "char.xie-lingqi": {
+      "id": "char.xie-lingqi",
+      "type": "character",
+      "zh": "谢灵气",
+      "zh_aliases": [],
+      "pinyin": "Xie Lingqi",
+      "palladius": "Се Линци",
+      "ru": "Се Линци",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "path": "wiki/characters/xie-lingqi.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.xie-lingyue": {
       "id": "char.xie-lingyue",
@@ -20267,6 +20474,9 @@
     "宋雨烧": [
       "char.song-yushao"
     ],
+    "宋高风": [
+      "char.song-gaofeng"
+    ],
     "宝瓶洲": [
       "loc.eastern-treasured-vial-continent"
     ],
@@ -20786,6 +20996,9 @@
     "谢姑娘": [
       "char.xie-lingyue"
     ],
+    "谢灵气": [
+      "char.xie-lingqi"
+    ],
     "谢灵越": [
       "char.xie-lingyue"
     ],
@@ -20962,6 +21175,12 @@
     ],
     "韩仙师": [
       "char.han-immortal"
+    ],
+    "韩元善": [
+      "char.han-yuanshan-shushui"
+    ],
+    "韩元学": [
+      "char.han-yuanxue-shushui"
     ],
     "韩郎中": [
       "char.han-langzhong"
@@ -21296,6 +21515,9 @@
     "宋和": [
       "char.song-he"
     ],
+    "宋庆": [
+      "char.song-qing-spirit"
+    ],
     "宋睦": [
       "char.song-jixin"
     ],
@@ -21506,6 +21728,9 @@
     "松风": [
       "char.chen-songfeng"
     ],
+    "柳倩": [
+      "char.liu-qian"
+    ],
     "柳儿": [
       "char.li-liu"
     ],
@@ -21514,6 +21739,9 @@
     ],
     "楚兄": [
       "char.scholar-chu"
+    ],
+    "楚濠": [
+      "char.chu-hao-shushui"
     ],
     "槐儿": [
       "char.li-huai"
@@ -21682,6 +21910,9 @@
     ],
     "窍穴": [
       "cult.qi-refinement"
+    ],
+    "窦阳": [
+      "char.dou-yang"
     ],
     "竹海": [
       "loc.bamboo-sea-grotto-heaven"
@@ -21934,6 +22165,9 @@
     ],
     "香火": [
       "concept.qiyun"
+    ],
+    "马录": [
+      "char.ma-lu-shushui"
     ],
     "马瞻": [
       "char.ma-zhan"
