@@ -3,11 +3,11 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 400,
+  "total_entries": 403,
   "counts_by_type": {
     "artifact": 29,
-    "character": 211,
-    "concept": 21,
+    "character": 213,
+    "concept": 22,
     "cultivation": 12,
     "faction": 49,
     "idiom": 11,
@@ -2311,6 +2311,35 @@
       "card": "wiki/characters/gao-xuan.md"
     },
     {
+      "id": "char.rouge-prefecture-general-ma",
+      "type": "character",
+      "zh": "马将军",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Ma Jiangjun",
+      "palladius": "Генерал Ма",
+      "ru": "Генерал Ма префектуры Румян",
+      "ru_aliases": [
+        "генерал Ма"
+      ],
+      "first_chapter": 222,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "военачальник",
+        "царство-цветных-одежд",
+        "префектура-румян"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Генерал Ма**; фамилия названа в главе 224; до того он представлен без имени. Не отождествлять с другими персонажами по фамилии Ма.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/rouge-prefecture-general-ma.md"
+    },
+    {
       "id": "idiom.clay-bodhisattva-crossing-river",
       "type": "idiom",
       "zh": "泥菩萨过江",
@@ -3056,6 +3085,7 @@
         "char.chen-pingan",
         "char.li-baoping",
         "char.qi-jingchun",
+        "concept.artifact-tiers",
         "cult.sword-cultivator"
       ],
       "card": "wiki/artifacts/sword-nurturing-gourd.md"
@@ -7986,7 +8016,9 @@
       "links_to": [
         "char.scholar-chu"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.liu-gaohua-sister"
+      ],
       "card": "wiki/characters/scholar-liu.md"
     },
     {
@@ -8018,6 +8050,7 @@
         "loc.white-emperor-city"
       ],
       "referenced_by": [
+        "char.liu-gaohua-sister",
         "char.zheng-juzhong",
         "loc.white-emperor-city"
       ],
@@ -9168,7 +9201,9 @@
         "char.fu-nanhua",
         "loc.old-dragon-city"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "concept.artifact-tiers"
+      ],
       "card": "wiki/artifacts/old-dragon-rain-pendant.md"
     },
     {
@@ -10680,6 +10715,49 @@
       ],
       "referenced_by": [],
       "card": "wiki/locations/five-colored-world.md"
+    },
+    {
+      "id": "concept.artifact-tiers",
+      "type": "concept",
+      "zh": "法宝品阶",
+      "zh_aliases": [
+        "匠器",
+        "重器",
+        "灵器",
+        "法器",
+        "仙兵"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fabao Pinjie",
+      "palladius": "Разряды артефактов",
+      "ru": "Разряды артефактов",
+      "ru_aliases": [
+        "изделие мастера",
+        "ценное орудие",
+        "духовный артефакт",
+        "магический артефакт",
+        "бессмертное оружие"
+      ],
+      "first_chapter": 225,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакты",
+        "культивация",
+        "иерархия"
+      ],
+      "translation_rule": "## Правила перевода\n\nВ объяснении главы 225 различать **изделия мастеров** (`匠器`), **ценные орудия** (`重器`), **духовные артефакты** (`灵器`), **магические артефакты** (`法器`) и **бессмертное оружие** (`仙兵`). Общий термин `法宝` можно передавать как «артефакт» или «сокровище»; он не равнозначен конкретному разряду `法器`.",
+      "links_to": [
+        "art.old-dragon-rain-pendant",
+        "art.shanxiao-pot",
+        "art.sword-nurturing-gourd"
+      ],
+      "referenced_by": [],
+      "card": "wiki/concepts/artifact-tiers.md"
     },
     {
       "id": "con.river-of-time",
@@ -12307,6 +12385,39 @@
         "loc.old-locust-tree"
       ],
       "card": "wiki/characters/old-man-yao.md"
+    },
+    {
+      "id": "char.liu-gaohua-sister",
+      "type": "character",
+      "zh": "刘姑娘",
+      "zh_aliases": [
+        "刘高华姐姐"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Guniang",
+      "palladius": "Госпожа Лю",
+      "ru": "Старшая сестра Лю Гаохуа",
+      "ru_aliases": [
+        "госпожа Лю"
+      ],
+      "first_chapter": 224,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство-цветных-одежд",
+        "префектура-румян"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Госпожа Лю** или **старшая сестра Лю Гаохуа**. Её личное имя в главах 224–226 не раскрыто. Не путать её фамилию `刘` с фамилией книжника Лю Чичэна `柳`.",
+      "links_to": [
+        "char.liu-chicheng",
+        "char.scholar-liu"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/liu-gaohua-sister.md"
     },
     {
       "id": "char.old-deaf-sword-immortal",
@@ -16000,7 +16111,9 @@
         "char.song-jixin",
         "loc.old-dragon-city"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "concept.artifact-tiers"
+      ],
       "card": "wiki/artifacts/shanxiao-pot.md"
     },
     {
