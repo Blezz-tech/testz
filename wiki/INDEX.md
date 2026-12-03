@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 419.**
+**Всего статей: 428.**
 
-## Персонажи (225)
+## Персонажи (228)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -33,6 +33,7 @@
 | [Генерал Ма префектуры Румян](characters/rouge-prefecture-general-ma.md) | `马将军` | 222 |
 | [Го Чжуцзю](characters/guo-zhujiu.md) | `郭竹酒 / 竹酒` | 584 |
 | [Горный бог Цинь](characters/mountain-god-qin.md) | `秦山神 / 淫祠山神` | 216 |
+| [Господин Рыбак](characters/fisherman-rouge.md) | `渔翁先生` | 233 |
 | [Госпожа Великой Ли](characters/great-li-empress.md) | `大骊娘娘 / 娘娘 / 宋睦之母` | 89 |
 | [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 17 |
 | [Госпожа Скорпион](characters/scorpion-lady.md) | `蛇蝎夫人` | 222 |
@@ -190,8 +191,9 @@
 | [Цюши](characters/qiushi.md) | `秋实` | 207 |
 | [Чёрная змея и белая питонша](characters/black-snake-and-white-python.md) | `黑蛇白蟒 / 墨蛟 / 白蟒 / 孽畜` | 98 |
 | [Чжан Шаньфэн](characters/zhang-shanfeng.md) | `张山峰 / 张道人 / 张山` | 209 |
-| [Чжао Луань](characters/zhao-luan.md) | `赵鸾` | 471 |
+| [Чжао Луань](characters/zhao-luan.md) | `赵鸾 / 鸾鸾` | 233 |
 | [Чжао Лю](characters/zhao-liu.md) | `赵鎏` | 218 |
+| [Чжао Шуся](characters/zhao-shuxia.md) | `赵树下` | 233 |
 | [Чжао Яо](characters/zhao-yao.md) | `赵繇 / 繇儿` | 6 |
 | [Чжигуй](characters/zhigui.md) | `稚圭 / 王朱 / 朱珠` | 1 |
 | [Чжоу Ми](characters/zhou-mi.md) | `周密 / 老书虫` | 626 |
@@ -228,6 +230,7 @@
 | [Ши Жоу](characters/shi-rou.md) | `石柔 / 石柔姐姐` | 386 |
 | [Ши Чуньцзя](characters/shi-chunjia.md) | `石春嘉 / 小石头` | 71 |
 | [Шэнь Вэнь](characters/shen-wen.md) | `沈温 / 胭脂郡城隍 / 金城隍` | 226 |
+| [Юань Тяньди](characters/yuan-tiandi.md) | `元田地` | 230 |
 | [Юй Лу](characters/yu-lu.md) | `于禄 / 余士禄 / 卢氏太子` | 131 |
 | [Юй Сюань](characters/yu-xuan.md) | `于玄 / 玄符真人` | 176 |
 | [Юй Цзюаньфу](characters/yu-juanfu.md) | `郁狷夫` | 600 |
@@ -254,13 +257,14 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (50)
+## Фракции, империи и секты (51)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
 | [Академия Горного Обрыва](factions/mountain-cliff-academy.md) | `山崖书院` | 13 |
 | [Академия Лесного Оленя](factions/deer-forest-academy.md) | `林鹿书院` | 188 |
 | [Академия Созерцания Озера](factions/lake-view-academy.md) | `观湖书院` | 41 |
+| [Башня Купленного ларца](factions/maidu-assassins.md) | `买椟楼` | 222 |
 | [Беседка Бамбукового Листа](factions/bamboo-leaf-pavilion.md) | `竹叶亭 / 甲字高手 / 谍子` | 93 |
 | [Беседка Зелёного Бамбука](factions/green-bamboo-pavilion.md) | `绿竹亭 / 大骊绿竹亭 / 丙等死士` | 131 |
 | [Великая Ли](factions/great-li-empire.md) | `大骊王朝 / 大骊` | 13 |
@@ -309,7 +313,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (65)
+## Миры, континенты и локации (68)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -319,6 +323,7 @@
 | [Великая стена мечевой ци](locations/sword-qi-great-wall.md) | `剑气长城` | 112 |
 | [Восточный материк Драгоценного Сосуда](locations/eastern-treasured-vial-continent.md) | `东宝瓶洲 / 宝瓶洲` | 13 |
 | [Гора Даосюань](locations/daoxuan-mountain.md) | `倒悬山` | 16 |
+| [Гора Дилун](locations/dilong-mountain.md) | `地龙山` | 235 |
 | [Гора Дракона и Тигра](locations/dragon-tiger-mountain.md) | `龙虎山` | 96 |
 | [Гора Драконьего Хребта](locations/longji-mountain.md) | `龙脊山 / 甲六山 / 斩龙台` | 75 |
 | [Гора Железного Дерева](locations/tieshu-mountain.md) | `铁树山 / 铁树山` | 162 |
@@ -377,9 +382,11 @@
 | [Усадьба Мечевых Вод](locations/sword-water-manor.md) | `剑水山庄` | 237 |
 | [Фуяо](locations/fuyao-continent.md) | `扶摇洲` | 259 |
 | [Фэнъян](locations/fengyang-city.md) | `丰阳 / 丰阳城` | 176 |
+| [Царство Лазурного Луана](locations/qingluan-nation.md) | `青鸾国` | 226 |
+| [Царство Шушуй](locations/shushui-nation.md) | `梳水国` | 235 |
 | [Южный Посо](locations/southern-posha-continent.md) | `南婆娑洲` | 184 |
 
-## Концепты и устройство мира (22)
+## Концепты и устройство мира (23)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -402,11 +409,12 @@
 | [Разряды артефактов](concepts/artifact-tiers.md) | `法宝品阶 / 匠器 / 重器 / 灵器` | 225 |
 | [Река Времени](concepts/river-of-time.md) | `光阴长河` | 24 |
 | [Сезонные облавы и сигнальные башни](concepts/seasonal-hunts.md) | `春蒐夏苗秋狝冬狩 / 春蒐 / 烽燧 / 太平火` | 105 |
+| [Сердцевина учёного духа](concepts/scholar-spirit-core.md) | `文胆 / 金身文胆` | 233 |
 | [Судьбоносная удача и благовония веры](concepts/qiyun.md) | `气运 / 香火 / 山水神灵 / 金身` | 0 |
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (32)
+## Артефакты и снаряжение (33)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -440,6 +448,7 @@
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
+| [Чашечка для кистей Госпожи Скорпион](artifacts/scorpion-brush-washer.md) | `粉瓷笔洗` | 234 |
 | [Чуи и Шиу](artifacts/chuyi-and-shiwu.md) | `初一 / 十五 / 初一 / 十五 / 飞剑初一十五` | 185 |
 | [Шкатулка-тайник](artifacts/fangcun-storage.md) | `方寸物 / 方寸宝物 / 方寸物里头 / 那个方寸物` | 152 |
 
