@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "total_entities": 403,
+  "total_entities": 410,
   "counts_by_type": {
-    "artifact": 29,
-    "character": 213,
+    "artifact": 30,
+    "character": 218,
     "concept": 22,
     "cultivation": 12,
-    "faction": 49,
+    "faction": 50,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -1105,6 +1105,36 @@
       "referenced_by": [
         "char.li-xisheng"
       ]
+    },
+    "artifact.ice-rice-bracelet": {
+      "id": "artifact.ice-rice-bracelet",
+      "type": "artifact",
+      "zh": "冰糯",
+      "zh_aliases": [],
+      "pinyin": "Bingnuo",
+      "palladius": "Ледяной рис",
+      "ru": "Браслет «Ледяной рис»",
+      "ru_aliases": [
+        "Ледяной рис",
+        "зелёный браслет"
+      ],
+      "first_chapter": 228,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "браслет",
+        "духовный-артефакт",
+        "префектура-румян"
+      ],
+      "path": "wiki/artifacts/ice-rice-bracelet.md",
+      "links_to": [
+        "char.rouge-white-ghost"
+      ],
+      "referenced_by": []
     },
     "artifact.kun-ship": {
       "id": "artifact.kun-ship",
@@ -2909,6 +2939,35 @@
         "loc.post-station-pillow"
       ]
     },
+    "char.chongmiao-daoist": {
+      "id": "char.chongmiao-daoist",
+      "type": "character",
+      "zh": "崇妙道人",
+      "zh_aliases": [
+        "崇妙"
+      ],
+      "pinyin": "Chongmiao Daoren",
+      "palladius": "Даос Чунмяо",
+      "ru": "Даос Чунмяо",
+      "ru_aliases": [
+        "Чунмяо"
+      ],
+      "first_chapter": 229,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даос",
+        "префектура-румян",
+        "талисманы"
+      ],
+      "path": "wiki/characters/chongmiao-daoist.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.chunshui": {
       "id": "char.chunshui",
       "type": "character",
@@ -4315,6 +4374,38 @@
         "char.li-tuanjing",
         "char.su-jia",
         "fac.wind-thunder-garden"
+      ]
+    },
+    "char.huang-immortal-rouge": {
+      "id": "char.huang-immortal-rouge",
+      "type": "character",
+      "zh": "黄老",
+      "zh_aliases": [
+        "老神仙"
+      ],
+      "pinyin": "Huang Lao",
+      "palladius": "Старший Хуан",
+      "ru": "Старший Хуан из префектуры Румян",
+      "ru_aliases": [
+        "старый бессмертный",
+        "старший Хуан"
+      ],
+      "first_chapter": 221,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "практик-ци",
+        "префектура-румян",
+        "бумажные-красавицы"
+      ],
+      "path": "wiki/characters/huang-immortal-rouge.md",
+      "links_to": [],
+      "referenced_by": [
+        "char.rouge-white-ghost"
       ]
     },
     "char.hulyu-yinzi": {
@@ -7441,6 +7532,37 @@
       "links_to": [],
       "referenced_by": []
     },
+    "char.rouge-white-ghost": {
+      "id": "char.rouge-white-ghost",
+      "type": "character",
+      "zh": "枯骨艳鬼",
+      "zh_aliases": [],
+      "pinyin": "Kuguyan Gui",
+      "palladius": "Костяная красавица-призрак",
+      "ru": "Костяная красавица-призрак",
+      "ru_aliases": [
+        "женщина в белом"
+      ],
+      "first_chapter": 222,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "призрак",
+        "префектура-румян",
+        "талисманы"
+      ],
+      "path": "wiki/characters/rouge-white-ghost.md",
+      "links_to": [
+        "char.huang-immortal-rouge"
+      ],
+      "referenced_by": [
+        "artifact.ice-rice-bracelet"
+      ]
+    },
     "char.ruan-xiu": {
       "id": "char.ruan-xiu",
       "type": "character",
@@ -7763,6 +7885,37 @@
         "char.cui-dongshan",
         "loc.sword-qi-great-wall"
       ],
+      "referenced_by": []
+    },
+    "char.shen-wen": {
+      "id": "char.shen-wen",
+      "type": "character",
+      "zh": "沈温",
+      "zh_aliases": [
+        "胭脂郡城隍",
+        "金城隍"
+      ],
+      "pinyin": "Shen Wen",
+      "palladius": "Шэнь Вэнь",
+      "ru": "Шэнь Вэнь",
+      "ru_aliases": [
+        "городской бог префектуры Румян",
+        "Золотой городской бог"
+      ],
+      "first_chapter": 226,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "городской-бог",
+        "префектура-румян",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/characters/shen-wen.md",
+      "links_to": [],
       "referenced_by": []
     },
     "char.shi-chunjia": {
@@ -9172,6 +9325,34 @@
         "loc.peach-leaf-alley"
       ]
     },
+    "char.xiping": {
+      "id": "char.xiping",
+      "type": "character",
+      "zh": "熙平",
+      "zh_aliases": [],
+      "pinyin": "Xiping",
+      "palladius": "Сипин",
+      "ru": "Сипин",
+      "ru_aliases": [
+        "ученик Чжао Лю"
+      ],
+      "first_chapter": 218,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "секта-божественного-эдикта"
+      ],
+      "path": "wiki/characters/xiping.md",
+      "links_to": [
+        "char.zhao-liu"
+      ],
+      "referenced_by": []
+    },
     "char.xu-hunran": {
       "id": "char.xu-hunran",
       "type": "character",
@@ -9905,6 +10086,7 @@
         "fac.divine-edict-sect"
       ],
       "referenced_by": [
+        "char.xiping",
         "char.yang-huang"
       ]
     },
@@ -14638,6 +14820,32 @@
         "loc.mountains-near-town"
       ]
     },
+    "faction.lingxi-school": {
+      "id": "faction.lingxi-school",
+      "type": "faction",
+      "zh": "灵犀派",
+      "zh_aliases": [],
+      "pinyin": "Lingxi Pai",
+      "palladius": "Школа Линси",
+      "ru": "Школа Линси",
+      "ru_aliases": [
+        "Линси"
+      ],
+      "first_chapter": 229,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "школа",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/factions/lingxi-school.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "faction.travel-bundle-shop": {
       "id": "faction.travel-bundle-shop",
       "type": "faction",
@@ -18353,6 +18561,9 @@
     "绣花江水神": [
       "char.xuhua-river-god"
     ],
+    "胭脂郡城隍": [
+      "char.shen-wen"
+    ],
     "苏稼苏仙子": [
       "char.su-jia"
     ],
@@ -18575,6 +18786,9 @@
     "岁岁平安": [
       "idiom.suisui-pingan"
     ],
+    "崇妙道人": [
+      "char.chongmiao-daoist"
+    ],
     "崔老爷子": [
       "char.cui-cheng"
     ],
@@ -18637,6 +18851,9 @@
     ],
     "林鹿书院": [
       "faction.deer-forest-academy"
+    ],
+    "枯骨艳鬼": [
+      "char.rouge-white-ghost"
     ],
     "梁上君子": [
       "char.aliang"
@@ -19394,6 +19611,9 @@
     "湖山派": [
       "fac.lake-mountain-school"
     ],
+    "灵犀派": [
+      "faction.lingxi-school"
+    ],
     "灵韵派": [
       "fac.lingyun-school"
     ],
@@ -19550,6 +19770,9 @@
     "老瞎子": [
       "char.old-blind-man"
     ],
+    "老神仙": [
+      "char.huang-immortal-rouge"
+    ],
     "老秀才": [
       "char.scholarly-sage"
     ],
@@ -19681,6 +19904,9 @@
     ],
     "野夫关": [
       "loc.efuguan-pass"
+    ],
+    "金城隍": [
+      "char.shen-wen"
     ],
     "金甲洲": [
       "loc.golden-armor-continent"
@@ -19970,6 +20196,9 @@
     "农家": [
       "cult.hundred-schools"
     ],
+    "冰糯": [
+      "artifact.ice-rice-bracelet"
+    ],
     "刘兄": [
       "char.scholar-liu"
     ],
@@ -20174,6 +20403,9 @@
     "岳字": [
       "concept.mountain-opening-talismans"
     ],
+    "崇妙": [
+      "char.chongmiao-daoist"
+    ],
     "崔瀺": [
       "char.cui-chan"
     ],
@@ -20375,6 +20607,9 @@
     "江神": [
       "char.xuhua-river-god"
     ],
+    "沈温": [
+      "char.shen-wen"
+    ],
     "河婆": [
       "char.river-hag"
     ],
@@ -20404,6 +20639,9 @@
     ],
     "烽燧": [
       "concept.seasonal-hunts"
+    ],
+    "熙平": [
+      "char.xiping"
     ],
     "牌坊": [
       "loc.twelve-legged-archway"
@@ -20776,6 +21014,9 @@
     ],
     "黄河": [
       "char.huang-he-swordsman"
+    ],
+    "黄老": [
+      "char.huang-immortal-rouge"
     ],
     "齐师": [
       "char.qi-jingchun"

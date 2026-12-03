@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 403.**
+**Всего статей: 410.**
 
-## Персонажи (213)
+## Персонажи (218)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -41,6 +41,7 @@
 | [Госпожа Чу](characters/lady-chu.md) | `楚夫人 / 嫁衣女鬼` | 124 |
 | [Гу Цань](characters/gu-can.md) | `顾璨 / 小璨 / 顾小子` | 243 |
 | [Даос Белого Оленя](characters/white-deer-daoist.md) | `白鹿道人` | 216 |
+| [Даос Чунмяо](characters/chongmiao-daoist.md) | `崇妙道人 / 崇妙` | 229 |
 | [Дин Ин](characters/ding-ying.md) | `丁婴 / 丁老魔` | 310 |
 | [Ду Мао](characters/du-mao.md) | `杜懋 / 杜懋老祖` | 367 |
 | [Дун Буде](characters/dong-bude.md) | `董不得` | 575 |
@@ -60,6 +61,7 @@
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
 | [Истинный человек Огненный Дракон](characters/fire-dragon-zhiren.md) | `火龙真人` | 219 |
 | [Книжник Чу](characters/scholar-chu.md) | `楚姓书生 / 楚兄` | 214 |
+| [Костяная красавица-призрак](characters/rouge-white-ghost.md) | `枯骨艳鬼` | 222 |
 | [Ланчжун Хань](characters/han-langzhong.md) | `韩郎中 / 老灯笼 / 青衫老人 / 礼部郎中` | 124 |
 | [Ли Баопин](characters/li-baoping.md) | `李宝瓶 / 宝瓶` | 71 |
 | [Ли Баочжэнь](characters/li-baozhen.md) | `李宝箴 / 宝箴` | 127 |
@@ -113,10 +115,12 @@
 | [Се Гоу](characters/xie-gou.md) | `谢狗 / 白景 / 朝晕 / 耀灵` | 928 |
 | [Се Линъюэ](characters/xie-lingyue.md) | `谢灵越 / 谢谢 / 谢姑娘` | 131 |
 | [Се Ши](characters/xie-shi.md) | `谢实` | 24 |
+| [Сипин](characters/xiping.md) | `熙平` | 218 |
 | [Слепой даос](characters/blind-daoist.md) | `目盲老道 / 目盲道人 / 老道人 / 牛鼻子老道` | 122 |
 | [Старик Ян](characters/old-man-yang.md) | `杨老头 / 杨掌柜 / 药铺杨老头` | 50 |
 | [Старик Яо](characters/old-man-yao.md) | `姚老头 / 老姚 / 姚师傅` | 1 |
 | [Старшая сестра Лю Гаохуа](characters/liu-gaohua-sister.md) | `刘姑娘 / 刘高华姐姐` | 224 |
+| [Старший Хуан из префектуры Румян](characters/huang-immortal-rouge.md) | `黄老 / 老神仙` | 221 |
 | [Старый Глухой](characters/old-deaf-sword-immortal.md) | `老聋儿` | 598 |
 | [Старый Слепец](characters/old-blind-man.md) | `老瞎子` | 123 |
 | [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎 / 程水东` | 135 |
@@ -216,6 +220,7 @@
 | [Шао Юньянь](characters/shao-yunyan.md) | `邵云岩` | 599 |
 | [Ши Жоу](characters/shi-rou.md) | `石柔 / 石柔姐姐` | 386 |
 | [Ши Чуньцзя](characters/shi-chunjia.md) | `石春嘉 / 小石头` | 71 |
+| [Шэнь Вэнь](characters/shen-wen.md) | `沈温 / 胭脂郡城隍 / 金城隍` | 226 |
 | [Юй Лу](characters/yu-lu.md) | `于禄 / 余士禄 / 卢氏太子` | 131 |
 | [Юй Сюань](characters/yu-xuan.md) | `于玄 / 玄符真人` | 176 |
 | [Юй Цзюаньфу](characters/yu-juanfu.md) | `郁狷夫` | 600 |
@@ -242,7 +247,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (49)
+## Фракции, империи и секты (50)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -293,6 +298,7 @@
 | [Школа Бамбуковой Ветви](factions/bamboo-branch-school.md) | `竹枝派` | 1013 |
 | [Школа Духовной Грации](factions/lingyun-school.md) | `灵韵派` | 139 |
 | [Школа Золотых Врат](factions/golden-gate-school.md) | `金阙派` | 1016 |
+| [Школа Линси](factions/lingxi-school.md) | `灵犀派` | 229 |
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
@@ -393,7 +399,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (29)
+## Артефакты и снаряжение (30)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -403,6 +409,7 @@
 | [«Рассекающая воду круча»](artifacts/shuduan-cliff.md) | `断水大崖 / 蠹鱼 / 书铺孤本` | 106 |
 | [«Свиток, осеняющий благостью духов и чудищ»](artifacts/zebei-scroll.md) | `泽被精怪图 / 《泽被精怪图》` | 133 |
 | [Белая чаша](artifacts/white-bowl.md) | `白碗 / 大白碗` | 18 |
+| [Браслет «Ледяной рис»](artifacts/ice-rice-bracelet.md) | `冰糯` | 228 |
 | [Ветер и снег — малое шило](artifacts/fengxue-xiaozhui.md) | `风雪小锥` | 192 |
 | [Вспышка молнии](artifacts/lightning-flash-sword.md) | `电掣` | 213 |
 | [Горлянка для взращивания меча](artifacts/sword-nurturing-gourd.md) | `养剑葫 / 葫芦` | 57 |
