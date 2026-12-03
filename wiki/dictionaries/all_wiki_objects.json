@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 410,
+  "total_entries": 419,
   "counts_by_type": {
-    "artifact": 30,
-    "character": 218,
+    "artifact": 32,
+    "character": 225,
     "concept": 22,
     "cultivation": 12,
     "faction": 50,
@@ -1802,6 +1802,36 @@
         "char.lady-chu"
       ],
       "card": "wiki/characters/xuhua-river-god.md"
+    },
+    {
+      "id": "char.dou-warrior-rouge",
+      "type": "character",
+      "zh": "窦姓武人",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dou Xing Wuren",
+      "palladius": "Воин Доу",
+      "ru": "Воин Доу из префектуры Румян",
+      "ru_aliases": [
+        "саблист Доу",
+        "воин Доу"
+      ],
+      "first_chapter": 232,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "воин",
+        "сабля",
+        "префектура-румян"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Воин Доу**, или **саблист Доу**; фамилия впервые названа в главе 232.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/dou-warrior-rouge.md"
     },
     {
       "id": "loc.eastern-treasured-vial-continent",
@@ -7833,6 +7863,38 @@
       "card": "wiki/characters/liu-baqiao.md"
     },
     {
+      "id": "char.liu-gaoxin",
+      "type": "character",
+      "zh": "刘高馨",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Gaoxin",
+      "palladius": "Лю Гаосинь",
+      "ru": "Лю Гаосинь",
+      "ru_aliases": [
+        "девушка с серебряными колокольчиками",
+        "младшая дочь правителя Лю"
+      ],
+      "first_chapter": 227,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "префектура-румян",
+        "колокольчики",
+        "ученица"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Лю Гаосинь** — имя названо в главе 230. До этого — девушка с серебряными колокольчиками. Её имя похоже по звучанию на слово «радость», но пишется со знаком «благоухание». Не путать со [старшей сестрой](liu-gaohua-sister.md).",
+      "links_to": [
+        "char.liu-gaohua-sister"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/liu-gaoxin.md"
+    },
+    {
       "id": "char.liu-laocheng",
       "type": "character",
       "zh": "刘老成",
@@ -8909,6 +8971,35 @@
         "loc.sword-qi-great-wall"
       ],
       "card": "wiki/characters/mi-yu.md"
+    },
+    {
+      "id": "char.zhao-residence-young-master",
+      "type": "character",
+      "zh": "赵府公子哥",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhao Fu Gongzige",
+      "palladius": "Молодой господин из усадьбы Чжао",
+      "ru": "Молодой господин из усадьбы Чжао",
+      "ru_aliases": [
+        "господин в белом из усадьбы Чжао"
+      ],
+      "first_chapter": 232,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "префектура-румян",
+        "демонический-путь",
+        "усадьба-чжао"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Молодой господин в белом из усадьбы Чжао**; личное имя и точное родство не раскрыты. Не путать с Чжао Лю из Секты Божественного Эдикта.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/zhao-residence-young-master.md"
     },
     {
       "id": "concept.mountain-seals",
@@ -10114,6 +10205,37 @@
       "card": "wiki/locations/peach-leaf-alley.md"
     },
     {
+      "id": "artifact.rouge-city-god-seal",
+      "type": "artifact",
+      "zh": "彩衣国胭脂郡城隍显佑伯印",
+      "zh_aliases": [
+        "城隍显佑伯印"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Caiyi Guo Yanzhi Jun Chenghuang Xianyou Bo Yin",
+      "palladius": "Печать благодетельного графа",
+      "ru": "Печать благодетельного графа — городского бога префектуры Румян",
+      "ru_aliases": [
+        "печать городского бога префектуры Румян"
+      ],
+      "first_chapter": 227,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "печать",
+        "городской-бог",
+        "небесный-наставник"
+      ],
+      "translation_rule": "## Правила перевода\n\nПолное имя: **«Печать благодетельного графа — городского бога префектуры Румян Царства Цветных Одежд»**. Не путать её с внешней железной чиновничьей печатью, скрывавшей деревянную коробочку.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/rouge-city-god-seal.md"
+    },
+    {
       "id": "art.hero-gall",
       "type": "artifact",
       "zh": "英雄胆",
@@ -10458,6 +10580,38 @@
         "media.author"
       ],
       "card": "wiki/idioms/daoli-and-benxin.md"
+    },
+    {
+      "id": "char.rouge-governor-liu",
+      "type": "character",
+      "zh": "刘郡守",
+      "zh_aliases": [
+        "刘太守"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Junshou",
+      "palladius": "Правитель Лю",
+      "ru": "Правитель префектуры Румян Лю",
+      "ru_aliases": [
+        "правитель Лю",
+        "отец Лю Гаохуа"
+      ],
+      "first_chapter": 221,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "чиновник",
+        "префектура-румян",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Правитель Лю**; в этих главах назван по фамилии и должности. Отец Лю Гаохуа, его старшей сестры и Лю Гаосинь. Не путать с книжником Лю Чичэном, чья фамилия записывается другим иероглифом.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/rouge-governor-liu.md"
     },
     {
       "id": "loc.dragon-spring-prefecture",
@@ -12283,6 +12437,36 @@
       "card": "wiki/characters/blind-daoist.md"
     },
     {
+      "id": "char.song-adviser-rouge",
+      "type": "character",
+      "zh": "宋叔叔",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Song Shushu",
+      "palladius": "Дядюшка Сун",
+      "ru": "Советник Сун",
+      "ru_aliases": [
+        "дядюшка Сун",
+        "старый советник правителя Лю"
+      ],
+      "first_chapter": 229,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "чиновник",
+        "префектура-румян",
+        "наставник"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Советник Сун**, в обращении детей правителя — **дядюшка Сун**. Фамилия названа в главе 230; ранее он представлен как пожилой советник. Личное имя не раскрыто.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/song-adviser-rouge.md"
+    },
+    {
       "id": "loc.middle-earth-continent",
       "type": "location",
       "zh": "中土神洲",
@@ -12542,7 +12726,9 @@
         "char.liu-chicheng",
         "char.scholar-liu"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.liu-gaoxin"
+      ],
       "card": "wiki/characters/liu-gaohua-sister.md"
     },
     {
@@ -12550,7 +12736,9 @@
       "type": "character",
       "zh": "黄老",
       "zh_aliases": [
-        "老神仙"
+        "老神仙",
+        "琉璃仙翁",
+        "陈老儿"
       ],
       "unindexed_zh_aliases": [],
       "pinyin": "Huang Lao",
@@ -12613,6 +12801,37 @@
         "char.old-blind-man"
       ],
       "card": "wiki/characters/old-deaf-sword-immortal.md"
+    },
+    {
+      "id": "char.mi-old-demon",
+      "type": "character",
+      "zh": "米老魔",
+      "zh_aliases": [
+        "米掌柜"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Mi Laomo",
+      "palladius": "Старый демон Ми",
+      "ru": "Старый демон Ми",
+      "ru_aliases": [
+        "хозяин рисовой лавки Ми"
+      ],
+      "first_chapter": 229,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "демонический-путь",
+        "префектура-румян",
+        "заговор"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Старый демон Ми**, хозяин рисовой лавки. Имя и прежняя жизнь не раскрыты. Не путать с другими носителями фамилии Ми.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/mi-old-demon.md"
     },
     {
       "id": "loc.old-dragon-city",
@@ -12751,6 +12970,36 @@
         "loc.fengya-county"
       ],
       "card": "wiki/characters/old-flood-dragon.md"
+    },
+    {
+      "id": "artifact.liuli-immortal-cup",
+      "type": "artifact",
+      "zh": "琉璃盏",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liuli Zhan",
+      "palladius": "Стеклянная чаша Люли",
+      "ru": "Стеклянная чаша Люли",
+      "ru_aliases": [
+        "чаша бессмертного",
+        "стеклянная чаша"
+      ],
+      "first_chapter": 230,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "чаша",
+        "бессмертные",
+        "префектура-румян"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Стеклянная чаша**, сокровище Бессмертного Старца Люли. Название его прозвища связано со словом «стекло», но он и предмет — разные объекты.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/liuli-immortal-cup.md"
     },
     {
       "id": "cult.hundred-schools",
@@ -13577,6 +13826,35 @@
         "char.cui-cheng"
       ],
       "card": "wiki/characters/sun-shujian.md"
+    },
+    {
+      "id": "char.rouge-plot-couple",
+      "type": "character",
+      "zh": "米铺夫妇",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Mi Pu Fufu",
+      "palladius": "Супруги в рисовой лавке",
+      "ru": "Супруги-заговорщики в префектуре Румян",
+      "ru_aliases": [
+        "супруги в рисовой лавке"
+      ],
+      "first_chapter": 230,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "демонический-путь",
+        "заговор",
+        "префектура-румян"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Супруги**, приехавшие к хозяину рисовой лавки. Их личные имена в главах 230–231 не названы. Женщина носит несколько сменных личин, мужчина постоянно ест и пьёт; не принимать искусственные лица за её истинную внешность.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/rouge-plot-couple.md"
     },
     {
       "id": "char.mohist-gatekeeper",
