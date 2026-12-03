@@ -3,13 +3,13 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 403,
+  "total_entries": 410,
   "counts_by_type": {
-    "artifact": 29,
-    "character": 213,
+    "artifact": 30,
+    "character": 218,
     "concept": 22,
     "cultivation": 12,
-    "faction": 49,
+    "faction": 50,
     "idiom": 11,
     "location": 65,
     "media": 2
@@ -1252,6 +1252,38 @@
         "loc.sui-mountain"
       ],
       "card": "wiki/concepts/mountain-and-river-gods.md"
+    },
+    {
+      "id": "artifact.ice-rice-bracelet",
+      "type": "artifact",
+      "zh": "冰糯",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Bingnuo",
+      "palladius": "Ледяной рис",
+      "ru": "Браслет «Ледяной рис»",
+      "ru_aliases": [
+        "Ледяной рис",
+        "зелёный браслет"
+      ],
+      "first_chapter": 228,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "браслет",
+        "духовный-артефакт",
+        "префектура-румян"
+      ],
+      "translation_rule": "## Правила перевода\n\n**«Ледяной рис»** — имя зелёного защитного браслета; не путать с алым наступательным мечом его владелицы.",
+      "links_to": [
+        "char.rouge-white-ghost"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/ice-rice-bracelet.md"
     },
     {
       "id": "cult.buddhism",
@@ -4227,6 +4259,37 @@
       "card": "wiki/characters/white-deer-daoist.md"
     },
     {
+      "id": "char.chongmiao-daoist",
+      "type": "character",
+      "zh": "崇妙道人",
+      "zh_aliases": [
+        "崇妙"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chongmiao Daoren",
+      "palladius": "Даос Чунмяо",
+      "ru": "Даос Чунмяо",
+      "ru_aliases": [
+        "Чунмяо"
+      ],
+      "first_chapter": 229,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даос",
+        "префектура-румян",
+        "талисманы"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Даос Чунмяо**, даосское прозвание; не добавлять не названное в главе личное имя.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/chongmiao-daoist.md"
+    },
+    {
       "id": "cult.daoism",
       "type": "cultivation",
       "zh": "道家",
@@ -6571,6 +6634,39 @@
         "loc.mountains-near-town"
       ],
       "card": "wiki/artifacts/kun-ship.md"
+    },
+    {
+      "id": "char.rouge-white-ghost",
+      "type": "character",
+      "zh": "枯骨艳鬼",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Kuguyan Gui",
+      "palladius": "Костяная красавица-призрак",
+      "ru": "Костяная красавица-призрак",
+      "ru_aliases": [
+        "женщина в белом"
+      ],
+      "first_chapter": 222,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "призрак",
+        "префектура-румян",
+        "талисманы"
+      ],
+      "translation_rule": "## Правила перевода\n\nВ главе 227 — **женщина в белом**; личное имя не названо. Её связь с представлением [старого бессмертного](huang-immortal-rouge.md) раскрывается лишь в главе 228.",
+      "links_to": [
+        "char.huang-immortal-rouge"
+      ],
+      "referenced_by": [
+        "artifact.ice-rice-bracelet"
+      ],
+      "card": "wiki/characters/rouge-white-ghost.md"
     },
     {
       "id": "faction.travel-bundle-shop",
@@ -12108,6 +12204,36 @@
       "card": "wiki/factions/jade-token-sect.md"
     },
     {
+      "id": "char.xiping",
+      "type": "character",
+      "zh": "熙平",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Xiping",
+      "palladius": "Сипин",
+      "ru": "Сипин",
+      "ru_aliases": [
+        "ученик Чжао Лю"
+      ],
+      "first_chapter": 218,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечник",
+        "секта-божественного-эдикта"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Сипин** — имя ученика Чжао Лю впервые произнесено в главе 229; прежде он описан как молодой мечник с колокольчиком. Фамилия в этих главах не названа.",
+      "links_to": [
+        "char.zhao-liu"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/xiping.md"
+    },
+    {
       "id": "char.blind-daoist",
       "type": "character",
       "zh": "目盲老道",
@@ -12418,6 +12544,40 @@
       ],
       "referenced_by": [],
       "card": "wiki/characters/liu-gaohua-sister.md"
+    },
+    {
+      "id": "char.huang-immortal-rouge",
+      "type": "character",
+      "zh": "黄老",
+      "zh_aliases": [
+        "老神仙"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Huang Lao",
+      "palladius": "Старший Хуан",
+      "ru": "Старший Хуан из префектуры Румян",
+      "ru_aliases": [
+        "старый бессмертный",
+        "старший Хуан"
+      ],
+      "first_chapter": 221,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "практик-ци",
+        "префектура-румян",
+        "бумажные-красавицы"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Старый бессмертный** — как его называют в главах 221–228. Фамилия Хуан впервые звучит в главе 229 в обращении генерала Ма; не раскрывать её раньше. Не путать с другими персонажами по фамилии Хуан.",
+      "links_to": [],
+      "referenced_by": [
+        "char.rouge-white-ghost"
+      ],
+      "card": "wiki/characters/huang-immortal-rouge.md"
     },
     {
       "id": "char.old-deaf-sword-immortal",
@@ -16348,6 +16508,7 @@
         "fac.divine-edict-sect"
       ],
       "referenced_by": [
+        "char.xiping",
         "char.yang-huang"
       ],
       "card": "wiki/characters/zhao-liu.md"
@@ -18471,6 +18632,34 @@
       "card": "wiki/factions/golden-gate-school.md"
     },
     {
+      "id": "faction.lingxi-school",
+      "type": "faction",
+      "zh": "灵犀派",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Lingxi Pai",
+      "palladius": "Школа Линси",
+      "ru": "Школа Линси",
+      "ru_aliases": [
+        "Линси"
+      ],
+      "first_chapter": 229,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "школа",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Школа Линси** — горная школа; не подменять её названием Академии Созерцания Озера или Секты Божественного Эдикта.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/factions/lingxi-school.md"
+    },
+    {
       "id": "fac.lake-mountain-school",
       "type": "faction",
       "zh": "湖山派",
@@ -18537,6 +18726,39 @@
         "char.lu-yan"
       ],
       "card": "wiki/factions/yellow-millet-school.md"
+    },
+    {
+      "id": "char.shen-wen",
+      "type": "character",
+      "zh": "沈温",
+      "zh_aliases": [
+        "胭脂郡城隍",
+        "金城隍"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Shen Wen",
+      "palladius": "Шэнь Вэнь",
+      "ru": "Шэнь Вэнь",
+      "ru_aliases": [
+        "городской бог префектуры Румян",
+        "Золотой городской бог"
+      ],
+      "first_chapter": 226,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "городской-бог",
+        "префектура-румян",
+        "царство-цветных-одежд"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Шэнь Вэнь** — имя названо в главе 227; ранее он упоминается как городской бог префектуры Румян. **Золотой городской бог** — прозвище его позолоченной статуи.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/shen-wen.md"
     },
     {
       "id": "loc.southern-posha-continent",
