@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 489,
+  "total_entries": 493,
   "counts_by_type": {
-    "artifact": 45,
-    "character": 265,
+    "artifact": 46,
+    "character": 267,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
     "idiom": 11,
-    "location": 76,
+    "location": 77,
     "media": 2
   },
   "entries": [
@@ -1710,6 +1710,7 @@
       ],
       "referenced_by": [
         "art.heavenly-truths-swords",
+        "artifact.zhuyu-youhuang-swords",
         "char.aliang",
         "char.bai-lianshuang",
         "char.chen-pingan",
@@ -1751,6 +1752,7 @@
         "loc.moon-supporting-mountain",
         "loc.old-dragon-city",
         "loc.savage-world",
+        "loc.sword-reverence-pavilion",
         "media.novel"
       ],
       "card": "wiki/locations/sword-qi-great-wall.md"
@@ -2226,6 +2228,38 @@
       "card": "wiki/characters/second-sage.md"
     },
     {
+      "id": "char.tall-martial-goddess",
+      "type": "character",
+      "zh": "女子武神",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "nüzi wushen",
+      "palladius": "женщина — бог войны",
+      "ru": "Высокая наставница — бог войны",
+      "ru_aliases": [
+        "государственная наставница"
+      ],
+      "first_chapter": 270,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "срединный-материк",
+        "воин",
+        "главы-269-271"
+      ],
+      "translation_rule": "## Правила перевода\n\nОписательное имя: в главах 270–271 её личное имя и название династии не сообщаются. Государственная наставница — женщина и чистый воин, а не практик меча, хотя носит длинный меч.",
+      "links_to": [
+        "loc.daoxuan-mountain",
+        "loc.white-emperor-city"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/tall-martial-goddess.md"
+    },
+    {
       "id": "char.zhisheng-xianshi",
       "type": "character",
       "zh": "至圣先师",
@@ -2683,11 +2717,14 @@
         "char.chen-pingan",
         "char.dao-second-disciple",
         "char.liu-baqiao",
+        "char.lu-swordsman-crossdresser",
         "char.ning-yao",
         "char.old-man-yang",
+        "char.tall-martial-goddess",
         "fac.fuji-sect",
         "loc.eastern-treasured-vial-continent",
-        "loc.sword-qi-great-wall"
+        "loc.sword-qi-great-wall",
+        "loc.sword-reverence-pavilion"
       ],
       "card": "wiki/locations/daoxuan-mountain.md"
     },
@@ -3430,6 +3467,7 @@
       ],
       "referenced_by": [
         "char.liu-chicheng",
+        "char.tall-martial-goddess",
         "char.zheng-juzhong",
         "loc.liuli-pavilion"
       ],
@@ -8334,6 +8372,7 @@
         "art.sever-lock-talisman",
         "char.he-xiaoliang",
         "char.lu-chen-ferryman",
+        "char.lu-swordsman-crossdresser",
         "char.ning-yao",
         "char.ning-yao.cultivation",
         "char.ning-yao.relationships",
@@ -9625,6 +9664,42 @@
       "card": "wiki/artifacts/chen-pingans-swords.md"
     },
     {
+      "id": "artifact.zhuyu-youhuang-swords",
+      "type": "artifact",
+      "zh": "茱萸、幽篁",
+      "zh_aliases": [
+        "茱萸",
+        "幽篁"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhuyu, Youhuang",
+      "palladius": "Чжуюй, Юхуан",
+      "ru": "Мечи «Чжуюй» и «Юхуан»",
+      "ru_aliases": [],
+      "first_chapter": 271,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечи",
+        "великая-стена",
+        "главы-269-271"
+      ],
+      "translation_rule": "## Правила перевода\n\nНазвания передаются **«Чжуюй»** и **«Юхуан»**, не склоняются. Первое означает кизил, второе — укромную бамбуковую рощу.",
+      "links_to": [
+        "char.ning-yao",
+        "loc.sword-qi-great-wall",
+        "loc.sword-reverence-pavilion"
+      ],
+      "referenced_by": [
+        "char.ning-yao"
+      ],
+      "card": "wiki/artifacts/zhuyu-youhuang-swords.md"
+    },
+    {
       "id": "cult.sword-cultivator",
       "type": "cultivation",
       "zh": "剑客",
@@ -9787,6 +9862,41 @@
       "links_to": [],
       "referenced_by": [],
       "card": "wiki/characters/zhao-residence-young-master.md"
+    },
+    {
+      "id": "char.lu-swordsman-crossdresser",
+      "type": "character",
+      "zh": "陆氏年轻剑修",
+      "zh_aliases": [
+        "身着女装的男子"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Lu shi nianqing jianxiu",
+      "palladius": "молодой мечник рода Лу",
+      "ru": "Молодой мечник рода Лу",
+      "ru_aliases": [
+        "мужчина в женском наряде"
+      ],
+      "first_chapter": 269,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "срединный-материк",
+        "летающий-меч",
+        "главы-269-271"
+      ],
+      "translation_rule": "## Правила перевода\n\nЛичное имя в главах 269–271 не названо. Это мужчина в женском наряде из рода Лу Срединного материка; не отождествлять его без доказательств с другими персонажами по фамилии Лу. Его врождённые летающие мечи — **«Острие иглы»** и **«Кончик колоса»**.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.lu-chen",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/lu-swordsman-crossdresser.md"
     },
     {
       "id": "concept.mountain-seals",
@@ -10239,6 +10349,7 @@
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Нин Яо** — не изменяется по падежам (*с Нин Яо, к Нин Яо, о Нин Яо*). В разговоре допустимо *«госпожа Нин»*.\n- **Этимология:** имя сложено из фамилий отца (Нин) и матери (Яо) — жест примирения двух враждовавших родов, живущих на [Великой стене мечевой ци](../locations/sword-qi-great-wall.md) через две улицы друг от друга.\n- **Речь:** короткая, рубленая, без обиняков. Она **не** смягчает приговоров и не повторяет дважды. Если в русском тексте у неё появляется вводное «может быть» — это ошибка переводчика.\n- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — по имени, ровно; к старшим — уважительно, но без заискивания; к незнакомцам — на «ты» независимо от ранга (это её характерная черта).",
       "links_to": [
         "art.heavenly-truths-swords",
+        "artifact.zhuyu-youhuang-swords",
         "char.aliang",
         "char.bai-lianshuang",
         "char.chen-dui",
@@ -10264,10 +10375,12 @@
         "loc.daoxuan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.small-town",
-        "loc.sword-qi-great-wall"
+        "loc.sword-qi-great-wall",
+        "loc.sword-reverence-pavilion"
       ],
       "referenced_by": [
         "art.heavenly-truths-swords",
+        "artifact.zhuyu-youhuang-swords",
         "char.aliang",
         "char.bai-lianshuang",
         "char.chen-pingan",
@@ -10307,7 +10420,8 @@
         "loc.daoxuan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.mountains-near-town",
-        "loc.sword-qi-great-wall"
+        "loc.sword-qi-great-wall",
+        "loc.sword-reverence-pavilion"
       ],
       "card": "wiki/characters/ning-yao.md"
     },
@@ -10650,6 +10764,40 @@
       ],
       "referenced_by": [],
       "card": "wiki/factions/huangliang-pavilion.md"
+    },
+    {
+      "id": "loc.sword-reverence-pavilion",
+      "type": "location",
+      "zh": "敬剑阁",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jingjian Ge",
+      "palladius": "Цзинцзянь гэ",
+      "ru": "Павильон Почитания меча",
+      "ru_aliases": [],
+      "first_chapter": 270,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "мечи",
+        "главы-269-271"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Павильон Почитания меча** — одна из девяти даосских достопримечательностей Перевёрнутой Горы. В нём хранятся копии мечей защитников Стены, убивших демонов высших пяти пределов.",
+      "links_to": [
+        "char.ning-yao",
+        "loc.daoxuan-mountain",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [
+        "artifact.zhuyu-youhuang-swords",
+        "char.ning-yao"
+      ],
+      "card": "wiki/locations/sword-reverence-pavilion.md"
     },
     {
       "id": "fac.astronomical-bureau",
@@ -20031,6 +20179,7 @@
         "char.liu-youzhou",
         "char.liu-zhimao",
         "char.lu-chen",
+        "char.lu-swordsman-crossdresser",
         "char.lu-tai",
         "char.lu-yan",
         "char.ma-kuxuan",
