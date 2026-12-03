@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 493,
+  "total_entities": 501,
   "counts_by_type": {
-    "artifact": 46,
-    "character": 267,
+    "artifact": 48,
+    "character": 272,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
     "idiom": 11,
-    "location": 77,
+    "location": 78,
     "media": 2
   },
   "entities": {
@@ -1242,6 +1242,78 @@
       "links_to": [],
       "referenced_by": []
     },
+    "artifact.dong-ancestral-swords": {
+      "id": "artifact.dong-ancestral-swords",
+      "type": "artifact",
+      "zh": "三尸、竹箧、一丈高",
+      "zh_aliases": [
+        "三尸",
+        "竹箧",
+        "一丈高"
+      ],
+      "pinyin": "Sanshi; Zhuqie; Yizhanggao",
+      "palladius": "Три трупа; Бамбуковый короб; Высотой в чжан",
+      "ru": "Мечи предков рода Дун",
+      "ru_aliases": [
+        "Три трупа",
+        "Бамбуковый короб",
+        "Высотой в чжан"
+      ],
+      "first_chapter": 273,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "мечи",
+        "великая-стена",
+        "главы-272-274"
+      ],
+      "path": "wiki/artifacts/dong-ancestral-swords.md",
+      "links_to": [
+        "char.dong-huafu",
+        "loc.sword-qi-great-wall",
+        "loc.sword-reverence-pavilion"
+      ],
+      "referenced_by": []
+    },
+    "artifact.echo-breeze-talismans": {
+      "id": "artifact.echo-breeze-talismans",
+      "type": "artifact",
+      "zh": "天地回声符、清风拂面符",
+      "zh_aliases": [
+        "天地回声符",
+        "清风拂面符"
+      ],
+      "pinyin": "Tiandi huisheng fu; Qingfeng fumian fu",
+      "palladius": "Эхо неба и земли; Лёгкий ветер касается лица",
+      "ru": "Талисманы эха и лёгкого ветра",
+      "ru_aliases": [
+        "Эхо неба и земли",
+        "Лёгкий ветер касается лица"
+      ],
+      "first_chapter": 272,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "талисман",
+        "даосизм",
+        "главы-272-274"
+      ],
+      "path": "wiki/artifacts/echo-breeze-talismans.md",
+      "links_to": [
+        "char.daoist-child-gatekeeper",
+        "char.sword-gatekeeper-daoxuan",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": []
+    },
     "artifact.eight-liang-qi-talisman": {
       "id": "artifact.eight-liang-qi-talisman",
       "type": "artifact",
@@ -1673,7 +1745,8 @@
         "loc.sword-reverence-pavilion"
       ],
       "referenced_by": [
-        "char.ning-yao"
+        "char.ning-yao",
+        "char.ning-yao-parents"
       ]
     },
     "char.aliang": {
@@ -1769,7 +1842,10 @@
         "char.song-changjing",
         "char.song-jixin",
         "char.song-zhengchun",
+        "char.sword-gatekeeper-daoxuan",
         "char.wei-bo",
+        "char.wine-shop-master",
+        "char.xu-jia-wine-shop",
         "char.zhu-he",
         "char.zhu-lu",
         "concept.mountain-and-river-gods",
@@ -2872,6 +2948,7 @@
         "char.wu-yuan",
         "char.xie-lingyue",
         "char.xie-shi",
+        "char.xu-jia-wine-shop",
         "char.xu-yuanxia",
         "char.yan-zhuo",
         "char.yang-hua",
@@ -3894,7 +3971,41 @@
         "loc.daoxuan-mountain"
       ],
       "referenced_by": [
+        "char.daoist-child-gatekeeper",
         "loc.wind-god-island"
+      ]
+    },
+    "char.daoist-child-gatekeeper": {
+      "id": "char.daoist-child-gatekeeper",
+      "type": "character",
+      "zh": "倒悬山看门小道童",
+      "zh_aliases": [],
+      "pinyin": "Daoxuanshan kanmen xiao daotong",
+      "palladius": "маленький даос — привратник Перевёрнутой Горы",
+      "ru": "Маленький даос — привратник Перевёрнутой Горы",
+      "ru_aliases": [],
+      "first_chapter": 270,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "даосизм",
+        "главы-272-274"
+      ],
+      "path": "wiki/characters/daoist-child-gatekeeper.md",
+      "links_to": [
+        "char.dao-second-disciple",
+        "char.lu-chen",
+        "char.lu-swordsman-crossdresser",
+        "char.sword-gatekeeper-daoxuan"
+      ],
+      "referenced_by": [
+        "artifact.echo-breeze-talismans",
+        "char.sword-gatekeeper-daoxuan"
       ]
     },
     "char.die-zhang": {
@@ -4092,6 +4203,7 @@
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "artifact.dong-ancestral-swords",
         "char.chen-sanqiu",
         "char.dong-bude",
         "char.ning-yao",
@@ -7039,6 +7151,7 @@
       ],
       "referenced_by": [
         "art.sever-lock-talisman",
+        "char.daoist-child-gatekeeper",
         "char.he-xiaoliang",
         "char.lu-chen-ferryman",
         "char.lu-swordsman-crossdresser",
@@ -7118,7 +7231,9 @@
         "char.lu-chen",
         "loc.daoxuan-mountain"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.daoist-child-gatekeeper"
+      ]
     },
     "char.lu-tai": {
       "id": "char.lu-tai",
@@ -7960,6 +8075,7 @@
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.nalan-yexing",
+        "char.ning-yao-parents",
         "char.ning-yao.cultivation",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
@@ -7998,6 +8114,7 @@
         "char.master-ruan",
         "char.mi-yu",
         "char.nalan-yexing",
+        "char.ning-yao-parents",
         "char.ning-yao.cultivation",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
@@ -8019,6 +8136,37 @@
         "loc.mountains-near-town",
         "loc.sword-qi-great-wall",
         "loc.sword-reverence-pavilion"
+      ]
+    },
+    "char.ning-yao-parents": {
+      "id": "char.ning-yao-parents",
+      "type": "character",
+      "zh": "宁姚父母",
+      "zh_aliases": [],
+      "pinyin": "Ning Yao fumu",
+      "palladius": "родители Нин Яо",
+      "ru": "Родители Нин Яо",
+      "ru_aliases": [],
+      "first_chapter": 254,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена",
+        "мечи",
+        "главы-272-274"
+      ],
+      "path": "wiki/characters/ning-yao-parents.md",
+      "links_to": [
+        "artifact.zhuyu-youhuang-swords",
+        "char.ning-yao",
+        "loc.sword-reverence-pavilion"
+      ],
+      "referenced_by": [
+        "char.ning-yao"
       ]
     },
     "char.ning-yao.cultivation": {
@@ -10262,6 +10410,38 @@
         "char.cui-cheng"
       ]
     },
+    "char.sword-gatekeeper-daoxuan": {
+      "id": "char.sword-gatekeeper-daoxuan",
+      "type": "character",
+      "zh": "倒悬山抱剑看门人",
+      "zh_aliases": [],
+      "pinyin": "Daoxuanshan baojian kanmenren",
+      "palladius": "привратник с мечом",
+      "ru": "Привратник с мечом на Перевёрнутой Горе",
+      "ru_aliases": [],
+      "first_chapter": 270,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "великая-стена",
+        "главы-272-274"
+      ],
+      "path": "wiki/characters/sword-gatekeeper-daoxuan.md",
+      "links_to": [
+        "char.aliang",
+        "char.daoist-child-gatekeeper",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": [
+        "artifact.echo-breeze-talismans",
+        "char.daoist-child-gatekeeper"
+      ]
+    },
     "char.sword-spirit": {
       "id": "char.sword-spirit",
       "type": "character",
@@ -10829,6 +11009,37 @@
       "links_to": [],
       "referenced_by": []
     },
+    "char.wine-shop-master": {
+      "id": "char.wine-shop-master",
+      "type": "character",
+      "zh": "黄粱酒铺老掌柜",
+      "zh_aliases": [],
+      "pinyin": "Huangliang jiupu lao zhanggui",
+      "palladius": "старый хозяин винной лавки Жёлтого проса",
+      "ru": "Старый хозяин винной лавки Жёлтого проса",
+      "ru_aliases": [],
+      "first_chapter": 273,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "вино",
+        "главы-272-274"
+      ],
+      "path": "wiki/characters/wine-shop-master.md",
+      "links_to": [
+        "char.aliang",
+        "char.xu-jia-wine-shop",
+        "loc.yellow-millet-wine-shop"
+      ],
+      "referenced_by": [
+        "loc.yellow-millet-wine-shop"
+      ]
+    },
     "char.wu-shuangjiang": {
       "id": "char.wu-shuangjiang",
       "type": "character",
@@ -11172,6 +11383,38 @@
         "char.wang-yifu",
         "fac.bamboo-leaf-pavilion",
         "fac.great-li-empire"
+      ]
+    },
+    "char.xu-jia-wine-shop": {
+      "id": "char.xu-jia-wine-shop",
+      "type": "character",
+      "zh": "许甲",
+      "zh_aliases": [],
+      "pinyin": "Xu Jia",
+      "palladius": "Сюй Цзя",
+      "ru": "Сюй Цзя",
+      "ru_aliases": [],
+      "first_chapter": 273,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "вино",
+        "главы-272-274"
+      ],
+      "path": "wiki/characters/xu-jia-wine-shop.md",
+      "links_to": [
+        "char.aliang",
+        "char.chen-pingan",
+        "loc.yellow-millet-wine-shop"
+      ],
+      "referenced_by": [
+        "char.wine-shop-master",
+        "loc.yellow-millet-wine-shop"
       ]
     },
     "char.xu-yuanxia": {
@@ -16743,7 +16986,9 @@
         "artifact.kun-ship",
         "faction.dajiao-mountain"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "loc.yellow-millet-wine-shop"
+      ]
     },
     "faction.imperial-court": {
       "id": "faction.imperial-court",
@@ -17700,17 +17945,20 @@
       ],
       "referenced_by": [
         "art.osmanthus-island-ferry",
+        "artifact.echo-breeze-talismans",
         "char.chen-pingan",
         "char.dao-second-disciple",
         "char.liu-baqiao",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
         "char.old-man-yang",
+        "char.sword-gatekeeper-daoxuan",
         "char.tall-martial-goddess",
         "fac.fuji-sect",
         "loc.eastern-treasured-vial-continent",
         "loc.sword-qi-great-wall",
-        "loc.sword-reverence-pavilion"
+        "loc.sword-reverence-pavilion",
+        "loc.yellow-millet-wine-shop"
       ]
     },
     "loc.dilong-mountain": {
@@ -20348,6 +20596,7 @@
       ],
       "referenced_by": [
         "art.heavenly-truths-swords",
+        "artifact.dong-ancestral-swords",
         "artifact.zhuyu-youhuang-swords",
         "char.aliang",
         "char.bai-lianshuang",
@@ -20422,8 +20671,10 @@
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "artifact.dong-ancestral-swords",
         "artifact.zhuyu-youhuang-swords",
-        "char.ning-yao"
+        "char.ning-yao",
+        "char.ning-yao-parents"
       ]
     },
     "loc.sword-water-manor": {
@@ -20659,6 +20910,43 @@
       ],
       "referenced_by": []
     },
+    "loc.yellow-millet-wine-shop": {
+      "id": "loc.yellow-millet-wine-shop",
+      "type": "location",
+      "zh": "黄粱酒铺",
+      "zh_aliases": [
+        "黄粱福地"
+      ],
+      "pinyin": "Huangliang jiupu; Huangliang fudi",
+      "palladius": "лавка Хуанлян; благословенная земля Хуанлян",
+      "ru": "Винная лавка Жёлтого проса",
+      "ru_aliases": [
+        "благословенная земля Жёлтого проса"
+      ],
+      "first_chapter": 273,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "вино",
+        "главы-272-274"
+      ],
+      "path": "wiki/locations/yellow-millet-wine-shop.md",
+      "links_to": [
+        "char.wine-shop-master",
+        "char.xu-jia-wine-shop",
+        "faction.huangliang-pavilion",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": [
+        "char.wine-shop-master",
+        "char.xu-jia-wine-shop"
+      ]
+    },
     "loc.yinv-ferry": {
       "id": "loc.yinv-ferry",
       "type": "location",
@@ -20813,8 +21101,14 @@
     "彩衣国胭脂郡城隍显佑伯印": [
       "artifact.rouge-city-god-seal"
     ],
+    "天地回声符、清风拂面符": [
+      "artifact.echo-breeze-talismans"
+    ],
     "以弱者的自由作为边界": [
       "idiom.strength-and-freedom"
+    ],
+    "三尸、竹箧、一丈高": [
+      "artifact.dong-ancestral-swords"
     ],
     "卢氏王朝的宫中秘藏": [
       "art.yuchong-flute"
@@ -20830,6 +21124,12 @@
     ],
     "言念君子，温其如玉": [
       "idiom.yan-sheng-yu-kuan"
+    ],
+    "倒悬山抱剑看门人": [
+      "char.sword-gatekeeper-daoxuan"
+    ],
+    "倒悬山看门小道童": [
+      "char.daoist-child-gatekeeper"
     ],
     "卢氏王朝头号猛将": [
       "char.wang-yifu"
@@ -20878,6 +21178,9 @@
     ],
     "青娘娘庙的鬼魅": [
       "char.qing-niangniang"
+    ],
+    "黄粱酒铺老掌柜": [
+      "char.wine-shop-master"
     ],
     "三十六小洞天": [
       "loc.small-grotto-heavens"
@@ -20978,6 +21281,9 @@
     "天下第一手": [
       "char.zhong-qiu"
     ],
+    "天地回声符": [
+      "artifact.echo-breeze-talismans"
+    ],
     "年轻公子哥": [
       "char.li-jin"
     ],
@@ -21010,6 +21316,9 @@
     ],
     "泽被精怪图": [
       "art.zebei-scroll"
+    ],
+    "清风拂面符": [
+      "artifact.echo-breeze-talismans"
     ],
     "湖山派掌门": [
       "char.yu-zhenyi"
@@ -21232,6 +21541,9 @@
     ],
     "嫁衣女鬼": [
       "char.lady-chu"
+    ],
+    "宁姚父母": [
+      "char.ning-yao-parents"
     ],
     "宁姚的剑": [
       "art.heavenly-truths-swords"
@@ -21668,6 +21980,12 @@
     "魏姓郡守": [
       "char.wei-li"
     ],
+    "黄粱福地": [
+      "loc.yellow-millet-wine-shop"
+    ],
+    "黄粱酒铺": [
+      "loc.yellow-millet-wine-shop"
+    ],
     "黄老道人": [
       "char.tang-jiang"
     ],
@@ -21679,6 +21997,9 @@
     ],
     "龙象剑宗": [
       "fac.dragon-elephant-sword-sect"
+    ],
+    "一丈高": [
+      "artifact.dong-ancestral-swords"
     ],
     "丁老魔": [
       "char.ding-ying"
@@ -22820,6 +23141,9 @@
     "丁婴": [
       "char.ding-ying"
     ],
+    "三尸": [
+      "artifact.dong-ancestral-swords"
+    ],
     "三教": [
       "cult.three-teachings"
     ],
@@ -23471,6 +23795,9 @@
     "竹笛": [
       "art.yuchong-flute"
     ],
+    "竹箧": [
+      "artifact.dong-ancestral-swords"
+    ],
     "竹酒": [
       "char.guo-zhujiu"
     ],
@@ -23584,6 +23911,9 @@
     ],
     "许弱": [
       "char.mohist-gatekeeper"
+    ],
+    "许甲": [
+      "char.xu-jia-wine-shop"
     ],
     "诰命": [
       "concept.mean-households"

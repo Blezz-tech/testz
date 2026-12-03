@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 493.**
+**Всего статей: 501.**
 
-## Персонажи (267)
+## Персонажи (272)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -111,6 +111,7 @@
 | [Ма Лу](characters/ma-lu-shushui.md) | `马录` | 242 |
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Ма Чжи](characters/ma-zhi.md) | `马致 / 马爷爷` | 258 |
+| [Маленький даос — привратник Перевёрнутой Горы](characters/daoist-child-gatekeeper.md) | `倒悬山看门小道童` | 270 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
 | [Мечевой бессмертный Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙 / 苏琅` | 238 |
@@ -128,9 +129,11 @@
 | [Пан Юаньцзи](characters/pang-yuanji.md) | `庞元济` | 578 |
 | [Первейшая старейшина Дворца Вечной Весны](characters/eternal-spring-elder.md) | `长春宫太上长老 / 太上长老 / 妇人` | 110 |
 | [Правитель префектуры Румян Лю](characters/rouge-governor-liu.md) | `刘郡守 / 刘太守` | 221 |
+| [Привратник с мечом на Перевёрнутой Горе](characters/sword-gatekeeper-daoxuan.md) | `倒悬山抱剑看门人` | 270 |
 | [Пэй Цянь](characters/pei-qian.md) | `裴钱 / 裴丫头 / 钱儿 / 大师姐` | 328 |
 | [Распорядитель Чу](characters/steward-chu-sword-water.md) | `楚管事` | 238 |
 | [речная хозяйка](characters/river-hag.md) | `河婆 / 河神` | 63 |
+| [Родители Нин Яо](characters/ning-yao-parents.md) | `宁姚父母` | 254 |
 | [Святой Ритуала](characters/li-sheng.md) | `礼圣 / 礼圣老爷` | 147 |
 | [Святой Словесности](characters/scholarly-sage.md) | `文圣 / 老秀才 / 文圣老爷` | 82 |
 | [Се Гоу](characters/xie-gou.md) | `谢狗 / 白景 / 朝晕 / 耀灵` | 928 |
@@ -149,6 +152,7 @@
 | [Старый демон Ми](characters/mi-old-demon.md) | `米老魔 / 米掌柜` | 229 |
 | [Старый лодочник Фань](characters/fan-ferryman.md) | `舟子老汉 / 老舟子` | 263 |
 | [Старый Слепец](characters/old-blind-man.md) | `老瞎子` | 123 |
+| [Старый хозяин винной лавки Жёлтого проса](characters/wine-shop-master.md) | `黄粱酒铺老掌柜` | 273 |
 | [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎 / 程水东` | 135 |
 | [Су Цзя](characters/su-jia.md) | `苏稼 / 苏仙子 / 苏稼苏仙子` | 65 |
 | [Су Юйтин](characters/su-yuting-painter.md) | `苏玉亭` | 260 |
@@ -169,6 +173,7 @@
 | [Супруги-заговорщики в префектуре Румян](characters/rouge-plot-couple.md) | `米铺夫妇` | 230 |
 | [Сюй Жо](characters/mohist-gatekeeper.md) | `许弱 / 墨家游侠 / 年轻剑客 / 京城守门人` | 119 |
 | [Сюй Хуньжань](characters/xu-hunran.md) | `徐浑然 / 大骊第一剑师` | 89 |
+| [Сюй Цзя](characters/xu-jia-wine-shop.md) | `许甲` | 273 |
 | [Сюй Юанься](characters/xu-yuanxia.md) | `徐远霞 / 徐大侠` | 215 |
 | [Сяохэ](characters/xiaohe-pharmacy.md) | `小荷` | 254 |
 | [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
@@ -355,7 +360,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (77)
+## Миры, континенты и локации (78)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -364,6 +369,7 @@
 | [Благословенная земля Цветка Лотоса](locations/lotus-root-blessed-land.md) | `藕花福地 / 莲藕福地` | 315 |
 | [Блаженная земля Чистого Омута](locations/qingtan-blessed-land.md) | `清潭福地` | 176 |
 | [Великая стена мечевой ци](locations/sword-qi-great-wall.md) | `剑气长城` | 112 |
+| [Винная лавка Жёлтого проса](locations/yellow-millet-wine-shop.md) | `黄粱酒铺 / 黄粱福地` | 273 |
 | [Восточный материк Драгоценного Сосуда](locations/eastern-treasured-vial-continent.md) | `东宝瓶洲 / 宝瓶洲` | 13 |
 | [Гора Даосюань](locations/daoxuan-mountain.md) | `倒悬山` | 16 |
 | [Гора Дилун](locations/dilong-mountain.md) | `地龙山` | 235 |
@@ -466,7 +472,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (46)
+## Артефакты и снаряжение (48)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -497,6 +503,7 @@
 | [Меч «Талисман»](artifacts/talisman-sword.md) | `符箓 / 京城符剑 / 符箓剑` | 117 |
 | [Мечи «Птаха в Клетке» и «Луна в Колодце»](artifacts/chen-pingans-swords.md) | `笼中雀 / 井中月 / 笼中雀 / 井中月` | 273 |
 | [Мечи «Чжуюй» и «Юхуан»](artifacts/zhuyu-youhuang-swords.md) | `茱萸、幽篁 / 茱萸 / 幽篁` | 271 |
+| [Мечи предков рода Дун](artifacts/dong-ancestral-swords.md) | `三尸、竹箧、一丈高 / 三尸 / 竹箧 / 一丈高` | 273 |
 | [Несокрушимый](artifacts/yiran-sword.md) | `屹然` | 245 |
 | [Нефритовый кулон «Старый дракон проливает дождь»](artifacts/old-dragon-rain-pendant.md) | `老龙布雨 / 老龙佩` | 9 |
 | [Переправа «Остров Османтуса»](artifacts/osmanthus-island-ferry.md) | `桂花岛` | 253 |
@@ -509,6 +516,7 @@
 | [Талисман восьми лянов истинной ци](artifacts/eight-liang-qi-talisman.md) | `真气八两符` | 250 |
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
 | [Талисман рассечения замков](artifacts/sever-lock-talisman.md) | `斩锁符 / 雨师敕令` | 263 |
+| [Талисманы эха и лёгкого ветра](artifacts/echo-breeze-talismans.md) | `天地回声符、清风拂面符 / 天地回声符 / 清风拂面符` | 272 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
 | [Чашечка для кистей Госпожи Скорпион](artifacts/scorpion-brush-washer.md) | `粉瓷笔洗` | 234 |
