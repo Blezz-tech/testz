@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 485,
+  "total_entities": 489,
   "counts_by_type": {
     "artifact": 45,
-    "character": 262,
+    "character": 265,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
     "idiom": 11,
-    "location": 75,
+    "location": 76,
     "media": 2
   },
   "entities": {
@@ -248,7 +248,9 @@
         "art.liangyin-sword",
         "loc.bamboo-sea-grotto-heaven"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.liu-youzhou"
+      ]
     },
     "art.dongxuan-canon": {
       "id": "art.dongxuan-canon",
@@ -2789,6 +2791,7 @@
         "char.liu-laocheng",
         "char.liu-shiliu",
         "char.liu-xianyang",
+        "char.liu-youzhou",
         "char.liu-zhimao",
         "char.lu-chen",
         "char.lu-tai",
@@ -3824,6 +3827,41 @@
         "faction.qingfu-shop"
       ]
     },
+    "char.dao-second-disciple": {
+      "id": "char.dao-second-disciple",
+      "type": "character",
+      "zh": "倒悬山大天君",
+      "zh_aliases": [
+        "高大道士"
+      ],
+      "pinyin": "Daoxuanshan da tianjun",
+      "palladius": "Великий небесный владыка Перевёрнутой Горы",
+      "ru": "Великий небесный владыка Перевёрнутой Горы",
+      "ru_aliases": [
+        "высокий даос Перевёрнутой Горы"
+      ],
+      "first_chapter": 266,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "даосизм",
+        "главы-266-268"
+      ],
+      "path": "wiki/characters/daos-dao-second-disciple.md",
+      "links_to": [
+        "char.golden-jiao-trench",
+        "char.zuo-you",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": [
+        "loc.wind-god-island"
+      ]
+    },
     "char.die-zhang": {
       "id": "char.die-zhang",
       "type": "character",
@@ -4280,7 +4318,9 @@
         "char.gui-osmanthus",
         "loc.jiaolong-trench"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.lu-chen-ferryman"
+      ]
     },
     "char.fan-gaoshui": {
       "id": "char.fan-gaoshui",
@@ -4756,6 +4796,7 @@
         "loc.jiaolong-trench"
       ],
       "referenced_by": [
+        "char.dao-second-disciple",
         "loc.jiaolong-trench"
       ]
     },
@@ -4783,9 +4824,12 @@
       "path": "wiki/characters/granny-liu-osmanthus.md",
       "links_to": [
         "art.osmanthus-island-ferry",
+        "char.liu-youzhou",
         "loc.jiaolong-trench"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.liu-youzhou"
+      ]
     },
     "char.great-li-empress": {
       "id": "char.great-li-empress",
@@ -5052,7 +5096,8 @@
         "char.fan-ferryman",
         "char.golden-jiao-trench",
         "char.jiang-beihai",
-        "char.jinsu-osmanthus"
+        "char.jinsu-osmanthus",
+        "char.lu-chen-ferryman"
       ]
     },
     "char.guo-zhujiu": {
@@ -6747,6 +6792,37 @@
         "loc.old-locust-tree"
       ]
     },
+    "char.liu-youzhou": {
+      "id": "char.liu-youzhou",
+      "type": "character",
+      "zh": "刘幽州",
+      "zh_aliases": [],
+      "pinyin": "Liu Youzhou",
+      "palladius": "Лю Ючжоу",
+      "ru": "Лю Ючжоу",
+      "ru_aliases": [],
+      "first_chapter": 264,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "айай",
+        "остров-османтуса",
+        "главы-266-268"
+      ],
+      "path": "wiki/characters/liu-youzhou.md",
+      "links_to": [
+        "art.coolness-bamboo-robe",
+        "char.chen-pingan",
+        "char.granny-liu-osmanthus"
+      ],
+      "referenced_by": [
+        "char.granny-liu-osmanthus"
+      ]
+    },
     "char.liu-yu": {
       "id": "char.liu-yu",
       "type": "character",
@@ -6929,6 +7005,7 @@
       "referenced_by": [
         "art.sever-lock-talisman",
         "char.he-xiaoliang",
+        "char.lu-chen-ferryman",
         "char.ning-yao",
         "char.ning-yao.cultivation",
         "char.ning-yao.relationships",
@@ -6940,6 +7017,39 @@
         "loc.heavenly-world",
         "loc.white-jade-capital"
       ]
+    },
+    "char.lu-chen-ferryman": {
+      "id": "char.lu-chen-ferryman",
+      "type": "character",
+      "zh": "舟子",
+      "zh_aliases": [
+        "撑船人"
+      ],
+      "pinyin": "Zhouzi",
+      "palladius": "Лодочник",
+      "ru": "Лодочник Лу Чэня",
+      "ru_aliases": [
+        "наставник старого лодочника"
+      ],
+      "first_chapter": 266,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "лу-чэнь",
+        "лодочник",
+        "главы-266-268"
+      ],
+      "path": "wiki/characters/lu-chen-ferryman.md",
+      "links_to": [
+        "char.fan-ferryman",
+        "char.gui-osmanthus",
+        "char.lu-chen"
+      ],
+      "referenced_by": []
     },
     "char.lu-tai": {
       "id": "char.lu-tai",
@@ -12461,6 +12571,7 @@
         "char.aliang",
         "char.chen-pingan.history",
         "char.chen-qingdu",
+        "char.dao-second-disciple",
         "char.ma-zhan",
         "char.ning-yao.relationships",
         "char.pang-yuanji",
@@ -12471,7 +12582,8 @@
         "cult.realms-overview",
         "cult.sword-cultivator",
         "loc.sui-mountain",
-        "loc.sword-qi-great-wall"
+        "loc.sword-qi-great-wall",
+        "loc.wind-god-island"
       ]
     },
     "character.cai-jingshen": {
@@ -17486,6 +17598,7 @@
       "referenced_by": [
         "art.osmanthus-island-ferry",
         "char.chen-pingan",
+        "char.dao-second-disciple",
         "char.liu-baqiao",
         "char.ning-yao",
         "char.old-man-yang",
@@ -20377,6 +20490,34 @@
         "loc.heavenly-world"
       ]
     },
+    "loc.wind-god-island": {
+      "id": "loc.wind-god-island",
+      "type": "location",
+      "zh": "风神岛",
+      "zh_aliases": [],
+      "pinyin": "Fengshen Dao",
+      "palladius": "Фэншэнь дао",
+      "ru": "Остров Бога Ветра",
+      "ru_aliases": [],
+      "first_chapter": 267,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "море",
+        "поединок",
+        "главы-266-268"
+      ],
+      "path": "wiki/locations/wind-god-island.md",
+      "links_to": [
+        "char.dao-second-disciple",
+        "char.zuo-you"
+      ],
+      "referenced_by": []
+    },
     "loc.yinv-ferry": {
       "id": "loc.yinv-ferry",
       "type": "location",
@@ -20602,6 +20743,9 @@
     ],
     "为万世开太平": [
       "idiom.hengqu-four-sentences"
+    ],
+    "倒悬山大天君": [
+      "char.dao-second-disciple"
     ],
     "十二脚牌坊楼": [
       "loc.twelve-legged-archway"
@@ -21362,6 +21506,9 @@
     "高大女子": [
       "char.sword-spirit"
     ],
+    "高大道士": [
+      "char.dao-second-disciple"
+    ],
     "鬼蜮伎俩": [
       "idiom.ghost-wall"
     ],
@@ -21481,6 +21628,9 @@
     ],
     "刘姑娘": [
       "char.liu-gaohua-sister"
+    ],
+    "刘幽州": [
+      "char.liu-youzhou"
     ],
     "刘志茂": [
       "char.liu-zhimao"
@@ -21754,6 +21904,9 @@
     ],
     "摇铃山": [
       "fac.mount-yaoling"
+    ],
+    "撑船人": [
+      "char.lu-chen-ferryman"
     ],
     "敷水湾": [
       "loc.fushui-bay"
@@ -22399,6 +22552,9 @@
     ],
     "风凉山": [
       "loc.fengliang-mountain"
+    ],
+    "风神岛": [
+      "loc.wind-god-island"
     ],
     "风雅县": [
       "loc.fengya-county"
@@ -23206,6 +23362,9 @@
     ],
     "老魏": [
       "char.wei-bo"
+    ],
+    "舟子": [
+      "char.lu-chen-ferryman"
     ],
     "苏琅": [
       "char.green-bamboo-sword-immortal"

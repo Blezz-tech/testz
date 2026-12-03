@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 485,
+  "total_entries": 489,
   "counts_by_type": {
     "artifact": 45,
-    "character": 262,
+    "character": 265,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
     "idiom": 11,
-    "location": 75,
+    "location": 76,
     "media": 2
   },
   "entries": [
@@ -697,9 +697,12 @@
       "translation_rule": "## Правила перевода\n\n**Бабушка Лю** — пожилая спутница безымянного юного господина в бамбуковой мантии. Не отождествлять с другими женщинами по фамилии Лю без подтверждения.",
       "links_to": [
         "art.osmanthus-island-ferry",
+        "char.liu-youzhou",
         "loc.jiaolong-trench"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.liu-youzhou"
+      ],
       "card": "wiki/characters/granny-liu-osmanthus.md"
     },
     {
@@ -1849,6 +1852,43 @@
       "card": "wiki/factions/great-quan-empire.md"
     },
     {
+      "id": "char.dao-second-disciple",
+      "type": "character",
+      "zh": "倒悬山大天君",
+      "zh_aliases": [
+        "高大道士"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Daoxuanshan da tianjun",
+      "palladius": "Великий небесный владыка Перевёрнутой Горы",
+      "ru": "Великий небесный владыка Перевёрнутой Горы",
+      "ru_aliases": [
+        "высокий даос Перевёрнутой Горы"
+      ],
+      "first_chapter": 266,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "даосизм",
+        "главы-266-268"
+      ],
+      "translation_rule": "## Правила перевода\n\nОписательное обозначение **великий небесный владыка Перевёрнутой Горы**; его личное имя в главах 266–268 не раскрыто. Даос является учеником «второго старика Дао»; не отождествлять его с наставником.",
+      "links_to": [
+        "char.golden-jiao-trench",
+        "char.zuo-you",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": [
+        "loc.wind-god-island"
+      ],
+      "card": "wiki/characters/daos-dao-second-disciple.md"
+    },
+    {
       "id": "artifact.fengxue-xiaozhui",
       "type": "artifact",
       "zh": "风雪小锥",
@@ -2641,6 +2681,7 @@
       "referenced_by": [
         "art.osmanthus-island-ferry",
         "char.chen-pingan",
+        "char.dao-second-disciple",
         "char.liu-baqiao",
         "char.ning-yao",
         "char.old-man-yang",
@@ -6100,6 +6141,7 @@
         "loc.jiaolong-trench"
       ],
       "referenced_by": [
+        "char.dao-second-disciple",
         "loc.jiaolong-trench"
       ],
       "card": "wiki/characters/golden-jiao-trench.md"
@@ -8073,6 +8115,41 @@
       "card": "wiki/locations/fox-town.md"
     },
     {
+      "id": "char.lu-chen-ferryman",
+      "type": "character",
+      "zh": "舟子",
+      "zh_aliases": [
+        "撑船人"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhouzi",
+      "palladius": "Лодочник",
+      "ru": "Лодочник Лу Чэня",
+      "ru_aliases": [
+        "наставник старого лодочника"
+      ],
+      "first_chapter": 266,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "лу-чэнь",
+        "лодочник",
+        "главы-266-268"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Лодочник Лу Чэня** — описательное обозначение без раскрытого личного имени. Не смешивать с его именным учеником, старым лодочником Фань. Их отношения с наставниками не следует представлять как одинаковые: Лу Чэнь, по словам лодочника, не считал его настоящим учеником.",
+      "links_to": [
+        "char.fan-ferryman",
+        "char.gui-osmanthus",
+        "char.lu-chen"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/lu-chen-ferryman.md"
+    },
+    {
       "id": "loc.lotus-world",
       "type": "location",
       "zh": "莲花天下",
@@ -8256,6 +8333,7 @@
       "referenced_by": [
         "art.sever-lock-talisman",
         "char.he-xiaoliang",
+        "char.lu-chen-ferryman",
         "char.ning-yao",
         "char.ning-yao.cultivation",
         "char.ning-yao.relationships",
@@ -8832,6 +8910,39 @@
       "card": "wiki/characters/liu-yu.md"
     },
     {
+      "id": "char.liu-youzhou",
+      "type": "character",
+      "zh": "刘幽州",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Youzhou",
+      "palladius": "Лю Ючжоу",
+      "ru": "Лю Ючжоу",
+      "ru_aliases": [],
+      "first_chapter": 264,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "айай",
+        "остров-османтуса",
+        "главы-266-268"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Лю Ючжоу** — юный пассажир с материка Айай, сопровождаемый бабушкой Лю; имя он сообщает в главе 267. Не смешивать с другими представителями рода Лю.",
+      "links_to": [
+        "art.coolness-bamboo-robe",
+        "char.chen-pingan",
+        "char.granny-liu-osmanthus"
+      ],
+      "referenced_by": [
+        "char.granny-liu-osmanthus"
+      ],
+      "card": "wiki/characters/liu-youzhou.md"
+    },
+    {
       "id": "char.lu-yan",
       "type": "character",
       "zh": "吕喦",
@@ -9162,7 +9273,9 @@
         "art.liangyin-sword",
         "loc.bamboo-sea-grotto-heaven"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.liu-youzhou"
+      ],
       "card": "wiki/artifacts/coolness-bamboo-robe.md"
     },
     {
@@ -10443,6 +10556,36 @@
       ],
       "referenced_by": [],
       "card": "wiki/locations/dragon-tail-commandery.md"
+    },
+    {
+      "id": "loc.wind-god-island",
+      "type": "location",
+      "zh": "风神岛",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fengshen Dao",
+      "palladius": "Фэншэнь дао",
+      "ru": "Остров Бога Ветра",
+      "ru_aliases": [],
+      "first_chapter": 267,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "море",
+        "поединок",
+        "главы-266-268"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Остров Бога Ветра** — географическое название. Не смешивать с островом Османтуса, который является межматериковым кораблём.",
+      "links_to": [
+        "char.dao-second-disciple",
+        "char.zuo-you"
+      ],
+      "referenced_by": [],
+      "card": "wiki/locations/wind-god-island.md"
     },
     {
       "id": "loc.qingxia-island",
@@ -13893,7 +14036,9 @@
         "char.gui-osmanthus",
         "loc.jiaolong-trench"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.lu-chen-ferryman"
+      ],
       "card": "wiki/characters/fan-ferryman.md"
     },
     {
@@ -15516,7 +15661,8 @@
         "char.fan-ferryman",
         "char.golden-jiao-trench",
         "char.jiang-beihai",
-        "char.jinsu-osmanthus"
+        "char.jinsu-osmanthus",
+        "char.lu-chen-ferryman"
       ],
       "card": "wiki/characters/gui-osmanthus.md"
     },
@@ -17313,6 +17459,7 @@
         "char.aliang",
         "char.chen-pingan.history",
         "char.chen-qingdu",
+        "char.dao-second-disciple",
         "char.ma-zhan",
         "char.ning-yao.relationships",
         "char.pang-yuanji",
@@ -17323,7 +17470,8 @@
         "cult.realms-overview",
         "cult.sword-cultivator",
         "loc.sui-mountain",
-        "loc.sword-qi-great-wall"
+        "loc.sword-qi-great-wall",
+        "loc.wind-god-island"
       ],
       "card": "wiki/characters/zuo-you.md"
     },
@@ -19880,6 +20028,7 @@
         "char.liu-laocheng",
         "char.liu-shiliu",
         "char.liu-xianyang",
+        "char.liu-youzhou",
         "char.liu-zhimao",
         "char.lu-chen",
         "char.lu-tai",

@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 485.**
+**Всего статей: 489.**
 
-## Персонажи (262)
+## Персонажи (265)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -22,6 +22,7 @@
 | [Бог Суйшаня](characters/sui-mountain-god.md) | `穗山山神 / 穗山正神 / 穗山大神 / 金甲神人` | 151 |
 | [Ван Ижань](characters/wang-yiran.md) | `王毅然` | 241 |
 | [Ван Ифу](characters/wang-yifu.md) | `王毅甫 / 卢氏王朝头号猛将 / 上柱国` | 89 |
+| [Великий небесный владыка Перевёрнутой Горы](characters/daos-dao-second-disciple.md) | `倒悬山大天君 / 高大道士` | 266 |
 | [Водяной бог Вышитого Цветка](characters/xuhua-river-god.md) | `绣花江水神 / 江水正神 / 江神` | 126 |
 | [Воин Доу из префектуры Румян](characters/dou-warrior-rouge.md) | `窦姓武人` | 232 |
 | [Второй господин рода Ли](characters/li-second-master.md) | `李家二公子 / 二公子 / 李家二公子` | 105 |
@@ -84,6 +85,7 @@
 | [Линь Цзюньби](characters/lin-junbi.md) | `林君璧` | 594 |
 | [Линь Цзянсянь](characters/lin-jiangxian.md) | `林江仙` | 876 |
 | [Линь Шоуи](characters/lin-shouyi.md) | `林守一 / 守一` | 72 |
+| [Лодочник Лу Чэня](characters/lu-chen-ferryman.md) | `舟子 / 撑船人` | 266 |
 | [Лу Байсян](characters/lu-baixiang.md) | `卢白象 / 魔教开山鼻祖` | 315 |
 | [Лу Тай](characters/lu-tai.md) | `陆台 / 台儿` | 285 |
 | [Лу Чжи](characters/lu-zhi.md) | `陆芝` | 598 |
@@ -101,6 +103,7 @@
 | [Лю Чичэн](characters/liu-chicheng.md) | `柳赤诚` | 226 |
 | [Лю Шилю](characters/liu-shiliu.md) | `刘十六` | 708 |
 | [Лю Юй](characters/liu-yu.md) | `刘狱 / 刘彧` | 119 |
+| [Лю Ючжоу](characters/liu-youzhou.md) | `刘幽州` | 264 |
 | [Люй Янь](characters/lu-yan.md) | `吕喦` | 925 |
 | [Ма Кусюань](characters/ma-kuxuan.md) | `马苦玄 / 苦玄` | 40 |
 | [Ма Ланьхуа](characters/ma-lanhua.md) | `马兰花 / 马婆婆` | 59 |
@@ -350,7 +353,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (75)
+## Миры, континенты и локации (76)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -395,6 +398,7 @@
 | [Небеса за пределами Небес](locations/heavens-beyond.md) | `天外天` | 112 |
 | [Озеро Бамбуковых Свитков](locations/bamboo-scroll-lake.md) | `书简湖` | 17 |
 | [Округ Драконий Хвост](locations/dragon-tail-commandery.md) | `龙尾郡 / 龙尾郡陈氏 / 龙尾郡陈松风` | 45 |
+| [Остров Бога Ветра](locations/wind-god-island.md) | `风神岛` | 267 |
 | [Остров Лазурного Ущелья](locations/qingxia-island.md) | `青峡岛` | 24 |
 | [Первобытная Пустошь](locations/savage-world.md) | `蛮荒天下 / 蛮荒` | 189 |
 | [Переправа Гаоюй](locations/gaoyu-ferry.md) | `膏腴渡口` | 250 |
