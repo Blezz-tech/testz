@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 398,
+  "total_entities": 400,
   "counts_by_type": {
     "artifact": 29,
-    "character": 209,
+    "character": 211,
     "concept": 21,
     "cultivation": 12,
     "faction": 49,
@@ -4062,6 +4062,39 @@
         "concept.entry-thresholds"
       ]
     },
+    "char.gu-yu-preceptor-chu": {
+      "id": "char.gu-yu-preceptor-chu",
+      "type": "character",
+      "zh": "楚国师",
+      "zh_aliases": [
+        "古榆国国师"
+      ],
+      "pinyin": "Chu Guoshi",
+      "palladius": "Наставник царства Чу",
+      "ru": "Наставник царства Чу",
+      "ru_aliases": [
+        "наставник Гуюя"
+      ],
+      "first_chapter": 222,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство-гуюй",
+        "государственный-наставник"
+      ],
+      "path": "wiki/characters/gu-yu-preceptor-chu.md",
+      "links_to": [
+        "char.scholar-chu",
+        "faction.guyu-nation"
+      ],
+      "referenced_by": [
+        "char.scorpion-lady"
+      ]
+    },
     "char.guo-zhujiu": {
       "id": "char.guo-zhujiu",
       "type": "character",
@@ -7477,6 +7510,7 @@
       "path": "wiki/characters/scholar-chu.md",
       "links_to": [],
       "referenced_by": [
+        "char.gu-yu-preceptor-chu",
         "char.scholar-liu"
       ]
     },
@@ -7572,6 +7606,33 @@
         "loc.middle-earth-continent",
         "loc.sui-mountain"
       ]
+    },
+    "char.scorpion-lady": {
+      "id": "char.scorpion-lady",
+      "type": "character",
+      "zh": "蛇蝎夫人",
+      "zh_aliases": [],
+      "pinyin": "Shexie Furen",
+      "palladius": "Госпожа Скорпион",
+      "ru": "Госпожа Скорпион",
+      "ru_aliases": [],
+      "first_chapter": 222,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "яды",
+        "практик-ци",
+        "царство-гуюй"
+      ],
+      "path": "wiki/characters/scorpion-lady.md",
+      "links_to": [
+        "char.gu-yu-preceptor-chu"
+      ],
+      "referenced_by": []
     },
     "char.second-sage": {
       "id": "char.second-sage",
@@ -14374,6 +14435,7 @@
         "char.chen-pingan"
       ],
       "referenced_by": [
+        "char.gu-yu-preceptor-chu",
         "fac.azure-phoenix-nation"
       ]
     },
@@ -18115,6 +18177,9 @@
     "南苑国国师": [
       "char.zhong-qiu"
     ],
+    "古榆国国师": [
+      "char.gu-yu-preceptor-chu"
+    ],
     "圆脸小姑娘": [
       "char.jiu-er"
     ],
@@ -18624,6 +18689,9 @@
     ],
     "藕花福地": [
       "loc.lotus-root-blessed-land"
+    ],
+    "蛇蝎夫人": [
+      "char.scorpion-lady"
     ],
     "蛮荒天下": [
       "loc.savage-world"
@@ -19176,6 +19244,9 @@
     ],
     "棋墩山": [
       "loc.mountains-near-town"
+    ],
+    "楚国师": [
+      "char.gu-yu-preceptor-chu"
     ],
     "楚夫人": [
       "char.lady-chu"

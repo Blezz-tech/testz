@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 398.**
+**Всего статей: 400.**
 
-## Персонажи (209)
+## Персонажи (211)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -33,6 +33,7 @@
 | [Горный бог Цинь](characters/mountain-god-qin.md) | `秦山神 / 淫祠山神` | 216 |
 | [Госпожа Великой Ли](characters/great-li-empress.md) | `大骊娘娘 / 娘娘 / 宋睦之母` | 89 |
 | [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 17 |
+| [Госпожа Скорпион](characters/scorpion-lady.md) | `蛇蝎夫人` | 222 |
 | [Госпожа Сюй](characters/madam-xu.md) | `许夫人 / 清风城算计夫人` | 44 |
 | [Госпожа Цин](characters/qing-niangniang.md) | `青姑娘 / 青娘娘 / 青娘娘庙的鬼魅` | 134 |
 | [Госпожа Цингу](characters/lady-qinggu.md) | `青骨夫人` | 213 |
@@ -96,6 +97,7 @@
 | [Мечевой Кувшин](characters/sword-urn.md) | `剑瓮` | 213 |
 | [Ми Юй](characters/mi-yu.md) | `米裕 / 泥瓶巷米裕` | 610 |
 | [Налань Есин](characters/nalan-yexing.md) | `纳兰夜行 / 纳兰爷爷 / 老管事` | 576 |
+| [Наставник царства Чу](characters/gu-yu-preceptor-chu.md) | `楚国师 / 古榆国国师` | 222 |
 | [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 15 |
 | [Нин Яо](characters/ning-yao/cultivation.md) | `宁姚` | 15 |
 | [Нин Яо](characters/ning-yao/history.md) | `宁姚` | 15 |

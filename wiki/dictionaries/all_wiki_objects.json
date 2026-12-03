@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 398,
+  "total_entries": 400,
   "counts_by_type": {
     "artifact": 29,
-    "character": 209,
+    "character": 211,
     "concept": 21,
     "cultivation": 12,
     "faction": 49,
@@ -3645,6 +3645,35 @@
       "card": "wiki/characters/gu-shi.md"
     },
     {
+      "id": "char.scorpion-lady",
+      "type": "character",
+      "zh": "蛇蝎夫人",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Shexie Furen",
+      "palladius": "Госпожа Скорпион",
+      "ru": "Госпожа Скорпион",
+      "ru_aliases": [],
+      "first_chapter": 222,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "яды",
+        "практик-ци",
+        "царство-гуюй"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Госпожа Скорпион** — прозвание женщины; личное имя в главе 222 не названо.",
+      "links_to": [
+        "char.gu-yu-preceptor-chu"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/scorpion-lady.md"
+    },
+    {
       "id": "char.madam-xu",
       "type": "character",
       "zh": "许夫人",
@@ -3845,6 +3874,7 @@
         "char.chen-pingan"
       ],
       "referenced_by": [
+        "char.gu-yu-preceptor-chu",
         "fac.azure-phoenix-nation"
       ],
       "card": "wiki/factions/guyu-nation.md"
@@ -6208,6 +6238,7 @@
       "translation_rule": "## Правила перевода\n\n**Книжник Чу** или **брат Чу**, когда его называет так спутник. В главе 214 назван только по фамилии: не добавлять личное имя и не раскрывать будущие сведения.",
       "links_to": [],
       "referenced_by": [
+        "char.gu-yu-preceptor-chu",
         "char.scholar-liu"
       ],
       "card": "wiki/characters/scholar-chu.md"
@@ -8900,6 +8931,41 @@
         "concept.mean-households"
       ],
       "card": "wiki/concepts/house-born-servants.md"
+    },
+    {
+      "id": "char.gu-yu-preceptor-chu",
+      "type": "character",
+      "zh": "楚国师",
+      "zh_aliases": [
+        "古榆国国师"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chu Guoshi",
+      "palladius": "Наставник царства Чу",
+      "ru": "Наставник царства Чу",
+      "ru_aliases": [
+        "наставник Гуюя"
+      ],
+      "first_chapter": 222,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство-гуюй",
+        "государственный-наставник"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Наставник царства Чу** или **наставник Гуюя**. В главе 222 назван по фамилии и должности; не отождествлять без доказательств с погибшим [книжником Чу](scholar-chu.md).",
+      "links_to": [
+        "char.scholar-chu",
+        "faction.guyu-nation"
+      ],
+      "referenced_by": [
+        "char.scorpion-lady"
+      ],
+      "card": "wiki/characters/gu-yu-preceptor-chu.md"
     },
     {
       "id": "concept.natal-porcelain",
