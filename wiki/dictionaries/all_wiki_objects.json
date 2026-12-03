@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 450,
+  "total_entries": 454,
   "counts_by_type": {
-    "artifact": 36,
-    "character": 242,
+    "artifact": 38,
+    "character": 244,
     "concept": 24,
     "cultivation": 12,
     "faction": 52,
@@ -585,6 +585,7 @@
       ],
       "referenced_by": [
         "char.ma-zhan",
+        "char.zhou-ju-academy",
         "fac.great-li-empire",
         "fac.mountain-cliff-academy",
         "faction.deer-forest-academy"
@@ -4856,6 +4857,36 @@
       "card": "wiki/locations/ghost-devils-valley.md"
     },
     {
+      "id": "artifact.sweet-dew-armor",
+      "type": "artifact",
+      "zh": "神人承露甲",
+      "zh_aliases": [
+        "甘露甲"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Shenren Chenglu Jia",
+      "palladius": "Доспех сладкой росы",
+      "ru": "Доспех сладкой росы",
+      "ru_aliases": [],
+      "first_chapter": 246,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Доспех сладкой росы** — установленная передача.",
+      "links_to": [
+        "artifact.armor-pill",
+        "char.chu-hao-shushui"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/sweet-dew-armor.md"
+    },
+    {
       "id": "artifact.armor-pill",
       "type": "artifact",
       "zh": "甲丸",
@@ -4884,7 +4915,9 @@
       ],
       "translation_rule": "## Правила перевода\n\n**Доспешная пилюля** — шарик, превращающийся в броню при наполнении истинной ци. Не путать с лекарственной пилюлей; конкретный образец книжника Чу создаёт **сияющие доспехи**.",
       "links_to": [],
-      "referenced_by": [],
+      "referenced_by": [
+        "artifact.sweet-dew-armor"
+      ],
       "card": "wiki/artifacts/armor-pill.md"
     },
     {
@@ -4909,7 +4942,9 @@
       ],
       "translation_rule": "## Правила перевода\n\n**Доу Ян** — установленная передача имени.",
       "links_to": [],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.zhou-ju-academy"
+      ],
       "card": "wiki/characters/dou-yang.md"
     },
     {
@@ -5763,7 +5798,9 @@
       ],
       "translation_rule": "## Правила перевода\n\n**Зелёная жемчужина** — установленная передача.",
       "links_to": [],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.lin-gushan"
+      ],
       "card": "wiki/artifacts/green-pearl-sword.md"
     },
     {
@@ -7548,6 +7585,34 @@
       "card": "wiki/characters/li-er.md"
     },
     {
+      "id": "char.lin-gushan",
+      "type": "character",
+      "zh": "林孤山",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Lin Gushan",
+      "palladius": "Линь Гушань",
+      "ru": "Линь Гушань",
+      "ru_aliases": [],
+      "first_chapter": 247,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Линь Гушань** — установленная передача.",
+      "links_to": [
+        "artifact.green-pearl-sword",
+        "char.green-bamboo-sword-immortal"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/lin-gushan.md"
+    },
+    {
       "id": "char.lin-junbi",
       "type": "character",
       "zh": "林君璧",
@@ -9042,12 +9107,16 @@
       "id": "char.green-bamboo-sword-immortal",
       "type": "character",
       "zh": "青竹剑仙",
-      "zh_aliases": [],
+      "zh_aliases": [
+        "苏琅"
+      ],
       "unindexed_zh_aliases": [],
       "pinyin": "Qingzhu Jianxian",
       "palladius": "Цинчжу цзяньсянь",
       "ru": "Мечевой бессмертный Зелёного Бамбука",
-      "ru_aliases": [],
+      "ru_aliases": [
+        "Су Лан"
+      ],
       "first_chapter": 238,
       "gender": "male",
       "subtype": null,
@@ -9062,7 +9131,9 @@
       "links_to": [
         "char.song-yushao"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.lin-gushan"
+      ],
       "card": "wiki/characters/green-bamboo-sword-immortal.md"
     },
     {
@@ -9622,6 +9693,34 @@
       ],
       "referenced_by": [],
       "card": "wiki/idioms/good-things-fragile.md"
+    },
+    {
+      "id": "artifact.yiran-sword",
+      "type": "artifact",
+      "zh": "屹然",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yiran",
+      "palladius": "Несокрушимый",
+      "ru": "Несокрушимый",
+      "ru_aliases": [],
+      "first_chapter": 245,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Несокрушимый** — установленная передача.",
+      "links_to": [
+        "char.song-yushao",
+        "loc.sword-water-manor"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/yiran-sword.md"
     },
     {
       "id": "idiom.bu-ping-ze-ming",
@@ -14234,6 +14333,7 @@
       ],
       "referenced_by": [
         "artifact.iron-water-sword",
+        "artifact.yiran-sword",
         "char.green-bamboo-sword-immortal",
         "faction.shushui-four-calamities",
         "loc.sword-water-manor"
@@ -15131,6 +15231,7 @@
       ],
       "referenced_by": [
         "artifact.iron-water-sword",
+        "artifact.yiran-sword",
         "char.song-fengshan",
         "char.song-yushao",
         "char.steward-chu-sword-water",
@@ -17762,6 +17863,38 @@
       "card": "wiki/characters/zhou-he-swordsman.md"
     },
     {
+      "id": "char.zhou-ju-academy",
+      "type": "character",
+      "zh": "周矩",
+      "zh_aliases": [
+        "周巨然"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhou Ju",
+      "palladius": "Чжоу Цзюй",
+      "ru": "Чжоу Цзюй",
+      "ru_aliases": [
+        "Чжоу Цзюйжань"
+      ],
+      "first_chapter": 247,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Чжоу Цзюй** — установленная передача.",
+      "links_to": [
+        "char.dou-yang",
+        "fac.lake-view-academy"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/zhou-ju-academy.md"
+    },
+    {
       "id": "char.zhu-lu",
       "type": "character",
       "zh": "朱鹿",
@@ -18230,7 +18363,9 @@
       ],
       "translation_rule": "## Правила перевода\n\n**Чу Хао** — установленная передача имени.",
       "links_to": [],
-      "referenced_by": [],
+      "referenced_by": [
+        "artifact.sweet-dew-armor"
+      ],
       "card": "wiki/characters/chu-hao-shushui.md"
     },
     {

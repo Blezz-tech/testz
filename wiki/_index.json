@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 450,
+  "total_entities": 454,
   "counts_by_type": {
-    "artifact": 36,
-    "character": 242,
+    "artifact": 38,
+    "character": 244,
     "concept": 24,
     "cultivation": 12,
     "faction": 52,
@@ -993,7 +993,9 @@
       ],
       "path": "wiki/artifacts/armor-pill.md",
       "links_to": [],
-      "referenced_by": []
+      "referenced_by": [
+        "artifact.sweet-dew-armor"
+      ]
     },
     "artifact.bai-ze-illustrations": {
       "id": "artifact.bai-ze-illustrations",
@@ -1127,7 +1129,9 @@
       ],
       "path": "wiki/artifacts/green-pearl-sword.md",
       "links_to": [],
-      "referenced_by": []
+      "referenced_by": [
+        "char.lin-gushan"
+      ]
     },
     "artifact.ice-rice-bracelet": {
       "id": "artifact.ice-rice-bracelet",
@@ -1342,6 +1346,60 @@
       ],
       "path": "wiki/artifacts/scorpion-brush-washer.md",
       "links_to": [],
+      "referenced_by": []
+    },
+    "artifact.sweet-dew-armor": {
+      "id": "artifact.sweet-dew-armor",
+      "type": "artifact",
+      "zh": "神人承露甲",
+      "zh_aliases": [
+        "甘露甲"
+      ],
+      "pinyin": "Shenren Chenglu Jia",
+      "palladius": "Доспех сладкой росы",
+      "ru": "Доспех сладкой росы",
+      "ru_aliases": [],
+      "first_chapter": 246,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "path": "wiki/artifacts/sweet-dew-armor.md",
+      "links_to": [
+        "artifact.armor-pill",
+        "char.chu-hao-shushui"
+      ],
+      "referenced_by": []
+    },
+    "artifact.yiran-sword": {
+      "id": "artifact.yiran-sword",
+      "type": "artifact",
+      "zh": "屹然",
+      "zh_aliases": [],
+      "pinyin": "Yiran",
+      "palladius": "Несокрушимый",
+      "ru": "Несокрушимый",
+      "ru_aliases": [],
+      "first_chapter": 245,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "path": "wiki/artifacts/yiran-sword.md",
+      "links_to": [
+        "char.song-yushao",
+        "loc.sword-water-manor"
+      ],
       "referenced_by": []
     },
     "artifact.zhuyang-sword": {
@@ -3146,7 +3204,9 @@
       ],
       "path": "wiki/characters/chu-hao-shushui.md",
       "links_to": [],
-      "referenced_by": []
+      "referenced_by": [
+        "artifact.sweet-dew-armor"
+      ]
     },
     "char.chunshui": {
       "id": "char.chunshui",
@@ -3771,7 +3831,9 @@
       ],
       "path": "wiki/characters/dou-yang.md",
       "links_to": [],
-      "referenced_by": []
+      "referenced_by": [
+        "char.zhou-ju-academy"
+      ]
     },
     "char.du-mao": {
       "id": "char.du-mao",
@@ -4287,11 +4349,15 @@
       "id": "char.green-bamboo-sword-immortal",
       "type": "character",
       "zh": "青竹剑仙",
-      "zh_aliases": [],
+      "zh_aliases": [
+        "苏琅"
+      ],
       "pinyin": "Qingzhu Jianxian",
       "palladius": "Цинчжу цзяньсянь",
       "ru": "Мечевой бессмертный Зелёного Бамбука",
-      "ru_aliases": [],
+      "ru_aliases": [
+        "Су Лан"
+      ],
       "first_chapter": 238,
       "gender": "male",
       "subtype": null,
@@ -4306,7 +4372,9 @@
       "links_to": [
         "char.song-yushao"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.lin-gushan"
+      ]
     },
     "char.gu-can": {
       "id": "char.gu-can",
@@ -5494,6 +5562,32 @@
         "fac.clans-compendium",
         "loc.fortune-street"
       ]
+    },
+    "char.lin-gushan": {
+      "id": "char.lin-gushan",
+      "type": "character",
+      "zh": "林孤山",
+      "zh_aliases": [],
+      "pinyin": "Lin Gushan",
+      "palladius": "Линь Гушань",
+      "ru": "Линь Гушань",
+      "ru_aliases": [],
+      "first_chapter": 247,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "path": "wiki/characters/lin-gushan.md",
+      "links_to": [
+        "artifact.green-pearl-sword",
+        "char.green-bamboo-sword-immortal"
+      ],
+      "referenced_by": []
     },
     "char.lin-jiangxian": {
       "id": "char.lin-jiangxian",
@@ -8835,6 +8929,7 @@
       ],
       "referenced_by": [
         "artifact.iron-water-sword",
+        "artifact.yiran-sword",
         "char.green-bamboo-sword-immortal",
         "faction.shushui-four-calamities",
         "loc.sword-water-manor"
@@ -11234,6 +11329,36 @@
       "links_to": [
         "char.li-tuanjing",
         "fac.zhengyang-mountain"
+      ],
+      "referenced_by": []
+    },
+    "char.zhou-ju-academy": {
+      "id": "char.zhou-ju-academy",
+      "type": "character",
+      "zh": "周矩",
+      "zh_aliases": [
+        "周巨然"
+      ],
+      "pinyin": "Zhou Ju",
+      "palladius": "Чжоу Цзюй",
+      "ru": "Чжоу Цзюй",
+      "ru_aliases": [
+        "Чжоу Цзюйжань"
+      ],
+      "first_chapter": 247,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-245-247"
+      ],
+      "path": "wiki/characters/zhou-ju-academy.md",
+      "links_to": [
+        "char.dou-yang",
+        "fac.lake-view-academy"
       ],
       "referenced_by": []
     },
@@ -14561,6 +14686,7 @@
       ],
       "referenced_by": [
         "char.ma-zhan",
+        "char.zhou-ju-academy",
         "fac.great-li-empire",
         "fac.mountain-cliff-academy",
         "faction.deer-forest-academy"
@@ -19110,6 +19236,7 @@
       ],
       "referenced_by": [
         "artifact.iron-water-sword",
+        "artifact.yiran-sword",
         "char.song-fengshan",
         "char.song-yushao",
         "char.steward-chu-sword-water",
@@ -19612,6 +19739,9 @@
     ],
     "礼部右侍郎": [
       "char.dong-hu"
+    ],
+    "神人承露甲": [
+      "artifact.sweet-dew-armor"
     ],
     "绣花江水神": [
       "char.xuhua-river-god"
@@ -20390,6 +20520,9 @@
     "吴霜降": [
       "char.wu-shuangjiang"
     ],
+    "周巨然": [
+      "char.zhou-ju-academy"
+    ],
     "周米粒": [
       "char.zhou-mili"
     ],
@@ -20660,6 +20793,9 @@
     "林君璧": [
       "char.lin-junbi"
     ],
+    "林孤山": [
+      "char.lin-gushan"
+    ],
     "林守一": [
       "char.lin-shouyi"
     ],
@@ -20767,6 +20903,9 @@
     ],
     "琼林宗": [
       "fac.qionglin-sect"
+    ],
+    "甘露甲": [
+      "artifact.sweet-dew-armor"
     ],
     "甲六山": [
       "loc.longji-mountain"
@@ -21440,6 +21579,9 @@
     "周密": [
       "char.zhou-mi"
     ],
+    "周矩": [
+      "char.zhou-ju-academy"
+    ],
     "周肥": [
       "char.jiang-shangzhen"
     ],
@@ -21562,6 +21704,9 @@
     ],
     "山神": [
       "concept.mountain-and-river-gods"
+    ],
+    "屹然": [
+      "artifact.yiran-sword"
     ],
     "岳字": [
       "concept.mountain-opening-talismans"
@@ -21967,6 +22112,9 @@
     ],
     "老魏": [
       "char.wei-bo"
+    ],
+    "苏琅": [
+      "char.green-bamboo-sword-immortal"
     ],
     "苏稼": [
       "char.su-jia"

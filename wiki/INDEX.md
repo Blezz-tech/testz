@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 450.**
+**Всего статей: 454.**
 
-## Персонажи (242)
+## Персонажи (244)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -77,6 +77,7 @@
 | [Ли Цзинь](characters/li-jin.md) | `李锦 / 年轻店主 / 年轻公子哥 / 书铺主人` | 106 |
 | [Ли Чанъин](characters/li-changying.md) | `李长英 / 李长英` | 165 |
 | [Ли Эр](characters/li-er.md) | `李二` | 50 |
+| [Линь Гушань](characters/lin-gushan.md) | `林孤山` | 247 |
 | [Линь Цзюньби](characters/lin-junbi.md) | `林君璧` | 594 |
 | [Линь Цзянсянь](characters/lin-jiangxian.md) | `林江仙` | 876 |
 | [Линь Шоуи](characters/lin-shouyi.md) | `林守一 / 守一` | 72 |
@@ -104,7 +105,7 @@
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
-| [Мечевой бессмертный Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙` | 238 |
+| [Мечевой бессмертный Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙 / 苏琅` | 238 |
 | [Мечевой Кувшин](characters/sword-urn.md) | `剑瓮` | 213 |
 | [Ми Юй](characters/mi-yu.md) | `米裕 / 泥瓶巷米裕` | 610 |
 | [Молодой господин из усадьбы Чжао](characters/zhao-residence-young-master.md) | `赵府公子哥` | 232 |
@@ -211,6 +212,7 @@
 | [Чжоу Ми](characters/zhou-mi.md) | `周密 / 老书虫` | 626 |
 | [Чжоу Мили](characters/zhou-mili.md) | `周米粒 / 小米粒 / 卖报小姑娘` | 514 |
 | [Чжоу Хэ](characters/zhou-he-swordsman.md) | `周鹤` | 213 |
+| [Чжоу Цзюй](characters/zhou-ju-academy.md) | `周矩 / 周巨然` | 247 |
 | [Чжу Лу](characters/zhu-lu.md) | `朱鹿 / 鹿儿` | 87 |
 | [Чжу Лянь](characters/zhu-lian.md) | `朱敛 / 武疯子朱敛 / 老厨子` | 315 |
 | [Чжу Хэ](characters/zhu-he.md) | `朱河 / 朱师傅` | 87 |
@@ -433,7 +435,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (36)
+## Артефакты и снаряжение (38)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -448,6 +450,7 @@
 | [Вспышка молнии](artifacts/lightning-flash-sword.md) | `电掣` | 213 |
 | [Горлянка для взращивания меча](artifacts/sword-nurturing-gourd.md) | `养剑葫 / 葫芦` | 57 |
 | [Двенадцать летающих мечей Столицы Белого Нефрита](artifacts/twelve-flying-swords.md) | `十二柄飞剑 / 白玉京飞剑 / 镇国重器` | 113 |
+| [Доспех сладкой росы](artifacts/sweet-dew-armor.md) | `神人承露甲 / 甘露甲` | 246 |
 | [Доспешная пилюля](artifacts/armor-pill.md) | `甲丸 / 光明铠` | 217 |
 | [Дудка «рыб и насекомых»](artifacts/yuchong-flute.md) | `鱼虫笛 / 竹笛 / 卢氏王朝的宫中秘藏` | 133 |
 | [Железная вода](artifacts/iron-water-sword.md) | `铁水` | 238 |
@@ -459,6 +462,7 @@
 | [Корабль-кунь](artifacts/kun-ship.md) | `鲲船 / 鲲鱼` | 205 |
 | [Меч «Талисман»](artifacts/talisman-sword.md) | `符箓 / 京城符剑 / 符箓剑` | 117 |
 | [Мечи «Птаха в Клетке» и «Луна в Колодце»](artifacts/chen-pingans-swords.md) | `笼中雀 / 井中月 / 笼中雀 / 井中月` | 273 |
+| [Несокрушимый](artifacts/yiran-sword.md) | `屹然` | 245 |
 | [Нефритовый кулон «Старый дракон проливает дождь»](artifacts/old-dragon-rain-pendant.md) | `老龙布雨 / 老龙佩` | 9 |
 | [Переправа «Остров Османтуса»](artifacts/osmanthus-island-ferry.md) | `桂花岛` | 253 |
 | [Печать благодетельного графа — городского бога префектуры Румян](artifacts/rouge-city-god-seal.md) | `彩衣国胭脂郡城隍显佑伯印 / 城隍显佑伯印` | 227 |
