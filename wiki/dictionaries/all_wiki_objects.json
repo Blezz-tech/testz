@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 454,
+  "total_entries": 460,
   "counts_by_type": {
-    "artifact": 38,
-    "character": 244,
+    "artifact": 40,
+    "character": 246,
     "concept": 24,
     "cultivation": 12,
-    "faction": 52,
+    "faction": 53,
     "idiom": 11,
-    "location": 71,
+    "location": 72,
     "media": 2
   },
   "entries": [
@@ -6920,6 +6920,7 @@
         "faction.dajiao-mountain",
         "faction.huangliang-pavilion",
         "faction.travel-bundle-shop",
+        "loc.gaoyu-ferry",
         "loc.mountains-near-town"
       ],
       "card": "wiki/artifacts/kun-ship.md"
@@ -10421,6 +10422,34 @@
       "card": "wiki/artifacts/osmanthus-island-ferry.md"
     },
     {
+      "id": "loc.gaoyu-ferry",
+      "type": "location",
+      "zh": "膏腴渡口",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Gaoyu Dukou",
+      "palladius": "Переправа Гаоюй",
+      "ru": "Переправа Гаоюй",
+      "ru_aliases": [],
+      "first_chapter": 250,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Переправа Гаоюй** — установленная передача.",
+      "links_to": [
+        "artifact.kun-ship",
+        "char.chen-pingan"
+      ],
+      "referenced_by": [],
+      "card": "wiki/locations/gaoyu-ferry.md"
+    },
+    {
       "id": "loc.apricot-blossom-alley",
       "type": "location",
       "zh": "杏花巷",
@@ -13097,6 +13126,7 @@
       "referenced_by": [
         "art.chuyi-and-shiwu",
         "art.jade-hairpin-and-seals",
+        "artifact.eight-liang-qi-talisman",
         "char.chen-pingan",
         "char.cui-chan",
         "char.cui-dongshan",
@@ -14578,9 +14608,38 @@
         "cult.martial-arts"
       ],
       "referenced_by": [
+        "char.hong-yangbo",
         "char.yao-zhen"
       ],
       "card": "wiki/characters/xu-yuanxia.md"
+    },
+    {
+      "id": "artifact.eight-liang-qi-talisman",
+      "type": "artifact",
+      "zh": "真气八两符",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhenqi Baliang Fu",
+      "palladius": "Талисман восьми лянов истинной ци",
+      "ru": "Талисман восьми лянов истинной ци",
+      "ru_aliases": [],
+      "first_chapter": 250,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Талисман восьми лянов истинной ци** — установленная передача.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.old-man-yang"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/eight-liang-qi-talisman.md"
     },
     {
       "id": "art.barrier-breaking-talisman",
@@ -15798,6 +15857,37 @@
       "card": "wiki/characters/hulyu-yinzi.md"
     },
     {
+      "id": "char.hong-yangbo",
+      "type": "character",
+      "zh": "洪扬波",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Hong Yangbo",
+      "palladius": "Хун Янбо",
+      "ru": "Хун Янбо",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Хун Янбо** — установленная передача.",
+      "links_to": [
+        "char.xu-yuanxia",
+        "char.zhang-shanfeng"
+      ],
+      "referenced_by": [
+        "char.cuiying-qingfu",
+        "faction.qingfu-shop"
+      ],
+      "card": "wiki/characters/hong-yangbo.md"
+    },
+    {
       "id": "char.he-xiaoliang",
       "type": "character",
       "zh": "贺小凉",
@@ -16899,6 +16989,36 @@
       "card": "wiki/concepts/time-cicada.md"
     },
     {
+      "id": "faction.qingfu-shop",
+      "type": "faction",
+      "zh": "青蚨坊",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qingfu Fang",
+      "palladius": "Цинфуфан",
+      "ru": "Цинфуфан",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Цинфуфан** — установленная передача.",
+      "links_to": [
+        "char.cuiying-qingfu",
+        "char.hong-yangbo"
+      ],
+      "referenced_by": [
+        "artifact.zhenwu-sword"
+      ],
+      "card": "wiki/factions/qingfu-shop.md"
+    },
+    {
       "id": "char.qing-ying",
       "type": "character",
       "zh": "青婴",
@@ -17235,6 +17355,36 @@
       "card": "wiki/characters/cui-cheng.md"
     },
     {
+      "id": "char.cuiying-qingfu",
+      "type": "character",
+      "zh": "翠莹",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Cuiying",
+      "palladius": "Цуйин",
+      "ru": "Цуйин",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Цуйин** — установленная передача.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.hong-yangbo"
+      ],
+      "referenced_by": [
+        "faction.qingfu-shop"
+      ],
+      "card": "wiki/characters/cuiying-qingfu.md"
+    },
+    {
       "id": "char.qiushi",
       "type": "character",
       "zh": "秋实",
@@ -17531,7 +17681,9 @@
         "cult.daoism"
       ],
       "referenced_by": [
+        "artifact.zhenwu-sword",
         "char.fire-dragon-zhiren",
+        "char.hong-yangbo",
         "cult.daoism",
         "loc.dragon-tiger-mountain"
       ],
@@ -18263,6 +18415,34 @@
       "card": "wiki/characters/zheng-juzhong.md"
     },
     {
+      "id": "artifact.zhenwu-sword",
+      "type": "artifact",
+      "zh": "真武法剑",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhenwu",
+      "palladius": "Чжэньу",
+      "ru": "Чжэньу",
+      "ru_aliases": [],
+      "first_chapter": 249,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-248-250"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Чжэньу** — установленная передача.",
+      "links_to": [
+        "char.zhang-shanfeng",
+        "faction.qingfu-shop"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/zhenwu-sword.md"
+    },
+    {
       "id": "cult.martial-arts",
       "type": "cultivation",
       "zh": "纯粹武夫",
@@ -18772,6 +18952,7 @@
         "art.yuchong-flute",
         "art.zebei-scroll",
         "art.zhen-yao-bell",
+        "artifact.eight-liang-qi-talisman",
         "artifact.fengxue-xiaozhui",
         "artifact.kun-ship",
         "char.aliang",
@@ -18801,6 +18982,7 @@
         "char.cui-chan",
         "char.cui-cheng",
         "char.cui-dongshan",
+        "char.cuiying-qingfu",
         "char.die-zhang",
         "char.ding-ying",
         "char.dong-hu",
@@ -18929,6 +19111,7 @@
         "loc.eastern-treasured-vial-continent",
         "loc.efuguan-pass",
         "loc.fengya-county",
+        "loc.gaoyu-ferry",
         "loc.hengshan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.luopo-mountain",

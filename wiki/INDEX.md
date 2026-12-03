@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 454.**
+**Всего статей: 460.**
 
-## Персонажи (244)
+## Персонажи (246)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -175,6 +175,7 @@
 | [Хуан Хэ](characters/huang-he-swordsman.md) | `黄河` | 213 |
 | [Хуань Юнь](characters/huan-yun.md) | `桓云` | 542 |
 | [Хулюй Иньцзы](characters/hulyu-yinzi.md) | `斛律银子` | 213 |
+| [Хун Янбо](characters/hong-yangbo.md) | `洪扬波` | 249 |
 | [Хэ Сяолян](characters/he-xiaoliang.md) | `贺小凉 / 贺仙子 / 小凉` | 40 |
 | [Цай Цзиншэнь](characters/cai-jingshen.md) | `蔡京神 / 蔡京神` | 167 |
 | [Цай Цзиньцзянь](characters/cai-jinjian.md) | `蔡金简 / 蔡仙子 / 金简` | 9 |
@@ -201,6 +202,7 @@
 | [Цуй Цы](characters/cui-ci.md) | `崔赐` | 189 |
 | [Цуй Чань](characters/cui-chan.md) | `崔瀺` | 81 |
 | [Цуй Чэн](characters/cui-cheng.md) | `崔诚 / 崔老爷子 / 武疯子` | 177 |
+| [Цуйин](characters/cuiying-qingfu.md) | `翠莹` | 249 |
 | [Цюши](characters/qiushi.md) | `秋实` | 207 |
 | [Чёрная змея и белая питонша](characters/black-snake-and-white-python.md) | `黑蛇白蟒 / 墨蛟 / 白蟒 / 孽畜` | 98 |
 | [Чжан Шаньфэн](characters/zhang-shanfeng.md) | `张山峰 / 张道人 / 张山` | 209 |
@@ -273,7 +275,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (52)
+## Фракции, империи и секты (53)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -322,6 +324,7 @@
 | [Царство Наньюань](factions/southern-garden-nation.md) | `南苑国` | 305 |
 | [Царство Цветных Одежд](factions/azure-phoenix-nation.md) | `彩衣国` | 214 |
 | [Царство Южного Ручья](factions/southern-stream-nation.md) | `南涧国` | 16 |
+| [Цинфуфан](factions/qingfu-shop.md) | `青蚨坊` | 249 |
 | [Четыре бедствия Шушуя](factions/shushui-four-calamities.md) | `梳水四煞` | 237 |
 | [Школа Бамбуковой Ветви](factions/bamboo-branch-school.md) | `竹枝派` | 1013 |
 | [Школа Духовной Грации](factions/lingyun-school.md) | `灵韵派` | 139 |
@@ -330,7 +333,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (71)
+## Миры, континенты и локации (72)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -376,6 +379,7 @@
 | [Округ Драконий Хвост](locations/dragon-tail-commandery.md) | `龙尾郡 / 龙尾郡陈氏 / 龙尾郡陈松风` | 45 |
 | [Остров Лазурного Ущелья](locations/qingxia-island.md) | `青峡岛` | 24 |
 | [Первобытная Пустошь](locations/savage-world.md) | `蛮荒天下 / 蛮荒` | 189 |
+| [Переправа Гаоюй](locations/gaoyu-ferry.md) | `膏腴渡口` | 250 |
 | [Переулок Абрикосовых Цветов](locations/apricot-blossom-alley.md) | `杏花巷` | 2 |
 | [Переулок Глиняных Кувшинов](locations/niping-alley.md) | `泥瓶巷` | 1 |
 | [Переулок Оседлавшего Дракона](locations/qilong-alley.md) | `骑龙巷` | 1 |
@@ -435,7 +439,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (38)
+## Артефакты и снаряжение (40)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -470,11 +474,13 @@
 | [Подлинные начертания киноварного письма](artifacts/cinnabar-writing-manual.md) | `丹书真迹` | 205 |
 | [Рисунки Бай Цзэ](artifacts/bai-ze-illustrations.md) | `白泽图` | 189 |
 | [Стеклянная чаша Люли](artifacts/liuli-immortal-cup.md) | `琉璃盏` | 230 |
+| [Талисман восьми лянов истинной ци](artifacts/eight-liang-qi-talisman.md) | `真气八两符` | 250 |
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
 | [Чашечка для кистей Госпожи Скорпион](artifacts/scorpion-brush-washer.md) | `粉瓷笔洗` | 234 |
 | [Чжуян](artifacts/zhuyang-sword.md) | `烛阳` | 226 |
+| [Чжэньу](artifacts/zhenwu-sword.md) | `真武法剑` | 249 |
 | [Чуи и Шиу](artifacts/chuyi-and-shiwu.md) | `初一 / 十五 / 初一 / 十五 / 飞剑初一十五` | 185 |
 | [Шкатулка-тайник](artifacts/fangcun-storage.md) | `方寸物 / 方寸宝物 / 方寸物里头 / 那个方寸物` | 152 |
 
