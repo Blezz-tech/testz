@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 469,
+  "total_entities": 474,
   "counts_by_type": {
-    "artifact": 40,
-    "character": 252,
+    "artifact": 41,
+    "character": 256,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
@@ -491,7 +491,11 @@
         "loc.daoxuan-mountain",
         "loc.eastern-treasured-vial-continent"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.gui-osmanthus",
+        "char.jinsu-osmanthus",
+        "char.ma-zhi"
+      ]
     },
     "art.purple-qi-book": {
       "id": "art.purple-qi-book",
@@ -711,6 +715,35 @@
       "referenced_by": [
         "char.yang-hua"
       ]
+    },
+    "art.true-swordsmanship-manual": {
+      "id": "art.true-swordsmanship-manual",
+      "type": "artifact",
+      "zh": "剑术正经",
+      "zh_aliases": [],
+      "pinyin": "Jianshu Zhengjing",
+      "palladius": "Истинное руководство по мечу",
+      "ru": "Истинное руководство по мечу",
+      "ru_aliases": [],
+      "first_chapter": 259,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "боевые-искусства",
+        "книга",
+        "главы-257-259"
+      ],
+      "path": "wiki/artifacts/true-swordsmanship-manual.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.li-liu",
+        "char.zheng-dafeng"
+      ],
+      "referenced_by": []
     },
     "art.twelve-flying-swords": {
       "id": "art.twelve-flying-swords",
@@ -2562,6 +2595,7 @@
         "art.jade-hairpin-and-seals",
         "art.shuduan-cliff",
         "art.sword-nurturing-gourd",
+        "art.true-swordsmanship-manual",
         "art.yuchong-flute",
         "art.zebei-scroll",
         "art.zhen-yao-bell",
@@ -2627,6 +2661,7 @@
         "char.lu-tai",
         "char.lu-yan",
         "char.ma-kuxuan",
+        "char.ma-zhi",
         "char.madam-xu",
         "char.master-ruan",
         "char.mi-yu",
@@ -3264,6 +3299,39 @@
       "referenced_by": [
         "artifact.sweet-dew-armor"
       ]
+    },
+    "char.chu-yang": {
+      "id": "char.chu-yang",
+      "type": "character",
+      "zh": "楚阳",
+      "zh_aliases": [
+        "楚爷爷"
+      ],
+      "pinyin": "Chu Yang",
+      "palladius": "Чу Ян",
+      "ru": "Чу Ян",
+      "ru_aliases": [
+        "дедушка Чу"
+      ],
+      "first_chapter": 256,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "хранитель",
+        "главы-257-259"
+      ],
+      "path": "wiki/characters/chu-yang.md",
+      "links_to": [
+        "char.fu-qi",
+        "char.ma-zhi",
+        "char.mohist-gatekeeper"
+      ],
+      "referenced_by": []
     },
     "char.chunshui": {
       "id": "char.chunshui",
@@ -4016,7 +4084,7 @@
       ],
       "pinyin": "Fan Er",
       "palladius": "Фань Эр",
-      "ru": "Фан Эр",
+      "ru": "Фань Эр",
       "ru_aliases": [],
       "first_chapter": 256,
       "gender": "male",
@@ -4042,6 +4110,7 @@
       ],
       "referenced_by": [
         "char.fan-junmao",
+        "char.ma-zhi",
         "char.sun-jiashu",
         "loc.old-dragon-city"
       ]
@@ -4340,6 +4409,7 @@
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.chu-yang",
         "char.fu-chunhua",
         "char.fu-donghai",
         "loc.old-dragon-city"
@@ -4716,6 +4786,40 @@
       ],
       "referenced_by": [
         "char.scorpion-lady"
+      ]
+    },
+    "char.gui-osmanthus": {
+      "id": "char.gui-osmanthus",
+      "type": "character",
+      "zh": "桂姨",
+      "zh_aliases": [
+        "桂夫人"
+      ],
+      "pinyin": "Gui Yi",
+      "palladius": "Тётушка Гуй",
+      "ru": "Тётушка Гуй",
+      "ru_aliases": [
+        "госпожа Гуй"
+      ],
+      "first_chapter": 259,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "остров-османтуса",
+        "главы-257-259"
+      ],
+      "path": "wiki/characters/gui-osmanthus.md",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.jinsu-osmanthus",
+        "char.ma-zhi"
+      ],
+      "referenced_by": [
+        "char.jinsu-osmanthus"
       ]
     },
     "char.guo-zhujiu": {
@@ -5147,6 +5251,36 @@
         "loc.savage-world"
       ],
       "referenced_by": []
+    },
+    "char.jinsu-osmanthus": {
+      "id": "char.jinsu-osmanthus",
+      "type": "character",
+      "zh": "金粟",
+      "zh_aliases": [],
+      "pinyin": "Jinsu",
+      "palladius": "Цзиньсу",
+      "ru": "Цзиньсу",
+      "ru_aliases": [],
+      "first_chapter": 259,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "остров-османтуса",
+        "главы-257-259"
+      ],
+      "path": "wiki/characters/jinsu-osmanthus.md",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.gui-osmanthus",
+        "char.ma-zhi"
+      ],
+      "referenced_by": [
+        "char.gui-osmanthus"
+      ]
     },
     "char.jiu-er": {
       "id": "char.jiu-er",
@@ -5631,6 +5765,7 @@
         "concept.qiyun"
       ],
       "referenced_by": [
+        "art.true-swordsmanship-manual",
         "char.dong-shuijing",
         "char.li-er",
         "char.li-huai"
@@ -6888,6 +7023,43 @@
         "fac.mountain-cliff-academy"
       ]
     },
+    "char.ma-zhi": {
+      "id": "char.ma-zhi",
+      "type": "character",
+      "zh": "马致",
+      "zh_aliases": [
+        "马爷爷"
+      ],
+      "pinyin": "Ma Zhi",
+      "palladius": "Ма Чжи",
+      "ru": "Ма Чжи",
+      "ru_aliases": [
+        "дедушка Ма"
+      ],
+      "first_chapter": 258,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "род-фань",
+        "остров-османтуса",
+        "главы-257-259"
+      ],
+      "path": "wiki/characters/ma-zhi.md",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.chen-pingan",
+        "char.fan-er"
+      ],
+      "referenced_by": [
+        "char.chu-yang",
+        "char.gui-osmanthus",
+        "char.jinsu-osmanthus"
+      ]
+    },
     "char.madam-xu": {
       "id": "char.madam-xu",
       "type": "character",
@@ -7173,6 +7345,7 @@
         "fac.great-li-empire"
       ],
       "referenced_by": [
+        "char.chu-yang",
         "char.han-langzhong",
         "char.liu-yu",
         "char.wei-bo",
@@ -11382,6 +11555,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "art.true-swordsmanship-manual",
         "char.chen-pingan",
         "char.fan-er",
         "char.fan-gaoshui",
@@ -20316,6 +20490,9 @@
     "剑仙魏晋": [
       "char.wei-jin"
     ],
+    "剑术正经": [
+      "art.true-swordsmanship-manual"
+    ],
     "剑气长城": [
       "loc.sword-qi-great-wall"
     ],
@@ -21279,6 +21456,9 @@
     "栾长野": [
       "char.luan-changye"
     ],
+    "桂夫人": [
+      "char.gui-osmanthus"
+    ],
     "桂花岛": [
       "art.osmanthus-island-ferry"
     ],
@@ -21302,6 +21482,9 @@
     ],
     "楚夫人": [
       "char.lady-chu"
+    ],
+    "楚爷爷": [
+      "char.chu-yang"
     ],
     "楚管事": [
       "char.steward-chu-sword-water"
@@ -21849,6 +22032,9 @@
     "马将军": [
       "char.rouge-prefecture-general-ma"
     ],
+    "马爷爷": [
+      "char.ma-zhi"
+    ],
     "马管事": [
       "char.ma-steward"
     ],
@@ -22371,6 +22557,9 @@
     "柳儿": [
       "char.li-liu"
     ],
+    "桂姨": [
+      "char.gui-osmanthus"
+    ],
     "桓云": [
       "char.huan-yun"
     ],
@@ -22379,6 +22568,9 @@
     ],
     "楚濠": [
       "char.chu-hao-shushui"
+    ],
+    "楚阳": [
+      "char.chu-yang"
     ],
     "槐儿": [
       "char.li-huai"
@@ -22719,6 +22911,9 @@
     "金简": [
       "char.cai-jinjian"
     ],
+    "金粟": [
+      "char.jinsu-osmanthus"
+    ],
     "金身": [
       "concept.qiyun"
     ],
@@ -22817,6 +23012,9 @@
     ],
     "马瞻": [
       "char.ma-zhan"
+    ],
+    "马致": [
+      "char.ma-zhi"
     ],
     "驿丞": [
       "char.cheng-sheng"

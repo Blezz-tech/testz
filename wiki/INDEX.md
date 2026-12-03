@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 469.**
+**Всего статей: 474.**
 
-## Персонажи (252)
+## Персонажи (256)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -104,6 +104,7 @@
 | [Ма Ланьхуа](characters/ma-lanhua.md) | `马兰花 / 马婆婆` | 59 |
 | [Ма Лу](characters/ma-lu-shushui.md) | `马录` | 242 |
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
+| [Ма Чжи](characters/ma-zhi.md) | `马致 / 马爷爷` | 258 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
 | [Мечевой бессмертный Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙 / 苏琅` | 238 |
@@ -163,13 +164,14 @@
 | [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
+| [Тётушка Гуй](characters/gui-osmanthus.md) | `桂姨 / 桂夫人` | 259 |
 | [Тётя-наставница Фу](characters/fu-sect-disciple.md) | `傅师叔 / 傅姓少女` | 219 |
 | [У Шуанцзян](characters/wu-shuangjiang.md) | `吴霜降` | 682 |
 | [У Юань](characters/wu-yuan.md) | `吴鸢 / 小吴大人 / 督造官` | 75 |
 | [Управляющий Ма](characters/ma-steward.md) | `马管事` | 209 |
-| [Фан Эр](characters/fan-er.md) | `范二 / 范二郎` | 256 |
 | [Фань Гаошуй](characters/fan-gaoshui.md) | `范高水` | 255 |
 | [Фань Цзюньмао](characters/fan-junmao.md) | `范峻茂 / 范大小姐` | 257 |
+| [Фань Эр](characters/fan-er.md) | `范二 / 范二郎` | 256 |
 | [Фу Дунхай](characters/fu-donghai.md) | `苻东海` | 255 |
 | [Фу Наньхуа](characters/fu-nanhua.md) | `苻南华 / 苻公子` | 9 |
 | [Фу Ци](characters/fu-qi.md) | `苻畦` | 252 |
@@ -192,6 +194,7 @@
 | [Цао Цзюнь](characters/cao-jun.md) | `曹峻` | 182 |
 | [Цао Цинлан](characters/cao-qinglang.md) | `曹晴朗 / 晴朗 / 曹小子` | 312 |
 | [Цао Цы](characters/cao-ci.md) | `曹慈 / 武夫曹慈` | 277 |
+| [Цзиньсу](characters/jinsu-osmanthus.md) | `金粟` | 259 |
 | [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 12 |
 | [Цзэн Е](characters/zeng-ye.md) | `曾掖 / 竹刀少年` | 442 |
 | [Цзюэр](characters/jiu-er.md) | `酒儿 / 小酒儿 / 圆脸小姑娘` | 122 |
@@ -229,6 +232,7 @@
 | [Чжэн Дафэн](characters/zheng-dafeng.md) | `郑大风` | 50 |
 | [Чжэн Цзюйчжун](characters/zheng-juzhong.md) | `郑居中 / 怀仙` | 692 |
 | [Чу Хао](characters/chu-hao-shushui.md) | `楚濠` | 244 |
+| [Чу Ян](characters/chu-yang.md) | `楚阳 / 楚爷爷` | 256 |
 | [Чуньшуй](characters/chunshui.md) | `春水` | 207 |
 | [Чэн Шэн](characters/cheng-sheng.md) | `程昇 / 老程 / 程驿丞 / 驿丞` | 105 |
 | [Чэнь Дуй](characters/chen-dui.md) | `陈对` | 50 |
@@ -448,7 +452,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (40)
+## Артефакты и снаряжение (41)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -469,6 +473,7 @@
 | [Железная вода](artifacts/iron-water-sword.md) | `铁水` | 238 |
 | [Зелёная жемчужина](artifacts/green-pearl-sword.md) | `绿珠` | 238 |
 | [Зелёная нефритовая шпилька и печати](artifacts/jade-hairpin-and-seals.md) | `碧玉簪 / 簪子 / 印章` | 24 |
+| [Истинное руководство по мечу](artifacts/true-swordsmanship-manual.md) | `剑术正经` | 259 |
 | [Канон Дунсюань](artifacts/dongxuan-canon.md) | `洞玄经` | 199 |
 | [Колокольчик, что отпугивает нечисть](artifacts/zhen-yao-bell.md) | `震妖铃 / 铜铃 / 红色铃铛 / 篆文铜铃` | 93 |
 | [Колокольчик, чующий чудовищ](artifacts/demon-detecting-bell.md) | `听妖铃` | 214 |

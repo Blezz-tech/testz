@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 469,
+  "total_entries": 474,
   "counts_by_type": {
-    "artifact": 40,
-    "character": 252,
+    "artifact": 41,
+    "character": 256,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
@@ -6385,6 +6385,37 @@
       "card": "wiki/characters/yin-spirit-zhao.md"
     },
     {
+      "id": "art.true-swordsmanship-manual",
+      "type": "artifact",
+      "zh": "剑术正经",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jianshu Zhengjing",
+      "palladius": "Истинное руководство по мечу",
+      "ru": "Истинное руководство по мечу",
+      "ru_aliases": [],
+      "first_chapter": 259,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "боевые-искусства",
+        "книга",
+        "главы-257-259"
+      ],
+      "translation_rule": "## Правила перевода\n\n**«Истинное руководство по мечу»** — руководство по воинскому искусству, а не бессмертный метод практика ци.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.li-liu",
+        "char.zheng-dafeng"
+      ],
+      "referenced_by": [],
+      "card": "wiki/artifacts/true-swordsmanship-manual.md"
+    },
+    {
       "id": "char.fire-dragon-zhiren",
       "type": "character",
       "zh": "火龙真人",
@@ -7343,6 +7374,7 @@
         "concept.qiyun"
       ],
       "referenced_by": [
+        "art.true-swordsmanship-manual",
         "char.dong-shuijing",
         "char.li-er",
         "char.li-huai"
@@ -8914,6 +8946,45 @@
         "fac.mountain-cliff-academy"
       ],
       "card": "wiki/characters/ma-zhan.md"
+    },
+    {
+      "id": "char.ma-zhi",
+      "type": "character",
+      "zh": "马致",
+      "zh_aliases": [
+        "马爷爷"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Ma Zhi",
+      "palladius": "Ма Чжи",
+      "ru": "Ма Чжи",
+      "ru_aliases": [
+        "дедушка Ма"
+      ],
+      "first_chapter": 258,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "род-фань",
+        "остров-османтуса",
+        "главы-257-259"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Ма Чжи** — имя не склоняется; Фань Эр называет его **дедушкой Ма**.",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.chen-pingan",
+        "char.fan-er"
+      ],
+      "referenced_by": [
+        "char.chu-yang",
+        "char.gui-osmanthus",
+        "char.jinsu-osmanthus"
+      ],
+      "card": "wiki/characters/ma-zhi.md"
     },
     {
       "id": "char.scarlet-censer-boy",
@@ -10515,7 +10586,11 @@
         "loc.daoxuan-mountain",
         "loc.eastern-treasured-vial-continent"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.gui-osmanthus",
+        "char.jinsu-osmanthus",
+        "char.ma-zhi"
+      ],
       "card": "wiki/artifacts/osmanthus-island-ferry.md"
     },
     {
@@ -14655,6 +14730,7 @@
         "fac.great-li-empire"
       ],
       "referenced_by": [
+        "char.chu-yang",
         "char.han-langzhong",
         "char.liu-yu",
         "char.wei-bo",
@@ -15055,6 +15131,42 @@
         "char.wei-bo"
       ],
       "card": "wiki/artifacts/xiangfu-blade.md"
+    },
+    {
+      "id": "char.gui-osmanthus",
+      "type": "character",
+      "zh": "桂姨",
+      "zh_aliases": [
+        "桂夫人"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Gui Yi",
+      "palladius": "Тётушка Гуй",
+      "ru": "Тётушка Гуй",
+      "ru_aliases": [
+        "госпожа Гуй"
+      ],
+      "first_chapter": 259,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "остров-османтуса",
+        "главы-257-259"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Тётушка Гуй**, также **госпожа Гуй**. Иероглиф `桂` связан с названием османтуса; собственное полное имя в главе не раскрыто.",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.jinsu-osmanthus",
+        "char.ma-zhi"
+      ],
+      "referenced_by": [
+        "char.jinsu-osmanthus"
+      ],
+      "card": "wiki/characters/gui-osmanthus.md"
     },
     {
       "id": "char.fu-sect-disciple",
@@ -15493,47 +15605,6 @@
       "card": "wiki/locations/hengdao-manor.md"
     },
     {
-      "id": "char.fan-er",
-      "type": "character",
-      "zh": "范二",
-      "zh_aliases": [
-        "范二郎"
-      ],
-      "unindexed_zh_aliases": [],
-      "pinyin": "Fan Er",
-      "palladius": "Фань Эр",
-      "ru": "Фан Эр",
-      "ru_aliases": [],
-      "first_chapter": 256,
-      "gender": "male",
-      "subtype": null,
-      "parent": null,
-      "needs_endnote": null,
-      "scan_skip": false,
-      "scan_hints": [],
-      "tags": [
-        "старый-драконий-город",
-        "друг",
-        "кулак",
-        "наследник"
-      ],
-      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Фань Эр** — «Фань Второй»; имя не склоняется (*с Фань Эр, к Фань Эр*). Фамилия `范` = **Фань** (не «Фан»).",
-      "links_to": [
-        "char.chen-pingan",
-        "char.fan-junmao",
-        "char.sun-jiashu",
-        "char.zheng-dafeng",
-        "loc.luopo-mountain",
-        "loc.old-dragon-city"
-      ],
-      "referenced_by": [
-        "char.fan-junmao",
-        "char.sun-jiashu",
-        "loc.old-dragon-city"
-      ],
-      "card": "wiki/characters/fan-er.md"
-    },
-    {
       "id": "char.fan-gaoshui",
       "type": "character",
       "zh": "范高水",
@@ -15601,6 +15672,48 @@
         "loc.old-dragon-city"
       ],
       "card": "wiki/characters/fan-junmao.md"
+    },
+    {
+      "id": "char.fan-er",
+      "type": "character",
+      "zh": "范二",
+      "zh_aliases": [
+        "范二郎"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fan Er",
+      "palladius": "Фань Эр",
+      "ru": "Фань Эр",
+      "ru_aliases": [],
+      "first_chapter": 256,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "друг",
+        "кулак",
+        "наследник"
+      ],
+      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Фань Эр** — «Фань Второй»; имя не склоняется (*с Фань Эр, к Фань Эр*). Фамилия `范` = **Фань** (не «Фан»).",
+      "links_to": [
+        "char.chen-pingan",
+        "char.fan-junmao",
+        "char.sun-jiashu",
+        "char.zheng-dafeng",
+        "loc.luopo-mountain",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [
+        "char.fan-junmao",
+        "char.ma-zhi",
+        "char.sun-jiashu",
+        "loc.old-dragon-city"
+      ],
+      "card": "wiki/characters/fan-er.md"
     },
     {
       "id": "char.fu-donghai",
@@ -15715,6 +15828,7 @@
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.chu-yang",
         "char.fu-chunhua",
         "char.fu-donghai",
         "loc.old-dragon-city"
@@ -16772,6 +16886,38 @@
         "loc.qingtan-blessed-land"
       ],
       "card": "wiki/factions/southern-stream-nation.md"
+    },
+    {
+      "id": "char.jinsu-osmanthus",
+      "type": "character",
+      "zh": "金粟",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jinsu",
+      "palladius": "Цзиньсу",
+      "ru": "Цзиньсу",
+      "ru_aliases": [],
+      "first_chapter": 259,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "остров-османтуса",
+        "главы-257-259"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Цзиньсу** — имя не склоняется. Буквально «золотое просо», поэтическое название османтуса.",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.gui-osmanthus",
+        "char.ma-zhi"
+      ],
+      "referenced_by": [
+        "char.gui-osmanthus"
+      ],
+      "card": "wiki/characters/jinsu-osmanthus.md"
     },
     {
       "id": "char.zuo-you",
@@ -18660,6 +18806,7 @@
         "loc.small-town"
       ],
       "referenced_by": [
+        "art.true-swordsmanship-manual",
         "char.chen-pingan",
         "char.fan-er",
         "char.fan-gaoshui",
@@ -18846,6 +18993,41 @@
         "artifact.sweet-dew-armor"
       ],
       "card": "wiki/characters/chu-hao-shushui.md"
+    },
+    {
+      "id": "char.chu-yang",
+      "type": "character",
+      "zh": "楚阳",
+      "zh_aliases": [
+        "楚爷爷"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chu Yang",
+      "palladius": "Чу Ян",
+      "ru": "Чу Ян",
+      "ru_aliases": [
+        "дедушка Чу"
+      ],
+      "first_chapter": 256,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "хранитель",
+        "главы-257-259"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Чу Ян** — хранитель рода Фу, не путать с другими представителями фамилии Чу.",
+      "links_to": [
+        "char.fu-qi",
+        "char.ma-zhi",
+        "char.mohist-gatekeeper"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/chu-yang.md"
     },
     {
       "id": "art.chuyi-and-shiwu",
@@ -19248,6 +19430,7 @@
         "art.jade-hairpin-and-seals",
         "art.shuduan-cliff",
         "art.sword-nurturing-gourd",
+        "art.true-swordsmanship-manual",
         "art.yuchong-flute",
         "art.zebei-scroll",
         "art.zhen-yao-bell",
@@ -19313,6 +19496,7 @@
         "char.lu-tai",
         "char.lu-yan",
         "char.ma-kuxuan",
+        "char.ma-zhi",
         "char.madam-xu",
         "char.master-ruan",
         "char.mi-yu",
