@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 394.**
+**Всего статей: 398.**
 
-## Персонажи (205)
+## Персонажи (209)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -53,6 +53,7 @@
 | [Жуань Сю](characters/ruan-xiu.md) | `阮秀 / 阮姑娘 / 秀秀` | 24 |
 | [Жуань Цюн](characters/master-ruan.md) | `阮邛 / 阮师傅 / 姓阮的外乡老铁匠 / 阮铁匠` | 13 |
 | [Золотая девочка](characters/golden-clad-girl.md) | `金衣女童 / 金衣童女` | 149 |
+| [Инъин](characters/yingying.md) | `莺莺` | 216 |
 | [Инь Чэнь](characters/yin-chen.md) | `殷沉 / 殷老哥 / 元婴老剑修` | 653 |
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
 | [Истинный человек Огненный Дракон](characters/fire-dragon-zhiren.md) | `火龙真人` | 219 |
@@ -133,6 +134,7 @@
 | [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
+| [Тётя-наставница Фу](characters/fu-sect-disciple.md) | `傅师叔 / 傅姓少女` | 219 |
 | [У Шуанцзян](characters/wu-shuangjiang.md) | `吴霜降` | 682 |
 | [У Юань](characters/wu-yuan.md) | `吴鸢 / 小吴大人 / 督造官` | 75 |
 | [Управляющий Ма](characters/ma-steward.md) | `马管事` | 209 |
@@ -174,6 +176,7 @@
 | [Чёрная змея и белая питонша](characters/black-snake-and-white-python.md) | `黑蛇白蟒 / 墨蛟 / 白蟒 / 孽畜` | 98 |
 | [Чжан Шаньфэн](characters/zhang-shanfeng.md) | `张山峰 / 张道人 / 张山` | 209 |
 | [Чжао Луань](characters/zhao-luan.md) | `赵鸾` | 471 |
+| [Чжао Лю](characters/zhao-liu.md) | `赵鎏` | 218 |
 | [Чжао Яо](characters/zhao-yao.md) | `赵繇 / 繇儿` | 6 |
 | [Чжигуй](characters/zhigui.md) | `稚圭 / 王朱 / 朱珠` | 1 |
 | [Чжоу Ми](characters/zhou-mi.md) | `周密 / 老书虫` | 626 |
@@ -214,6 +217,7 @@
 | [Юй Цзюаньфу](characters/yu-juanfu.md) | `郁狷夫` | 600 |
 | [Юй Чжэньи](characters/yu-zhenyi.md) | `俞真意 / 湖山派掌门 / 天下四大宗师` | 308 |
 | [Ян Хуа](characters/yang-hua.md) | `杨花 / 杨花娘娘 / 铁符江神` | 89 |
+| [Ян Хуан](characters/yang-huang.md) | `杨晃` | 216 |
 | [Янь Чжо](characters/yan-zhuo.md) | `晏琢 / 晏胖子` | 575 |
 | [Яо Чжэнь](characters/yao-zhen.md) | `姚镇 / 姚老将军` | 337 |
 
