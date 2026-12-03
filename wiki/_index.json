@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 428,
+  "total_entities": 435,
   "counts_by_type": {
-    "artifact": 33,
-    "character": 228,
-    "concept": 23,
+    "artifact": 36,
+    "character": 229,
+    "concept": 24,
     "cultivation": 12,
-    "faction": 51,
+    "faction": 52,
     "idiom": 11,
-    "location": 68,
+    "location": 69,
     "media": 2
   },
   "entities": {
@@ -1106,6 +1106,29 @@
         "char.li-xisheng"
       ]
     },
+    "artifact.green-pearl-sword": {
+      "id": "artifact.green-pearl-sword",
+      "type": "artifact",
+      "zh": "绿珠",
+      "zh_aliases": [],
+      "pinyin": "Lüzhu",
+      "palladius": "Люйчжу",
+      "ru": "Зелёная жемчужина",
+      "ru_aliases": [],
+      "first_chapter": 238,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-236-238"
+      ],
+      "path": "wiki/artifacts/green-pearl-sword.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "artifact.ice-rice-bracelet": {
       "id": "artifact.ice-rice-bracelet",
       "type": "artifact",
@@ -1133,6 +1156,32 @@
       "path": "wiki/artifacts/ice-rice-bracelet.md",
       "links_to": [
         "char.rouge-white-ghost"
+      ],
+      "referenced_by": []
+    },
+    "artifact.iron-water-sword": {
+      "id": "artifact.iron-water-sword",
+      "type": "artifact",
+      "zh": "铁水",
+      "zh_aliases": [],
+      "pinyin": "Tieshui",
+      "palladius": "Тешуй",
+      "ru": "Железная вода",
+      "ru_aliases": [],
+      "first_chapter": 238,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-236-238"
+      ],
+      "path": "wiki/artifacts/iron-water-sword.md",
+      "links_to": [
+        "char.song-yushao",
+        "loc.sword-water-manor"
       ],
       "referenced_by": []
     },
@@ -1292,6 +1341,29 @@
         "скорпион"
       ],
       "path": "wiki/artifacts/scorpion-brush-washer.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "artifact.zhuyang-sword": {
+      "id": "artifact.zhuyang-sword",
+      "type": "artifact",
+      "zh": "烛阳",
+      "zh_aliases": [],
+      "pinyin": "Zhuyang",
+      "palladius": "Чжуян",
+      "ru": "Чжуян",
+      "ru_aliases": [],
+      "first_chapter": 226,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-236-238"
+      ],
+      "path": "wiki/artifacts/zhuyang-sword.md",
       "links_to": [],
       "referenced_by": []
     },
@@ -3622,7 +3694,9 @@
       "referenced_by": [
         "char.lin-shouyi",
         "char.shi-chunjia",
-        "loc.apricot-blossom-alley"
+        "concept.knife-credit-peddlers",
+        "loc.apricot-blossom-alley",
+        "loc.fengliang-mountain"
       ]
     },
     "char.dou-warrior-rouge": {
@@ -4162,6 +4236,31 @@
         "fac.great-li-empire",
         "loc.small-town"
       ]
+    },
+    "char.green-bamboo-sword-immortal": {
+      "id": "char.green-bamboo-sword-immortal",
+      "type": "character",
+      "zh": "青竹剑仙",
+      "zh_aliases": [],
+      "pinyin": "Qingzhu Jianxian",
+      "palladius": "Цинчжу цзяньсянь",
+      "ru": "Мечевой бессмертный Зелёного Бамбука",
+      "ru_aliases": [],
+      "first_chapter": 238,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-236-238"
+      ],
+      "path": "wiki/characters/green-bamboo-sword-immortal.md",
+      "links_to": [
+        "char.song-yushao"
+      ],
+      "referenced_by": []
     },
     "char.gu-can": {
       "id": "char.gu-can",
@@ -6609,7 +6708,8 @@
         "char.liu-yu",
         "char.wei-bo",
         "char.wei-jin",
-        "char.xuhua-river-god"
+        "char.xuhua-river-god",
+        "concept.knife-credit-peddlers"
       ]
     },
     "char.mountain-god-qin": {
@@ -8525,6 +8625,9 @@
         "loc.sword-water-manor"
       ],
       "referenced_by": [
+        "artifact.iron-water-sword",
+        "char.green-bamboo-sword-immortal",
+        "faction.shushui-four-calamities",
         "loc.sword-water-manor"
       ]
     },
@@ -11650,6 +11753,32 @@
         "loc.lizhu-grotto-heaven",
         "loc.small-town"
       ]
+    },
+    "concept.knife-credit-peddlers": {
+      "id": "concept.knife-credit-peddlers",
+      "type": "concept",
+      "zh": "赊刀人",
+      "zh_aliases": [],
+      "pinyin": "Shedaoren",
+      "palladius": "Шэдаожэнь",
+      "ru": "Торговцы ножами в долг",
+      "ru_aliases": [],
+      "first_chapter": 236,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-236-238"
+      ],
+      "path": "wiki/concepts/knife-credit-peddlers.md",
+      "links_to": [
+        "char.dong-shuijing",
+        "char.mohist-gatekeeper"
+      ],
+      "referenced_by": []
     },
     "concept.mean-households": {
       "id": "concept.mean-households",
@@ -15273,6 +15402,31 @@
       "links_to": [],
       "referenced_by": []
     },
+    "faction.shushui-four-calamities": {
+      "id": "faction.shushui-four-calamities",
+      "type": "faction",
+      "zh": "梳水四煞",
+      "zh_aliases": [],
+      "pinyin": "Shushui Si Sha",
+      "palladius": "Шушуй сы ша",
+      "ru": "Четыре бедствия Шушуя",
+      "ru_aliases": [],
+      "first_chapter": 237,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-236-238"
+      ],
+      "path": "wiki/factions/shushui-four-calamities.md",
+      "links_to": [
+        "char.song-yushao"
+      ],
+      "referenced_by": []
+    },
     "faction.travel-bundle-shop": {
       "id": "faction.travel-bundle-shop",
       "type": "faction",
@@ -16312,6 +16466,33 @@
       "referenced_by": [
         "concept.seasonal-hunts"
       ]
+    },
+    "loc.fengliang-mountain": {
+      "id": "loc.fengliang-mountain",
+      "type": "location",
+      "zh": "风凉山",
+      "zh_aliases": [],
+      "pinyin": "Fengliang Shan",
+      "palladius": "Фэнляншань",
+      "ru": "Гора Прохладного Ветра",
+      "ru_aliases": [
+        "Гора Фэнлян"
+      ],
+      "first_chapter": 236,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-236-238"
+      ],
+      "path": "wiki/locations/fengliang-mountain.md",
+      "links_to": [
+        "char.dong-shuijing"
+      ],
+      "referenced_by": []
     },
     "loc.fengya-county": {
       "id": "loc.fengya-county",
@@ -18567,6 +18748,7 @@
         "fac.great-li-empire"
       ],
       "referenced_by": [
+        "artifact.iron-water-sword",
         "char.song-yushao"
       ]
     },
@@ -19369,6 +19551,9 @@
     "梁上君子": [
       "char.aliang"
     ],
+    "梳水四煞": [
+      "faction.shushui-four-calamities"
+    ],
     "楚姓书生": [
       "char.scholar-chu"
     ],
@@ -19620,6 +19805,9 @@
     ],
     "青娘娘庙": [
       "loc.hengshan-mountain"
+    ],
+    "青竹剑仙": [
+      "char.green-bamboo-sword-immortal"
     ],
     "青萍剑宗": [
       "fac.green-duckweed-sword-sect"
@@ -20437,6 +20625,9 @@
     "贺小凉": [
       "char.he-xiaoliang"
     ],
+    "赊刀人": [
+      "concept.knife-credit-peddlers"
+    ],
     "走水篇": [
       "concept.mountain-opening-talismans"
     ],
@@ -20604,6 +20795,9 @@
     ],
     "顾小子": [
       "char.gu-can"
+    ],
+    "风凉山": [
+      "loc.fengliang-mountain"
     ],
     "风雅县": [
       "loc.fengya-county"
@@ -21214,6 +21408,9 @@
     "炭儿": [
       "char.dong-huafu"
     ],
+    "烛阳": [
+      "artifact.zhuyang-sword"
+    ],
     "烽燧": [
       "concept.seasonal-hunts"
     ],
@@ -21336,6 +21533,9 @@
     ],
     "繇儿": [
       "char.zhao-yao"
+    ],
+    "绿珠": [
+      "artifact.green-pearl-sword"
     ],
     "罗汉": [
       "cult.buddhism"
@@ -21474,6 +21674,9 @@
     ],
     "钱儿": [
       "char.pei-qian"
+    ],
+    "铁水": [
+      "artifact.iron-water-sword"
     ],
     "铜铃": [
       "art.zhen-yao-bell"

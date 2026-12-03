@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 428.**
+**Всего статей: 435.**
 
-## Персонажи (228)
+## Персонажи (229)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -100,6 +100,7 @@
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
+| [Мечевой бессмертный Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙` | 238 |
 | [Мечевой Кувшин](characters/sword-urn.md) | `剑瓮` | 213 |
 | [Ми Юй](characters/mi-yu.md) | `米裕 / 泥瓶巷米裕` | 610 |
 | [Молодой господин из усадьбы Чжао](characters/zhao-residence-young-master.md) | `赵府公子哥` | 232 |
@@ -257,7 +258,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (51)
+## Фракции, империи и секты (52)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -306,6 +307,7 @@
 | [Царство Наньюань](factions/southern-garden-nation.md) | `南苑国` | 305 |
 | [Царство Цветных Одежд](factions/azure-phoenix-nation.md) | `彩衣国` | 214 |
 | [Царство Южного Ручья](factions/southern-stream-nation.md) | `南涧国` | 16 |
+| [Четыре бедствия Шушуя](factions/shushui-four-calamities.md) | `梳水四煞` | 237 |
 | [Школа Бамбуковой Ветви](factions/bamboo-branch-school.md) | `竹枝派` | 1013 |
 | [Школа Духовной Грации](factions/lingyun-school.md) | `灵韵派` | 139 |
 | [Школа Золотых Врат](factions/golden-gate-school.md) | `金阙派` | 1016 |
@@ -313,7 +315,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (68)
+## Миры, континенты и локации (69)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -329,6 +331,7 @@
 | [Гора Железного Дерева](locations/tieshu-mountain.md) | `铁树山 / 铁树山` | 162 |
 | [Гора Лопо](locations/luopo-mountain.md) | `落魄山 / 落落魄山` | 80 |
 | [Гора Пиюнь](locations/piyun-mountain.md) | `披云山 / 披云峰` | 66 |
+| [Гора Прохладного Ветра](locations/fengliang-mountain.md) | `风凉山` | 236 |
 | [Гора Суйшань](locations/sui-mountain.md) | `穗山 / 穗山之巅 / 东岳` | 151 |
 | [Гора Хэншань](locations/hengshan-mountain.md) | `横山 / 横山山巅 / 青娘娘庙` | 133 |
 | [Гора, Подпирающая Луну](locations/moon-supporting-mountain.md) | `托月山` | 614 |
@@ -386,7 +389,7 @@
 | [Царство Шушуй](locations/shushui-nation.md) | `梳水国` | 235 |
 | [Южный Посо](locations/southern-posha-continent.md) | `南婆娑洲` | 184 |
 
-## Концепты и устройство мира (23)
+## Концепты и устройство мира (24)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -411,10 +414,11 @@
 | [Сезонные облавы и сигнальные башни](concepts/seasonal-hunts.md) | `春蒐夏苗秋狝冬狩 / 春蒐 / 烽燧 / 太平火` | 105 |
 | [Сердцевина учёного духа](concepts/scholar-spirit-core.md) | `文胆 / 金身文胆` | 233 |
 | [Судьбоносная удача и благовония веры](concepts/qiyun.md) | `气运 / 香火 / 山水神灵 / 金身` | 0 |
+| [Торговцы ножами в долг](concepts/knife-credit-peddlers.md) | `赊刀人` | 236 |
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (33)
+## Артефакты и снаряжение (36)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -431,6 +435,8 @@
 | [Двенадцать летающих мечей Столицы Белого Нефрита](artifacts/twelve-flying-swords.md) | `十二柄飞剑 / 白玉京飞剑 / 镇国重器` | 113 |
 | [Доспешная пилюля](artifacts/armor-pill.md) | `甲丸 / 光明铠` | 217 |
 | [Дудка «рыб и насекомых»](artifacts/yuchong-flute.md) | `鱼虫笛 / 竹笛 / 卢氏王朝的宫中秘藏` | 133 |
+| [Железная вода](artifacts/iron-water-sword.md) | `铁水` | 238 |
+| [Зелёная жемчужина](artifacts/green-pearl-sword.md) | `绿珠` | 238 |
 | [Зелёная нефритовая шпилька и печати](artifacts/jade-hairpin-and-seals.md) | `碧玉簪 / 簪子 / 印章` | 24 |
 | [Канон Дунсюань](artifacts/dongxuan-canon.md) | `洞玄经` | 199 |
 | [Колокольчик, что отпугивает нечисть](artifacts/zhen-yao-bell.md) | `震妖铃 / 铜铃 / 红色铃铛 / 篆文铜铃` | 93 |
@@ -449,6 +455,7 @@
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
 | [Чашечка для кистей Госпожи Скорпион](artifacts/scorpion-brush-washer.md) | `粉瓷笔洗` | 234 |
+| [Чжуян](artifacts/zhuyang-sword.md) | `烛阳` | 226 |
 | [Чуи и Шиу](artifacts/chuyi-and-shiwu.md) | `初一 / 十五 / 初一 / 十五 / 飞剑初一十五` | 185 |
 | [Шкатулка-тайник](artifacts/fangcun-storage.md) | `方寸物 / 方寸宝物 / 方寸物里头 / 那个方寸物` | 152 |
 
