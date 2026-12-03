@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 419,
+  "total_entries": 428,
   "counts_by_type": {
-    "artifact": 32,
-    "character": 225,
-    "concept": 22,
+    "artifact": 33,
+    "character": 228,
+    "concept": 23,
     "cultivation": 12,
-    "faction": 50,
+    "faction": 51,
     "idiom": 11,
-    "location": 65,
+    "location": 68,
     "media": 2
   },
   "entries": [
@@ -876,6 +876,33 @@
         "idiom.one-sword-credo"
       ],
       "card": "wiki/characters/mountain-moving-ape.md"
+    },
+    {
+      "id": "faction.maidu-assassins",
+      "type": "faction",
+      "zh": "买椟楼",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Maidu Lou",
+      "palladius": "Башня Купленного ларца",
+      "ru": "Башня Купленного ларца",
+      "ru_aliases": [],
+      "first_chapter": 222,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "убийцы",
+        "царство-гуюй",
+        "цзянху"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Башня Купленного ларца** — организация убийц из Гуюя. Название связано с историей о покупателе, предпочитавшем ларец жемчужине; в главе 222 названию придаётся смысл выгодной для заказчика сделки.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/factions/maidu-assassins.md"
     },
     {
       "id": "art.white-bowl",
@@ -2567,6 +2594,33 @@
       "card": "wiki/factions/dajiao-mountain.md"
     },
     {
+      "id": "loc.dilong-mountain",
+      "type": "location",
+      "zh": "地龙山",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dilong Shan",
+      "palladius": "Гора Дилун",
+      "ru": "Гора Дилун",
+      "ru_aliases": [],
+      "first_chapter": 235,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "гора",
+        "царство-шушуй",
+        "переправа"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Гора Дилун** — гора в Царстве Шушуй. Не путать с другими местами, в названии которых встречается слово «дракон».",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/locations/dilong-mountain.md"
+    },
+    {
       "id": "loc.dragon-tiger-mountain",
       "type": "location",
       "zh": "龙虎山",
@@ -3584,6 +3638,35 @@
         "loc.small-town"
       ],
       "card": "wiki/locations/mountains-near-town.md"
+    },
+    {
+      "id": "char.fisherman-rouge",
+      "type": "character",
+      "zh": "渔翁先生",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yuweng Xiansheng",
+      "palladius": "Господин Рыбак",
+      "ru": "Господин Рыбак",
+      "ru_aliases": [
+        "старый практик с серебряной кистью"
+      ],
+      "first_chapter": 233,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "практик-ци",
+        "префектура-румян",
+        "наставник"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Господин Рыбак** — прозвище названо в главе 235; до этого старик представлен как местный практик третьего предела с серебряной кистью. Личное имя в этих главах не названо.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/fisherman-rouge.md"
     },
     {
       "id": "concept.three-mountains-nine-lords",
@@ -12358,6 +12441,37 @@
       "card": "wiki/factions/jade-token-sect.md"
     },
     {
+      "id": "concept.scholar-spirit-core",
+      "type": "concept",
+      "zh": "文胆",
+      "zh_aliases": [
+        "金身文胆"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Wendan",
+      "palladius": "Сердцевина учёного духа",
+      "ru": "Сердцевина учёного духа",
+      "ru_aliases": [
+        "золотая сердцевина учёного духа"
+      ],
+      "first_chapter": 233,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "конфуцианство",
+        "золотое-тело",
+        "дух"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Сердцевина учёного духа**; в главе 233 — **золотая сердцевина учёного духа** Шэнь Вэня. Слово связано с учёной стойкостью; не смешивать её с боевой отвагой и обычными осколками золотого тела.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/concepts/scholar-spirit-core.md"
+    },
+    {
       "id": "char.xiping",
       "type": "character",
       "zh": "熙平",
@@ -12738,7 +12852,8 @@
       "zh_aliases": [
         "老神仙",
         "琉璃仙翁",
-        "陈老儿"
+        "陈老儿",
+        "陈晓勇"
       ],
       "unindexed_zh_aliases": [],
       "pinyin": "Huang Lao",
@@ -15508,6 +15623,33 @@
       "card": "wiki/characters/cao-ci.md"
     },
     {
+      "id": "loc.qingluan-nation",
+      "type": "location",
+      "zh": "青鸾国",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Qingluan Guo",
+      "palladius": "Царство Цинлуань",
+      "ru": "Царство Лазурного Луана",
+      "ru_aliases": [],
+      "first_chapter": 226,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство",
+        "материк-драгоценного-сосуда",
+        "путешествие"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Царство Лазурного Луана** — установленная в главе 226 форма. Не путать с птицей луань школы Линси в Царстве Цветных Одежд.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/locations/qingluan-nation.md"
+    },
+    {
       "id": "fac.southern-garden-nation",
       "type": "faction",
       "zh": "南苑国",
@@ -15594,6 +15736,33 @@
         "loc.blusher-prefecture"
       ],
       "card": "wiki/factions/azure-phoenix-nation.md"
+    },
+    {
+      "id": "loc.shushui-nation",
+      "type": "location",
+      "zh": "梳水国",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Shushui Guo",
+      "palladius": "Царство Шушуй",
+      "ru": "Царство Шушуй",
+      "ru_aliases": [],
+      "first_chapter": 235,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство",
+        "материк-драгоценного-сосуда",
+        "переправа"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Царство Шушуй**. Сохранять название отличным от Царства Цветных Одежд и царства Лазурного Луана.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/locations/shushui-nation.md"
     },
     {
       "id": "fac.southern-stream-nation",
@@ -16555,6 +16724,36 @@
       "card": "wiki/artifacts/shanxiao-pot.md"
     },
     {
+      "id": "artifact.scorpion-brush-washer",
+      "type": "artifact",
+      "zh": "粉瓷笔洗",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fenci Bixi",
+      "palladius": "Розовая чашечка для кистей",
+      "ru": "Чашечка для кистей Госпожи Скорпион",
+      "ru_aliases": [
+        "розовая чашечка для кистей"
+      ],
+      "first_chapter": 234,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "фарфор",
+        "надпись",
+        "змея",
+        "скорпион"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Розовая фарфоровая чашечка для промывания кистей**, найденная Чэнь Пинъанем в сумке Госпожи Скорпион. Не путать с подаренной ему ранее чашкой для петушиного боя.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/artifacts/scorpion-brush-washer.md"
+    },
+    {
       "id": "char.black-snake-and-white-python",
       "type": "character",
       "zh": "黑蛇白蟒",
@@ -16727,13 +16926,15 @@
       "id": "char.zhao-luan",
       "type": "character",
       "zh": "赵鸾",
-      "zh_aliases": [],
+      "zh_aliases": [
+        "鸾鸾"
+      ],
       "unindexed_zh_aliases": [],
       "pinyin": "Zhao Luan",
       "palladius": "Чжао Луань",
       "ru": "Чжао Луань",
       "ru_aliases": [],
-      "first_chapter": 471,
+      "first_chapter": 233,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -16790,6 +16991,35 @@
         "char.yang-huang"
       ],
       "card": "wiki/characters/zhao-liu.md"
+    },
+    {
+      "id": "char.zhao-shuxia",
+      "type": "character",
+      "zh": "赵树下",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Zhao Shuxia",
+      "palladius": "Чжао Шуся",
+      "ru": "Чжао Шуся",
+      "ru_aliases": [
+        "мальчик из усадьбы Чжао"
+      ],
+      "first_chapter": 233,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "ребёнок",
+        "префектура-румян",
+        "усадьба-чжао"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Чжао Шуся** — имя названо в главе 235. В главе 233 он появляется без имени; не путать с другими носителями фамилии Чжао. Его подругу сначала называют Луаньлуань.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/zhao-shuxia.md"
     },
     {
       "id": "char.zhao-yao",
@@ -19037,6 +19267,36 @@
       "links_to": [],
       "referenced_by": [],
       "card": "wiki/characters/shen-wen.md"
+    },
+    {
+      "id": "char.yuan-tiandi",
+      "type": "character",
+      "zh": "元田地",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yuan Tiandi",
+      "palladius": "Юань Тяньди",
+      "ru": "Юань Тяньди",
+      "ru_aliases": [
+        "младший ученик Ми",
+        "красивый юноша из рисовой лавки"
+      ],
+      "first_chapter": 230,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "ученик",
+        "демонический-путь",
+        "префектура-румян"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Юань Тяньди** — имя открывается в главе 234; прежде он безымянный младший ученик Ми. `田地` означает «поле» и созвучно `天地` («небо и земля»). Он не тот мальчик, который защищает Луаньлуань в усадьбе Чжао.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/yuan-tiandi.md"
     },
     {
       "id": "loc.southern-posha-continent",

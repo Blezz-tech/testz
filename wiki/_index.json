@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 419,
+  "total_entities": 428,
   "counts_by_type": {
-    "artifact": 32,
-    "character": 225,
-    "concept": 22,
+    "artifact": 33,
+    "character": 228,
+    "concept": 23,
     "cultivation": 12,
-    "faction": 50,
+    "faction": 51,
     "idiom": 11,
-    "location": 65,
+    "location": 68,
     "media": 2
   },
   "entities": {
@@ -1264,6 +1264,34 @@
         "небесный-наставник"
       ],
       "path": "wiki/artifacts/rouge-city-god-seal.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "artifact.scorpion-brush-washer": {
+      "id": "artifact.scorpion-brush-washer",
+      "type": "artifact",
+      "zh": "粉瓷笔洗",
+      "zh_aliases": [],
+      "pinyin": "Fenci Bixi",
+      "palladius": "Розовая чашечка для кистей",
+      "ru": "Чашечка для кистей Госпожи Скорпион",
+      "ru_aliases": [
+        "розовая чашечка для кистей"
+      ],
+      "first_chapter": 234,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "фарфор",
+        "надпись",
+        "змея",
+        "скорпион"
+      ],
+      "path": "wiki/artifacts/scorpion-brush-washer.md",
       "links_to": [],
       "referenced_by": []
     },
@@ -3852,6 +3880,33 @@
       ],
       "referenced_by": []
     },
+    "char.fisherman-rouge": {
+      "id": "char.fisherman-rouge",
+      "type": "character",
+      "zh": "渔翁先生",
+      "zh_aliases": [],
+      "pinyin": "Yuweng Xiansheng",
+      "palladius": "Господин Рыбак",
+      "ru": "Господин Рыбак",
+      "ru_aliases": [
+        "старый практик с серебряной кистью"
+      ],
+      "first_chapter": 233,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "практик-ци",
+        "префектура-румян",
+        "наставник"
+      ],
+      "path": "wiki/characters/fisherman-rouge.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.fu-nanhua": {
       "id": "char.fu-nanhua",
       "type": "character",
@@ -4468,7 +4523,8 @@
       "zh_aliases": [
         "老神仙",
         "琉璃仙翁",
-        "陈老儿"
+        "陈老儿",
+        "陈晓勇"
       ],
       "pinyin": "Huang Lao",
       "palladius": "Старший Хуан",
@@ -10215,6 +10271,34 @@
         "loc.lotus-root-blessed-land"
       ]
     },
+    "char.yuan-tiandi": {
+      "id": "char.yuan-tiandi",
+      "type": "character",
+      "zh": "元田地",
+      "zh_aliases": [],
+      "pinyin": "Yuan Tiandi",
+      "palladius": "Юань Тяньди",
+      "ru": "Юань Тяньди",
+      "ru_aliases": [
+        "младший ученик Ми",
+        "красивый юноша из рисовой лавки"
+      ],
+      "first_chapter": 230,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "ученик",
+        "демонический-путь",
+        "префектура-румян"
+      ],
+      "path": "wiki/characters/yuan-tiandi.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.zeng-ye": {
       "id": "char.zeng-ye",
       "type": "character",
@@ -10327,12 +10411,14 @@
       "id": "char.zhao-luan",
       "type": "character",
       "zh": "赵鸾",
-      "zh_aliases": [],
+      "zh_aliases": [
+        "鸾鸾"
+      ],
       "pinyin": "Zhao Luan",
       "palladius": "Чжао Луань",
       "ru": "Чжао Луань",
       "ru_aliases": [],
-      "first_chapter": 471,
+      "first_chapter": 233,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -10379,6 +10465,33 @@
         "усадьба-чжао"
       ],
       "path": "wiki/characters/zhao-residence-young-master.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "char.zhao-shuxia": {
+      "id": "char.zhao-shuxia",
+      "type": "character",
+      "zh": "赵树下",
+      "zh_aliases": [],
+      "pinyin": "Zhao Shuxia",
+      "palladius": "Чжао Шуся",
+      "ru": "Чжао Шуся",
+      "ru_aliases": [
+        "мальчик из усадьбы Чжао"
+      ],
+      "first_chapter": 233,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "ребёнок",
+        "префектура-румян",
+        "усадьба-чжао"
+      ],
+      "path": "wiki/characters/zhao-shuxia.md",
       "links_to": [],
       "referenced_by": []
     },
@@ -11982,6 +12095,35 @@
         "cult.three-teachings",
         "idiom.daoli-and-benxin"
       ],
+      "referenced_by": []
+    },
+    "concept.scholar-spirit-core": {
+      "id": "concept.scholar-spirit-core",
+      "type": "concept",
+      "zh": "文胆",
+      "zh_aliases": [
+        "金身文胆"
+      ],
+      "pinyin": "Wendan",
+      "palladius": "Сердцевина учёного духа",
+      "ru": "Сердцевина учёного духа",
+      "ru_aliases": [
+        "золотая сердцевина учёного духа"
+      ],
+      "first_chapter": 233,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "конфуцианство",
+        "золотое-тело",
+        "дух"
+      ],
+      "path": "wiki/concepts/scholar-spirit-core.md",
+      "links_to": [],
       "referenced_by": []
     },
     "concept.seasonal-hunts": {
@@ -15106,6 +15248,31 @@
       "links_to": [],
       "referenced_by": []
     },
+    "faction.maidu-assassins": {
+      "id": "faction.maidu-assassins",
+      "type": "faction",
+      "zh": "买椟楼",
+      "zh_aliases": [],
+      "pinyin": "Maidu Lou",
+      "palladius": "Башня Купленного ларца",
+      "ru": "Башня Купленного ларца",
+      "ru_aliases": [],
+      "first_chapter": 222,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "убийцы",
+        "царство-гуюй",
+        "цзянху"
+      ],
+      "path": "wiki/factions/maidu-assassins.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "faction.travel-bundle-shop": {
       "id": "faction.travel-bundle-shop",
       "type": "faction",
@@ -15873,6 +16040,31 @@
         "loc.eastern-treasured-vial-continent",
         "loc.sword-qi-great-wall"
       ]
+    },
+    "loc.dilong-mountain": {
+      "id": "loc.dilong-mountain",
+      "type": "location",
+      "zh": "地龙山",
+      "zh_aliases": [],
+      "pinyin": "Dilong Shan",
+      "palladius": "Гора Дилун",
+      "ru": "Гора Дилун",
+      "ru_aliases": [],
+      "first_chapter": 235,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "гора",
+        "царство-шушуй",
+        "переправа"
+      ],
+      "path": "wiki/locations/dilong-mountain.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "loc.dragon-spring-prefecture": {
       "id": "loc.dragon-spring-prefecture",
@@ -17767,6 +17959,31 @@
         "char.madam-xu"
       ]
     },
+    "loc.qingluan-nation": {
+      "id": "loc.qingluan-nation",
+      "type": "location",
+      "zh": "青鸾国",
+      "zh_aliases": [],
+      "pinyin": "Qingluan Guo",
+      "palladius": "Царство Цинлуань",
+      "ru": "Царство Лазурного Луана",
+      "ru_aliases": [],
+      "first_chapter": 226,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство",
+        "материк-драгоценного-сосуда",
+        "путешествие"
+      ],
+      "path": "wiki/locations/qingluan-nation.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "loc.qingtan-blessed-land": {
       "id": "loc.qingtan-blessed-land",
       "type": "location",
@@ -17923,6 +18140,31 @@
         "loc.moon-supporting-mountain",
         "loc.sword-qi-great-wall"
       ]
+    },
+    "loc.shushui-nation": {
+      "id": "loc.shushui-nation",
+      "type": "location",
+      "zh": "梳水国",
+      "zh_aliases": [],
+      "pinyin": "Shushui Guo",
+      "palladius": "Царство Шушуй",
+      "ru": "Царство Шушуй",
+      "ru_aliases": [],
+      "first_chapter": 235,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "царство",
+        "материк-драгоценного-сосуда",
+        "переправа"
+      ],
+      "path": "wiki/locations/shushui-nation.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "loc.small-grotto-heavens": {
       "id": "loc.small-grotto-heavens",
@@ -19169,6 +19411,9 @@
     "清潭福地": [
       "loc.qingtan-blessed-land"
     ],
+    "渔翁先生": [
+      "char.fisherman-rouge"
+    ],
     "温其如玉": [
       "idiom.yan-sheng-yu-kuan"
     ],
@@ -19262,6 +19507,9 @@
     "米铺夫妇": [
       "char.rouge-plot-couple"
     ],
+    "粉瓷笔洗": [
+      "artifact.scorpion-brush-washer"
+    ],
     "红色铃铛": [
       "art.zhen-yao-bell"
     ],
@@ -19345,6 +19593,9 @@
     ],
     "金衣童女": [
       "char.golden-clad-girl"
+    ],
+    "金身文胆": [
+      "concept.scholar-spirit-core"
     ],
     "金身碎片": [
       "concept.qiyun"
@@ -19439,6 +19690,9 @@
     "书简湖": [
       "loc.bamboo-scroll-lake"
     ],
+    "买椟楼": [
+      "faction.maidu-assassins"
+    ],
     "买瓷人": [
       "concept.natal-porcelain"
     ],
@@ -19477,6 +19731,9 @@
     ],
     "傅师叔": [
       "char.fu-sect-disciple"
+    ],
+    "元田地": [
+      "char.yuan-tiandi"
     ],
     "光明铠": [
       "artifact.armor-pill"
@@ -19585,6 +19842,9 @@
     ],
     "国子监": [
       "fac.guozijian"
+    ],
+    "地龙山": [
+      "loc.dilong-mountain"
     ],
     "大剑仙": [
       "cult.sword-cultivator"
@@ -19864,6 +20124,9 @@
     ],
     "桐叶洲": [
       "loc.parasol-leaf-continent"
+    ],
+    "梳水国": [
+      "loc.shushui-nation"
     ],
     "棋墩山": [
       "loc.mountains-near-town"
@@ -20177,6 +20440,9 @@
     "走水篇": [
       "concept.mountain-opening-talismans"
     ],
+    "赵树下": [
+      "char.zhao-shuxia"
+    ],
     "跳-刀": [
       "concept.imperial-kilns"
     ],
@@ -20267,6 +20533,9 @@
       "char.chen-pingan.techniques",
       "char.chen-pingan"
     ],
+    "陈晓勇": [
+      "char.huang-immortal-rouge"
+    ],
     "陈暖树": [
       "char.chen-nuanshu"
     ],
@@ -20323,6 +20592,9 @@
     ],
     "青词宗": [
       "faction.green-prayers-sect"
+    ],
+    "青鸾国": [
+      "loc.qingluan-nation"
     ],
     "韩仙师": [
       "char.han-immortal"
@@ -20761,6 +21033,9 @@
     ],
     "文庙": [
       "cult.confucianism"
+    ],
+    "文胆": [
+      "concept.scholar-spirit-core"
     ],
     "文豪": [
       "char.tang-jiang"
@@ -21310,6 +21585,9 @@
     ],
     "鲲鱼": [
       "artifact.kun-ship"
+    ],
+    "鸾鸾": [
+      "char.zhao-luan"
     ],
     "鹿儿": [
       "char.zhu-lu"
