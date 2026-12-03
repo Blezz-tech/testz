@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 410,
+  "total_entities": 419,
   "counts_by_type": {
-    "artifact": 30,
-    "character": 218,
+    "artifact": 32,
+    "character": 225,
     "concept": 22,
     "cultivation": 12,
     "faction": 50,
@@ -1207,6 +1207,63 @@
         "скорость"
       ],
       "path": "wiki/artifacts/lightning-flash-sword.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "artifact.liuli-immortal-cup": {
+      "id": "artifact.liuli-immortal-cup",
+      "type": "artifact",
+      "zh": "琉璃盏",
+      "zh_aliases": [],
+      "pinyin": "Liuli Zhan",
+      "palladius": "Стеклянная чаша Люли",
+      "ru": "Стеклянная чаша Люли",
+      "ru_aliases": [
+        "чаша бессмертного",
+        "стеклянная чаша"
+      ],
+      "first_chapter": 230,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "чаша",
+        "бессмертные",
+        "префектура-румян"
+      ],
+      "path": "wiki/artifacts/liuli-immortal-cup.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "artifact.rouge-city-god-seal": {
+      "id": "artifact.rouge-city-god-seal",
+      "type": "artifact",
+      "zh": "彩衣国胭脂郡城隍显佑伯印",
+      "zh_aliases": [
+        "城隍显佑伯印"
+      ],
+      "pinyin": "Caiyi Guo Yanzhi Jun Chenghuang Xianyou Bo Yin",
+      "palladius": "Печать благодетельного графа",
+      "ru": "Печать благодетельного графа — городского бога префектуры Румян",
+      "ru_aliases": [
+        "печать городского бога префектуры Румян"
+      ],
+      "first_chapter": 227,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "печать",
+        "городской-бог",
+        "небесный-наставник"
+      ],
+      "path": "wiki/artifacts/rouge-city-god-seal.md",
       "links_to": [],
       "referenced_by": []
     },
@@ -3540,6 +3597,34 @@
         "loc.apricot-blossom-alley"
       ]
     },
+    "char.dou-warrior-rouge": {
+      "id": "char.dou-warrior-rouge",
+      "type": "character",
+      "zh": "窦姓武人",
+      "zh_aliases": [],
+      "pinyin": "Dou Xing Wuren",
+      "palladius": "Воин Доу",
+      "ru": "Воин Доу из префектуры Румян",
+      "ru_aliases": [
+        "саблист Доу",
+        "воин Доу"
+      ],
+      "first_chapter": 232,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "воин",
+        "сабля",
+        "префектура-румян"
+      ],
+      "path": "wiki/characters/dou-warrior-rouge.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.du-mao": {
       "id": "char.du-mao",
       "type": "character",
@@ -4381,7 +4466,9 @@
       "type": "character",
       "zh": "黄老",
       "zh_aliases": [
-        "老神仙"
+        "老神仙",
+        "琉璃仙翁",
+        "陈老儿"
       ],
       "pinyin": "Huang Lao",
       "palladius": "Старший Хуан",
@@ -5419,6 +5506,38 @@
         "char.liu-chicheng",
         "char.scholar-liu"
       ],
+      "referenced_by": [
+        "char.liu-gaoxin"
+      ]
+    },
+    "char.liu-gaoxin": {
+      "id": "char.liu-gaoxin",
+      "type": "character",
+      "zh": "刘高馨",
+      "zh_aliases": [],
+      "pinyin": "Liu Gaoxin",
+      "palladius": "Лю Гаосинь",
+      "ru": "Лю Гаосинь",
+      "ru_aliases": [
+        "девушка с серебряными колокольчиками",
+        "младшая дочь правителя Лю"
+      ],
+      "first_chapter": 227,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "префектура-румян",
+        "колокольчики",
+        "ученица"
+      ],
+      "path": "wiki/characters/liu-gaoxin.md",
+      "links_to": [
+        "char.liu-gaohua-sister"
+      ],
       "referenced_by": []
     },
     "char.liu-jiahui": {
@@ -6320,6 +6439,35 @@
         "loc.qilong-alley",
         "loc.small-town"
       ]
+    },
+    "char.mi-old-demon": {
+      "id": "char.mi-old-demon",
+      "type": "character",
+      "zh": "米老魔",
+      "zh_aliases": [
+        "米掌柜"
+      ],
+      "pinyin": "Mi Laomo",
+      "palladius": "Старый демон Ми",
+      "ru": "Старый демон Ми",
+      "ru_aliases": [
+        "хозяин рисовой лавки Ми"
+      ],
+      "first_chapter": 229,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "демонический-путь",
+        "префектура-румян",
+        "заговор"
+      ],
+      "path": "wiki/characters/mi-old-demon.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.mi-yu": {
       "id": "char.mi-yu",
@@ -7505,6 +7653,63 @@
         "loc.mountains-near-town"
       ]
     },
+    "char.rouge-governor-liu": {
+      "id": "char.rouge-governor-liu",
+      "type": "character",
+      "zh": "刘郡守",
+      "zh_aliases": [
+        "刘太守"
+      ],
+      "pinyin": "Liu Junshou",
+      "palladius": "Правитель Лю",
+      "ru": "Правитель префектуры Румян Лю",
+      "ru_aliases": [
+        "правитель Лю",
+        "отец Лю Гаохуа"
+      ],
+      "first_chapter": 221,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "чиновник",
+        "префектура-румян",
+        "царство-цветных-одежд"
+      ],
+      "path": "wiki/characters/rouge-governor-liu.md",
+      "links_to": [],
+      "referenced_by": []
+    },
+    "char.rouge-plot-couple": {
+      "id": "char.rouge-plot-couple",
+      "type": "character",
+      "zh": "米铺夫妇",
+      "zh_aliases": [],
+      "pinyin": "Mi Pu Fufu",
+      "palladius": "Супруги в рисовой лавке",
+      "ru": "Супруги-заговорщики в префектуре Румян",
+      "ru_aliases": [
+        "супруги в рисовой лавке"
+      ],
+      "first_chapter": 230,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "демонический-путь",
+        "заговор",
+        "префектура-румян"
+      ],
+      "path": "wiki/characters/rouge-plot-couple.md",
+      "links_to": [],
+      "referenced_by": []
+    },
     "char.rouge-prefecture-general-ma": {
       "id": "char.rouge-prefecture-general-ma",
       "type": "character",
@@ -8002,6 +8207,34 @@
         "fac.azure-phoenix-nation",
         "loc.bamboo-scroll-lake"
       ]
+    },
+    "char.song-adviser-rouge": {
+      "id": "char.song-adviser-rouge",
+      "type": "character",
+      "zh": "宋叔叔",
+      "zh_aliases": [],
+      "pinyin": "Song Shushu",
+      "palladius": "Дядюшка Сун",
+      "ru": "Советник Сун",
+      "ru_aliases": [
+        "дядюшка Сун",
+        "старый советник правителя Лю"
+      ],
+      "first_chapter": 229,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "чиновник",
+        "префектура-румян",
+        "наставник"
+      ],
+      "path": "wiki/characters/song-adviser-rouge.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.song-changjing": {
       "id": "char.song-changjing",
@@ -10121,6 +10354,33 @@
       "referenced_by": [
         "char.chen-pingan.relationships"
       ]
+    },
+    "char.zhao-residence-young-master": {
+      "id": "char.zhao-residence-young-master",
+      "type": "character",
+      "zh": "赵府公子哥",
+      "zh_aliases": [],
+      "pinyin": "Zhao Fu Gongzige",
+      "palladius": "Молодой господин из усадьбы Чжао",
+      "ru": "Молодой господин из усадьбы Чжао",
+      "ru_aliases": [
+        "господин в белом из усадьбы Чжао"
+      ],
+      "first_chapter": 232,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "префектура-румян",
+        "демонический-путь",
+        "усадьба-чжао"
+      ],
+      "path": "wiki/characters/zhao-residence-young-master.md",
+      "links_to": [],
+      "referenced_by": []
     },
     "char.zhao-yao": {
       "id": "char.zhao-yao",
@@ -18357,6 +18617,9 @@
     "世间好物不坚牢，彩云易散琉璃脆": [
       "idiom.good-things-fragile"
     ],
+    "彩衣国胭脂郡城隍显佑伯印": [
+      "artifact.rouge-city-god-seal"
+    ],
     "以弱者的自由作为边界": [
       "idiom.strength-and-freedom"
     ],
@@ -18431,6 +18694,9 @@
     ],
     "十二脚牌坊楼": [
       "loc.twelve-legged-archway"
+    ],
+    "城隍显佑伯印": [
+      "artifact.rouge-city-god-seal"
     ],
     "大骊第一剑师": [
       "char.xu-hunran"
@@ -18569,6 +18835,9 @@
     ],
     "药铺杨老头": [
       "char.old-man-yang"
+    ],
+    "赵府公子哥": [
+      "char.zhao-residence-young-master"
     ],
     "那个方寸物": [
       "art.fangcun-storage"
@@ -18918,6 +19187,9 @@
     "王座大妖": [
       "cult.demon-tribe"
     ],
+    "琉璃仙翁": [
+      "char.huang-immortal-rouge"
+    ],
     "甲字高手": [
       "fac.bamboo-leaf-pavilion"
     ],
@@ -18975,6 +19247,9 @@
     "穗山正神": [
       "char.sui-mountain-god"
     ],
+    "窦姓武人": [
+      "char.dou-warrior-rouge"
+    ],
     "竹刀少年": [
       "char.zeng-ye"
     ],
@@ -18983,6 +19258,9 @@
     ],
     "篆文铜铃": [
       "art.zhen-yao-bell"
+    ],
+    "米铺夫妇": [
+      "char.rouge-plot-couple"
     ],
     "红色铃铛": [
       "art.zhen-yao-bell"
@@ -19227,6 +19505,9 @@
     "刘嘉卉": [
       "char.liu-jiahui"
     ],
+    "刘太守": [
+      "char.rouge-governor-liu"
+    ],
     "刘夫人": [
       "char.liu-jiahui"
     ],
@@ -19250,6 +19531,12 @@
     ],
     "刘老成": [
       "char.liu-laocheng"
+    ],
+    "刘郡守": [
+      "char.rouge-governor-liu"
+    ],
+    "刘高馨": [
+      "char.liu-gaoxin"
     ],
     "功德竹": [
       "loc.bamboo-sea-grotto-heaven"
@@ -19349,6 +19636,9 @@
     ],
     "宋公子": [
       "char.song-jixin"
+    ],
+    "宋叔叔": [
+      "char.song-adviser-rouge"
     ],
     "宋正醇": [
       "char.song-zhengchun"
@@ -19638,6 +19928,9 @@
     "王毅甫": [
       "char.wang-yifu"
     ],
+    "琉璃盏": [
+      "artifact.liuli-immortal-cup"
+    ],
     "琼林宗": [
       "fac.qionglin-sect"
     ],
@@ -19727,6 +20020,12 @@
     ],
     "笼中雀": [
       "art.chen-pingans-swords"
+    ],
+    "米掌柜": [
+      "char.mi-old-demon"
+    ],
+    "米老魔": [
+      "char.mi-old-demon"
     ],
     "紫气书": [
       "art.purple-qi-book"
@@ -19988,6 +20287,9 @@
     ],
     "陈真容": [
       "char.chen-zhenrong"
+    ],
+    "陈老儿": [
+      "char.huang-immortal-rouge"
     ],
     "隋右边": [
       "char.sui-youbian"
