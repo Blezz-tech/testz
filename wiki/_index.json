@@ -1,12 +1,12 @@
 {
   "schema_version": "2.0",
-  "total_entities": 501,
+  "total_entities": 505,
   "counts_by_type": {
     "artifact": 48,
-    "character": 272,
+    "character": 275,
     "concept": 24,
     "cultivation": 12,
-    "faction": 54,
+    "faction": 55,
     "idiom": 11,
     "location": 78,
     "media": 2
@@ -2209,7 +2209,7 @@
       "palladius": "Цао Цы",
       "ru": "Цао Цы",
       "ru_aliases": [],
-      "first_chapter": 277,
+      "first_chapter": 276,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -2227,6 +2227,7 @@
         "char.chen-pingan",
         "char.ma-kuxuan",
         "char.pei-qian",
+        "char.tall-martial-goddess",
         "char.zhu-lian",
         "cult.martial-arts",
         "loc.lotus-root-blessed-land"
@@ -2234,8 +2235,10 @@
       "referenced_by": [
         "char.chen-pingan.relationships",
         "char.song-changjing",
+        "char.tall-martial-goddess",
         "cult.martial-arts",
-        "cult.realms-overview"
+        "cult.realms-overview",
+        "faction.daduan-dynasty"
       ]
     },
     "char.cao-fu": {
@@ -3259,7 +3262,9 @@
       "zh": "陈清都",
       "zh_aliases": [
         "老剑仙",
-        "陈老剑仙"
+        "陈老剑仙",
+        "老大剑仙",
+        "陈爷爷"
       ],
       "pinyin": "Chen Qingdu",
       "palladius": "Чэнь Цинду",
@@ -3267,7 +3272,7 @@
       "ru_aliases": [
         "старый великий бессмертный меча"
       ],
-      "first_chapter": 280,
+      "first_chapter": 275,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -3939,6 +3944,37 @@
         "faction.qingfu-shop"
       ]
     },
+    "char.daduan-emperor": {
+      "id": "char.daduan-emperor",
+      "type": "character",
+      "zh": "大端皇帝",
+      "zh_aliases": [],
+      "pinyin": "Da Duan huangdi",
+      "palladius": "император Великой Дуань",
+      "ru": "Император Великой Дуань",
+      "ru_aliases": [],
+      "first_chapter": 270,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "срединный-материк",
+        "великая-дуань",
+        "главы-275-277"
+      ],
+      "path": "wiki/characters/daduan-emperor.md",
+      "links_to": [
+        "char.liu-youzhou",
+        "char.tall-martial-goddess",
+        "faction.daduan-dynasty"
+      ],
+      "referenced_by": [
+        "faction.daduan-dynasty"
+      ]
+    },
     "char.dao-second-disciple": {
       "id": "char.dao-second-disciple",
       "type": "character",
@@ -3972,6 +4008,7 @@
       ],
       "referenced_by": [
         "char.daoist-child-gatekeeper",
+        "char.flood-dragon-true-lord",
         "loc.wind-god-island"
       ]
     },
@@ -4625,6 +4662,36 @@
       "links_to": [],
       "referenced_by": []
     },
+    "char.flood-dragon-true-lord": {
+      "id": "char.flood-dragon-true-lord",
+      "type": "character",
+      "zh": "蛟龙真君",
+      "zh_aliases": [],
+      "pinyin": "Jiaolong Zhenjun",
+      "palladius": "Цзяолун чжэньцзюнь",
+      "ru": "Истинный владыка цзяолунов",
+      "ru_aliases": [],
+      "first_chapter": 269,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "даосизм",
+        "цзяолуны",
+        "главы-275-277"
+      ],
+      "path": "wiki/characters/flood-dragon-true-lord.md",
+      "links_to": [
+        "char.dao-second-disciple",
+        "char.ning-yao",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": []
+    },
     "char.fu-chunhua": {
       "id": "char.fu-chunhua",
       "type": "character",
@@ -4975,6 +5042,7 @@
         "loc.jiaolong-trench"
       ],
       "referenced_by": [
+        "char.liu-aunt-icefield",
         "char.liu-youzhou"
       ]
     },
@@ -6553,6 +6621,36 @@
         "loc.post-station-pillow"
       ]
     },
+    "char.liu-aunt-icefield": {
+      "id": "char.liu-aunt-icefield",
+      "type": "character",
+      "zh": "柳姨",
+      "zh_aliases": [],
+      "pinyin": "Liu Yi",
+      "palladius": "тётушка Лю",
+      "ru": "Тётушка Лю с ледяных равнин",
+      "ru_aliases": [
+        "тётушка Лю"
+      ],
+      "first_chapter": 275,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "айай",
+        "воин",
+        "главы-275-277"
+      ],
+      "path": "wiki/characters/liu-aunt-icefield.md",
+      "links_to": [
+        "char.granny-liu-osmanthus",
+        "char.liu-youzhou"
+      ],
+      "referenced_by": []
+    },
     "char.liu-baqiao": {
       "id": "char.liu-baqiao",
       "type": "character",
@@ -6967,7 +7065,10 @@
         "char.granny-liu-osmanthus"
       ],
       "referenced_by": [
-        "char.granny-liu-osmanthus"
+        "char.daduan-emperor",
+        "char.granny-liu-osmanthus",
+        "char.liu-aunt-icefield",
+        "faction.daduan-dynasty"
       ]
     },
     "char.liu-yu": {
@@ -8106,6 +8207,7 @@
         "char.die-zhang",
         "char.dong-bude",
         "char.dong-huafu",
+        "char.flood-dragon-true-lord",
         "char.guo-zhujiu",
         "char.liu-baqiao",
         "char.lu-chen",
@@ -10517,12 +10619,15 @@
     "char.tall-martial-goddess": {
       "id": "char.tall-martial-goddess",
       "type": "character",
-      "zh": "女子武神",
-      "zh_aliases": [],
-      "pinyin": "nüzi wushen",
-      "palladius": "женщина — бог войны",
-      "ru": "Высокая наставница — бог войны",
+      "zh": "裴杯",
+      "zh_aliases": [
+        "女子武神"
+      ],
+      "pinyin": "Pei Bei",
+      "palladius": "Пэй Бэй",
+      "ru": "Пэй Бэй",
       "ru_aliases": [
+        "высокая наставница — бог войны",
         "государственная наставница"
       ],
       "first_chapter": 270,
@@ -10539,10 +10644,15 @@
       ],
       "path": "wiki/characters/tall-martial-goddess.md",
       "links_to": [
+        "char.cao-ci",
         "loc.daoxuan-mountain",
         "loc.white-emperor-city"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.cao-ci",
+        "char.daduan-emperor",
+        "faction.daduan-dynasty"
+      ]
     },
     "char.tang-jiang": {
       "id": "char.tang-jiang",
@@ -16833,6 +16943,42 @@
         "fac.fulong-temple"
       ]
     },
+    "faction.daduan-dynasty": {
+      "id": "faction.daduan-dynasty",
+      "type": "faction",
+      "zh": "大端王朝",
+      "zh_aliases": [
+        "大端"
+      ],
+      "pinyin": "Da Duan wangchao",
+      "palladius": "Великая Дуань",
+      "ru": "Династия Великая Дуань",
+      "ru_aliases": [
+        "Великая Дуань"
+      ],
+      "first_chapter": 275,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "срединный-материк",
+        "династия",
+        "главы-275-277"
+      ],
+      "path": "wiki/factions/daduan-dynasty.md",
+      "links_to": [
+        "char.cao-ci",
+        "char.daduan-emperor",
+        "char.liu-youzhou",
+        "char.tall-martial-goddess"
+      ],
+      "referenced_by": [
+        "char.daduan-emperor"
+      ]
+    },
     "faction.dajiao-mountain": {
       "id": "faction.dajiao-mountain",
       "type": "faction",
@@ -17948,6 +18094,7 @@
         "artifact.echo-breeze-talismans",
         "char.chen-pingan",
         "char.dao-second-disciple",
+        "char.flood-dragon-true-lord",
         "char.liu-baqiao",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
@@ -21500,6 +21647,12 @@
     "大泉王朝": [
       "fac.great-quan-empire"
     ],
+    "大端王朝": [
+      "faction.daduan-dynasty"
+    ],
+    "大端皇帝": [
+      "char.daduan-emperor"
+    ],
     "大隋王朝": [
       "fac.great-sui-nation"
     ],
@@ -21827,6 +21980,9 @@
     "绿杖男子": [
       "char.wei-bo"
     ],
+    "老大剑仙": [
+      "char.chen-qingdu"
+    ],
     "老龙布雨": [
       "art.old-dragon-rain-pendant"
     ],
@@ -21856,6 +22012,9 @@
     ],
     "蛇蝎夫人": [
       "char.scorpion-lady"
+    ],
+    "蛟龙真君": [
+      "char.flood-dragon-true-lord"
     ],
     "蛮荒天下": [
       "loc.savage-world"
@@ -22967,6 +23126,9 @@
     "陈灵均": [
       "char.chen-lingjun"
     ],
+    "陈爷爷": [
+      "char.chen-qingdu"
+    ],
     "陈真容": [
       "char.chen-zhenrong"
     ],
@@ -23330,6 +23492,9 @@
     "大泉": [
       "fac.great-quan-empire"
     ],
+    "大端": [
+      "faction.daduan-dynasty"
+    ],
     "大隋": [
       "fac.great-sui-nation"
     ],
@@ -23599,6 +23764,9 @@
     ],
     "柳儿": [
       "char.li-liu"
+    ],
+    "柳姨": [
+      "char.liu-aunt-icefield"
     ],
     "桂姨": [
       "char.gui-osmanthus"
@@ -23899,6 +24067,9 @@
     ],
     "蠹鱼": [
       "art.shuduan-cliff"
+    ],
+    "裴杯": [
+      "char.tall-martial-goddess"
     ],
     "裴钱": [
       "char.pei-qian"

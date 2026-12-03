@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 501.**
+**Всего статей: 505.**
 
-## Персонажи (272)
+## Персонажи (275)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -27,7 +27,6 @@
 | [Воин Доу из префектуры Румян](characters/dou-warrior-rouge.md) | `窦姓武人` | 232 |
 | [Второй господин рода Ли](characters/li-second-master.md) | `李家二公子 / 二公子 / 李家二公子` | 105 |
 | [Второй Святой](characters/second-sage.md) | `亚圣` | 58 |
-| [Высокая наставница — бог войны](characters/tall-martial-goddess.md) | `女子武神` | 270 |
 | [Высший Святой — Первый Учитель](characters/zhisheng-xianshi.md) | `至圣先师` | 11 |
 | [Вэй Бо](characters/wei-bo.md) | `魏檗 / 魏山神 / 老魏 / 棋墩山土地` | 98 |
 | [Вэй Ли](characters/wei-li.md) | `魏礼 / 魏郡守 / 魏姓郡守` | 139 |
@@ -64,10 +63,12 @@
 | [Жуань Цюн](characters/master-ruan.md) | `阮邛 / 阮师傅 / 姓阮的外乡老铁匠 / 阮铁匠` | 13 |
 | [Золотая девочка](characters/golden-clad-girl.md) | `金衣女童 / 金衣童女` | 149 |
 | [Золотой старый цзяо](characters/golden-jiao-trench.md) | `金色老蛟 / 金袍老蛟` | 263 |
+| [Император Великой Дуань](characters/daduan-emperor.md) | `大端皇帝` | 270 |
 | [Инъин](characters/yingying.md) | `莺莺` | 216 |
 | [Инь Чэнь](characters/yin-chen.md) | `殷沉 / 殷老哥 / 元婴老剑修` | 653 |
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
 | [Иньский дух Чжао](characters/yin-spirit-zhao.md) | `赵先生` | 254 |
+| [Истинный владыка цзяолунов](characters/flood-dragon-true-lord.md) | `蛟龙真君` | 269 |
 | [Истинный человек Огненный Дракон](characters/fire-dragon-zhiren.md) | `火龙真人` | 219 |
 | [Книжник Чу](characters/scholar-chu.md) | `楚姓书生 / 楚兄` | 214 |
 | [Костяная красавица-призрак](characters/rouge-white-ghost.md) | `枯骨艳鬼` | 222 |
@@ -130,6 +131,7 @@
 | [Первейшая старейшина Дворца Вечной Весны](characters/eternal-spring-elder.md) | `长春宫太上长老 / 太上长老 / 妇人` | 110 |
 | [Правитель префектуры Румян Лю](characters/rouge-governor-liu.md) | `刘郡守 / 刘太守` | 221 |
 | [Привратник с мечом на Перевёрнутой Горе](characters/sword-gatekeeper-daoxuan.md) | `倒悬山抱剑看门人` | 270 |
+| [Пэй Бэй](characters/tall-martial-goddess.md) | `裴杯 / 女子武神` | 270 |
 | [Пэй Цянь](characters/pei-qian.md) | `裴钱 / 裴丫头 / 钱儿 / 大师姐` | 328 |
 | [Распорядитель Чу](characters/steward-chu-sword-water.md) | `楚管事` | 238 |
 | [речная хозяйка](characters/river-hag.md) | `河婆 / 河神` | 63 |
@@ -180,6 +182,7 @@
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
 | [Тётушка Гуй](characters/gui-osmanthus.md) | `桂姨 / 桂夫人` | 259 |
+| [Тётушка Лю с ледяных равнин](characters/liu-aunt-icefield.md) | `柳姨` | 275 |
 | [Тётя-наставница Фу](characters/fu-sect-disciple.md) | `傅师叔 / 傅姓少女` | 219 |
 | [У Шуанцзян](characters/wu-shuangjiang.md) | `吴霜降` | 682 |
 | [У Юань](characters/wu-yuan.md) | `吴鸢 / 小吴大人 / 督造官` | 75 |
@@ -208,7 +211,7 @@
 | [Цао Цзи](characters/cao-ji.md) | `曹霁 / 曹氏子弟 / 曹氏年轻俊彦` | 131 |
 | [Цао Цзюнь](characters/cao-jun.md) | `曹峻` | 182 |
 | [Цао Цинлан](characters/cao-qinglang.md) | `曹晴朗 / 晴朗 / 曹小子` | 312 |
-| [Цао Цы](characters/cao-ci.md) | `曹慈 / 武夫曹慈` | 277 |
+| [Цао Цы](characters/cao-ci.md) | `曹慈 / 武夫曹慈` | 276 |
 | [Цзиньсу](characters/jinsu-osmanthus.md) | `金粟` | 259 |
 | [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 12 |
 | [Цзэн Е](characters/zeng-ye.md) | `曾掖 / 竹刀少年` | 442 |
@@ -263,7 +266,7 @@
 | [Чэнь Пинъань](characters/chen-pingan/techniques.md) | `陈平安` | 1 |
 | [Чэнь Саньцю](characters/chen-sanqiu.md) | `陈三秋 / 三秋` | 575 |
 | [Чэнь Сунфэн](characters/chen-songfeng.md) | `陈松风 / 松风` | 45 |
-| [Чэнь Цинду](characters/chen-qingdu.md) | `陈清都 / 老剑仙 / 陈老剑仙` | 280 |
+| [Чэнь Цинду](characters/chen-qingdu.md) | `陈清都 / 老剑仙 / 陈老剑仙 / 老大剑仙` | 275 |
 | [Чэнь Цинлю](characters/chen-qingliu.md) | `陈清流` | 849 |
 | [Чэнь Цюань](characters/chen-gong.md) | `陈全 / 陈平安的父亲 / 陈父` | 1 |
 | [Чэнь Чжэньжун](characters/chen-zhenrong.md) | `陈真容` | 193 |
@@ -301,7 +304,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (54)
+## Фракции, империи и секты (55)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -321,6 +324,7 @@
 | [Государство Гуюй](factions/guyu-nation.md) | `古榆国` | 214 |
 | [Гоцзыцзянь](factions/guozijian.md) | `国子监 / 国子监` | 131 |
 | [Двор Пурпурного Солнца](factions/ziyang-manor.md) | `紫阳府` | 143 |
+| [Династия Великая Дуань](factions/daduan-dynasty.md) | `大端王朝 / 大端` | 275 |
 | [Жёлтый Двор](factions/yellow-court-nation.md) | `黄庭国` | 133 |
 | [Зал Янчжи](factions/yangzhi-hall.md) | `羊脂堂` | 251 |
 | [Императорский двор (Нынешняя династия)](factions/imperial-court.md) | `朝廷 / 本朝 / 言官 / 清流` | 1 |

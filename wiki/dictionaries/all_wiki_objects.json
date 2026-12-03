@@ -3,13 +3,13 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 501,
+  "total_entries": 505,
   "counts_by_type": {
     "artifact": 48,
-    "character": 272,
+    "character": 275,
     "concept": 24,
     "cultivation": 12,
-    "faction": 54,
+    "faction": 55,
     "idiom": 11,
     "location": 78,
     "media": 2
@@ -704,6 +704,7 @@
         "loc.jiaolong-trench"
       ],
       "referenced_by": [
+        "char.liu-aunt-icefield",
         "char.liu-youzhou"
       ],
       "card": "wiki/characters/granny-liu-osmanthus.md"
@@ -1891,6 +1892,7 @@
       ],
       "referenced_by": [
         "char.daoist-child-gatekeeper",
+        "char.flood-dragon-true-lord",
         "loc.wind-god-island"
       ],
       "card": "wiki/characters/daos-dao-second-disciple.md"
@@ -2270,38 +2272,6 @@
       ],
       "referenced_by": [],
       "card": "wiki/characters/second-sage.md"
-    },
-    {
-      "id": "char.tall-martial-goddess",
-      "type": "character",
-      "zh": "女子武神",
-      "zh_aliases": [],
-      "unindexed_zh_aliases": [],
-      "pinyin": "nüzi wushen",
-      "palladius": "женщина — бог войны",
-      "ru": "Высокая наставница — бог войны",
-      "ru_aliases": [
-        "государственная наставница"
-      ],
-      "first_chapter": 270,
-      "gender": "female",
-      "subtype": null,
-      "parent": null,
-      "needs_endnote": null,
-      "scan_skip": false,
-      "scan_hints": [],
-      "tags": [
-        "срединный-материк",
-        "воин",
-        "главы-269-271"
-      ],
-      "translation_rule": "## Правила перевода\n\nОписательное имя: в главах 270–271 её личное имя и название династии не сообщаются. Государственная наставница — женщина и чистый воин, а не практик меча, хотя носит длинный меч.",
-      "links_to": [
-        "loc.daoxuan-mountain",
-        "loc.white-emperor-city"
-      ],
-      "referenced_by": [],
-      "card": "wiki/characters/tall-martial-goddess.md"
     },
     {
       "id": "char.zhisheng-xianshi",
@@ -2761,6 +2731,7 @@
         "artifact.echo-breeze-talismans",
         "char.chen-pingan",
         "char.dao-second-disciple",
+        "char.flood-dragon-true-lord",
         "char.liu-baqiao",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
@@ -5014,6 +4985,44 @@
       "card": "wiki/characters/ding-ying.md"
     },
     {
+      "id": "faction.daduan-dynasty",
+      "type": "faction",
+      "zh": "大端王朝",
+      "zh_aliases": [
+        "大端"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Da Duan wangchao",
+      "palladius": "Великая Дуань",
+      "ru": "Династия Великая Дуань",
+      "ru_aliases": [
+        "Великая Дуань"
+      ],
+      "first_chapter": 275,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "срединный-материк",
+        "династия",
+        "главы-275-277"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Великая Дуань** — новая держава Срединного материка, одна из девяти великих династий Поднебесной. Не путать с прежней **Тайсюань**, которую она разгромила.",
+      "links_to": [
+        "char.cao-ci",
+        "char.daduan-emperor",
+        "char.liu-youzhou",
+        "char.tall-martial-goddess"
+      ],
+      "referenced_by": [
+        "char.daduan-emperor"
+      ],
+      "card": "wiki/factions/daduan-dynasty.md"
+    },
+    {
       "id": "loc.ghost-devils-valley",
       "type": "location",
       "zh": "鬼蜮谷",
@@ -6358,6 +6367,39 @@
       "card": "wiki/idioms/suisui-pingan.md"
     },
     {
+      "id": "char.daduan-emperor",
+      "type": "character",
+      "zh": "大端皇帝",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Da Duan huangdi",
+      "palladius": "император Великой Дуань",
+      "ru": "Император Великой Дуань",
+      "ru_aliases": [],
+      "first_chapter": 270,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "срединный-материк",
+        "великая-дуань",
+        "главы-275-277"
+      ],
+      "translation_rule": "## Правила перевода\n\nЛичное имя в главах 270–277 не сообщается. Сначала он появляется как безымянный император в сопровождении высокой государственной наставницы. В главе 275 названа его держава — **Великая Дуань**.",
+      "links_to": [
+        "char.liu-youzhou",
+        "char.tall-martial-goddess",
+        "faction.daduan-dynasty"
+      ],
+      "referenced_by": [
+        "faction.daduan-dynasty"
+      ],
+      "card": "wiki/characters/daduan-emperor.md"
+    },
+    {
       "id": "faction.imperial-court",
       "type": "faction",
       "zh": "朝廷",
@@ -6610,6 +6652,38 @@
       ],
       "referenced_by": [],
       "card": "wiki/artifacts/true-swordsmanship-manual.md"
+    },
+    {
+      "id": "char.flood-dragon-true-lord",
+      "type": "character",
+      "zh": "蛟龙真君",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jiaolong Zhenjun",
+      "palladius": "Цзяолун чжэньцзюнь",
+      "ru": "Истинный владыка цзяолунов",
+      "ru_aliases": [],
+      "first_chapter": 269,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевёрнутая-гора",
+        "даосизм",
+        "цзяолуны",
+        "главы-275-277"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Истинный владыка цзяолунов** — даос с метёлкой из золотых и серебряных усов цзяолунов. Его личное имя в главах 269–277 не названо. Не смешивать его титул с великим небесным владыкой — его наставником.",
+      "links_to": [
+        "char.dao-second-disciple",
+        "char.ning-yao",
+        "loc.daoxuan-mountain"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/flood-dragon-true-lord.md"
     },
     {
       "id": "char.fire-dragon-zhiren",
@@ -9026,7 +9100,10 @@
         "char.granny-liu-osmanthus"
       ],
       "referenced_by": [
-        "char.granny-liu-osmanthus"
+        "char.daduan-emperor",
+        "char.granny-liu-osmanthus",
+        "char.liu-aunt-icefield",
+        "faction.daduan-dynasty"
       ],
       "card": "wiki/characters/liu-youzhou.md"
     },
@@ -10520,6 +10597,7 @@
         "char.die-zhang",
         "char.dong-bude",
         "char.dong-huafu",
+        "char.flood-dragon-true-lord",
         "char.guo-zhujiu",
         "char.liu-baqiao",
         "char.lu-chen",
@@ -12141,6 +12219,46 @@
       "card": "wiki/cultivation/qi-refinement.md"
     },
     {
+      "id": "char.tall-martial-goddess",
+      "type": "character",
+      "zh": "裴杯",
+      "zh_aliases": [
+        "女子武神"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Pei Bei",
+      "palladius": "Пэй Бэй",
+      "ru": "Пэй Бэй",
+      "ru_aliases": [
+        "высокая наставница — бог войны",
+        "государственная наставница"
+      ],
+      "first_chapter": 270,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "срединный-материк",
+        "воин",
+        "главы-269-271"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Пэй Бэй** — государственная наставница Великой Дуань. Личное имя раскрывается в главе 277, название династии — в главе 275; раньше она известна как высокая женщина — бог войны. Она чистый воин, а не практик меча, хотя носит длинный меч.",
+      "links_to": [
+        "char.cao-ci",
+        "loc.daoxuan-mountain",
+        "loc.white-emperor-city"
+      ],
+      "referenced_by": [
+        "char.cao-ci",
+        "char.daduan-emperor",
+        "faction.daduan-dynasty"
+      ],
+      "card": "wiki/characters/tall-martial-goddess.md"
+    },
+    {
       "id": "char.pei-qian",
       "type": "character",
       "zh": "裴钱",
@@ -12617,7 +12735,7 @@
         "мечи",
         "главы-272-274"
       ],
-      "translation_rule": "## Правила перевода\n\nОтец Нин Яо носил фамилию Нин, мать — Яо; личные имена в главах 271–274 не названы. Их мечи — соответственно «Чжуюй» и «Юхуан». Не утверждать больше о природе их появления в главе 273, чем сказано в тексте.",
+      "translation_rule": "## Правила перевода\n\nОтец Нин Яо носил фамилию Нин, мать — Яо; личные имена в главах 271–274 не названы. Их мечи — соответственно «Чжуюй» и «Юхуан». В главе 275 дедушка Чэнь объясняет, что силой собрал остатки их душ; не уточнять сверх текста природу их появления.",
       "links_to": [
         "artifact.zhuyu-youhuang-swords",
         "char.ning-yao",
@@ -14443,7 +14561,7 @@
         "вино",
         "главы-272-274"
       ],
-      "translation_rule": "## Правила перевода\n\nЛичное имя хозяина в главах 273–274 не сообщено. У него есть дочь и работник Сюй Цзя. Не устанавливать его личность по одному упоминанию о владельце чудесной птицы.",
+      "translation_rule": "## Правила перевода\n\nЛичное имя хозяина в главах 273–277 не сообщено. В главе 277 Цао Цы обращается к нему «старина Люй» (`老吕`). У хозяина есть дочь и работник Сюй Цзя. Не выводить его личное имя из одного обращения.",
       "links_to": [
         "char.aliang",
         "char.xu-jia-wine-shop",
@@ -16118,6 +16236,38 @@
       "card": "wiki/characters/gui-osmanthus.md"
     },
     {
+      "id": "char.liu-aunt-icefield",
+      "type": "character",
+      "zh": "柳姨",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Yi",
+      "palladius": "тётушка Лю",
+      "ru": "Тётушка Лю с ледяных равнин",
+      "ru_aliases": [
+        "тётушка Лю"
+      ],
+      "first_chapter": 275,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "айай",
+        "воин",
+        "главы-275-277"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Тётушка Лю** — женщина-воин, о которой говорят Лю Ючжоу и бабушка Лю. Её личное имя и родство со старухой в главе 275 не раскрыты; не смешивать её с другими персонажами по фамилии Лю.",
+      "links_to": [
+        "char.granny-liu-osmanthus",
+        "char.liu-youzhou"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/liu-aunt-icefield.md"
+    },
+    {
       "id": "char.fu-sect-disciple",
       "type": "character",
       "zh": "傅师叔",
@@ -17627,7 +17777,7 @@
       "palladius": "Цао Цы",
       "ru": "Цао Цы",
       "ru_aliases": [],
-      "first_chapter": 277,
+      "first_chapter": 276,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -17645,6 +17795,7 @@
         "char.chen-pingan",
         "char.ma-kuxuan",
         "char.pei-qian",
+        "char.tall-martial-goddess",
         "char.zhu-lian",
         "cult.martial-arts",
         "loc.lotus-root-blessed-land"
@@ -17652,8 +17803,10 @@
       "referenced_by": [
         "char.chen-pingan.relationships",
         "char.song-changjing",
+        "char.tall-martial-goddess",
         "cult.martial-arts",
-        "cult.realms-overview"
+        "cult.realms-overview",
+        "faction.daduan-dynasty"
       ],
       "card": "wiki/characters/cao-ci.md"
     },
@@ -20940,7 +21093,9 @@
       "zh": "陈清都",
       "zh_aliases": [
         "老剑仙",
-        "陈老剑仙"
+        "陈老剑仙",
+        "老大剑仙",
+        "陈爷爷"
       ],
       "unindexed_zh_aliases": [],
       "pinyin": "Chen Qingdu",
@@ -20949,7 +21104,7 @@
       "ru_aliases": [
         "старый великий бессмертный меча"
       ],
-      "first_chapter": 280,
+      "first_chapter": 275,
       "gender": "male",
       "subtype": null,
       "parent": null,
