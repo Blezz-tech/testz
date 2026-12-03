@@ -52,3 +52,7 @@ parent_location: loc.eastern-treasured-vial-continent
 - [Восточный материк Драгоценного Сосуда](eastern-treasured-vial-continent.md) · [Городок](small-town.md)
 - [Кланы и великие роды](../factions/clans-compendium.md) · [Денежная система](../concepts/currency.md)
 - [Фу Наньхуа](../characters/fu-nanhua.md) · [Сунь Цзяшу](../characters/sun-jiashu.md) · [Фань Эр](../characters/fan-er.md)
+
+### Главы 251–253
+
+Чэнь Пинъань прибывает в город на корабле зала Янчжи. Город состоит из внешнего и внутреннего города и расположенного в центре города Фу; чужакам нужно платить при прохождении ворот. Глава рода — [Фу Ци](../characters/fu-qi.md). В родовом имении Суней Чэнь Пинъань достигает четвёртого воинского предела.

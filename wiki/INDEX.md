@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 460.**
+**Всего статей: 464.**
 
-## Персонажи (246)
+## Персонажи (247)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -168,6 +168,7 @@
 | [Фан Эр](characters/fan-er.md) | `范二 / 范二郎` | 256 |
 | [Фань Цзюньмао](characters/fan-junmao.md) | `范峻茂 / 范大小姐` | 257 |
 | [Фу Наньхуа](characters/fu-nanhua.md) | `苻南华 / 苻公子` | 9 |
+| [Фу Ци](characters/fu-qi.md) | `苻畦` | 252 |
 | [Фу Юй](characters/fu-yu.md) | `傅玉 / 傅大人 / 小傅` | 131 |
 | [Фэн Сюэтао](characters/feng-xuetao.md) | `冯雪涛 / 青秘` | 799 |
 | [Хань Юаньсюэ](characters/han-yuanxue-shushui.md) | `韩元学` | 242 |
@@ -275,7 +276,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (53)
+## Фракции, империи и секты (54)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -296,6 +297,7 @@
 | [Гоцзыцзянь](factions/guozijian.md) | `国子监 / 国子监` | 131 |
 | [Двор Пурпурного Солнца](factions/ziyang-manor.md) | `紫阳府` | 143 |
 | [Жёлтый Двор](factions/yellow-court-nation.md) | `黄庭国` | 133 |
+| [Зал Янчжи](factions/yangzhi-hall.md) | `羊脂堂` | 251 |
 | [Императорский двор (Нынешняя династия)](factions/imperial-court.md) | `朝廷 / 本朝 / 言官 / 清流` | 1 |
 | [Кланы и великие роды](factions/clans-compendium.md) | `世家 / 家族` | 5 |
 | [Лавка дорожного узла](factions/travel-bundle-shop.md) | `包袱斋` | 188 |
@@ -333,10 +335,11 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (72)
+## Миры, континенты и локации (74)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
+| [Аптека Серой Пыли](locations/huichen-pharmacy.md) | `灰尘药铺` | 252 |
 | [Арка на двенадцати опорах](locations/twelve-legged-archway.md) | `十二脚牌坊楼 / 牌坊楼 / 牌坊` | 23 |
 | [Благословенная земля Цветка Лотоса](locations/lotus-root-blessed-land.md) | `藕花福地 / 莲藕福地` | 315 |
 | [Блаженная земля Чистого Омута](locations/qingtan-blessed-land.md) | `清潭福地` | 176 |
@@ -380,6 +383,7 @@
 | [Остров Лазурного Ущелья](locations/qingxia-island.md) | `青峡岛` | 24 |
 | [Первобытная Пустошь](locations/savage-world.md) | `蛮荒天下 / 蛮荒` | 189 |
 | [Переправа Гаоюй](locations/gaoyu-ferry.md) | `膏腴渡口` | 250 |
+| [Переправа Инюй](locations/yinv-ferry.md) | `懿女渡口` | 251 |
 | [Переулок Абрикосовых Цветов](locations/apricot-blossom-alley.md) | `杏花巷` | 2 |
 | [Переулок Глиняных Кувшинов](locations/niping-alley.md) | `泥瓶巷` | 1 |
 | [Переулок Оседлавшего Дракона](locations/qilong-alley.md) | `骑龙巷` | 1 |

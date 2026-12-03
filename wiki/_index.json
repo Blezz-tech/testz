@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 460,
+  "total_entities": 464,
   "counts_by_type": {
     "artifact": 40,
-    "character": 246,
+    "character": 247,
     "concept": 24,
     "cultivation": 12,
-    "faction": 53,
+    "faction": 54,
     "idiom": 11,
-    "location": 72,
+    "location": 74,
     "media": 2
   },
   "entities": {
@@ -4213,6 +4213,7 @@
         "art.shanxiao-pot",
         "char.cai-jinjian",
         "char.chen-pingan",
+        "char.fu-qi",
         "char.fu-yu",
         "char.great-li-empress",
         "char.old-man-yang",
@@ -4220,6 +4221,35 @@
         "char.zheng-dafeng",
         "concept.cloud-root-stone",
         "concept.currency",
+        "loc.old-dragon-city"
+      ]
+    },
+    "char.fu-qi": {
+      "id": "char.fu-qi",
+      "type": "character",
+      "zh": "苻畦",
+      "zh_aliases": [],
+      "pinyin": "Fu Qi",
+      "palladius": "Фу Ци",
+      "ru": "Фу Ци",
+      "ru_aliases": [],
+      "first_chapter": 252,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-251-253"
+      ],
+      "path": "wiki/characters/fu-qi.md",
+      "links_to": [
+        "char.fu-nanhua",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [
         "loc.old-dragon-city"
       ]
     },
@@ -5895,7 +5925,9 @@
         "char.su-jia",
         "char.tao-zi",
         "fac.wind-thunder-garden",
-        "loc.dragon-tail-commandery"
+        "faction.yangzhi-hall",
+        "loc.dragon-tail-commandery",
+        "loc.yinv-ferry"
       ]
     },
     "char.liu-chicheng": {
@@ -9419,6 +9451,7 @@
         "char.fan-er",
         "char.fu-nanhua",
         "concept.currency",
+        "loc.huichen-pharmacy",
         "loc.luopo-mountain",
         "loc.old-dragon-city"
       ]
@@ -11193,6 +11226,7 @@
         "char.old-man-yang",
         "char.song-changjing",
         "cult.martial-arts",
+        "loc.huichen-pharmacy",
         "loc.old-dragon-city",
         "loc.small-town"
       ],
@@ -11204,6 +11238,7 @@
         "char.zhu-lian",
         "cult.martial-arts",
         "cult.realms-overview",
+        "loc.huichen-pharmacy",
         "loc.luopo-mountain",
         "loc.small-town"
       ]
@@ -16039,6 +16074,33 @@
         "loc.mountains-near-town"
       ]
     },
+    "faction.yangzhi-hall": {
+      "id": "faction.yangzhi-hall",
+      "type": "faction",
+      "zh": "羊脂堂",
+      "zh_aliases": [],
+      "pinyin": "Yangzhi Tang",
+      "palladius": "Зал Янчжи",
+      "ru": "Зал Янчжи",
+      "ru_aliases": [],
+      "first_chapter": 251,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевозки",
+        "главы-251-253"
+      ],
+      "path": "wiki/factions/yangzhi-hall.md",
+      "links_to": [
+        "char.liu-baqiao",
+        "loc.yinv-ferry"
+      ],
+      "referenced_by": []
+    },
     "idiom.bu-ping-ze-ming": {
       "id": "idiom.bu-ping-ze-ming",
       "type": "idiom",
@@ -17681,6 +17743,36 @@
         "char.xie-lingyue"
       ]
     },
+    "loc.huichen-pharmacy": {
+      "id": "loc.huichen-pharmacy",
+      "type": "location",
+      "zh": "灰尘药铺",
+      "zh_aliases": [],
+      "pinyin": "Huichen Yaopu",
+      "palladius": "Аптека Серой Пыли",
+      "ru": "Аптека Серой Пыли",
+      "ru_aliases": [],
+      "first_chapter": 252,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-251-253"
+      ],
+      "path": "wiki/locations/huichen-pharmacy.md",
+      "links_to": [
+        "char.sun-jiashu",
+        "char.zheng-dafeng",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [
+        "char.zheng-dafeng"
+      ]
+    },
     "loc.liuli-pavilion": {
       "id": "loc.liuli-pavilion",
       "type": "location",
@@ -18464,6 +18556,7 @@
         "char.fan-er",
         "char.fan-junmao",
         "char.fu-nanhua",
+        "char.fu-qi",
         "char.sun-jiashu",
         "concept.currency",
         "fac.clans-compendium",
@@ -18478,6 +18571,7 @@
         "char.fan-er",
         "char.fan-junmao",
         "char.fu-nanhua",
+        "char.fu-qi",
         "char.old-man-yang",
         "char.sun-jiashu",
         "char.zheng-dafeng",
@@ -18486,6 +18580,8 @@
         "fac.azure-phoenix-nation",
         "fac.clans-compendium",
         "loc.eastern-treasured-vial-continent",
+        "loc.huichen-pharmacy",
+        "loc.yinv-ferry",
         "media.novel"
       ]
     },
@@ -19582,6 +19678,35 @@
         "loc.heavenly-world"
       ]
     },
+    "loc.yinv-ferry": {
+      "id": "loc.yinv-ferry",
+      "type": "location",
+      "zh": "懿女渡口",
+      "zh_aliases": [],
+      "pinyin": "Yinv Dukou",
+      "palladius": "Переправа Инюй",
+      "ru": "Переправа Инюй",
+      "ru_aliases": [],
+      "first_chapter": 251,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "переправа",
+        "главы-251-253"
+      ],
+      "path": "wiki/locations/yinv-ferry.md",
+      "links_to": [
+        "char.liu-baqiao",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [
+        "faction.yangzhi-hall"
+      ]
+    },
     "location.tieshu-mountain": {
       "id": "location.tieshu-mountain",
       "type": "location",
@@ -20163,6 +20288,9 @@
     "年轻店主": [
       "char.li-jin"
     ],
+    "懿女渡口": [
+      "loc.yinv-ferry"
+    ],
     "截江真君": [
       "char.liu-zhimao"
     ],
@@ -20282,6 +20410,9 @@
     ],
     "火龙真人": [
       "char.fire-dragon-zhiren"
+    ],
+    "灰尘药铺": [
+      "loc.huichen-pharmacy"
     ],
     "玄符真人": [
       "char.yu-xuan"
@@ -21203,6 +21334,9 @@
     ],
     "绿竹亭": [
       "fac.green-bamboo-pavilion"
+    ],
+    "羊脂堂": [
+      "faction.yangzhi-hall"
     ],
     "老书虫": [
       "char.zhou-mi"
@@ -22310,6 +22444,9 @@
     ],
     "苦玄": [
       "char.ma-kuxuan"
+    ],
+    "苻畦": [
+      "char.fu-qi"
     ],
     "范二": [
       "char.fan-er"

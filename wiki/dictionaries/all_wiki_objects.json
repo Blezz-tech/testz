@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 460,
+  "total_entries": 464,
   "counts_by_type": {
     "artifact": 40,
-    "character": 246,
+    "character": 247,
     "concept": 24,
     "cultivation": 12,
-    "faction": 53,
+    "faction": 54,
     "idiom": 11,
-    "location": 72,
+    "location": 74,
     "media": 2
   },
   "entries": [
@@ -591,6 +591,38 @@
         "faction.deer-forest-academy"
       ],
       "card": "wiki/factions/lake-view-academy.md"
+    },
+    {
+      "id": "loc.huichen-pharmacy",
+      "type": "location",
+      "zh": "灰尘药铺",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Huichen Yaopu",
+      "palladius": "Аптека Серой Пыли",
+      "ru": "Аптека Серой Пыли",
+      "ru_aliases": [],
+      "first_chapter": 252,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-251-253"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Аптека Серой Пыли** — смысловой перевод названия.",
+      "links_to": [
+        "char.sun-jiashu",
+        "char.zheng-dafeng",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [
+        "char.zheng-dafeng"
+      ],
+      "card": "wiki/locations/huichen-pharmacy.md"
     },
     {
       "id": "loc.twelve-legged-archway",
@@ -5740,6 +5772,35 @@
       "card": "wiki/concepts/mountain-opening-talismans.md"
     },
     {
+      "id": "faction.yangzhi-hall",
+      "type": "faction",
+      "zh": "羊脂堂",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yangzhi Tang",
+      "palladius": "Зал Янчжи",
+      "ru": "Зал Янчжи",
+      "ru_aliases": [],
+      "first_chapter": 251,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "перевозки",
+        "главы-251-253"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Зал Янчжи** — название организации, обслуживающей летающий корабль.",
+      "links_to": [
+        "char.liu-baqiao",
+        "loc.yinv-ferry"
+      ],
+      "referenced_by": [],
+      "card": "wiki/factions/yangzhi-hall.md"
+    },
+    {
       "id": "loc.efuguan-pass",
       "type": "location",
       "zh": "野夫关",
@@ -8146,7 +8207,9 @@
         "char.su-jia",
         "char.tao-zi",
         "fac.wind-thunder-garden",
-        "loc.dragon-tail-commandery"
+        "faction.yangzhi-hall",
+        "loc.dragon-tail-commandery",
+        "loc.yinv-ferry"
       ],
       "card": "wiki/characters/liu-baqiao.md"
     },
@@ -10448,6 +10511,37 @@
       ],
       "referenced_by": [],
       "card": "wiki/locations/gaoyu-ferry.md"
+    },
+    {
+      "id": "loc.yinv-ferry",
+      "type": "location",
+      "zh": "懿女渡口",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Yinv Dukou",
+      "palladius": "Переправа Инюй",
+      "ru": "Переправа Инюй",
+      "ru_aliases": [],
+      "first_chapter": 251,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "переправа",
+        "главы-251-253"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Переправа Инюй** — название передаётся транслитерацией.",
+      "links_to": [
+        "char.liu-baqiao",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [
+        "faction.yangzhi-hall"
+      ],
+      "card": "wiki/locations/yinv-ferry.md"
     },
     {
       "id": "loc.apricot-blossom-alley",
@@ -13375,6 +13469,7 @@
         "char.fan-er",
         "char.fan-junmao",
         "char.fu-nanhua",
+        "char.fu-qi",
         "char.sun-jiashu",
         "concept.currency",
         "fac.clans-compendium",
@@ -13389,6 +13484,7 @@
         "char.fan-er",
         "char.fan-junmao",
         "char.fu-nanhua",
+        "char.fu-qi",
         "char.old-man-yang",
         "char.sun-jiashu",
         "char.zheng-dafeng",
@@ -13397,6 +13493,8 @@
         "fac.azure-phoenix-nation",
         "fac.clans-compendium",
         "loc.eastern-treasured-vial-continent",
+        "loc.huichen-pharmacy",
+        "loc.yinv-ferry",
         "media.novel"
       ],
       "card": "wiki/locations/old-dragon-city.md"
@@ -14410,6 +14508,7 @@
         "char.fan-er",
         "char.fu-nanhua",
         "concept.currency",
+        "loc.huichen-pharmacy",
         "loc.luopo-mountain",
         "loc.old-dragon-city"
       ],
@@ -15448,6 +15547,7 @@
         "art.shanxiao-pot",
         "char.cai-jinjian",
         "char.chen-pingan",
+        "char.fu-qi",
         "char.fu-yu",
         "char.great-li-empress",
         "char.old-man-yang",
@@ -15458,6 +15558,37 @@
         "loc.old-dragon-city"
       ],
       "card": "wiki/characters/fu-nanhua.md"
+    },
+    {
+      "id": "char.fu-qi",
+      "type": "character",
+      "zh": "苻畦",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Fu Qi",
+      "palladius": "Фу Ци",
+      "ru": "Фу Ци",
+      "ru_aliases": [],
+      "first_chapter": 252,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "старый-драконий-город",
+        "главы-251-253"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Фу Ци** — глава рода Фу, имя не склоняется.",
+      "links_to": [
+        "char.fu-nanhua",
+        "loc.old-dragon-city"
+      ],
+      "referenced_by": [
+        "loc.old-dragon-city"
+      ],
+      "card": "wiki/characters/fu-qi.md"
     },
     {
       "id": "char.fu-yu",
@@ -18361,6 +18492,7 @@
         "char.old-man-yang",
         "char.song-changjing",
         "cult.martial-arts",
+        "loc.huichen-pharmacy",
         "loc.old-dragon-city",
         "loc.small-town"
       ],
@@ -18372,6 +18504,7 @@
         "char.zhu-lian",
         "cult.martial-arts",
         "cult.realms-overview",
+        "loc.huichen-pharmacy",
         "loc.luopo-mountain",
         "loc.small-town"
       ],
