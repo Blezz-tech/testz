@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "total_entities": 474,
+  "total_entities": 477,
   "counts_by_type": {
-    "artifact": 41,
-    "character": 256,
+    "artifact": 42,
+    "character": 258,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
@@ -425,6 +425,38 @@
         "idiom.yan-sheng-yu-kuan"
       ]
     },
+    "art.liangyin-sword": {
+      "id": "art.liangyin-sword",
+      "type": "artifact",
+      "zh": "凉荫",
+      "zh_aliases": [
+        "荫凉"
+      ],
+      "pinyin": "Liangyin",
+      "palladius": "Лянъинь",
+      "ru": "Прохладная тень",
+      "ru_aliases": [],
+      "first_chapter": 259,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "летающий-меч",
+        "ма-чжи",
+        "главы-260-262"
+      ],
+      "path": "wiki/artifacts/liangyin-sword.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.ma-zhi"
+      ],
+      "referenced_by": [
+        "char.ma-zhi"
+      ]
+    },
     "art.old-dragon-rain-pendant": {
       "id": "art.old-dragon-rain-pendant",
       "type": "artifact",
@@ -493,8 +525,10 @@
       ],
       "referenced_by": [
         "char.gui-osmanthus",
+        "char.jiang-beihai",
         "char.jinsu-osmanthus",
-        "char.ma-zhi"
+        "char.ma-zhi",
+        "char.su-yuting-painter"
       ]
     },
     "art.purple-qi-book": {
@@ -2593,6 +2627,7 @@
         "art.fangcun-storage",
         "art.heavenly-truths-swords",
         "art.jade-hairpin-and-seals",
+        "art.liangyin-sword",
         "art.shuduan-cliff",
         "art.sword-nurturing-gourd",
         "art.true-swordsmanship-manual",
@@ -2690,6 +2725,7 @@
         "char.song-jixin",
         "char.song-yushao",
         "char.song-yuzhang",
+        "char.su-yuting-painter",
         "char.sui-jingcheng",
         "char.sui-mountain-god",
         "char.sun-jiashu",
@@ -4819,6 +4855,7 @@
         "char.ma-zhi"
       ],
       "referenced_by": [
+        "char.jiang-beihai",
         "char.jinsu-osmanthus"
       ]
     },
@@ -5172,6 +5209,35 @@
       ],
       "path": "wiki/characters/hulyu-yinzi.md",
       "links_to": [],
+      "referenced_by": []
+    },
+    "char.jiang-beihai": {
+      "id": "char.jiang-beihai",
+      "type": "character",
+      "zh": "姜北海",
+      "zh_aliases": [],
+      "pinyin": "Jiang Beihai",
+      "palladius": "Цзян Бэйхай",
+      "ru": "Цзян Бэйхай",
+      "ru_aliases": [],
+      "first_chapter": 262,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "секта-юйгуй",
+        "материк-тунъе",
+        "главы-260-262"
+      ],
+      "path": "wiki/characters/jiang-beihai.md",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.gui-osmanthus",
+        "fac.jade-token-sect"
+      ],
       "referenced_by": []
     },
     "char.jiang-shangzhen": {
@@ -7050,11 +7116,13 @@
       ],
       "path": "wiki/characters/ma-zhi.md",
       "links_to": [
+        "art.liangyin-sword",
         "art.osmanthus-island-ferry",
         "char.chen-pingan",
         "char.fan-er"
       ],
       "referenced_by": [
+        "art.liangyin-sword",
         "char.chu-yang",
         "char.gui-osmanthus",
         "char.jinsu-osmanthus"
@@ -9517,6 +9585,34 @@
         "char.liu-baqiao",
         "fac.zhengyang-mountain"
       ]
+    },
+    "char.su-yuting-painter": {
+      "id": "char.su-yuting-painter",
+      "type": "character",
+      "zh": "苏玉亭",
+      "zh_aliases": [],
+      "pinyin": "Su Yuting",
+      "palladius": "Су Юйтин",
+      "ru": "Су Юйтин",
+      "ru_aliases": [],
+      "first_chapter": 260,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "остров-османтуса",
+        "художник",
+        "главы-260-262"
+      ],
+      "path": "wiki/characters/su-yuting-painter.md",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.chen-pingan"
+      ],
+      "referenced_by": []
     },
     "char.sui-bin": {
       "id": "char.sui-bin",
@@ -15095,6 +15191,7 @@
       ],
       "referenced_by": [
         "char.feng-xuetao",
+        "char.jiang-beihai",
         "fac.tongye-sect"
       ]
     },
@@ -21210,6 +21307,9 @@
     "姚老头": [
       "char.old-man-yao"
     ],
+    "姜北海": [
+      "char.jiang-beihai"
+    ],
     "姜尚真": [
       "char.jiang-shangzhen"
     ],
@@ -21726,6 +21826,9 @@
     "苏仙子": [
       "char.su-jia"
     ],
+    "苏玉亭": [
+      "char.su-yuting-painter"
+    ],
     "英雄胆": [
       "art.hero-gall"
     ],
@@ -22172,6 +22275,9 @@
     ],
     "冰糯": [
       "artifact.ice-rice-bracelet"
+    ],
+    "凉荫": [
+      "art.liangyin-sword"
     ],
     "刘兄": [
       "char.scholar-liu"
@@ -22814,6 +22920,9 @@
     ],
     "范二": [
       "char.fan-er"
+    ],
+    "荫凉": [
+      "art.liangyin-sword"
     ],
     "莺莺": [
       "char.yingying"

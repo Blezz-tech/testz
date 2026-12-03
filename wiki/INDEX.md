@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 474.**
+**Всего статей: 477.**
 
-## Персонажи (256)
+## Персонажи (258)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -142,6 +142,7 @@
 | [Старый Слепец](characters/old-blind-man.md) | `老瞎子` | 123 |
 | [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎 / 程水东` | 135 |
 | [Су Цзя](characters/su-jia.md) | `苏稼 / 苏仙子 / 苏稼苏仙子` | 65 |
+| [Су Юйтин](characters/su-yuting-painter.md) | `苏玉亭` | 260 |
 | [Суй Бинь](characters/sui-bin.md) | `隋彬 / 河伯文士 / 儒衫军师` | 141 |
 | [Суй Цзинчэн](characters/sui-jingcheng.md) | `隋景澄 / 斗笠女子` | 520 |
 | [Суй Юбянь](characters/sui-youbian.md) | `隋右边 / 女子剑仙隋右边` | 315 |
@@ -198,6 +199,7 @@
 | [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 12 |
 | [Цзэн Е](characters/zeng-ye.md) | `曾掖 / 竹刀少年` | 442 |
 | [Цзюэр](characters/jiu-er.md) | `酒儿 / 小酒儿 / 圆脸小姑娘` | 122 |
+| [Цзян Бэйхай](characters/jiang-beihai.md) | `姜北海` | 262 |
 | [Цзян Шанчжэнь](characters/jiang-shangzhen.md) | `姜尚真 / 姜氏家主 / 周肥` | 359 |
 | [Цзян Шэ](characters/jiang-she.md) | `姜赦` | 1143 |
 | [Ци Тинцзи](characters/qi-tingji.md) | `齐廷济` | 593 |
@@ -452,7 +454,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (41)
+## Артефакты и снаряжение (42)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -486,6 +488,7 @@
 | [Печать благодетельного графа — городского бога префектуры Румян](artifacts/rouge-city-god-seal.md) | `彩衣国胭脂郡城隍显佑伯印 / 城隍显佑伯印` | 227 |
 | [Пилюля «Желчь героя»](artifacts/hero-gall.md) | `英雄胆 / 英雄胆` | 104 |
 | [Подлинные начертания киноварного письма](artifacts/cinnabar-writing-manual.md) | `丹书真迹` | 205 |
+| [Прохладная тень](artifacts/liangyin-sword.md) | `凉荫 / 荫凉` | 259 |
 | [Рисунки Бай Цзэ](artifacts/bai-ze-illustrations.md) | `白泽图` | 189 |
 | [Стеклянная чаша Люли](artifacts/liuli-immortal-cup.md) | `琉璃盏` | 230 |
 | [Талисман восьми лянов истинной ци](artifacts/eight-liang-qi-talisman.md) | `真气八两符` | 250 |

@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 474,
+  "total_entries": 477,
   "counts_by_type": {
-    "artifact": 41,
-    "character": 256,
+    "artifact": 42,
+    "character": 258,
     "concept": 24,
     "cultivation": 12,
     "faction": 54,
@@ -8975,11 +8975,13 @@
       ],
       "translation_rule": "## Правила перевода\n\n**Ма Чжи** — имя не склоняется; Фань Эр называет его **дедушкой Ма**.",
       "links_to": [
+        "art.liangyin-sword",
         "art.osmanthus-island-ferry",
         "char.chen-pingan",
         "char.fan-er"
       ],
       "referenced_by": [
+        "art.liangyin-sword",
         "char.chu-yang",
         "char.gui-osmanthus",
         "char.jinsu-osmanthus"
@@ -10588,8 +10590,10 @@
       ],
       "referenced_by": [
         "char.gui-osmanthus",
+        "char.jiang-beihai",
         "char.jinsu-osmanthus",
-        "char.ma-zhi"
+        "char.ma-zhi",
+        "char.su-yuting-painter"
       ],
       "card": "wiki/artifacts/osmanthus-island-ferry.md"
     },
@@ -11428,6 +11432,40 @@
         "loc.twelve-legged-archway"
       ],
       "card": "wiki/locations/fortune-street.md"
+    },
+    {
+      "id": "art.liangyin-sword",
+      "type": "artifact",
+      "zh": "凉荫",
+      "zh_aliases": [
+        "荫凉"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liangyin",
+      "palladius": "Лянъинь",
+      "ru": "Прохладная тень",
+      "ru_aliases": [],
+      "first_chapter": 259,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "летающий-меч",
+        "ма-чжи",
+        "главы-260-262"
+      ],
+      "translation_rule": "## Правила перевода\n\nРодной летающий меч Ма Чжи — **«Прохладная тень»**. В главе 262 встречается и обратный порядок иероглифов `荫凉`; по контексту это тот же меч.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.ma-zhi"
+      ],
+      "referenced_by": [
+        "char.ma-zhi"
+      ],
+      "card": "wiki/artifacts/liangyin-sword.md"
     },
     {
       "id": "cult.qi-refinement",
@@ -13035,6 +13073,7 @@
       ],
       "referenced_by": [
         "char.feng-xuetao",
+        "char.jiang-beihai",
         "fac.tongye-sect"
       ],
       "card": "wiki/factions/jade-token-sect.md"
@@ -13943,6 +13982,36 @@
         "fac.zhengyang-mountain"
       ],
       "card": "wiki/characters/su-jia.md"
+    },
+    {
+      "id": "char.su-yuting-painter",
+      "type": "character",
+      "zh": "苏玉亭",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Su Yuting",
+      "palladius": "Су Юйтин",
+      "ru": "Су Юйтин",
+      "ru_aliases": [],
+      "first_chapter": 260,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "остров-османтуса",
+        "художник",
+        "главы-260-262"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Су Юйтин** — художник-практик острова Османтуса; не смешивать с другими персонажами по фамилии Су.",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.chen-pingan"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/su-yuting-painter.md"
     },
     {
       "id": "concept.qiyun",
@@ -15164,6 +15233,7 @@
         "char.ma-zhi"
       ],
       "referenced_by": [
+        "char.jiang-beihai",
         "char.jinsu-osmanthus"
       ],
       "card": "wiki/characters/gui-osmanthus.md"
@@ -17052,6 +17122,37 @@
         "char.blind-daoist"
       ],
       "card": "wiki/characters/jiu-er.md"
+    },
+    {
+      "id": "char.jiang-beihai",
+      "type": "character",
+      "zh": "姜北海",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jiang Beihai",
+      "palladius": "Цзян Бэйхай",
+      "ru": "Цзян Бэйхай",
+      "ru_aliases": [],
+      "first_chapter": 262,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "секта-юйгуй",
+        "материк-тунъе",
+        "главы-260-262"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Цзян Бэйхай** — представитель рода Цзян из Секты Юйгуй на материке Тунгового Листа. Не смешивать с родом Цзян из Юньлиня на материке Драгоценного Сосуда.",
+      "links_to": [
+        "art.osmanthus-island-ferry",
+        "char.gui-osmanthus",
+        "fac.jade-token-sect"
+      ],
+      "referenced_by": [],
+      "card": "wiki/characters/jiang-beihai.md"
     },
     {
       "id": "char.jiang-shangzhen",
@@ -19428,6 +19529,7 @@
         "art.fangcun-storage",
         "art.heavenly-truths-swords",
         "art.jade-hairpin-and-seals",
+        "art.liangyin-sword",
         "art.shuduan-cliff",
         "art.sword-nurturing-gourd",
         "art.true-swordsmanship-manual",
@@ -19525,6 +19627,7 @@
         "char.song-jixin",
         "char.song-yushao",
         "char.song-yuzhang",
+        "char.su-yuting-painter",
         "char.sui-jingcheng",
         "char.sui-mountain-god",
         "char.sun-jiashu",
