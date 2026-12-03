@@ -3,10 +3,10 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 441,
+  "total_entries": 450,
   "counts_by_type": {
     "artifact": 36,
-    "character": 233,
+    "character": 242,
     "concept": 24,
     "cultivation": 12,
     "faction": 52,
@@ -4888,6 +4888,31 @@
       "card": "wiki/artifacts/armor-pill.md"
     },
     {
+      "id": "char.dou-yang",
+      "type": "character",
+      "zh": "窦阳",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dou Yang",
+      "palladius": "Доу Ян",
+      "ru": "Доу Ян",
+      "ru_aliases": [],
+      "first_chapter": 243,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Доу Ян** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/dou-yang.md"
+    },
+    {
       "id": "char.du-mao",
       "type": "character",
       "zh": "杜懋",
@@ -8278,6 +8303,31 @@
       "card": "wiki/characters/liu-jiahui.md"
     },
     {
+      "id": "char.liu-qian",
+      "type": "character",
+      "zh": "柳倩",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Liu Qian",
+      "palladius": "Лю Цянь",
+      "ru": "Лю Цянь",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Лю Цянь** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/liu-qian.md"
+    },
+    {
       "id": "char.liu-zhimao",
       "type": "character",
       "zh": "刘志茂",
@@ -8620,6 +8670,31 @@
         "loc.apricot-blossom-alley"
       ],
       "card": "wiki/characters/ma-lanhua.md"
+    },
+    {
+      "id": "char.ma-lu-shushui",
+      "type": "character",
+      "zh": "马录",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Ma Lu",
+      "palladius": "Ма Лу",
+      "ru": "Ма Лу",
+      "ru_aliases": [],
+      "first_chapter": 242,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Ма Лу** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/ma-lu-shushui.md"
     },
     {
       "id": "char.ma-zhan",
@@ -11885,6 +11960,31 @@
       "card": "wiki/characters/xie-gou.md"
     },
     {
+      "id": "char.xie-lingqi",
+      "type": "character",
+      "zh": "谢灵气",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Xie Lingqi",
+      "palladius": "Се Линци",
+      "ru": "Се Линци",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Се Линци** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/xie-lingqi.md"
+    },
+    {
       "id": "char.xie-lingyue",
       "type": "character",
       "zh": "谢灵越",
@@ -13708,6 +13808,31 @@
       "card": "wiki/characters/sui-youbian.md"
     },
     {
+      "id": "char.song-gaofeng",
+      "type": "character",
+      "zh": "宋高风",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Song Gaofeng",
+      "palladius": "Сун Гаофэн",
+      "ru": "Сун Гаофэн",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Сун Гаофэн** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/song-gaofeng.md"
+    },
+    {
       "id": "char.song-fengshan",
       "type": "character",
       "zh": "宋凤山",
@@ -13860,6 +13985,31 @@
         "loc.white-jade-capital"
       ],
       "card": "wiki/characters/song-jixin.md"
+    },
+    {
+      "id": "char.song-qing-spirit",
+      "type": "character",
+      "zh": "宋庆",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Song Qing",
+      "palladius": "Сун Цин",
+      "ru": "Сун Цин",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Сун Цин** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/song-qing-spirit.md"
     },
     {
       "id": "char.song-changjing",
@@ -15327,6 +15477,56 @@
         "loc.fengya-county"
       ],
       "card": "wiki/locations/fengyang-city.md"
+    },
+    {
+      "id": "char.han-yuanxue-shushui",
+      "type": "character",
+      "zh": "韩元学",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Han Yuanxue",
+      "palladius": "Хань Юаньсюэ",
+      "ru": "Хань Юаньсюэ",
+      "ru_aliases": [],
+      "first_chapter": 242,
+      "gender": "female",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Хань Юаньсюэ** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/han-yuanxue-shushui.md"
+    },
+    {
+      "id": "char.han-yuanshan-shushui",
+      "type": "character",
+      "zh": "韩元善",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Han Yuanshan",
+      "palladius": "Хань Юаньшань",
+      "ru": "Хань Юаньшань",
+      "ru_aliases": [],
+      "first_chapter": 242,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Хань Юаньшань** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/han-yuanshan-shushui.md"
     },
     {
       "id": "fac.wind-snow-temple",
@@ -18007,6 +18207,31 @@
         "loc.sword-water-manor"
       ],
       "card": "wiki/cultivation/martial-arts.md"
+    },
+    {
+      "id": "char.chu-hao-shushui",
+      "type": "character",
+      "zh": "楚濠",
+      "zh_aliases": [],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Chu Hao",
+      "palladius": "Чу Хао",
+      "ru": "Чу Хао",
+      "ru_aliases": [],
+      "first_chapter": 244,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "главы-242-244"
+      ],
+      "translation_rule": "## Правила перевода\n\n**Чу Хао** — установленная передача имени.",
+      "links_to": [],
+      "referenced_by": [],
+      "card": "wiki/characters/chu-hao-shushui.md"
     },
     {
       "id": "art.chuyi-and-shiwu",
