@@ -21,6 +21,9 @@ python3 scripts/wiki_tool.py scan chapters/zh/0001.md --max-chapter 1
 
 # найти сущность по китайскому или русскому имени
 python3 scripts/wiki_tool.py lookup 落魄山
+
+# построить точный лексический AST и wiki-подграф главы
+python3 scripts/semantic_ast.py build chapters/zh/0001.md
 ```
 
 Зависимостей нет: только Python 3.10+ и стандартная библиотека.
@@ -37,6 +40,7 @@ python3 scripts/wiki_tool.py lookup 落魄山
 | [`docs/TRANSLATION_BEST_PRACTICES.md`](docs/TRANSLATION_BEST_PRACTICES.md) | Методика: имена, обращения, регистр, сноски, синтаксис, запреты |
 | [`docs/TRANSLATION_WORKFLOW.md`](docs/TRANSLATION_WORKFLOW.md) | Пайплайн перевода главы: от реестра до обновления вики |
 | [`scripts/wiki_tool.py`](scripts/wiki_tool.py) | CLI: `build`, `index`, `check`, `scan`, `lookup` |
+| [`scripts/semantic_ast.py`](scripts/semantic_ast.py) | Точный entity-linked AST, wiki-подграф и проверка форм перевода; стадии в `chapters/ast/` |
 | [`scripts/split_chapters.py`](scripts/split_chapters.py) | Устаревшая утилита разбивки монолита; не используется для переводов в `chapters/ru/` |
 
 ### Что в вики
