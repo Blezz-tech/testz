@@ -76,7 +76,7 @@
 | [Книжник Чу](characters/scholar-chu.md) | `楚姓书生 / 楚兄` | 214 |
 | [Костяная красавица-призрак](characters/rouge-white-ghost.md) | `枯骨艳鬼` | 222 |
 | [Ланчжун Хань](characters/han-langzhong.md) | `韩郎中 / 老灯笼 / 青衫老人 / 礼部郎中` | 124 |
-| [Ли Баопин](characters/li-baoping.md) | `李宝瓶 / 宝瓶` | 71 |
+| [Ли Баопин](characters/li-baoping.md) | `李宝瓶 / 宝瓶` | 40 |
 | [Ли Баочжэнь](characters/li-baozhen.md) | `李宝箴 / 宝箴` | 127 |
 | [Ли Лю](characters/li-liu.md) | `李柳 / 柳儿` | 73 |
 | [Ли Сишэн](characters/li-xisheng.md) | `李希圣 / 希圣` | 127 |
