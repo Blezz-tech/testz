@@ -170,7 +170,7 @@
 | [Сун Хэ](characters/song-he.md) | `宋和 / 大骊太子` | 117 |
 | [Сун Цзисинь](characters/song-jixin.md) | `宋集薪 / 宋公子 / 集薪 / 宋睦` | 1 |
 | [Сун Цин](characters/song-qing-spirit.md) | `宋庆` | 244 |
-| [Сун Чанцзин](characters/song-changjing.md) | `宋长镜 / 大骊武神` | 34 |
+| [Сун Чанцзин](characters/song-changjing.md) | `宋长镜 / 大骊武神` | 32 |
 | [Сун Чжэнчунь](characters/song-zhengchun.md) | `宋正醇 / 大骊皇帝 / 大骊天子 / 衮服男子` | 113 |
 | [Сун Юйчжан](characters/song-yuzhang.md) | `宋煜章 / 督造官宋大人` | 83 |
 | [Сун Юйшао](characters/song-yushao.md) | `宋雨烧` | 237 |
