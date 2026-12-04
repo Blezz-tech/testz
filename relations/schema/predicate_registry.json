@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "description": "Controlled vocabulary for typed lore claims. This defines allowed predicate meanings; it does not assert that any claim is true.",
+  "predicates": {
+    "relation.located_in": {
+      "kind": "relation",
+      "description": "The subject is located within the object in the stated temporal scope.",
+      "subject_types": ["character", "location", "faction", "artifact", "concept", "cultivation", "idiom", "media"],
+      "object_types": ["location"]
+    },
+    "relation.part_of": {
+      "kind": "relation",
+      "description": "The subject is a component or subordinate part of the object; do not use for mere association.",
+      "subject_types": ["character", "location", "faction", "artifact", "concept", "cultivation", "idiom", "media"],
+      "object_types": ["character", "location", "faction", "artifact", "concept", "cultivation", "idiom", "media"]
+    },
+    "relation.member_of": {
+      "kind": "relation",
+      "description": "The subject is a member of the organization represented by the object.",
+      "subject_types": ["character", "faction"],
+      "object_types": ["faction"]
+    },
+    "relation.mentor_of": {
+      "kind": "relation",
+      "description": "The subject is explicitly a mentor or teacher of the object.",
+      "subject_types": ["character"],
+      "object_types": ["character"]
+    },
+    "relation.neighbor_of": {
+      "kind": "relation",
+      "description": "The subject and object are explicitly described as neighbors; this is a symmetric relation.",
+      "subject_types": ["character"],
+      "object_types": ["character"],
+      "symmetric": true
+    },
+    "relation.owns": {
+      "kind": "relation",
+      "description": "The subject is explicitly established as owning or possessing the object in the stated scope.",
+      "subject_types": ["character", "faction"],
+      "object_types": ["artifact"]
+    },
+    "relation.wields": {
+      "kind": "relation",
+      "description": "The subject is explicitly shown using or wielding the object; this does not by itself imply ownership.",
+      "subject_types": ["character"],
+      "object_types": ["artifact"]
+    },
+    "fact.role": {
+      "kind": "fact",
+      "description": "An explicitly stated role or occupation of a character; use a short literal value, not a prose summary.",
+      "subject_types": ["character"],
+      "value_type": "string"
+    },
+    "fact.first_appearance_chapter": {
+      "kind": "fact",
+      "description": "The chapter in which the entity first appears, only when directly verified against the source.",
+      "subject_types": ["character", "location", "faction", "artifact", "concept", "cultivation", "idiom", "media"],
+      "value_type": "integer"
+    }
+  }
+}
