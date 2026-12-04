@@ -3130,6 +3130,7 @@
         "loc.small-town",
         "loc.sui-mountain",
         "loc.sword-qi-great-wall",
+        "loc.twelve-legged-archway",
         "media.novel"
       ]
     },
@@ -7244,6 +7245,7 @@
         "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -7268,6 +7270,7 @@
         "char.great-li-empress",
         "char.jiang-she",
         "char.liu-baqiao",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -7476,7 +7479,7 @@
       "ru_aliases": [
         "даос Лу Чэнь"
       ],
-      "first_chapter": 14,
+      "first_chapter": 3,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -7493,7 +7496,9 @@
       "links_to": [
         "char.chen-pingan",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.ning-yao",
+        "char.song-jixin",
         "cult.daoism",
         "loc.heavenly-world",
         "loc.lotus-root-blessed-land",
@@ -7503,6 +7508,7 @@
         "art.sever-lock-talisman",
         "char.daoist-child-gatekeeper",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.lu-chen-ferryman",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
@@ -8867,6 +8873,7 @@
         "char.xie-lingyue",
         "concept.imperial-kilns",
         "concept.natal-porcelain",
+        "fac.chen-clan",
         "loc.hengshan-mountain",
         "loc.small-town"
       ],
@@ -10263,6 +10270,7 @@
         "char.chen-pingan.history",
         "char.gao-xuan",
         "char.great-li-empress",
+        "char.lu-chen",
         "char.ning-yao",
         "char.qi-jingchun",
         "char.song-changjing",
@@ -15672,6 +15680,7 @@
       "referenced_by": [
         "char.chen-gong",
         "char.li-baozhen",
+        "char.old-man-yao",
         "fac.clans-compendium",
         "loc.dragon-tail-commandery",
         "loc.fortune-street",
@@ -21314,7 +21323,7 @@
       "ru_aliases": [
         "двенадцатиногая арка"
       ],
-      "first_chapter": 23,
+      "first_chapter": 2,
       "gender": null,
       "subtype": null,
       "parent": null,
@@ -21329,6 +21338,7 @@
       ],
       "path": "wiki/locations/twelve-legged-archway.md",
       "links_to": [
+        "char.chen-pingan",
         "char.old-man-yang",
         "char.song-jixin",
         "char.zhao-yao",

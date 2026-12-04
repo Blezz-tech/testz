@@ -94,7 +94,7 @@
 | [Лу Байсян](characters/lu-baixiang.md) | `卢白象 / 魔教开山鼻祖` | 315 |
 | [Лу Тай](characters/lu-tai.md) | `陆台 / 台儿` | 285 |
 | [Лу Чжи](characters/lu-zhi.md) | `陆芝` | 598 |
-| [Лу Чэнь](characters/lu-chen.md) | `陆沉 / 陆道长 / 白玉京三掌教` | 14 |
+| [Лу Чэнь](characters/lu-chen.md) | `陆沉 / 陆道长 / 白玉京三掌教` | 3 |
 | [Луань Чанъе](characters/luan-changye.md) | `栾长野 / 栾巨子 / 巨子栾` | 113 |
 | [Лю Бацяо](characters/liu-baqiao.md) | `刘灞桥 / 灞桥` | 45 |
 | [Лю Гаосинь](characters/liu-gaoxin.md) | `刘高馨` | 227 |
@@ -373,7 +373,7 @@
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
 | [Аптека Серой Пыли](locations/huichen-pharmacy.md) | `灰尘药铺` | 252 |
-| [Арка на двенадцати опорах](locations/twelve-legged-archway.md) | `十二脚牌坊楼 / 牌坊楼 / 牌坊` | 23 |
+| [Арка на двенадцати опорах](locations/twelve-legged-archway.md) | `十二脚牌坊楼 / 牌坊楼 / 牌坊` | 2 |
 | [Благословенная земля Цветка Лотоса](locations/lotus-root-blessed-land.md) | `藕花福地 / 莲藕福地` | 315 |
 | [Блаженная земля Чистого Омута](locations/qingtan-blessed-land.md) | `清潭福地` | 176 |
 | [Великая стена мечевой ци](locations/sword-qi-great-wall.md) | `剑气长城` | 112 |

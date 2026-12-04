@@ -648,7 +648,7 @@
       "ru_aliases": [
         "двенадцатиногая арка"
       ],
-      "first_chapter": 23,
+      "first_chapter": 2,
       "gender": null,
       "subtype": null,
       "parent": null,
@@ -663,6 +663,7 @@
       ],
       "translation_rule": "## Правила перевода\n\n- **`牌坊`** — *пайфан*, парадная арка в честь добродетели или заслуг рода; по-русски — **арка** (не «ворота» и не «обелиск»).\n- **`十二脚`** — «двенадцать ног», то есть двенадцать каменных столпов; в тексте — **арка на двенадцати опорах**.\n- Таблицы с надписями (`匾额`) — **таблицы** или **доски с надписями**, не «вывески».",
       "links_to": [
+        "char.chen-pingan",
         "char.old-man-yang",
         "char.song-jixin",
         "char.zhao-yao",
@@ -6898,7 +6899,7 @@
         "быт",
         "городок"
       ],
-      "translation_rule": "## Правила перевода\n\n### Ремесленная лексика\n\n- **`官窑` → казённые гончарные печи** (или кратко **казённые печи**; когда речь о готовой посуде — *фарфор казённого обжига*).\n- **`龙窑` → драконья печь (драконий горн)** — длинная ступенчатая печь для обжига, сложенная вдоль горного склона и очертаниями напоминающая спящего дракона (`卧龙`). Вокруг городка насчитывалось несколько десятков таких печей, лучшие десять из которых принадлежали [четырём великим фамилиям](../factions/clans-compendium.md).\n- **`奉诏监烧献陵祭器` → по высочайшему указу надзирать за обжигом жертвенной утвари для императорских усыпальниц** (`献陵` — обозначение императорского мавзолея).\n- **`监造大人` / `督造大人` → господин надзиратель казённых печей** — присланный [двором](../factions/imperial-court.md) сановник, в чьём ведомстве хранились секретные списки уроженцев городка; временно этот пост занимал и князь [Сун Чанцзин](../characters/song-changjing.md), а прежде — [Сун Юйчжан](../characters/song-yuzhang.md).\n- **`拉坯` (*лапи*) → тянуть заготовку / формовать глину на гончарном круге** — точный ремесленный глагол; избегать детского «лепить горшки».\n- **`跳刀` / `跳-刀` → «Прыгающий нож»** — особый приём старика Яо при изготовлении фарфора, упомянутый Лю Сяньянем в главе 4; передавать как ремесленную технику.",
+      "translation_rule": "## Правила перевода\n\n### Ремесленная лексика\n\n- **`官窑` → казённые гончарные печи** (или кратко **казённые печи**; когда речь о готовой посуде — *фарфор казённого обжига*).\n- **`龙窑` → драконья печь (драконий горн)** — длинная ступенчатая печь для обжига, сложенная вдоль горного склона и очертаниями напоминающая спящего дракона (`卧龙`). Вокруг городка насчитывалось несколько десятков таких печей, лучшие десять из которых принадлежали [четырём великим фамилиям](../factions/clans-compendium.md).\n- **`奉诏监烧献陵祭器` → по высочайшему указу надзирать за обжигом жертвенной утвари для императорских усыпальниц** (`献陵` — обозначение императорского мавзолея).\n- **`监造大人` / `督造大人` → господин надзиратель казённых печей** — присланный [двором](../factions/imperial-court.md) сановник, в чьём ведомстве хранились секретные списки уроженцев городка; временно этот пост занимал и князь [Сун Чанцзин](../characters/song-changjing.md), а прежде — [Сун Юйчжан](../characters/song-yuzhang.md).\n- **`拉坯` (*лапи*) → тянуть заготовку / формовать глину на гончарном круге** — точный ремесленный глагол; избегать детского «лепить горшки».\n- **`跳刀` / `跳-刀` → «Прыгающий нож»** — особый приём старика Яо при изготовлении фарфора, упомянутый Лю Сяньяном в главе 4; передавать как ремесленную технику.",
       "links_to": [
         "char.chen-gong",
         "char.chen-pingan",
@@ -8620,7 +8621,7 @@
       "ru_aliases": [
         "даос Лу Чэнь"
       ],
-      "first_chapter": 14,
+      "first_chapter": 3,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -8637,7 +8638,9 @@
       "links_to": [
         "char.chen-pingan",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.ning-yao",
+        "char.song-jixin",
         "cult.daoism",
         "loc.heavenly-world",
         "loc.lotus-root-blessed-land",
@@ -8647,6 +8650,7 @@
         "art.sever-lock-talisman",
         "char.daoist-child-gatekeeper",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.lu-chen-ferryman",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
@@ -8904,6 +8908,7 @@
         "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -8928,6 +8933,7 @@
         "char.great-li-empress",
         "char.jiang-she",
         "char.liu-baqiao",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -12993,6 +12999,7 @@
       "referenced_by": [
         "char.chen-gong",
         "char.li-baozhen",
+        "char.old-man-yao",
         "fac.clans-compendium",
         "loc.dragon-tail-commandery",
         "loc.fortune-street",
@@ -14625,6 +14632,7 @@
         "char.xie-lingyue",
         "concept.imperial-kilns",
         "concept.natal-porcelain",
+        "fac.chen-clan",
         "loc.hengshan-mountain",
         "loc.small-town"
       ],
@@ -15633,6 +15641,7 @@
         "char.chen-pingan.history",
         "char.gao-xuan",
         "char.great-li-empress",
+        "char.lu-chen",
         "char.ning-yao",
         "char.qi-jingchun",
         "char.song-changjing",
@@ -21158,6 +21167,7 @@
         "loc.small-town",
         "loc.sui-mountain",
         "loc.sword-qi-great-wall",
+        "loc.twelve-legged-archway",
         "media.novel"
       ],
       "card": "wiki/characters/chen-pingan.md"
