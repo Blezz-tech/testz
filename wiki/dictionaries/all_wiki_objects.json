@@ -3,15 +3,15 @@
   "language": "ru",
   "description": "Канонический переводной словарь всех карточек, включённых в wiki/_index.json. Полный контекст, хронология и спойлерные границы см. в карточке по пути из поля card.",
   "source_index": "wiki/_index.json",
-  "total_entries": 507,
+  "total_entries": 512,
   "counts_by_type": {
-    "artifact": 48,
-    "character": 277,
+    "artifact": 50,
+    "character": 279,
     "concept": 24,
     "cultivation": 12,
     "faction": 55,
     "idiom": 11,
-    "location": 78,
+    "location": 79,
     "media": 2
   },
   "entries": [
@@ -1728,7 +1728,9 @@
         "char.chen-sanqiu",
         "char.die-zhang",
         "char.dong-bude",
+        "char.dong-guanpu",
         "char.dong-huafu",
+        "char.dong-sangeng",
         "char.guo-zhujiu",
         "char.hidden-official-girl",
         "char.liu-xianyang",
@@ -2734,11 +2736,13 @@
         "art.osmanthus-island-ferry",
         "artifact.echo-breeze-talismans",
         "char.chen-pingan",
+        "char.chen-qingdu",
         "char.dao-second-disciple",
         "char.flood-dragon-true-lord",
         "char.liu-baqiao",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
+        "char.ning-yao-parents",
         "char.old-man-yang",
         "char.sword-gatekeeper-daoxuan",
         "char.tall-martial-goddess",
@@ -2845,6 +2849,7 @@
         "loc.middle-earth-continent"
       ],
       "referenced_by": [
+        "art.jinli-robe",
         "faction.green-prayers-sect"
       ],
       "card": "wiki/locations/dragon-tiger-mountain.md"
@@ -4709,6 +4714,7 @@
         "fac.yellow-millet-school",
         "loc.daoxuan-mountain",
         "loc.dragon-tiger-mountain",
+        "loc.guandao-temple",
         "loc.heavenly-world",
         "loc.majestic-world",
         "loc.sui-mountain",
@@ -5277,6 +5283,92 @@
         "char.guo-zhujiu"
       ],
       "card": "wiki/characters/dong-bude.md"
+    },
+    {
+      "id": "char.dong-guanpu",
+      "type": "character",
+      "zh": "董观瀑",
+      "zh_aliases": [
+        "小董",
+        "小董爷爷"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dong Guanpu",
+      "palladius": "Дун Гуаньпу",
+      "ru": "Дун Гуаньпу",
+      "ru_aliases": [],
+      "first_chapter": 281,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена",
+        "мечник",
+        "род-дун",
+        "главы-281-283"
+      ],
+      "translation_rule": "## Правила перевода и речи\n\n- **Основная передача:** **Дун Гуаньпу** (не склоняется: *о Дун Гуаньпу, с Дун Гуаньпу*).\n- **Обращения других персонажей:** [Нин Яо](ning-yao.md) называет его «младшим дедушкой Дуном» (`小董爷爷`); [Скрытая чиновница Стены](hidden-official-girl.md) — «малым Дуном» (`小董`) и «сопливым Дуном».",
+      "links_to": [
+        "char.chen-qingdu",
+        "char.dong-sangeng",
+        "char.hidden-official-girl",
+        "char.ning-yao",
+        "cult.demon-tribe",
+        "cult.realms-overview",
+        "cult.sword-cultivator",
+        "loc.savage-world",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [
+        "char.chen-qingdu",
+        "char.dong-sangeng",
+        "char.hidden-official-girl",
+        "char.ning-yao"
+      ],
+      "card": "wiki/characters/dong-guanpu.md"
+    },
+    {
+      "id": "char.dong-sangeng",
+      "type": "character",
+      "zh": "董三更",
+      "zh_aliases": [
+        "董老匹夫"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Dong Sangeng",
+      "palladius": "Дун Саньгэн",
+      "ru": "Дун Саньгэн",
+      "ru_aliases": [],
+      "first_chapter": 281,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена",
+        "мечник",
+        "род-дун",
+        "главы-281-283"
+      ],
+      "translation_rule": "## Правила перевода и речи\n\n- **Основная передача:** **Дун Саньгэн** (фамилия *Дун* не склоняется, личное имя *Саньгэн* склоняется: *Дун Саньгэна, Дун Саньгэну*).\n- **Характер речи:** властный, резкий, вспыльчивый и прямолинейный; говорит грубовато, не боится спорить даже с [Чэнь Цинду](chen-qingdu.md).\n- **Обращения:** к [Чэнь Цинду](chen-qingdu.md) обращается прямо по имени на «ты»; к [Нин Яо](ning-yao.md) — «девчонка Нин» на «ты», со своеобразным одобрением.",
+      "links_to": [
+        "char.chen-qingdu",
+        "char.dong-guanpu",
+        "char.ning-yao",
+        "cult.sword-cultivator",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [
+        "char.chen-qingdu",
+        "char.dong-guanpu",
+        "char.hidden-official-girl"
+      ],
+      "card": "wiki/characters/dong-sangeng.md"
     },
     {
       "id": "char.dong-hu",
@@ -6313,6 +6405,7 @@
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
         "char.cui-cheng",
+        "char.dong-guanpu",
         "char.du-mao",
         "char.feng-xuetao",
         "char.jiang-shangzhen",
@@ -9370,6 +9463,53 @@
       "card": "wiki/characters/ma-zhi.md"
     },
     {
+      "id": "art.jinli-robe",
+      "type": "artifact",
+      "zh": "金醴",
+      "zh_aliases": [
+        "金醴法袍",
+        "金色法袍"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Jinli",
+      "palladius": "Цзиньли",
+      "ru": "Магическая мантия «Цзиньли»",
+      "ru_aliases": [
+        "мантия «Цзиньли»",
+        "золотая магическая мантия"
+      ],
+      "first_chapter": 282,
+      "gender": null,
+      "subtype": "robe",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакт",
+        "одежда",
+        "гора-дракона-и-тигра",
+        "главы-281-283"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Канон:** **магическая мантия «Цзиньли»** (при повторном упоминании — **мантия «Цзиньли»** или **золотая мантия**).\n- **Значение:** `金醴` буквально означает «золотое сладкое вино / золотой нектар»; оставляется в транскрипции как собственное имя артефакта.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.ning-yao-parents",
+        "char.old-flood-dragon",
+        "char.sword-gatekeeper-daoxuan",
+        "concept.artifact-tiers",
+        "loc.dragon-tiger-mountain",
+        "loc.jiaolong-trench",
+        "loc.parasol-leaf-continent"
+      ],
+      "referenced_by": [
+        "char.chen-pingan",
+        "char.ning-yao",
+        "char.sword-gatekeeper-daoxuan"
+      ],
+      "card": "wiki/artifacts/jinli-robe.md"
+    },
+    {
       "id": "char.daoist-child-gatekeeper",
       "type": "character",
       "zh": "倒悬山看门小道童",
@@ -9660,6 +9800,10 @@
         "loc.majestic-world"
       ],
       "referenced_by": [
+        "art.changqi-sword",
+        "art.jinli-robe",
+        "char.chen-pingan",
+        "char.chen-qingdu",
         "char.du-mao",
         "char.jiang-shangzhen",
         "char.li-er",
@@ -9672,11 +9816,54 @@
         "fac.northern-jin-nation",
         "fac.sects-compendium",
         "fac.tongye-sect",
+        "loc.guandao-temple",
         "loc.lotus-root-blessed-land",
         "loc.majestic-world",
         "loc.mirage-city"
       ],
       "card": "wiki/locations/parasol-leaf-continent.md"
+    },
+    {
+      "id": "art.changqi-sword",
+      "type": "artifact",
+      "zh": "长气",
+      "zh_aliases": [
+        "长气剑"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Changqi",
+      "palladius": "Чанци",
+      "ru": "Меч «Долгая ци»",
+      "ru_aliases": [
+        "Долгая ци"
+      ],
+      "first_chapter": 281,
+      "gender": null,
+      "subtype": "sword",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакт",
+        "меч",
+        "чэнь-цинду",
+        "главы-281-283"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Канон:** **«Долгая ци»** (с сохранением кавычек при упоминании имени меча).\n- **Смысл:** название перекликается с мечевой ци (`剑气`) и тем, что сам клинок с ножнами весит лишь семь цзиней, тогда как заключённая в нём мечевая ци — восемьдесят цзиней.",
+      "links_to": [
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "cult.sword-cultivator",
+        "loc.guandao-temple",
+        "loc.parasol-leaf-continent"
+      ],
+      "referenced_by": [
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "loc.guandao-temple"
+      ],
+      "card": "wiki/artifacts/changqi-sword.md"
     },
     {
       "id": "art.talisman-sword",
@@ -9956,6 +10143,7 @@
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "art.changqi-sword",
         "art.chuyi-and-shiwu",
         "art.heavenly-truths-swords",
         "art.sword-nurturing-gourd",
@@ -9967,6 +10155,8 @@
         "char.chen-qingdu",
         "char.chen-qingliu",
         "char.dong-bude",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
         "char.liu-xianyang",
         "char.lu-zhi",
         "char.master-ruan",
@@ -10161,6 +10351,7 @@
         "concept.qiyun",
         "cult.qi-refinement",
         "loc.daoxuan-mountain",
+        "loc.guandao-temple",
         "loc.lotus-root-blessed-land",
         "loc.majestic-world",
         "loc.mountains-near-town",
@@ -10556,12 +10747,14 @@
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Нин Яо** — не изменяется по падежам (*с Нин Яо, к Нин Яо, о Нин Яо*). В разговоре допустимо *«госпожа Нин»*.\n- **Этимология:** имя сложено из фамилий отца (Нин) и матери (Яо) — жест примирения двух враждовавших родов, живущих на [Великой стене мечевой ци](../locations/sword-qi-great-wall.md) через две улицы друг от друга.\n- **Речь:** короткая, рубленая, без обиняков. Она **не** смягчает приговоров и не повторяет дважды. Если в русском тексте у неё появляется вводное «может быть» — это ошибка переводчика.\n- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — по имени, ровно; к старшим — уважительно, но без заискивания; к незнакомцам — на «ты» независимо от ранга (это её характерная черта).",
       "links_to": [
         "art.heavenly-truths-swords",
+        "art.jinli-robe",
         "artifact.zhuyu-youhuang-swords",
         "char.aliang",
         "char.bai-lianshuang",
         "char.chen-dui",
         "char.chen-pingan",
         "char.chen-qingdu",
+        "char.dong-guanpu",
         "char.dong-huafu",
         "char.liu-baqiao",
         "char.liu-zhimao",
@@ -10578,6 +10771,7 @@
         "char.qi-jingchun",
         "char.ruan-xiu",
         "char.song-jixin",
+        "char.sword-gatekeeper-daoxuan",
         "cult.sword-cultivator",
         "fac.sects-compendium",
         "loc.daoxuan-mountain",
@@ -10600,7 +10794,9 @@
         "char.chen-sanqiu",
         "char.die-zhang",
         "char.dong-bude",
+        "char.dong-guanpu",
         "char.dong-huafu",
+        "char.dong-sangeng",
         "char.flood-dragon-true-lord",
         "char.guo-zhujiu",
         "char.liu-baqiao",
@@ -10619,6 +10815,7 @@
         "char.qi-shou",
         "char.qi-tingji",
         "char.ruan-xiu",
+        "char.sword-gatekeeper-daoxuan",
         "char.yan-zhuo",
         "concept.dharma-ending-land",
         "concept.snake-gall-stones",
@@ -10746,6 +10943,49 @@
         "char.ning-yao"
       ],
       "card": "wiki/characters/ning-yao/relationships.md"
+    },
+    {
+      "id": "loc.guandao-temple",
+      "type": "location",
+      "zh": "观道观",
+      "zh_aliases": [
+        "东海观道观"
+      ],
+      "unindexed_zh_aliases": [],
+      "pinyin": "Guandao Guan",
+      "palladius": "Гуаньдао гуань",
+      "ru": "Обитель Созерцания Дао",
+      "ru_aliases": [
+        "обитель Созерцания Дао"
+      ],
+      "first_chapter": 281,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": true,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосизм",
+        "тунговый-лист",
+        "обитель",
+        "главы-281-283"
+      ],
+      "translation_rule": "## Правила перевода\n\n- **Канон:** **Обитель Созерцания Дао** (допустимо «обитель Созерцания Дао»).\n- **Игра слов (`needs_endnote: true`):** в названии `观道观` дважды стоит иероглиф `观`: первый читается *гуань* (1-й тон, «созерцать»), второй — *гуань* (4-й тон, «даосская обитель»). При первом появлении желательна краткая сноска.\n- **Запрещено:** «даосская церковь», «храм созерцания пути» (держать именно **Дао** и **обитель**).",
+      "links_to": [
+        "art.changqi-sword",
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "concept.mountain-seals",
+        "cult.daoism",
+        "loc.parasol-leaf-continent"
+      ],
+      "referenced_by": [
+        "art.changqi-sword",
+        "char.chen-pingan",
+        "char.chen-qingdu"
+      ],
+      "card": "wiki/locations/guandao-temple.md"
     },
     {
       "id": "char.red-fox-cao-jun",
@@ -11179,7 +11419,9 @@
       "referenced_by": [
         "char.bai-ze",
         "char.cui-chan",
+        "char.dong-guanpu",
         "char.jiang-she",
+        "char.sword-gatekeeper-daoxuan",
         "char.xie-gou",
         "char.zhou-mi",
         "cult.demon-tribe",
@@ -11607,6 +11849,7 @@
         "char.bai-ze",
         "char.chen-lingjun",
         "char.chen-nuanshu",
+        "char.dong-guanpu",
         "char.old-blind-man",
         "char.zhigui",
         "char.zhou-mili",
@@ -12006,13 +12249,20 @@
       ],
       "translation_rule": "## Правила перевода\n\nЛичное имя в главах 270–274 не раскрыто. Этот мечник в лохмотьях сидит у зеркальных врат на каменном коновязном столбе; не отождествлять его без подтверждения с другими мечниками.",
       "links_to": [
+        "art.jinli-robe",
         "char.aliang",
+        "char.chen-pingan",
         "char.daoist-child-gatekeeper",
-        "loc.daoxuan-mountain"
+        "char.ning-yao",
+        "char.old-flood-dragon",
+        "loc.daoxuan-mountain",
+        "loc.savage-world"
       ],
       "referenced_by": [
+        "art.jinli-robe",
         "artifact.echo-breeze-talismans",
-        "char.daoist-child-gatekeeper"
+        "char.daoist-child-gatekeeper",
+        "char.ning-yao"
       ],
       "card": "wiki/characters/sword-gatekeeper-daoxuan.md"
     },
@@ -12390,7 +12640,9 @@
         "art.shanxiao-pot",
         "art.sword-nurturing-gourd"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "art.jinli-robe"
+      ],
       "card": "wiki/concepts/artifact-tiers.md"
     },
     {
@@ -12660,6 +12912,7 @@
       ],
       "referenced_by": [
         "art.dragon-king-basket",
+        "art.jinli-robe",
         "art.sever-lock-talisman",
         "char.fan-ferryman",
         "char.golden-jiao-trench",
@@ -12742,10 +12995,14 @@
       "translation_rule": "## Правила перевода\n\nОтец Нин Яо носил фамилию Нин, мать — Яо; личные имена в главах 271–274 не названы. Их мечи — соответственно «Чжуюй» и «Юхуан». В главе 275 дедушка Чэнь объясняет, что силой собрал остатки их душ; не уточнять сверх текста природу их появления.",
       "links_to": [
         "artifact.zhuyu-youhuang-swords",
+        "char.chen-pingan",
         "char.ning-yao",
+        "loc.daoxuan-mountain",
         "loc.sword-reverence-pavilion"
       ],
       "referenced_by": [
+        "art.jinli-robe",
+        "char.chen-pingan",
         "char.ning-yao"
       ],
       "card": "wiki/characters/ning-yao-parents.md"
@@ -13827,7 +14084,9 @@
         "loc.parasol-leaf-continent",
         "loc.savage-world"
       ],
-      "referenced_by": [],
+      "referenced_by": [
+        "char.chen-pingan"
+      ],
       "card": "wiki/factions/fuji-sect.md"
     },
     {
@@ -13959,9 +14218,13 @@
         "char.aliang",
         "char.cao-ci",
         "char.chen-pingan",
+        "char.chen-qingdu",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "char.dong-guanpu",
         "char.qi-elder-sword-wall",
         "loc.sword-qi-great-wall"
       ],
@@ -14694,6 +14957,8 @@
         "loc.piyun-mountain"
       ],
       "referenced_by": [
+        "art.jinli-robe",
+        "char.sword-gatekeeper-daoxuan",
         "loc.fengya-county"
       ],
       "card": "wiki/characters/old-flood-dragon.md"
@@ -20558,8 +20823,10 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Основная передача:** **Чэнь Пинъань** (строго с твёрдым знаком `ъ` на стыке слогов *пин* + *ань* по системе Палладия).\n- **Склонение:** фамилия *Чэнь* не изменяется, имя *Пинъань* склоняется по мягкому мужскому типу (*Чэнь Пинъаня, Чэнь Пинъаню, Чэнь Пинъанем, о Чэнь Пинъане*).\n- **Этимология имени («говорящее» имя):** `平安` — «мир и благополучие, цел и невредим». Простое народное имя-оберег, которое ремесленники давали детям, чтобы те просто выжили. В [аннотации](../../chapters/zh/0000_synopsis.md) герой сам обыгрывает его: *«Меня зовут Чэнь Пинъань — „Пинъань“, как в пожелании мира да покоя, и я — [мечник](../cultivation/sword-cultivator.md)»*. В Главе 1 автор противопоставляет его «простоватое» имя книжно-утончённым именам соседа [Сун Цзисиня](song-jixin.md) и служанки [Чжигуй](zhigui.md).\n- **Характер речи:** сдержанная, вежливая, немногословная, лишённая пафоса в быту; со старшими всегда почтительная, с недругами — спокойная и твёрдая. Он **не** говорит высоким книжным слогом: если в реплике появляется цветистая метафора, значит, он сознательно цитирует чужой стиль или шутит.\n- **Обращения:** к незнакомым старшим — *«старший»*, *«господин»*, *«мастер»*; к [Нин Яо](ning-yao.md) — по имени; к детям — мягко, по имени или *«малыш»*.\n- **Внутренний монолог:** короткие, ясные, «счётные» фразы — он всё время прикидывает цену, расстояние, число шагов и остаток монет. Русский текст должен сохранять эту бухгалтерскую трезвость.",
       "links_to": [
+        "art.changqi-sword",
         "art.chuyi-and-shiwu",
         "art.jade-hairpin-and-seals",
+        "art.jinli-robe",
         "art.sword-nurturing-gourd",
         "art.yuchong-flute",
         "art.zebei-scroll",
@@ -20574,6 +20841,7 @@
         "char.chen-pingan.items",
         "char.chen-pingan.relationships",
         "char.chen-pingan.techniques",
+        "char.chen-qingdu",
         "char.chen-songfeng",
         "char.cui-chan",
         "char.cui-cheng",
@@ -20593,6 +20861,7 @@
         "char.ma-zhan",
         "char.master-ruan",
         "char.ning-yao",
+        "char.ning-yao-parents",
         "char.old-man-yang",
         "char.old-man-yao",
         "char.pei-qian",
@@ -20619,6 +20888,7 @@
         "cult.martial-arts",
         "cult.realms-overview",
         "cult.sword-cultivator",
+        "fac.fuji-sect",
         "fac.great-li-empire",
         "fac.mountain-cliff-academy",
         "idiom.jingzhe-dragon-raises-head",
@@ -20626,6 +20896,7 @@
         "loc.bamboo-scroll-lake",
         "loc.daoxuan-mountain",
         "loc.dragon-spring-prefecture",
+        "loc.guandao-temple",
         "loc.hengshan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.lotus-root-blessed-land",
@@ -20633,16 +20904,19 @@
         "loc.mountains-near-town",
         "loc.niping-alley",
         "loc.old-locust-tree",
+        "loc.parasol-leaf-continent",
         "loc.piyun-mountain",
         "loc.qilong-alley",
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "art.changqi-sword",
         "art.chen-pingans-swords",
         "art.chuyi-and-shiwu",
         "art.fangcun-storage",
         "art.heavenly-truths-swords",
         "art.jade-hairpin-and-seals",
+        "art.jinli-robe",
         "art.liangyin-sword",
         "art.sever-lock-talisman",
         "art.shuduan-cliff",
@@ -20725,6 +20999,7 @@
         "char.mohist-gatekeeper",
         "char.nalan-yexing",
         "char.ning-yao",
+        "char.ning-yao-parents",
         "char.ning-yao.cultivation",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
@@ -20753,6 +21028,7 @@
         "char.sui-mountain-god",
         "char.sun-jiashu",
         "char.sun-shujian",
+        "char.sword-gatekeeper-daoxuan",
         "char.sword-spirit",
         "char.wei-bo",
         "char.wei-jin",
@@ -20821,6 +21097,7 @@
         "loc.efuguan-pass",
         "loc.fengya-county",
         "loc.gaoyu-ferry",
+        "loc.guandao-temple",
         "loc.hengshan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.luopo-mountain",
@@ -21199,17 +21476,28 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Чэнь Цинду** — фамилия *Чэнь* неизменяема, имя *Цинду* не склоняется (*с Чэнь Цинду, к Чэнь Цинду*).\n- **Речь:** тихая, редкая, с внезапной грубоватой шуткой. Он говорит мало, но когда говорит — всё замолкает.\n- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — *«малой»*, *«парень»*; к [Нин Яо](ning-yao.md) — по имени, по-стариковски тепло.",
       "links_to": [
+        "art.changqi-sword",
         "char.aliang",
         "char.chen-pingan",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
         "char.ning-yao",
         "char.zuo-you",
         "cult.sword-cultivator",
+        "loc.daoxuan-mountain",
+        "loc.guandao-temple",
+        "loc.parasol-leaf-continent",
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "art.changqi-sword",
         "char.aliang",
+        "char.chen-pingan",
         "char.chen-pingan.history",
         "char.chen-qingliu",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
+        "char.hidden-official-girl",
         "char.ning-yao",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
@@ -21220,6 +21508,7 @@
         "fac.chen-clan",
         "fac.clans-compendium",
         "loc.ascension-city",
+        "loc.guandao-temple",
         "loc.sword-qi-great-wall"
       ],
       "card": "wiki/characters/chen-qingdu.md"

@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0",
-  "total_entities": 507,
+  "total_entities": 512,
   "counts_by_type": {
-    "artifact": 48,
-    "character": 277,
+    "artifact": 50,
+    "character": 279,
     "concept": 24,
     "cultivation": 12,
     "faction": 55,
     "idiom": 11,
-    "location": 78,
+    "location": 79,
     "media": 2
   },
   "entities": {
@@ -91,6 +91,46 @@
         "char.blind-daoist",
         "cultivation.thunder-magic",
         "idiom.ghost-wall"
+      ]
+    },
+    "art.changqi-sword": {
+      "id": "art.changqi-sword",
+      "type": "artifact",
+      "zh": "长气",
+      "zh_aliases": [
+        "长气剑"
+      ],
+      "pinyin": "Changqi",
+      "palladius": "Чанци",
+      "ru": "Меч «Долгая ци»",
+      "ru_aliases": [
+        "Долгая ци"
+      ],
+      "first_chapter": 281,
+      "gender": null,
+      "subtype": "sword",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакт",
+        "меч",
+        "чэнь-цинду",
+        "главы-281-283"
+      ],
+      "path": "wiki/artifacts/changqi-sword.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "cult.sword-cultivator",
+        "loc.guandao-temple",
+        "loc.parasol-leaf-continent"
+      ],
+      "referenced_by": [
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "loc.guandao-temple"
       ]
     },
     "art.chen-pingans-swords": {
@@ -485,6 +525,51 @@
         "char.zhao-yao",
         "concept.mountain-seals",
         "idiom.yan-sheng-yu-kuan"
+      ]
+    },
+    "art.jinli-robe": {
+      "id": "art.jinli-robe",
+      "type": "artifact",
+      "zh": "金醴",
+      "zh_aliases": [
+        "金醴法袍",
+        "金色法袍"
+      ],
+      "pinyin": "Jinli",
+      "palladius": "Цзиньли",
+      "ru": "Магическая мантия «Цзиньли»",
+      "ru_aliases": [
+        "мантия «Цзиньли»",
+        "золотая магическая мантия"
+      ],
+      "first_chapter": 282,
+      "gender": null,
+      "subtype": "robe",
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "артефакт",
+        "одежда",
+        "гора-дракона-и-тигра",
+        "главы-281-283"
+      ],
+      "path": "wiki/artifacts/jinli-robe.md",
+      "links_to": [
+        "char.chen-pingan",
+        "char.ning-yao-parents",
+        "char.old-flood-dragon",
+        "char.sword-gatekeeper-daoxuan",
+        "concept.artifact-tiers",
+        "loc.dragon-tiger-mountain",
+        "loc.jiaolong-trench",
+        "loc.parasol-leaf-continent"
+      ],
+      "referenced_by": [
+        "char.chen-pingan",
+        "char.ning-yao",
+        "char.sword-gatekeeper-daoxuan"
       ]
     },
     "art.liangyin-sword": {
@@ -2754,8 +2839,10 @@
       ],
       "path": "wiki/characters/chen-pingan.md",
       "links_to": [
+        "art.changqi-sword",
         "art.chuyi-and-shiwu",
         "art.jade-hairpin-and-seals",
+        "art.jinli-robe",
         "art.sword-nurturing-gourd",
         "art.yuchong-flute",
         "art.zebei-scroll",
@@ -2770,6 +2857,7 @@
         "char.chen-pingan.items",
         "char.chen-pingan.relationships",
         "char.chen-pingan.techniques",
+        "char.chen-qingdu",
         "char.chen-songfeng",
         "char.cui-chan",
         "char.cui-cheng",
@@ -2789,6 +2877,7 @@
         "char.ma-zhan",
         "char.master-ruan",
         "char.ning-yao",
+        "char.ning-yao-parents",
         "char.old-man-yang",
         "char.old-man-yao",
         "char.pei-qian",
@@ -2815,6 +2904,7 @@
         "cult.martial-arts",
         "cult.realms-overview",
         "cult.sword-cultivator",
+        "fac.fuji-sect",
         "fac.great-li-empire",
         "fac.mountain-cliff-academy",
         "idiom.jingzhe-dragon-raises-head",
@@ -2822,6 +2912,7 @@
         "loc.bamboo-scroll-lake",
         "loc.daoxuan-mountain",
         "loc.dragon-spring-prefecture",
+        "loc.guandao-temple",
         "loc.hengshan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.lotus-root-blessed-land",
@@ -2829,16 +2920,19 @@
         "loc.mountains-near-town",
         "loc.niping-alley",
         "loc.old-locust-tree",
+        "loc.parasol-leaf-continent",
         "loc.piyun-mountain",
         "loc.qilong-alley",
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "art.changqi-sword",
         "art.chen-pingans-swords",
         "art.chuyi-and-shiwu",
         "art.fangcun-storage",
         "art.heavenly-truths-swords",
         "art.jade-hairpin-and-seals",
+        "art.jinli-robe",
         "art.liangyin-sword",
         "art.sever-lock-talisman",
         "art.shuduan-cliff",
@@ -2921,6 +3015,7 @@
         "char.mohist-gatekeeper",
         "char.nalan-yexing",
         "char.ning-yao",
+        "char.ning-yao-parents",
         "char.ning-yao.cultivation",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
@@ -2949,6 +3044,7 @@
         "char.sui-mountain-god",
         "char.sun-jiashu",
         "char.sun-shujian",
+        "char.sword-gatekeeper-daoxuan",
         "char.sword-spirit",
         "char.wei-bo",
         "char.wei-jin",
@@ -3017,6 +3113,7 @@
         "loc.efuguan-pass",
         "loc.fengya-county",
         "loc.gaoyu-ferry",
+        "loc.guandao-temple",
         "loc.hengshan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.luopo-mountain",
@@ -3291,17 +3388,28 @@
       ],
       "path": "wiki/characters/chen-qingdu.md",
       "links_to": [
+        "art.changqi-sword",
         "char.aliang",
         "char.chen-pingan",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
         "char.ning-yao",
         "char.zuo-you",
         "cult.sword-cultivator",
+        "loc.daoxuan-mountain",
+        "loc.guandao-temple",
+        "loc.parasol-leaf-continent",
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "art.changqi-sword",
         "char.aliang",
+        "char.chen-pingan",
         "char.chen-pingan.history",
         "char.chen-qingliu",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
+        "char.hidden-official-girl",
         "char.ning-yao",
         "char.ning-yao.history",
         "char.ning-yao.relationships",
@@ -3312,6 +3420,7 @@
         "fac.chen-clan",
         "fac.clans-compendium",
         "loc.ascension-city",
+        "loc.guandao-temple",
         "loc.sword-qi-great-wall"
       ]
     },
@@ -4166,6 +4275,50 @@
         "char.guo-zhujiu"
       ]
     },
+    "char.dong-guanpu": {
+      "id": "char.dong-guanpu",
+      "type": "character",
+      "zh": "董观瀑",
+      "zh_aliases": [
+        "小董",
+        "小董爷爷"
+      ],
+      "pinyin": "Dong Guanpu",
+      "palladius": "Дун Гуаньпу",
+      "ru": "Дун Гуаньпу",
+      "ru_aliases": [],
+      "first_chapter": 281,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена",
+        "мечник",
+        "род-дун",
+        "главы-281-283"
+      ],
+      "path": "wiki/characters/dong-guanpu.md",
+      "links_to": [
+        "char.chen-qingdu",
+        "char.dong-sangeng",
+        "char.hidden-official-girl",
+        "char.ning-yao",
+        "cult.demon-tribe",
+        "cult.realms-overview",
+        "cult.sword-cultivator",
+        "loc.savage-world",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [
+        "char.chen-qingdu",
+        "char.dong-sangeng",
+        "char.hidden-official-girl",
+        "char.ning-yao"
+      ]
+    },
     "char.dong-hu": {
       "id": "char.dong-hu",
       "type": "character",
@@ -4252,6 +4405,44 @@
         "char.ning-yao.history",
         "char.ning-yao.relationships",
         "loc.sword-qi-great-wall"
+      ]
+    },
+    "char.dong-sangeng": {
+      "id": "char.dong-sangeng",
+      "type": "character",
+      "zh": "董三更",
+      "zh_aliases": [
+        "董老匹夫"
+      ],
+      "pinyin": "Dong Sangeng",
+      "palladius": "Дун Саньгэн",
+      "ru": "Дун Саньгэн",
+      "ru_aliases": [],
+      "first_chapter": 281,
+      "gender": "male",
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": null,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "великая-стена",
+        "мечник",
+        "род-дун",
+        "главы-281-283"
+      ],
+      "path": "wiki/characters/dong-sangeng.md",
+      "links_to": [
+        "char.chen-qingdu",
+        "char.dong-guanpu",
+        "char.ning-yao",
+        "cult.sword-cultivator",
+        "loc.sword-qi-great-wall"
+      ],
+      "referenced_by": [
+        "char.chen-qingdu",
+        "char.dong-guanpu",
+        "char.hidden-official-girl"
       ]
     },
     "char.dong-shuijing": {
@@ -5551,9 +5742,13 @@
         "char.aliang",
         "char.cao-ci",
         "char.chen-pingan",
+        "char.chen-qingdu",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "char.dong-guanpu",
         "char.qi-elder-sword-wall",
         "loc.sword-qi-great-wall"
       ]
@@ -8202,12 +8397,14 @@
       "path": "wiki/characters/ning-yao.md",
       "links_to": [
         "art.heavenly-truths-swords",
+        "art.jinli-robe",
         "artifact.zhuyu-youhuang-swords",
         "char.aliang",
         "char.bai-lianshuang",
         "char.chen-dui",
         "char.chen-pingan",
         "char.chen-qingdu",
+        "char.dong-guanpu",
         "char.dong-huafu",
         "char.liu-baqiao",
         "char.liu-zhimao",
@@ -8224,6 +8421,7 @@
         "char.qi-jingchun",
         "char.ruan-xiu",
         "char.song-jixin",
+        "char.sword-gatekeeper-daoxuan",
         "cult.sword-cultivator",
         "fac.sects-compendium",
         "loc.daoxuan-mountain",
@@ -8246,7 +8444,9 @@
         "char.chen-sanqiu",
         "char.die-zhang",
         "char.dong-bude",
+        "char.dong-guanpu",
         "char.dong-huafu",
+        "char.dong-sangeng",
         "char.flood-dragon-true-lord",
         "char.guo-zhujiu",
         "char.liu-baqiao",
@@ -8265,6 +8465,7 @@
         "char.qi-shou",
         "char.qi-tingji",
         "char.ruan-xiu",
+        "char.sword-gatekeeper-daoxuan",
         "char.yan-zhuo",
         "concept.dharma-ending-land",
         "concept.snake-gall-stones",
@@ -8304,10 +8505,14 @@
       "path": "wiki/characters/ning-yao-parents.md",
       "links_to": [
         "artifact.zhuyu-youhuang-swords",
+        "char.chen-pingan",
         "char.ning-yao",
+        "loc.daoxuan-mountain",
         "loc.sword-reverence-pavilion"
       ],
       "referenced_by": [
+        "art.jinli-robe",
+        "char.chen-pingan",
         "char.ning-yao"
       ]
     },
@@ -8525,6 +8730,8 @@
         "loc.piyun-mountain"
       ],
       "referenced_by": [
+        "art.jinli-robe",
+        "char.sword-gatekeeper-daoxuan",
         "loc.fengya-county"
       ]
     },
@@ -10609,13 +10816,20 @@
       ],
       "path": "wiki/characters/sword-gatekeeper-daoxuan.md",
       "links_to": [
+        "art.jinli-robe",
         "char.aliang",
+        "char.chen-pingan",
         "char.daoist-child-gatekeeper",
-        "loc.daoxuan-mountain"
+        "char.ning-yao",
+        "char.old-flood-dragon",
+        "loc.daoxuan-mountain",
+        "loc.savage-world"
       ],
       "referenced_by": [
+        "art.jinli-robe",
         "artifact.echo-breeze-talismans",
-        "char.daoist-child-gatekeeper"
+        "char.daoist-child-gatekeeper",
+        "char.ning-yao"
       ]
     },
     "char.sword-spirit": {
@@ -13325,7 +13539,9 @@
         "art.shanxiao-pot",
         "art.sword-nurturing-gourd"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "art.jinli-robe"
+      ]
     },
     "concept.cloud-root-stone": {
       "id": "concept.cloud-root-stone",
@@ -13877,6 +14093,7 @@
         "concept.qiyun",
         "cult.qi-refinement",
         "loc.daoxuan-mountain",
+        "loc.guandao-temple",
         "loc.lotus-root-blessed-land",
         "loc.majestic-world",
         "loc.mountains-near-town",
@@ -14586,6 +14803,7 @@
         "fac.yellow-millet-school",
         "loc.daoxuan-mountain",
         "loc.dragon-tiger-mountain",
+        "loc.guandao-temple",
         "loc.heavenly-world",
         "loc.majestic-world",
         "loc.sui-mountain",
@@ -14641,6 +14859,7 @@
         "char.bai-ze",
         "char.chen-lingjun",
         "char.chen-nuanshu",
+        "char.dong-guanpu",
         "char.old-blind-man",
         "char.zhigui",
         "char.zhou-mili",
@@ -14994,6 +15213,7 @@
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
         "char.cui-cheng",
+        "char.dong-guanpu",
         "char.du-mao",
         "char.feng-xuetao",
         "char.jiang-shangzhen",
@@ -15063,6 +15283,7 @@
         "loc.sword-qi-great-wall"
       ],
       "referenced_by": [
+        "art.changqi-sword",
         "art.chuyi-and-shiwu",
         "art.heavenly-truths-swords",
         "art.sword-nurturing-gourd",
@@ -15074,6 +15295,8 @@
         "char.chen-qingdu",
         "char.chen-qingliu",
         "char.dong-bude",
+        "char.dong-guanpu",
+        "char.dong-sangeng",
         "char.liu-xianyang",
         "char.lu-zhi",
         "char.master-ruan",
@@ -15618,7 +15841,9 @@
         "loc.parasol-leaf-continent",
         "loc.savage-world"
       ],
-      "referenced_by": []
+      "referenced_by": [
+        "char.chen-pingan"
+      ]
     },
     "fac.fulong-temple": {
       "id": "fac.fulong-temple",
@@ -18167,11 +18392,13 @@
         "art.osmanthus-island-ferry",
         "artifact.echo-breeze-talismans",
         "char.chen-pingan",
+        "char.chen-qingdu",
         "char.dao-second-disciple",
         "char.flood-dragon-true-lord",
         "char.liu-baqiao",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
+        "char.ning-yao-parents",
         "char.old-man-yang",
         "char.sword-gatekeeper-daoxuan",
         "char.tall-martial-goddess",
@@ -18335,6 +18562,7 @@
         "loc.middle-earth-continent"
       ],
       "referenced_by": [
+        "art.jinli-robe",
         "faction.green-prayers-sect"
       ]
     },
@@ -18892,6 +19120,47 @@
         "loc.white-jade-capital"
       ]
     },
+    "loc.guandao-temple": {
+      "id": "loc.guandao-temple",
+      "type": "location",
+      "zh": "观道观",
+      "zh_aliases": [
+        "东海观道观"
+      ],
+      "pinyin": "Guandao Guan",
+      "palladius": "Гуаньдао гуань",
+      "ru": "Обитель Созерцания Дао",
+      "ru_aliases": [
+        "обитель Созерцания Дао"
+      ],
+      "first_chapter": 281,
+      "gender": null,
+      "subtype": null,
+      "parent": null,
+      "needs_endnote": true,
+      "scan_skip": false,
+      "scan_hints": [],
+      "tags": [
+        "даосизм",
+        "тунговый-лист",
+        "обитель",
+        "главы-281-283"
+      ],
+      "path": "wiki/locations/guandao-temple.md",
+      "links_to": [
+        "art.changqi-sword",
+        "char.chen-pingan",
+        "char.chen-qingdu",
+        "concept.mountain-seals",
+        "cult.daoism",
+        "loc.parasol-leaf-continent"
+      ],
+      "referenced_by": [
+        "art.changqi-sword",
+        "char.chen-pingan",
+        "char.chen-qingdu"
+      ]
+    },
     "loc.hanshi-river": {
       "id": "loc.hanshi-river",
       "type": "location",
@@ -19152,6 +19421,7 @@
       ],
       "referenced_by": [
         "art.dragon-king-basket",
+        "art.jinli-robe",
         "art.sever-lock-talisman",
         "char.fan-ferryman",
         "char.golden-jiao-trench",
@@ -20048,6 +20318,10 @@
         "loc.majestic-world"
       ],
       "referenced_by": [
+        "art.changqi-sword",
+        "art.jinli-robe",
+        "char.chen-pingan",
+        "char.chen-qingdu",
         "char.du-mao",
         "char.jiang-shangzhen",
         "char.li-er",
@@ -20060,6 +20334,7 @@
         "fac.northern-jin-nation",
         "fac.sects-compendium",
         "fac.tongye-sect",
+        "loc.guandao-temple",
         "loc.lotus-root-blessed-land",
         "loc.majestic-world",
         "loc.mirage-city"
@@ -20448,7 +20723,9 @@
       "referenced_by": [
         "char.bai-ze",
         "char.cui-chan",
+        "char.dong-guanpu",
         "char.jiang-she",
+        "char.sword-gatekeeper-daoxuan",
         "char.xie-gou",
         "char.zhou-mi",
         "cult.demon-tribe",
@@ -20830,7 +21107,9 @@
         "char.chen-sanqiu",
         "char.die-zhang",
         "char.dong-bude",
+        "char.dong-guanpu",
         "char.dong-huafu",
+        "char.dong-sangeng",
         "char.guo-zhujiu",
         "char.hidden-official-girl",
         "char.liu-xianyang",
@@ -21463,6 +21742,9 @@
     "七十二书院": [
       "cult.confucianism"
     ],
+    "东海观道观": [
+      "loc.guandao-temple"
+    ],
     "为生民立命": [
       "idiom.hengqu-four-sentences"
     ],
@@ -21784,6 +22066,9 @@
     "小吴大人": [
       "char.wu-yuan"
     ],
+    "小董爷爷": [
+      "char.dong-guanpu"
+    ],
     "山上仙家": [
       "fac.sects-compendium"
     ],
@@ -22084,6 +22369,9 @@
     "落落魄山": [
       "loc.luopo-mountain"
     ],
+    "董老匹夫": [
+      "char.dong-sangeng"
+    ],
     "藕花福地": [
       "loc.lotus-root-blessed-land"
     ],
@@ -22132,6 +22420,9 @@
     "金精铜钱": [
       "concept.currency"
     ],
+    "金色法袍": [
+      "art.jinli-robe"
+    ],
     "金色老蛟": [
       "char.golden-jiao-trench"
     ],
@@ -22149,6 +22440,9 @@
     ],
     "金身碎片": [
       "concept.qiyun"
+    ],
+    "金醴法袍": [
+      "art.jinli-robe"
     ],
     "铁符江神": [
       "char.yang-hua"
@@ -23026,6 +23320,9 @@
     "落魄山": [
       "loc.luopo-mountain"
     ],
+    "董三更": [
+      "char.dong-sangeng"
+    ],
     "董不得": [
       "char.dong-bude"
     ],
@@ -23037,6 +23334,9 @@
     ],
     "董画符": [
       "char.dong-huafu"
+    ],
+    "董观瀑": [
+      "char.dong-guanpu"
     ],
     "蔡京神": [
       "character.cai-jingshen"
@@ -23058,6 +23358,9 @@
     ],
     "裴丫头": [
       "char.pei-qian"
+    ],
+    "观道观": [
+      "loc.guandao-temple"
     ],
     "讲道理": [
       "idiom.daoli-and-benxin"
@@ -23142,6 +23445,9 @@
     ],
     "镇海楼": [
       "loc.nine-bastion-towers"
+    ],
+    "长气剑": [
+      "art.changqi-sword"
     ],
     "长生桥": [
       "concept.mountain-seals"
@@ -23661,6 +23967,9 @@
     ],
     "小荷": [
       "char.xiaohe-pharmacy"
+    ],
+    "小董": [
+      "char.dong-guanpu"
     ],
     "小镇": [
       "loc.small-town"
@@ -24238,6 +24547,9 @@
     "金身": [
       "concept.qiyun"
     ],
+    "金醴": [
+      "art.jinli-robe"
+    ],
     "钟魁": [
       "char.zhong-kui"
     ],
@@ -24249,6 +24561,9 @@
     ],
     "铜铃": [
       "art.zhen-yao-bell"
+    ],
+    "长气": [
+      "art.changqi-sword"
     ],
     "门槛": [
       "concept.entry-thresholds"

@@ -5,9 +5,9 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 507.**
+**Всего статей: 512.**
 
-## Персонажи (277)
+## Персонажи (279)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -51,6 +51,8 @@
 | [Доу Ян](characters/dou-yang.md) | `窦阳` | 243 |
 | [Ду Мао](characters/du-mao.md) | `杜懋 / 杜懋老祖` | 367 |
 | [Дун Буде](characters/dong-bude.md) | `董不得` | 575 |
+| [Дун Гуаньпу](characters/dong-guanpu.md) | `董观瀑 / 小董 / 小董爷爷` | 281 |
+| [Дун Саньгэн](characters/dong-sangeng.md) | `董三更 / 董老匹夫` | 281 |
 | [Дун Ху](characters/dong-hu.md) | `董湖 / 董侍郎 / 礼部右侍郎` | 83 |
 | [Дун Хуафу](characters/dong-huafu.md) | `董画符 / 董炭 / 炭儿` | 254 |
 | [Дун Цзин](characters/dong-jing.md) | `董静 / 董静` | 162 |
@@ -366,7 +368,7 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (78)
+## Миры, континенты и локации (79)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -410,6 +412,7 @@
 | [Материк Струящейся Зари](locations/flowing-glow-continent.md) | `流霞洲` | 482 |
 | [Материк Тунгового Листа](locations/parasol-leaf-continent.md) | `桐叶洲` | 261 |
 | [Небеса за пределами Небес](locations/heavens-beyond.md) | `天外天` | 112 |
+| [Обитель Созерцания Дао](locations/guandao-temple.md) | `观道观 / 东海观道观` | 281 |
 | [Озеро Бамбуковых Свитков](locations/bamboo-scroll-lake.md) | `书简湖` | 17 |
 | [Округ Драконий Хвост](locations/dragon-tail-commandery.md) | `龙尾郡 / 龙尾郡陈氏 / 龙尾郡陈松风` | 45 |
 | [Остров Бога Ветра](locations/wind-god-island.md) | `风神岛` | 267 |
@@ -478,7 +481,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (48)
+## Артефакты и снаряжение (50)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -505,7 +508,9 @@
 | [Колокольчик, чующий чудовищ](artifacts/demon-detecting-bell.md) | `听妖铃` | 214 |
 | [Корабль-кунь](artifacts/kun-ship.md) | `鲲船 / 鲲鱼` | 205 |
 | [Корзина царя драконов](artifacts/dragon-king-basket.md) | `龙王篓` | 263 |
+| [Магическая мантия «Цзиньли»](artifacts/jinli-robe.md) | `金醴 / 金醴法袍 / 金色法袍` | 282 |
 | [Мантия «Прохлада»](artifacts/coolness-bamboo-robe.md) | `清凉` | 264 |
+| [Меч «Долгая ци»](artifacts/changqi-sword.md) | `长气 / 长气剑` | 281 |
 | [Меч «Талисман»](artifacts/talisman-sword.md) | `符箓 / 京城符剑 / 符箓剑` | 117 |
 | [Мечи «Птаха в Клетке» и «Луна в Колодце»](artifacts/chen-pingans-swords.md) | `笼中雀 / 井中月 / 笼中雀 / 井中月` | 273 |
 | [Мечи «Чжуюй» и «Юхуан»](artifacts/zhuyu-youhuang-swords.md) | `茱萸、幽篁 / 茱萸 / 幽篁` | 271 |
