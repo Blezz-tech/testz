@@ -1,0 +1,789 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.li-second-master",
+  "source_path": "wiki/characters/li-second-master.md",
+  "source_sha256": "87eb5a07ddbcd09edc65b27cc0f0e2add1e075db3731bd892f780cc6115e5bbd",
+  "statements": [
+    {
+      "record_id": "char.li-second-master/frontmatter/0001",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.li-second-master",
+        "type": "character",
+        "zh": "李家二公子",
+        "zh_aliases": [
+          "二公子",
+          "李家二公子"
+        ],
+        "pinyin": "Li jia er gongzi",
+        "palladius": "Ли цзя эр гунцзы",
+        "ru": "Второй господин рода Ли",
+        "ru_aliases": [
+          "второй господин",
+          "второй сын рода Ли"
+        ],
+        "gender": "male",
+        "first_chapter": 105,
+        "tags": [
+          "род-ли",
+          "книжник",
+          "столица",
+          "интрига",
+          "отсутствующий"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.li-second-master\ntype: character\nzh: 李家二公子\nzh_aliases: [\"二公子\", \"李家二公子\"]\npinyin: Li jia er gongzi\npalladius: Ли цзя эр гунцзы\nru: Второй господин рода Ли\nru_aliases: [\"второй господин\", \"второй сын рода Ли\"]\ngender: male\nfirst_chapter: 105\ntags: [\"род-ли\", \"книжник\", \"столица\", \"интрига\", \"отсутствующий\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/li-second-master.md",
+        "sha256": "87eb5a07ddbcd09edc65b27cc0f0e2add1e075db3731bd892f780cc6115e5bbd"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/id",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.li-second-master",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.li-second-master\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/type",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/zh",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "李家二公子",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"李家二公子\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/zh-aliases",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "二公子",
+        "李家二公子"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"二公子\", \"李家二公子\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/pinyin",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Li jia er gongzi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Li jia er gongzi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/palladius",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ли цзя эр гунцзы",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ли цзя эр гунцзы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/ru",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Второй господин рода Ли",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Второй господин рода Ли\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/ru-aliases",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "второй господин",
+        "второй сын рода Ли"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"второй господин\", \"второй сын рода Ли\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/gender",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/first-chapter",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 105,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 105",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/attribute/tags",
+      "subject": "char.li-second-master",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "род-ли",
+        "книжник",
+        "столица",
+        "интрига",
+        "отсутствующий"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"род-ли\", \"книжник\", \"столица\", \"интрига\", \"отсутствующий\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00012",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00013",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.второй-господин-рода-ли",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Второй господин рода Ли (李家二公子)",
+      "heading": "Второй господин рода Ли (李家二公子)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Второй господин рода Ли (李家二公子)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00014",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.второй-господин-рода-ли",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Второй господин рода Ли (李家二公子)",
+      "heading": "Второй господин рода Ли (李家二公子)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00015",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.второй-господин-рода-ли",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Второй господин рода Ли (李家二公子)",
+      "heading": "Второй господин рода Ли (李家二公子)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00016",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.второй-господин-рода-ли",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Второй господин рода Ли (李家二公子)",
+      "heading": "Второй господин рода Ли (李家二公子)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00017",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.второй-господин-рода-ли",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Второй господин рода Ли (李家二公子)",
+      "heading": "Второй господин рода Ли (李家二公子)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 李家二公子 (*Lǐ jiā èr gōngzǐ*) — «второй господин рода Ли» |\n| **Пол** | Мужской |\n| **Кто** | Второй сын рода Ли из [Городка](../locations/small-town.md); сейчас в великолиской столице |\n| **Первое появление** | Глава 105 (упоминается; сам не появляется) |\n",
+      "links": [
+        {
+          "label": "Городка",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00018",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.второй-господин-рода-ли",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Второй господин рода Ли (李家二公子)",
+      "heading": "Второй господин рода Ли (李家二公子)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00019",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00020",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`二公子`** → **второй господин**; так его зовут и дворовые, и сестра. `公子` — «молодой господин», не «принц».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00021",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Не путать со старшим братом [Ли Баопинг](../characters/li-baoping.md) — тем самым начётчиком, что «в обычное время сидит сложа руки».\n",
+      "links": [
+        {
+          "label": "Ли Баопинг",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00022",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00023",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00024",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00025",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Тот, кого в романе не показывают ни разу, но чьи письма двигают сюжет. Красивый, утончённый, острый на язык, любит книги о войне; с детства заставлял дворовых строиться в «боевые порядки». С ним дворне легче, чем с чопорным старшим господином: на праздники он щедро раздаёт расшитые мешочки с наградными.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00026",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00027",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Уехал в великолискую столицу — и там встал на ноги. Пишет сестре длинные письма о нравах и диковинах, а дворовым — наставления: «у кого судьба хороша, тот и лёжа блаженствует».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00028",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00029",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.интрига-письма",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Интрига письма",
+      "heading": "Интрига письма",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Интрига письма\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00030",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.интрига-письма",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Интрига письма",
+      "heading": "Интрига письма",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00031",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.интрига-письма",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Интрига письма",
+      "heading": "Интрига письма",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 109 выясняется, что в его письме сестре из двух тысяч знаков семь написаны уставным письмом, а остальные — беглым. Семь знаков складываются в приказ: **«Убей Чэнь Пинъаня — получишь звание»**. Именно эту загадку разгадала [Чжу Лу](../characters/zhu-lu.md) — и едва не убила [Чэнь Пинъаня](../characters/chen-pingan.md) тремя колышками от боярышника.\n",
+      "links": [
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00032",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.интрига-письма",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Интрига письма",
+      "heading": "Интрига письма",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00033",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.интрига-письма",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Интрига письма",
+      "heading": "Интрига письма",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Так в романе впервые прямо сказано: книжник убивает без ножа.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00034",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.интрига-письма",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Интрига письма",
+      "heading": "Интрига письма",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00035",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00036",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Понятия: [Звание «гаомин»](../concepts/mean-households.md) · [Дворовые по рождению](../concepts/house-born-servants.md)\n",
+      "links": [
+        {
+          "label": "Звание «гаомин»",
+          "target": "../concepts/mean-households.md",
+          "target_entity_id": "concept.mean-households",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дворовые по рождению",
+          "target": "../concepts/house-born-servants.md",
+          "target_entity_id": "concept.house-born-servants",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-second-master/content/00037",
+      "subject": "char.li-second-master",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Ли Баопинг](../characters/li-baoping.md) · [Чжу Лу](../characters/zhu-lu.md) · [Чжу Хэ](../characters/zhu-he.md) · [Чэнь Пинъань](../characters/chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Ли Баопинг",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Хэ",
+          "target": "../characters/zhu-he.md",
+          "target_entity_id": "char.zhu-he",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

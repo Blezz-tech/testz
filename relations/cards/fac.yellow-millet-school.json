@@ -1,0 +1,815 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.yellow-millet-school",
+  "source_path": "wiki/factions/yellow-millet-school.md",
+  "source_sha256": "216c54cb0934ba1f7565838c90bbb6ca3f0b06d1e477c5ecfec18260c150cf1d",
+  "statements": [
+    {
+      "record_id": "fac.yellow-millet-school/frontmatter/0001",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.yellow-millet-school",
+        "type": "faction",
+        "zh": "黄粱派",
+        "zh_aliases": [],
+        "pinyin": "Huangliang Pai",
+        "palladius": "Хуанлян пай",
+        "ru": "Школа Хуанлян",
+        "ru_aliases": [
+          "Школа Жёлтого Проса"
+        ],
+        "first_chapter": 926,
+        "tags": [
+          "школа",
+          "страна-Мэнлян",
+          "поздняя-арка"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.yellow-millet-school\"\ntype: \"faction\"\nzh: \"黄粱派\"\nzh_aliases: []\npinyin: \"Huangliang Pai\"\npalladius: \"Хуанлян пай\"\nru: \"Школа Хуанлян\"\nru_aliases: [\"Школа Жёлтого Проса\"]\nfirst_chapter: 926\ntags: [\"школа\", \"страна-Мэнлян\", \"поздняя-арка\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/yellow-millet-school.md",
+        "sha256": "216c54cb0934ba1f7565838c90bbb6ca3f0b06d1e477c5ecfec18260c150cf1d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/id",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.yellow-millet-school",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.yellow-millet-school\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/type",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/zh",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "黄粱派",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"黄粱派\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/zh-aliases",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/pinyin",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Huangliang Pai",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Huangliang Pai\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/palladius",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Хуанлян пай",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Хуанлян пай\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/ru",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Школа Хуанлян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Школа Хуанлян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/ru-aliases",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Школа Жёлтого Проса"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Школа Жёлтого Проса\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/first-chapter",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 926,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 926",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/tags",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "школа",
+        "страна-Мэнлян",
+        "поздняя-арка"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"школа\", \"страна-Мэнлян\", \"поздняя-арка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/attribute/subtype",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00012",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00013",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.школа-хуанлян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Школа Хуанлян (黄粱派)",
+      "heading": "Школа Хуанлян (黄粱派)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Школа Хуанлян (黄粱派)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00014",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.школа-хуанлян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Хуанлян (黄粱派)",
+      "heading": "Школа Хуанлян (黄粱派)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00015",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.школа-хуанлян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Школа Хуанлян (黄粱派)",
+      "heading": "Школа Хуанлян (黄粱派)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00016",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.школа-хуанлян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Хуанлян (黄粱派)",
+      "heading": "Школа Хуанлян (黄粱派)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00017",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.школа-хуанлян",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Школа Хуанлян (黄粱派)",
+      "heading": "Школа Хуанлян (黄粱派)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `黄粱派` (*Huangliang Pai*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 926 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00018",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.школа-хуанлян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Хуанлян (黄粱派)",
+      "heading": "Школа Хуанлян (黄粱派)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00019",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00020",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00021",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Закрепить **Школа Хуанлян**; буквальный смысл `黄粱` — «жёлтое просо» и связан с известным образом краткого сна. Не превращать это объяснение в буквальное русское название при каждом упоминании.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00022",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00023",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00024",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00025",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Горный дом, к которому направляются герои во время позднего путешествия по стране Мэнлян. В тексте его называют местом проведения торжественного собрания и визита гостей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00026",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00027",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00028",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00029",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Название впервые появляется в главе 926 как цель путешествия. В главе 939 Чэнь Пинъань говорит, что хочет прежде зайти в Школу Хуанлян на торжество.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00030",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00031",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00032",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00033",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Связь с преданием о Люй Яне и мотивом «сна о жёлтом просе» раскрываются позднее. До этого не добавлять скрытый смысл в реплики персонажей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00034",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00035",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00036",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00037",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00038",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00039",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Люй Янь](../characters/lu-yan.md)\n",
+      "links": [
+        {
+          "label": "Люй Янь",
+          "target": "../characters/lu-yan.md",
+          "target_entity_id": "char.lu-yan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00040",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Даосизм](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.yellow-millet-school/content/00041",
+      "subject": "fac.yellow-millet-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чэнь Пинъань](../characters/chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

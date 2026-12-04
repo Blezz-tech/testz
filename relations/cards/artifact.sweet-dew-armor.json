@@ -1,0 +1,516 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.sweet-dew-armor",
+  "source_path": "wiki/artifacts/sweet-dew-armor.md",
+  "source_sha256": "7eb083c95b899af7ebaca5599697c9c181c81b7aed8f6eaf248d6c59e3ca44e4",
+  "statements": [
+    {
+      "record_id": "artifact.sweet-dew-armor/frontmatter/0001",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.sweet-dew-armor",
+        "type": "artifact",
+        "zh": "神人承露甲",
+        "zh_aliases": [
+          "甘露甲"
+        ],
+        "pinyin": "Shenren Chenglu Jia",
+        "palladius": "Доспех сладкой росы",
+        "ru": "Доспех сладкой росы",
+        "ru_aliases": [],
+        "first_chapter": 246,
+        "tags": [
+          "главы-245-247"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"artifact.sweet-dew-armor\"\ntype: \"artifact\"\nzh: \"神人承露甲\"\nzh_aliases: [\"甘露甲\"]\npinyin: \"Shenren Chenglu Jia\"\npalladius: \"Доспех сладкой росы\"\nru: \"Доспех сладкой росы\"\nru_aliases: []\nfirst_chapter: 246\ntags: [\"главы-245-247\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/sweet-dew-armor.md",
+        "sha256": "7eb083c95b899af7ebaca5599697c9c181c81b7aed8f6eaf248d6c59e3ca44e4"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/id",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.sweet-dew-armor",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.sweet-dew-armor\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/type",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/zh",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "神人承露甲",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"神人承露甲\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/zh-aliases",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "甘露甲"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"甘露甲\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/pinyin",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Shenren Chenglu Jia",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Shenren Chenglu Jia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/palladius",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Доспех сладкой росы",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Доспех сладкой росы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/ru",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Доспех сладкой росы",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Доспех сладкой росы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/ru-aliases",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/first-chapter",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 246,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 246",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/attribute/tags",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-245-247"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-245-247\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00011",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00012",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.доспех-сладкой-росы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Доспех сладкой росы (神人承露甲)",
+      "heading": "Доспех сладкой росы (神人承露甲)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Доспех сладкой росы (神人承露甲)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00013",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.доспех-сладкой-росы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Доспех сладкой росы (神人承露甲)",
+      "heading": "Доспех сладкой росы (神人承露甲)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00014",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.доспех-сладкой-росы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Доспех сладкой росы (神人承露甲)",
+      "heading": "Доспех сладкой росы (神人承露甲)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00015",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.доспех-сладкой-росы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Доспех сладкой росы (神人承露甲)",
+      "heading": "Доспех сладкой росы (神人承露甲)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00016",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00017",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00018",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Доспех сладкой росы** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00019",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00020",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00021",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00022",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Доспешная пилюля школы Военных, известная также полным названием «Доспех божества, принимающего росу». Имеет вид серебряного слитка и превращается в белые доспехи при наполнении истинной ци. Чу Хао получил её в приданое и использует в бою; после истощения его ци Чэнь Пинъань подбирает пилюлю. Несмотря на низший разряд, вещь редка и высоко ценится.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00023",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00024",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00025",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.sweet-dew-armor/content/00026",
+      "subject": "artifact.sweet-dew-armor",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Доспешная пилюля](armor-pill.md) · [Чу Хао](../characters/chu-hao-shushui.md)\n",
+      "links": [
+        {
+          "label": "Доспешная пилюля",
+          "target": "armor-pill.md",
+          "target_entity_id": "artifact.armor-pill",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чу Хао",
+          "target": "../characters/chu-hao-shushui.md",
+          "target_entity_id": "char.chu-hao-shushui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,1118 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.mohist-gatekeeper",
+  "source_path": "wiki/characters/mohist-gatekeeper.md",
+  "source_sha256": "2039f2b122b07815a689d7126bbdd0bd8e554b7d12663d9e397ebd6f12335d13",
+  "statements": [
+    {
+      "record_id": "char.mohist-gatekeeper/frontmatter/0001",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.mohist-gatekeeper",
+        "type": "character",
+        "zh": "许弱",
+        "zh_aliases": [
+          "墨家游侠",
+          "年轻剑客",
+          "京城守门人"
+        ],
+        "pinyin": "Xu Ruo",
+        "palladius": "Сюй Жо",
+        "ru": "Сюй Жо",
+        "ru_aliases": [
+          "мечник-моист",
+          "молодой мечник",
+          "страж столичных ворот"
+        ],
+        "gender": "male",
+        "first_chapter": 119,
+        "tags": [
+          "великая-ли",
+          "школа-мо",
+          "меч",
+          "страж"
+        ],
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.mohist-gatekeeper\ntype: character\nzh: 许弱\nzh_aliases: [\"墨家游侠\", \"年轻剑客\", \"京城守门人\"]\npinyin: Xu Ruo\npalladius: Сюй Жо\nru: Сюй Жо\nru_aliases: [\"мечник-моист\", \"молодой мечник\", \"страж столичных ворот\"]\ngender: male\nfirst_chapter: 119\ntags: [\"великая-ли\", \"школа-мо\", \"меч\", \"страж\"]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/mohist-gatekeeper.md",
+        "sha256": "2039f2b122b07815a689d7126bbdd0bd8e554b7d12663d9e397ebd6f12335d13"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/id",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.mohist-gatekeeper",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.mohist-gatekeeper\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/type",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/zh",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "许弱",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"许弱\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/zh-aliases",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "墨家游侠",
+        "年轻剑客",
+        "京城守门人"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"墨家游侠\", \"年轻剑客\", \"京城守门人\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/pinyin",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Xu Ruo",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Xu Ruo\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/palladius",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Сюй Жо",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Сюй Жо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/ru",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Сюй Жо",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Сюй Жо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/ru-aliases",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "мечник-моист",
+        "молодой мечник",
+        "страж столичных ворот"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"мечник-моист\", \"молодой мечник\", \"страж столичных ворот\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/gender",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/first-chapter",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 119,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 119",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/tags",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-ли",
+        "школа-мо",
+        "меч",
+        "страж"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-ли\", \"школа-мо\", \"меч\", \"страж\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/attribute/needs-endnote",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00013",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00014",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.сюй-жо",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Сюй Жо (许弱)",
+      "heading": "Сюй Жо (许弱)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Сюй Жо (许弱)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00015",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.сюй-жо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сюй Жо (许弱)",
+      "heading": "Сюй Жо (许弱)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00016",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.сюй-жо",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сюй Жо (许弱)",
+      "heading": "Сюй Жо (许弱)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00017",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.сюй-жо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сюй Жо (许弱)",
+      "heading": "Сюй Жо (许弱)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00018",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.сюй-жо",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Сюй Жо (许弱)",
+      "heading": "Сюй Жо (许弱)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 许弱 (*Xǔ Ruò*); 墨家游侠 — «мечник-моист» |\n| **Пол** | Мужской |\n| **Положение** | Один из стражей ворот столицы [Великой Ли](../factions/great-li-empire.md); в прошлом — вместе с высокородным `цзюйцзы` перешёл под руку рода Сун |\n| **Меч** | Тот, чьё искусство «двигает горы»; выдвинутый на цунь из ножен клинок останавливает удар мечевого бессмертного |\n| **Первое появление** | Глава 119 (упоминание), 124–127 (в деле) |\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00019",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.сюй-жо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сюй Жо (许弱)",
+      "heading": "Сюй Жо (许弱)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00020",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00021",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Сюй Жо**; имя раскрывается в главе 187. До этого — «мечник-моист», «молодой мечник» или «страж ворот», без преждевременного называния имени.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00022",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** ровная, вежливая, с лёгкой насмешкой; он не угрожает, а ставит условия. Знает придворную меру и цену каждому слову.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00023",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** **школа Мо** (`墨家`) — учение Мо-цзы о всеобщей любви и защите слабых; из его «мечников-странников» в Великой Ли выходят стражи и тайные служители двора.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00024",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00025",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00026",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Молодой на вид мужчина в простом халате, с мечом, что висит за поясом. Ездит по державе с поручениями, а в свободное время один странствует и всякое диво гор и рек обращает в собственное мечевое намерение. При дворе стоит высоко: ланчжун ведомства обрядов и водяной бог кланяются ему первыми.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00027",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00028",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00029",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Спокойный до холодности и прямой в речах: «Если только полюбоваться видами — милости просим; а если надумаете, пользуясь смутой, чего-то добиваться, — я встану здесь». При этом он умеет щадить: просит спрятать книжные ларцы, чтобы не бередить боль госпожи Чу, и говорит с мальчишкой в соломенных сандалиях на равных.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00030",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00031",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00032",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00033",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Главы 124–127",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 124,
+        "chapter_to": 127,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 124–127\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00034",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 124–127",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 124,
+        "chapter_to": 127,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Приходит в усадьбу [госпожи Чу](lady-chu.md) с «табличкой мира» и просит не трогать детей; получает отказ и обещание «посмотреть».\n",
+      "links": [
+        {
+          "label": "госпожи Чу",
+          "target": "lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00035",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 124–127",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 124,
+        "chapter_to": 127,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Останавливает третий удар [Вэй Цзиня](wei-jin.md), вынув меч на цунь из ножен.\n",
+      "links": [
+        {
+          "label": "Вэй Цзиня",
+          "target": "wei-jin.md",
+          "target_entity_id": "char.wei-jin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00036",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 124–127",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 124,
+        "chapter_to": 127,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Добивается от госпожи Чу обещания не губить прохожих книжников и грозит ей водяной тюрьмой.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00037",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 124–127",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 124,
+        "chapter_to": 127,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Разрешает водяному богу Вышитого Цветка сказать ей правду о её погибшем возлюбленном.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00038",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Главы 124–127",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 124,
+        "chapter_to": 127,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00039",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Главы 185–187",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 185,
+        "chapter_to": 187,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 185–187\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00040",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 185–187",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 185,
+        "chapter_to": 187,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В Городке Красных Свечей вместе с [Цао Си](cao-xi.md) встречает [Се Ши](xie-shi.md).\n",
+      "links": [
+        {
+          "label": "Цао Си",
+          "target": "cao-xi.md",
+          "target_entity_id": "char.cao-xi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Ши",
+          "target": "xie-shi.md",
+          "target_entity_id": "char.xie-shi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00041",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 185–187",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 185,
+        "chapter_to": 187,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В Новый год защищает [Чэнь Пинъаня](chen-pingan.md) от проделки Цао Си, объясняет благопожелательный поклон и дарит двум спутникам таблички мира и покоя. Цао Цзюнь называет его имя — Сюй Жо.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00042",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 185–187",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 185,
+        "chapter_to": 187,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Отклоняет предложение убить Се Ши: самостоятельно решать такое он не вправе.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00043",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Главы 185–187",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 185,
+        "chapter_to": 187,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00044",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00045",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Держава: [Великая Ли](../factions/great-li-empire.md) · Школы: [Сто школ мысли](../cultivation/hundred-schools.md)\n",
+      "links": [
+        {
+          "label": "Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сто школ мысли",
+          "target": "../cultivation/hundred-schools.md",
+          "target_entity_id": "cult.hundred-schools",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00046",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Вэй Цзинь](wei-jin.md) · [Госпожа Чу](lady-chu.md) · [Ланчжун Хань](han-langzhong.md)\n",
+      "links": [
+        {
+          "label": "Вэй Цзинь",
+          "target": "wei-jin.md",
+          "target_entity_id": "char.wei-jin",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Госпожа Чу",
+          "target": "lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ланчжун Хань",
+          "target": "han-langzhong.md",
+          "target_entity_id": "char.han-langzhong",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00047",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00048",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 236",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 236,
+        "chapter_to": 236,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 236\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00049",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 236",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 236,
+        "chapter_to": 236,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00050",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 236",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 236,
+        "chapter_to": 236,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Находит Дун Шуйцзина у его лотка с вонтонами и предлагает ему стать наследником покойного друга — патриарха торговцев ножами в долг. Сам Сюй Жо к ним не принадлежит.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00051",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 236",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 236,
+        "chapter_to": 236,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00052",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 258",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 258,
+        "chapter_to": 258,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 258\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00053",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 258",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 258,
+        "chapter_to": 258,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mohist-gatekeeper/content/00054",
+      "subject": "char.mohist-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 258",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 258,
+        "chapter_to": 258,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "У Террасы восхождения дракона Сюй Жо встречает Чу Яна, который благодарит его за давнее спасение семьи, затем беседует с Чжигуй. Он слегка выдвигает меч и окружает террасу невидимой рекой, не позволяя ей продолжать разговор о прошлом школы Мо.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

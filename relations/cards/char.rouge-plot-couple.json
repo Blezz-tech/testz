@@ -1,0 +1,513 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.rouge-plot-couple",
+  "source_path": "wiki/characters/rouge-plot-couple.md",
+  "source_sha256": "66f5461a4e508c8ba9b9d3d5bdd479a112b73ad53f2f354d7d22e696bf698f82",
+  "statements": [
+    {
+      "record_id": "char.rouge-plot-couple/frontmatter/0001",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.rouge-plot-couple",
+        "type": "character",
+        "zh": "米铺夫妇",
+        "zh_aliases": [],
+        "pinyin": "Mi Pu Fufu",
+        "palladius": "Супруги в рисовой лавке",
+        "ru": "Супруги-заговорщики в префектуре Румян",
+        "ru_aliases": [
+          "супруги в рисовой лавке"
+        ],
+        "first_chapter": 230,
+        "tags": [
+          "демонический-путь",
+          "заговор",
+          "префектура-румян"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.rouge-plot-couple\ntype: character\nzh: 米铺夫妇\nzh_aliases: []\npinyin: Mi Pu Fufu\npalladius: Супруги в рисовой лавке\nru: Супруги-заговорщики в префектуре Румян\nru_aliases: [\"супруги в рисовой лавке\"]\nfirst_chapter: 230\ntags: [\"демонический-путь\", \"заговор\", \"префектура-румян\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/rouge-plot-couple.md",
+        "sha256": "66f5461a4e508c8ba9b9d3d5bdd479a112b73ad53f2f354d7d22e696bf698f82"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/id",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.rouge-plot-couple",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.rouge-plot-couple\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/type",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/zh",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "米铺夫妇",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"米铺夫妇\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/zh-aliases",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/pinyin",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Mi Pu Fufu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Mi Pu Fufu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/palladius",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Супруги в рисовой лавке",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Супруги в рисовой лавке\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/ru",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Супруги-заговорщики в префектуре Румян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Супруги-заговорщики в префектуре Румян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/ru-aliases",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "супруги в рисовой лавке"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"супруги в рисовой лавке\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/first-chapter",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 230,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 230",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/attribute/tags",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "демонический-путь",
+        "заговор",
+        "префектура-румян"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"демонический-путь\", \"заговор\", \"префектура-румян\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00011",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00012",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.супруги-заговорщики-в-префектуре-румян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Супруги-заговорщики в префектуре Румян",
+      "heading": "Супруги-заговорщики в префектуре Румян",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Супруги-заговорщики в префектуре Румян\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00013",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.супруги-заговорщики-в-префектуре-румян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Супруги-заговорщики в префектуре Румян",
+      "heading": "Супруги-заговорщики в префектуре Румян",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00014",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.супруги-заговорщики-в-префектуре-румян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Супруги-заговорщики в префектуре Румян",
+      "heading": "Супруги-заговорщики в префектуре Румян",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00015",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.супруги-заговорщики-в-префектуре-румян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Супруги-заговорщики в префектуре Румян",
+      "heading": "Супруги-заговорщики в префектуре Румян",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00016",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00017",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00018",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Супруги**, приехавшие к хозяину рисовой лавки. Их личные имена в главах 230–231 не названы. Женщина носит несколько сменных личин, мужчина постоянно ест и пьёт; не принимать искусственные лица за её истинную внешность.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00019",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00020",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 230–231\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00021",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00022",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Предупреждают Ми о приближении практиков школы Линси и Секты Божественного Эдикта и предлагают вместе предать Бессмертного Старца Люли. Взамен чаши они хотят получить печать. Супруги утверждают, что у них есть человек внутри школы Линси.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00023",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00024",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.глава-234",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 234",
+      "heading": "Глава 234",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 234,
+        "chapter_to": 234,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 234\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00025",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.глава-234",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 234",
+      "heading": "Глава 234",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 234,
+        "chapter_to": 234,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-plot-couple/content/00026",
+      "subject": "char.rouge-plot-couple",
+      "predicate": "wiki.content.глава-234",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 234",
+      "heading": "Глава 234",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 234,
+        "chapter_to": 234,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Сражаются вместе с Ми против старца Люли, а затем требуют с Ми долю его имущества. Существо в розовом халате появляется в переулке и уничтожает супругов одним взмахом рукава.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

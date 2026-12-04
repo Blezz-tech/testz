@@ -1,0 +1,499 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.zhuyang-sword",
+  "source_path": "wiki/artifacts/zhuyang-sword.md",
+  "source_sha256": "651d8bb2a5c97c29d6f10f7ee23480c6caacd5806f46c5cb608608875491fdc9",
+  "statements": [
+    {
+      "record_id": "artifact.zhuyang-sword/frontmatter/0001",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.zhuyang-sword",
+        "type": "artifact",
+        "zh": "烛阳",
+        "zh_aliases": [],
+        "pinyin": "Zhuyang",
+        "palladius": "Чжуян",
+        "ru": "Чжуян",
+        "ru_aliases": [],
+        "first_chapter": 226,
+        "tags": [
+          "главы-236-238"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"artifact.zhuyang-sword\"\ntype: \"artifact\"\nzh: \"烛阳\"\nzh_aliases: []\npinyin: \"Zhuyang\"\npalladius: \"Чжуян\"\nru: \"Чжуян\"\nru_aliases: []\nfirst_chapter: 226\ntags: [\"главы-236-238\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/zhuyang-sword.md",
+        "sha256": "651d8bb2a5c97c29d6f10f7ee23480c6caacd5806f46c5cb608608875491fdc9"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/id",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.zhuyang-sword",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.zhuyang-sword\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/type",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/zh",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "烛阳",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"烛阳\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/zh-aliases",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/pinyin",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhuyang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhuyang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/palladius",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжуян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжуян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/ru",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чжуян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чжуян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/ru-aliases",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/first-chapter",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 226,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 226",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/attribute/tags",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-236-238"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-236-238\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00011",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00012",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.чжуян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чжуян (烛阳)",
+      "heading": "Чжуян (烛阳)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чжуян (烛阳)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00013",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.чжуян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжуян (烛阳)",
+      "heading": "Чжуян (烛阳)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00014",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.чжуян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чжуян (烛阳)",
+      "heading": "Чжуян (烛阳)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00015",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.чжуян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжуян (烛阳)",
+      "heading": "Чжуян (烛阳)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00016",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00017",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00018",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Чжуян** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00019",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00020",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00021",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00022",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Меч Бога меча Царства Цветных Одежд. В главе 226 Лю Чичэн в шутку предполагает, что Чэнь Пинъань носит этот клинок; в главе 238 Сюй Юанься называет настоящее оружие Бога меча.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00023",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00024",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Чэнь Пинъань подыгрывает книжнику и утверждает, что в ножнах полно опасной мечевой ци. В действительности названия его мечей — «Усмирение чудовищ» и «Истребление демонов».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00025",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyang-sword/content/00026",
+      "subject": "artifact.zhuyang-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 238 сообщают, что Бог меча недавно погиб от руки врага.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

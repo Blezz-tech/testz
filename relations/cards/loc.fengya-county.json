@@ -1,0 +1,570 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.fengya-county",
+  "source_path": "wiki/locations/fengya-county.md",
+  "source_sha256": "294178923742771d1ffa99f19d4ae5c4f1066dcc434bd6d661f9d8e593f718b0",
+  "statements": [
+    {
+      "record_id": "loc.fengya-county/frontmatter/0001",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.fengya-county",
+        "type": "location",
+        "zh": "风雅县",
+        "zh_aliases": [
+          "风雅镇"
+        ],
+        "pinyin": "Fengya Xian",
+        "palladius": "Фэнъя",
+        "ru": "Уезд Фэнъя",
+        "ru_aliases": [
+          "городок Фэнъя"
+        ],
+        "first_chapter": 178,
+        "tags": [
+          "уезд",
+          "город",
+          "великая ли"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.fengya-county\ntype: location\nzh: 风雅县\nzh_aliases: [\"风雅镇\"]\npinyin: Fengya Xian\npalladius: Фэнъя\nru: Уезд Фэнъя\nru_aliases: [\"городок Фэнъя\"]\nfirst_chapter: 178\ntags: [\"уезд\", \"город\", \"великая ли\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/fengya-county.md",
+        "sha256": "294178923742771d1ffa99f19d4ae5c4f1066dcc434bd6d661f9d8e593f718b0"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/id",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.fengya-county",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.fengya-county\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/type",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/zh",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "风雅县",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"风雅县\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/zh-aliases",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "风雅镇"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"风雅镇\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/pinyin",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fengya Xian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fengya Xian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/palladius",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фэнъя",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фэнъя\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/ru",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Уезд Фэнъя",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Уезд Фэнъя\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/ru-aliases",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "городок Фэнъя"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"городок Фэнъя\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/first-chapter",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 178,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 178",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/attribute/tags",
+      "subject": "loc.fengya-county",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "уезд",
+        "город",
+        "великая ли"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"уезд\", \"город\", \"великая ли\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00011",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00012",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.уезд-фэнъя",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Уезд Фэнъя (风雅县)",
+      "heading": "Уезд Фэнъя (风雅县)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Уезд Фэнъя (风雅县)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00013",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.уезд-фэнъя",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Уезд Фэнъя (风雅县)",
+      "heading": "Уезд Фэнъя (风雅县)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00014",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.уезд-фэнъя",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Уезд Фэнъя (风雅县)",
+      "heading": "Уезд Фэнъя (风雅县)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Локации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00015",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.уезд-фэнъя",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Уезд Фэнъя (风雅县)",
+      "heading": "Уезд Фэнъя (风雅县)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00016",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00017",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00018",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Фэнъя** — название уезда и городка. Не путать со столицей Южного Ручья [Фэнъяном](fengyang-city.md), название которой пишется иначе.\n",
+      "links": [
+        {
+          "label": "Фэнъяном",
+          "target": "fengyang-city.md",
+          "target_entity_id": "loc.fengyang-city",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00019",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00020",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.глава-178",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 178",
+      "heading": "Глава 178",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 178,
+        "chapter_to": 178,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 178\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00021",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.глава-178",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 178",
+      "heading": "Глава 178",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 178,
+        "chapter_to": 178,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00022",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.глава-178",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 178",
+      "heading": "Глава 178",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 178,
+        "chapter_to": 178,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Городок на юге [Великой Ли](../factions/great-li-empire.md), отмеченный на карте как уезд Фэнъя. Здесь больше книжных лавок, чем в других пограничных городах. [Чэнь Пинъань](../characters/chen-pingan.md) останавливается на постоялом дворе и покупает книгу Чэн Шуйдуна. По карте от Фэнъя до уезда Драконьего Родника около шестисот ли: часть пути проходит по тракту, часть — по реке Чундань.\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00023",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.глава-178",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 178",
+      "heading": "Глава 178",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 178,
+        "chapter_to": 178,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00024",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00025",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00026",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Старый цзяо](../characters/old-flood-dragon.md)\n",
+      "links": [
+        {
+          "label": "Старый цзяо",
+          "target": "../characters/old-flood-dragon.md",
+          "target_entity_id": "char.old-flood-dragon",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengya-county/content/00027",
+      "subject": "loc.fengya-county",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Река Чундань](chundan-river.md)\n",
+      "links": [
+        {
+          "label": "Река Чундань",
+          "target": "chundan-river.md",
+          "target_entity_id": "loc.chundan-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,1279 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.lizhu-grotto-heaven",
+  "source_path": "wiki/locations/lizhu-grotto-heaven.md",
+  "source_sha256": "0484f0795d312d01a56507f184a664ba3e4e3efa9ff38156b6eaa250df4112cd",
+  "statements": [
+    {
+      "record_id": "loc.lizhu-grotto-heaven/frontmatter/0001",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.lizhu-grotto-heaven",
+        "type": "location",
+        "zh": "骊珠洞天",
+        "zh_aliases": [],
+        "pinyin": "Lizhu Dongtian",
+        "palladius": "Личжу дунтянь",
+        "ru": "Грот-небеса Личжу",
+        "ru_aliases": [
+          "городок",
+          "городок гончарных печей"
+        ],
+        "first_chapter": 1,
+        "tags": [
+          "грот-небеса",
+          "родина-героя",
+          "стартовая-локация"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.lizhu-grotto-heaven\ntype: location\nzh: 骊珠洞天\nzh_aliases: []\npinyin: Lizhu Dongtian\npalladius: Личжу дунтянь\nru: Грот-небеса Личжу\nru_aliases: [\"городок\", \"городок гончарных печей\"]\nfirst_chapter: 1\ntags: [\"грот-небеса\", \"родина-героя\", \"стартовая-локация\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/lizhu-grotto-heaven.md",
+        "sha256": "0484f0795d312d01a56507f184a664ba3e4e3efa9ff38156b6eaa250df4112cd"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/id",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.lizhu-grotto-heaven",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.lizhu-grotto-heaven\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/type",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/zh",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "骊珠洞天",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"骊珠洞天\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/zh-aliases",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/pinyin",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lizhu Dongtian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lizhu Dongtian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/palladius",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Личжу дунтянь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Личжу дунтянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/ru",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Грот-небеса Личжу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Грот-небеса Личжу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/ru-aliases",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "городок",
+        "городок гончарных печей"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"городок\", \"городок гончарных печей\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/first-chapter",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/attribute/tags",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "грот-небеса",
+        "родина-героя",
+        "стартовая-локация"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"грот-небеса\", \"родина-героя\", \"стартовая-локация\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00011",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00012",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.грот-небеса-личжу-городок",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Грот-небеса Личжу / Городок (骊珠洞天 / 小镇)",
+      "heading": "Грот-небеса Личжу / Городок (骊珠洞天 / 小镇)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Грот-небеса Личжу / Городок (骊珠洞天 / 小镇)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00013",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.грот-небеса-личжу-городок",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Грот-небеса Личжу / Городок (骊珠洞天 / 小镇)",
+      "heading": "Грот-небеса Личжу / Городок (骊珠洞天 / 小镇)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00014",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода (ВАЖНО: защита от спойлеров!)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00015",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **В Главе 1 и первых главах**, пока жители и сам автор называют поселение просто `小镇`, переводить строго как **городок** (не раскрывая раньше времени название «Грот-небеса Личжу»!).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00016",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Когда в тексте появляется полное космологическое имя `骊珠洞天`, переводить канонически: **Грот-небеса Личжу** (при первом упоминании дать краткое примечание: *`骊珠` — «жемчужина чёрного дракона» из притчи Чжуан-цзы о бедняке, нырнувшем в бездну за сокровищем под подбородком спящего дракона; `洞天` — малый замкнутый мир бессмертных*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00017",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Анти-калька:** не переводить `洞天` через английское *Grotto-Heaven* как «Пещерный рай» или «Небесная пещера» — в русскоязычной традиции сянься закреплён термин **Грот-небеса**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00018",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00019",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.внутренняя-география-и-переулки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Внутренняя география и переулки",
+      "heading": "Внутренняя география и переулки",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Внутренняя география и переулки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00020",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.внутренняя-география-и-переулки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя география и переулки",
+      "heading": "Внутренняя география и переулки",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Переулок Глиняных Кувшинов](niping-alley.md) (`泥瓶巷`) — бедная окраина, где живут [Чэнь Пинъань](../characters/chen-pingan.md), [Сун Цзисинь](../characters/song-jixin.md) и [Чжигуй](../characters/zhigui.md).\n",
+      "links": [
+        {
+          "label": "Переулок Глиняных Кувшинов",
+          "target": "niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисинь",
+          "target": "../characters/song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжигуй",
+          "target": "../characters/zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00021",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.внутренняя-география-и-переулки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя география и переулки",
+      "heading": "Внутренняя география и переулки",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Переулок Оседлавшего Дракона](qilong-alley.md) (`骑龙巷`) — улица в нескольких кварталах, где открыл кузницу [мастер Жуань](../characters/master-ruan.md).\n",
+      "links": [
+        {
+          "label": "Переулок Оседлавшего Дракона",
+          "target": "qilong-alley.md",
+          "target_entity_id": "loc.qilong-alley",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00022",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.внутренняя-география-и-переулки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя география и переулки",
+      "heading": "Внутренняя география и переулки",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Окрестные печи: десятки длинных печей в форме спящих драконов (`卧龙`), относившихся к [казённым гончарным печам](../concepts/imperial-kilns.md).\n",
+      "links": [
+        {
+          "label": "казённым гончарным печам",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00023",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.внутренняя-география-и-переулки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Внутренняя география и переулки",
+      "heading": "Внутренняя география и переулки",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00024",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Происхождение: могила последнего дракона\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00025",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Городок стоит там, где нашёл свою смерть и упокорил кости **последний истинный дракон** мира. Драконы и змеи со всей Поднебесной верят, что здесь средоточие [судьбоносной удачи](../concepts/qiyun.md) и что однажды здесь непреложно «выйдет дракон» (`出龙`), — но за три тысячи лет этого так и не случилось.\n",
+      "links": [
+        {
+          "label": "судьбоносной удачи",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00026",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Дети, рождённые в городке, и впрямь превосходят сверстников извне корнями, нравом и удачей — хотя задатки редкого дарования достаются не каждому.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00027",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Здесь же стоит **арка на двенадцати опорах** (`十二脚牌坊楼`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00028",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Названия сменялись: сперва **Дацзэсян** (`大泽乡`), затем святой собственноручно переписал его на **Драконий омут** (`龙渊`), а позже, из-за запрета на иероглиф *юань* в имени одного из императоров [Великой Ли](../factions/great-li-empire.md), название изменили снова.\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00029",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Договор четырёх святых:** когда дракон пал, четверо — конфуцианцы, буддисты, даосы и [Школа Военных](../factions/sects-compendium.md) — явились лично и условились, что каждые шестьдесят лет сюда приходит новый человек надзирать за остатками драконьей удачи. Прочие школы, грот-небеса, благодатные земли, бессмертные дома и знатные роды [Восточного материка Драгоценного Сосуда](../concepts/qiyun.md) получают свою долю и право «покупать фарфор» — наличие или отсутствие этого права едва ли не стало признаком первого разряда.\n",
+      "links": [
+        {
+          "label": "Школа Военных",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Восточного материка Драгоценного Сосуда",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00030",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Сторожем этого срока был [Ци Цзинчунь](../characters/qi-jingchun.md); к главе 22 он уже думает о преемнике — им должен стать [Жуань Цюн](../characters/master-ruan.md).\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунь",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Жуань Цюн",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00031",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.происхождение-могила-последнего-дракона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Происхождение: могила последнего дракона",
+      "heading": "Происхождение: могила последнего дракона",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00032",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00033",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 1\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00034",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Старинный городок, славившийся своим фарфором со времён основания [нынешней династии](../factions/imperial-court.md), где изготавливали ритуальную утварь для императорских гробниц.\n",
+      "links": [
+        {
+          "label": "нынешней династии",
+          "target": "../factions/imperial-court.md",
+          "target_entity_id": "faction.imperial-court",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00035",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В одночасье указом властей все десятки драконообразных печей вокруг городка были принудительно потушены и опечатаны, лишив потомственных ремесленников средств к существованию.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00036",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00037",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 21–23",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 21,
+        "chapter_to": 23,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 21–23\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00038",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 21–23",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 21,
+        "chapter_to": 23,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Городок замирает в «застывшем пределе» (`止境`): люди, звуки и время стоят, движется только [старая софора](old-locust-tree.md).\n",
+      "links": [
+        {
+          "label": "старая софора",
+          "target": "old-locust-tree.md",
+          "target_entity_id": "loc.old-locust-tree",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00039",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 21–23",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 23,
+        "chapter_to": 23,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 23: [Ци Цзинчунь](../characters/qi-jingchun.md) приоткрывает мальчику историю места — дракона, договор святых, смену названий — и говорит о том, что держит городок в руках, «как старую фарфоровую вещь»: любое его движение расширяет трещины.\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунь",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00040",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 21–23",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 21,
+        "chapter_to": 23,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00041",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–69",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 60–69\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00042",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–69",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 63,
+        "chapter_to": 63,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 63: [старик Ян](../characters/old-man-yang.md) объясняет речной хозяйке, что грот-небеса со временем понизят до благодатной земли без порога: платить три мешочка медяков больше не придётся, и приходить сможет кто угодно.\n",
+      "links": [
+        {
+          "label": "старик Ян",
+          "target": "../characters/old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00043",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–69",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 65,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 65: [Сун Чанцзин](../characters/song-changjing.md) объясняет, что это одни из тридцати шести малых грот-небес, шириной не более тысячи ли: за каменными вратами на вершине горы начинается спуск по облачной лестнице в тридцать ли, а сами грот-небеса висят в небе жемчужиной.\n",
+      "links": [
+        {
+          "label": "Сун Чанцзин",
+          "target": "../characters/song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00044",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–69",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 66,
+        "chapter_to": 67,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Главы 66–67: дурные знаки — падает вода в колодцах, ломаются ветви софоры, ночами взрываются изваяния богов за городком; пришлым велено уйти в три дня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00045",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–69",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 68,
+        "chapter_to": 68,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 68: [Ци Цзинчунь](../characters/qi-jingchun.md) стуком палочек останавливает городок и рассыпает грот-небеса, приняв небесную кару на себя; над облаками бессмертные бьют по его дхармическому телу, но жемчужину он не отдаёт.\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунь",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00046",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–69",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 69,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 69: в городке царит тьма, будто небесный пёс проглотил солнце; изваяния за городком продолжают лопаться, а под галерейным мостом появляется высокая беловолосая женщина, что расчёсывает волосы, глядясь в ручей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00047",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–69",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00048",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 70,
+        "chapter_to": 74,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 70–74\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00049",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 70,
+        "chapter_to": 70,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 70: [Нин Яо](../characters/ning-yao.md) объясняет [Чэнь Пинъаню](../characters/chen-pingan.md): Личжу — самый малый из тридцати шести малых грот-небес, выше которых стоят десять больших; сами грот-небеса бывают и сокровищем, которое можно носить при себе.\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "../characters/ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00050",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 71,
+        "chapter_to": 71,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 71: рассыпание продолжается: полдня и ночь в городке стоит небывалая тьма, старая софора вывернута с корнем, колодец Железной цепи пересох, а его цепь украдена; галерейный мост снова стал старым каменным арочным.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00051",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 72,
+        "chapter_to": 72,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 72: над городком с севера на юг проходит «чёрная туча» — строй летящих мечей бессмертных; один меч летит против всех, с юга на север, и опускается на [Проспекте Фортуны](fortune-street.md).\n",
+      "links": [
+        {
+          "label": "Проспекте Фортуны",
+          "target": "fortune-street.md",
+          "target_entity_id": "loc.fortune-street",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00052",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 73,
+        "chapter_to": 73,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 73: грот-небеса уже рассыпались и стали благодатной землёй; на границе с землями [Великой Ли](../factions/great-li-empire.md) стоят несметные звери и птицы, что не смеют ни шагу вперёд и не хотят ни шагу назад, а гора Пиюнь на глазах поднимается из-под земли. Все прежние жители грот-небес — богатые и бедные, добрые и злые — получили будущие жизни.\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00053",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 74,
+        "chapter_to": 74,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 74: запреты четырёх святых исчезли вместе с грот-небесами — больше не сдерживаются ни искусства, ни сверхъестественные силы; потому [мастер Жуань](../characters/master-ruan.md) и объявляет своё правило на шестьдесят лет, а речная хозяйка ручья начинает молодеть и набираться дерзости.\n",
+      "links": [
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00054",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 70,
+        "chapter_to": 74,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00055",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 75,
+        "chapter_to": 79,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 75–79\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00056",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": 75,
+        "chapter_to": 75,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 75: шестьдесят одна гора бывших грот-небес (кроме [Пиюня](piyun-mountain.md)) снимается с запрета и распродаётся силам, дружественным Великой Ли; двор обещает пожаловать здесь одного великого бога гор, трёх горных богов и одного бога реки, чтобы и через шестьдесят лет край был полон духовной силы.\n",
+      "links": [
+        {
+          "label": "Пиюня",
+          "target": "piyun-mountain.md",
+          "target_entity_id": "loc.piyun-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00057",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": 78,
+        "chapter_to": 78,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 78: [Чэнь Пинъань](../characters/chen-pingan.md) видит, как велика теперь эта земля: десятки ли горных дорог, водопады, обрывы с птицами, вершины, что прежде были под запретом.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lizhu-grotto-heaven/content/00058",
+      "subject": "loc.lizhu-grotto-heaven",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": 79,
+        "chapter_to": 79,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 79: уезд Драконьего Родника принимает от пяти до десяти тысяч ссыльных державы Лу; в горах за десять лет откроют все шестьдесят с лишним вершин — с обителями, храмами и павильонами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

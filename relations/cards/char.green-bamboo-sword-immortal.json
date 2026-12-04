@@ -1,0 +1,643 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.green-bamboo-sword-immortal",
+  "source_path": "wiki/characters/green-bamboo-sword-immortal.md",
+  "source_sha256": "90e41e6087b08efcafa743f522cadf19092b4c2e1f4301323b328cdf893dabab",
+  "statements": [
+    {
+      "record_id": "char.green-bamboo-sword-immortal/frontmatter/0001",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.green-bamboo-sword-immortal",
+        "type": "character",
+        "zh": "青竹剑仙",
+        "zh_aliases": [
+          "苏琅"
+        ],
+        "pinyin": "Qingzhu Jianxian",
+        "palladius": "Цинчжу цзяньсянь",
+        "ru": "Мечевой бессмертный Зелёного Бамбука",
+        "ru_aliases": [
+          "Су Лан"
+        ],
+        "gender": "male",
+        "first_chapter": 238,
+        "tags": [
+          "главы-236-238"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.green-bamboo-sword-immortal\"\ntype: \"character\"\nzh: \"青竹剑仙\"\nzh_aliases: [\"苏琅\"]\npinyin: \"Qingzhu Jianxian\"\npalladius: \"Цинчжу цзяньсянь\"\nru: \"Мечевой бессмертный Зелёного Бамбука\"\nru_aliases: [\"Су Лан\"]\ngender: male\nfirst_chapter: 238\ntags: [\"главы-236-238\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/green-bamboo-sword-immortal.md",
+        "sha256": "90e41e6087b08efcafa743f522cadf19092b4c2e1f4301323b328cdf893dabab"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/id",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.green-bamboo-sword-immortal",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.green-bamboo-sword-immortal\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/type",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/zh",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "青竹剑仙",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"青竹剑仙\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/zh-aliases",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "苏琅"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"苏琅\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/pinyin",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qingzhu Jianxian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qingzhu Jianxian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/palladius",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цинчжу цзяньсянь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цинчжу цзяньсянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/ru",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Мечевой бессмертный Зелёного Бамбука",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Мечевой бессмертный Зелёного Бамбука\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/ru-aliases",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Су Лан"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Су Лан\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/gender",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/first-chapter",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 238,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 238",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/attribute/tags",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-236-238"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-236-238\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00012",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00013",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.мечевой-бессмертный-зеленого-бамбука",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "heading": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Мечевой бессмертный Зелёного Бамбука (青竹剑仙)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00014",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.мечевой-бессмертный-зеленого-бамбука",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "heading": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00015",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.мечевой-бессмертный-зеленого-бамбука",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "heading": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00016",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.мечевой-бессмертный-зеленого-бамбука",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "heading": "Мечевой бессмертный Зелёного Бамбука (青竹剑仙)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00017",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00018",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00019",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Мечевой бессмертный Зелёного Бамбука** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00020",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00021",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00022",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00023",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Молодой мастер из Царства Сунси, сам присвоивший себе титул мечевого бессмертного. Один из четырёх знаменитых мастеров меча региона по рассказу Сюй Юанься.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00024",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00025",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В том же рассказе перечислены Бог меча Царства Цветных Одежд, Святой меча [Сун Юйшао](song-yushao.md) из Шушуя и Повелитель меча Гуюя. Прозвище молодого мастера — самозваный титул, а не подтверждение его предела совершенствования.\n",
+      "links": [
+        {
+          "label": "Сун Юйшао",
+          "target": "song-yushao.md",
+          "target_entity_id": "char.song-yushao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00026",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00027",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.главы-245-247",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 245–247",
+      "heading": "Главы 245–247",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 245,
+        "chapter_to": 247,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 245–247\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00028",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.главы-245-247",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 245–247",
+      "heading": "Главы 245–247",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 245,
+        "chapter_to": 247,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00029",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.главы-245-247",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 245–247",
+      "heading": "Главы 245–247",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 245,
+        "chapter_to": 247,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Настоящее имя мечника — **Су Лан**. Он сражается на стороне Чу Хао, но уходит с поля боя. Впоследствии Сун Фэншань предлагает ему тайный союз и инсценированные поединки за главенство в цзянху. Су Лан решает выступить против Линь Гушаня и главы Башни Купленного ларца. Он связан родством с императорским домом Сунси, но не имеет права наследования.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00030",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.главы-245-247",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 245–247",
+      "heading": "Главы 245–247",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 245,
+        "chapter_to": 247,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00031",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.глава-248",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 248",
+      "heading": "Глава 248",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 248,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 248\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00032",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.глава-248",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 248",
+      "heading": "Глава 248",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 248,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.green-bamboo-sword-immortal/content/00033",
+      "subject": "char.green-bamboo-sword-immortal",
+      "predicate": "wiki.content.глава-248",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 248",
+      "heading": "Глава 248",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 248,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Су Лан, приняв предложение Сун Фэншаня, убивает Линь Гушаня в засаде и забирает его меч «Зелёная жемчужина» как доказательство победы. Глава Башни Купленного ларца, раненный Шиу, ускользает.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

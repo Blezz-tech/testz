@@ -1,0 +1,556 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.chunshui",
+  "source_path": "wiki/characters/chunshui.md",
+  "source_sha256": "36b06626a35597602e0cc9ee6f2d519d9f26fe06b815da7d10a0bf649f73edf5",
+  "statements": [
+    {
+      "record_id": "char.chunshui/frontmatter/0001",
+      "subject": "char.chunshui",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.chunshui",
+        "type": "character",
+        "zh": "春水",
+        "zh_aliases": [],
+        "pinyin": "Chunshui",
+        "palladius": "Чуньшуй",
+        "ru": "Чуньшуй",
+        "ru_aliases": [],
+        "gender": "female",
+        "first_chapter": 207,
+        "tags": [
+          "дацзяо",
+          "корабль-кунь",
+          "служанка"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.chunshui\ntype: character\nzh: 春水\nzh_aliases: []\npinyin: Chunshui\npalladius: Чуньшуй\nru: Чуньшуй\nru_aliases: []\ngender: female\nfirst_chapter: 207\ntags: [\"дацзяо\", \"корабль-кунь\", \"служанка\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/chunshui.md",
+        "sha256": "36b06626a35597602e0cc9ee6f2d519d9f26fe06b815da7d10a0bf649f73edf5"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/id",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.chunshui",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.chunshui\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/type",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/zh",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "春水",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"春水\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/zh-aliases",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/pinyin",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Chunshui",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Chunshui\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/palladius",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чуньшуй",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чуньшуй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/ru",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чуньшуй",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чуньшуй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/ru-aliases",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/gender",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/first-chapter",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 207,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 207",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/attribute/tags",
+      "subject": "char.chunshui",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "дацзяо",
+        "корабль-кунь",
+        "служанка"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"дацзяо\", \"корабль-кунь\", \"служанка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00012",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00013",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.чуньшуй",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чуньшуй (春水)",
+      "heading": "Чуньшуй (春水)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чуньшуй (春水)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00014",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.чуньшуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чуньшуй (春水)",
+      "heading": "Чуньшуй (春水)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00015",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.чуньшуй",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чуньшуй (春水)",
+      "heading": "Чуньшуй (春水)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00016",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.чуньшуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чуньшуй (春水)",
+      "heading": "Чуньшуй (春水)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00017",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00018",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00019",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Чуньшуй** — имя не склоняется; старшая сестра-близнец [Цюши](qiushi.md).\n",
+      "links": [
+        {
+          "label": "Цюши",
+          "target": "qiushi.md",
+          "target_entity_id": "char.qiushi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00020",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00021",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 207–208\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00022",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00023",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Служанка небесных покоев [корабля-куня](../artifacts/kun-ship.md), практик второго предела [Горы Дацзяо](../factions/dajiao-mountain.md). Сестры заботятся о [Чэнь Пинъане](chen-pingan.md), рассказывают о школе и совершенствовании. Чуньшуй более сдержанна и мечтает о собственном продвижении. При визите [А-Ляна](aliang.md) не признаёт в нём бессмертного, упавшего с небес.\n",
+      "links": [
+        {
+          "label": "корабля-куня",
+          "target": "../artifacts/kun-ship.md",
+          "target_entity_id": "artifact.kun-ship",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Горы Дацзяо",
+          "target": "../factions/dajiao-mountain.md",
+          "target_entity_id": "faction.dajiao-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъане",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Ляна",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00024",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00025",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.главы-209-211",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 209–211",
+      "heading": "Главы 209–211",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 209,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 209–211\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00026",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.главы-209-211",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 209–211",
+      "heading": "Главы 209–211",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 209,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chunshui/content/00027",
+      "subject": "char.chunshui",
+      "predicate": "wiki.content.главы-209-211",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 209–211",
+      "heading": "Главы 209–211",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 209,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Рассказывает гостю о жизни на корабле и почтовых мечах. По манере Чжан Шаня брать чайные листья заключает, что он привык играть в настольную игру. Слыша, как богатая пассажирка утверждает, что ей не достичь средних пяти пределов, Чуньшуй приходит в отчаяние.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

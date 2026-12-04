@@ -1,0 +1,1232 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.zhao-yao",
+  "source_path": "wiki/characters/zhao-yao.md",
+  "source_sha256": "9ef54083001af7008c547d08e278aa94e42d845d1b33d06e58acaa76fa892ac8",
+  "statements": [
+    {
+      "record_id": "char.zhao-yao/frontmatter/0001",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.zhao-yao",
+        "type": "character",
+        "zh": "赵繇",
+        "zh_aliases": [
+          "繇儿"
+        ],
+        "pinyin": "Zhao Yao",
+        "palladius": "Чжао Яо",
+        "ru": "Чжао Яо",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 6,
+        "tags": [
+          "конфуцианство",
+          "фортуна-стрит",
+          "ученик",
+          "печать"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.zhao-yao\ntype: character\nzh: 赵繇\nzh_aliases: [\"繇儿\"]\npinyin: Zhao Yao\npalladius: Чжао Яо\nru: Чжао Яо\nru_aliases: []\ngender: male\nfirst_chapter: 6\ntags: [\"конфуцианство\", \"фортуна-стрит\", \"ученик\", \"печать\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/zhao-yao.md",
+        "sha256": "9ef54083001af7008c547d08e278aa94e42d845d1b33d06e58acaa76fa892ac8"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/id",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.zhao-yao",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.zhao-yao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/type",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/zh",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "赵繇",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"赵繇\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/zh-aliases",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "繇儿"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"繇儿\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/pinyin",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhao Yao",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhao Yao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/palladius",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжао Яо",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжао Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/ru",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чжао Яо",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чжао Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/ru-aliases",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/gender",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/first-chapter",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 6,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 6",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/attribute/tags",
+      "subject": "char.zhao-yao",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "конфуцианство",
+        "фортуна-стрит",
+        "ученик",
+        "печать"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"конфуцианство\", \"фортуна-стрит\", \"ученик\", \"печать\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00012",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00013",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.чжао-яо",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чжао Яо (赵繇)",
+      "heading": "Чжао Яо (赵繇)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чжао Яо (赵繇)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00014",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.чжао-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжао Яо (赵繇)",
+      "heading": "Чжао Яо (赵繇)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00015",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.чжао-яо",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чжао Яо (赵繇)",
+      "heading": "Чжао Яо (赵繇)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00016",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.чжао-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжао Яо (赵繇)",
+      "heading": "Чжао Яо (赵繇)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00017",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.чжао-яо",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Чжао Яо (赵繇)",
+      "heading": "Чжао Яо (赵繇)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 赵繇 (*Zhào Yáo*) |\n| **Пол** | Мужской |\n| **Статус** | Сын рода Чжао с [Проспекта Фортуны](../locations/small-town.md), ученик [Ци Цзинчуня](qi-jingchun.md) |\n| **Первое появление** | Глава 6 |\n",
+      "links": [
+        {
+          "label": "Проспекта Фортуны",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчуня",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00018",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.чжао-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжао Яо (赵繇)",
+      "heading": "Чжао Яо (赵繇)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00019",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00020",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Чжао Яо** — имя не склоняется (*с Чжао Яо, к Чжао Яо*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00021",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** мягкая, вежливая, ровная; он из тех, кого взрослые ставят в пример собственным детям.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00022",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00023",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00024",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00025",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Чжао Яо → собеседнику | Собеседник → Чжао Яо | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*доброжелательно*) | на «ты» (*ровно*) | Ровесник из другого мира — богатый и благополучный |\n| [Ци Цзинчунь](qi-jingchun.md) | на «вы» (*«учитель»*) | на «ты» (*тепло*) | Учитель |\n| [Сун Цзисинь](song-jixin.md) | на «ты» (*вежливо*) | на «ты» (*с насмешкой*) | Сосед, который его не выносит именно за добродетельность |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчунь",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисинь",
+          "target": "song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00026",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00027",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00028",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00029",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Юноша из рода Чжао, живущего на [Проспекте Фортуны](../locations/small-town.md). Род Чжао держит своё богатство в тайне, в отличие от кичливого рода Лу, и гордится тем, что «принадлежит к учёным людям».\n",
+      "links": [
+        {
+          "label": "Проспекте Фортуны",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00030",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00031",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Чжао Яо — мягкий, прилежный, безупречно воспитанный; взрослые городка ставят его в пример. Именно он получает от [Ци Цзинчуня](qi-jingchun.md) весеннюю печать — и с ней право на особую линию наследования.\n",
+      "links": [
+        {
+          "label": "Ци Цзинчуня",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00032",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00033",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00034",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00035",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Добрый, старательный, воспитанный — и потому невыносимый для [Сун Цзисиня](song-jixin.md), который не может простить ему именно безупречности.\n",
+      "links": [
+        {
+          "label": "Сун Цзисиня",
+          "target": "song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00036",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00037",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Его трагедия в том, что он всю жизнь старался соответствовать ожиданиям — и в решающий момент не смог поступить так, как поступил бы [Чэнь Пинъань](chen-pingan.md).\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00038",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00039",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00040",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00041",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 6–82",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 6,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 6–82\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00042",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 6–82",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 27,
+        "chapter_to": 27,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 27: приносит Сун Цзисиню мешочек монет-оберегов как прощальный дар; пьёт с ним в винном доме и просит передать поклон наставнику. Дома прабабушка вручает ему кисть из ветки старой софоры и велит «вписать дракону зрачки» вместо всех предков рода.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00043",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 6–82",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 28,
+        "chapter_to": 28,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 28: уезжает из городка в воловьей повозке; привратник на прощание бросает ему мешочек с монетами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00044",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 6–82",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 6,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Показывается как образцовый ученик; получает весеннюю печать.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00045",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 6–82",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 6,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00046",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 65–69\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00047",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 69,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 69: упоминается, что [Ци Цзинчунь](qi-jingchun.md) собирался уйти из городка вместе с ним, школьным писарем, но остался.\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунь",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00048",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00049",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 82-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00050",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00051",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Покидает городок и начинает собственную жизнь в мире культиваторов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00052",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его печать становится частью наследия, вокруг которого строится линия Святого Словесности.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00053",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00054",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00055",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00056",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00057",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Учение: [Конфуцианство и Храм Культуры](../cultivation/confucianism.md)\n",
+      "links": [
+        {
+          "label": "Конфуцианство и Храм Культуры",
+          "target": "../cultivation/confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00058",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Артефакт: [Зелёная нефритовая шпилька и печати Ци Цзинчуня](../artifacts/jade-hairpin-and-seals.md)\n",
+      "links": [
+        {
+          "label": "Зелёная нефритовая шпилька и печати Ци Цзинчуня",
+          "target": "../artifacts/jade-hairpin-and-seals.md",
+          "target_entity_id": "art.jade-hairpin-and-seals",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-yao/content/00059",
+      "subject": "char.zhao-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Ци Цзинчунь](qi-jingchun.md) · [Чэнь Пинъань](chen-pingan.md) · [Сун Цзисинь](song-jixin.md)\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунь",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисинь",
+          "target": "song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

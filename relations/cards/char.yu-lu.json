@@ -1,0 +1,1165 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.yu-lu",
+  "source_path": "wiki/characters/yu-lu.md",
+  "source_sha256": "9204503c59bd115912644e52a8b9cb7ca1d5f3615e6a5af755466022a05eb15d",
+  "statements": [
+    {
+      "record_id": "char.yu-lu/frontmatter/0001",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.yu-lu",
+        "type": "character",
+        "zh": "于禄",
+        "zh_aliases": [
+          "余士禄",
+          "卢氏太子"
+        ],
+        "pinyin": "Yu Lu",
+        "palladius": "Юй Лу",
+        "ru": "Юй Лу",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 131,
+        "tags": [
+          "падение-лу",
+          "принц",
+          "покорность",
+          "стыд"
+        ],
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.yu-lu\ntype: character\nzh: 于禄\nzh_aliases: [\"余士禄\", \"卢氏太子\"]\npinyin: Yu Lu\npalladius: Юй Лу\nru: Юй Лу\nru_aliases: []\ngender: male\nfirst_chapter: 131\ntags: [\"падение-лу\", \"принц\", \"покорность\", \"стыд\"]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/yu-lu.md",
+        "sha256": "9204503c59bd115912644e52a8b9cb7ca1d5f3615e6a5af755466022a05eb15d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/id",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.yu-lu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.yu-lu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/type",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/zh",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "于禄",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"于禄\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/zh-aliases",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "余士禄",
+        "卢氏太子"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"余士禄\", \"卢氏太子\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/pinyin",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yu Lu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yu Lu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/palladius",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Юй Лу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Юй Лу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/ru",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Юй Лу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Юй Лу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/ru-aliases",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/gender",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/first-chapter",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 131,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 131",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/tags",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "падение-лу",
+        "принц",
+        "покорность",
+        "стыд"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"падение-лу\", \"принц\", \"покорность\", \"стыд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/attribute/needs-endnote",
+      "subject": "char.yu-lu",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00013",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00014",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.юй-лу",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Юй Лу (于禄)",
+      "heading": "Юй Лу (于禄)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Юй Лу (于禄)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00015",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.юй-лу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Юй Лу (于禄)",
+      "heading": "Юй Лу (于禄)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00016",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.юй-лу",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Юй Лу (于禄)",
+      "heading": "Юй Лу (于禄)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00017",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.юй-лу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Юй Лу (于禄)",
+      "heading": "Юй Лу (于禄)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00018",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.юй-лу",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Юй Лу (于禄)",
+      "heading": "Юй Лу (于禄)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 于禄 (*Yú Lù*); прежнее имя — *принц рода Лу*, псевдоним 余士禄 (*Yú Shìlù*) |\n| **Пол** | Мужской |\n| **Статус** | Бывший наследный принц павшей державы Лу, ныне слуга [Цуй Чаня](cui-chan.md) |\n| **Первое появление** | Глава 131 |\n",
+      "links": [
+        {
+          "label": "Цуй Чаня",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00019",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.юй-лу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Юй Лу (于禄)",
+      "heading": "Юй Лу (于禄)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00020",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00021",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача имени:** **Юй Лу**. Псевдоним `余士禄` — **Юй Шилу**, и его надо оставлять в тексте: `余` («остаток») + `士禄` звучит как «остаток рода Лу», а произнесённое наоборот читается как «я — выживший из Лу».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00022",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** в Главе 155 он сам объясняет смысл псевдонима — *«меня зовут, и я каждый раз напоминаю себе, что всё прошлое прошло»*. Без сноски русский читатель игру не увидит.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00023",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** ровная, вежливая, чуть отстранённая; он говорит так, будто уже не участвует в собственной жизни.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00024",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00025",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00026",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00027",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Юй Лу → собеседнику | Собеседник → Юй Лу | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Цуй Чань](cui-chan.md) | на «вы» (*«господин»*) | на «ты» (*лениво*) | Тот, кто его пощадил и сделал слугой |\n| [Се Линъюэ](xie-lingyue.md) | на «ты» (*терпеливо*) | на «ты» (*с ненавистью*) | Дочь рода, погибшего за его семью |\n| [Чэнь Пинъань](chen-pingan.md) | на «вы» (*вежливо*) | на «вы» (*ровно*) | Спутник по путешествию |\n",
+      "links": [
+        {
+          "label": "Цуй Чань",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Линъюэ",
+          "target": "xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00028",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00029",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00030",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00031",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Принц павшей державы Лу. Его отец, император, не доверял сыну из-за пустых слухов и отправил учиться в академию враждебной [Великой Ли](../factions/great-li-empire.md) — так что реальной власти он не получил никогда.\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00032",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00033",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "После падения империи он скрылся среди выживших, согнанных в бригады по расчистке гор, под псевдонимом **Юй Шилу** — «остаток рода Лу», — чтобы каждое обращение к нему напоминало: прошлое прошло.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00034",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00035",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00036",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00037",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Приветливый, терпеливый, вежливый — из тех, кого учителя называют «лучшим из лучших». И именно эта безупречная покладистость бесит [Се Линъюэ](xie-lingyue.md) больше всего: её род погиб за династию, а наследник династии спокойно прислуживает врагу.\n",
+      "links": [
+        {
+          "label": "Се Линъюэ",
+          "target": "xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00038",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00039",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он не трус и не глупец. Он выбрал выживание — и всю жизнь платит за этот выбор.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00040",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00041",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00042",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00043",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 131–134\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00044",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 131,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 131: [Цуй Чань](cui-chan.md) говорит ему прямо: «ты с самого начала был пешкой, за которую я бился». Великолиская госпожа хотела заполучить его непременно, но ныне она в опале — её услали во Дворец Вечной Весны; столичный Цуй Чань, заполучив [Беседку Зелёного Бамбука](../factions/green-bamboo-pavilion.md), переправил юношу к себе, «вытащив из огненной ямы».\n",
+      "links": [
+        {
+          "label": "Цуй Чань",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Беседку Зелёного Бамбука",
+          "target": "../factions/green-bamboo-pavilion.md",
+          "target_entity_id": "fac.green-bamboo-pavilion",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00045",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 132,
+        "chapter_to": 132,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 132: уезжает из городка с Цуй Чанем и [Се Линъюэ](xie-lingyue.md); возничий — генерал [Ван Ифу](wang-yifu.md). У заставы Ефу прощается с ним: «И вы, генерал Ван».\n",
+      "links": [
+        {
+          "label": "Се Линъюэ",
+          "target": "xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ван Ифу",
+          "target": "wang-yifu.md",
+          "target_entity_id": "char.wang-yifu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00046",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Возраст: 14 лет (глава 134).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00047",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00048",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 179,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 178-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00049",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 179,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00050",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 179,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его судьба отделяется от судьбы Цуй Чаня; он пытается построить собственную жизнь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00051",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 179,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00052",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 179,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00053",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 131–134",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00054",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00055",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Государство: [Царство Лу и его падение](../factions/northern-jin-nation.md)\n",
+      "links": [
+        {
+          "label": "Царство Лу и его падение",
+          "target": "../factions/northern-jin-nation.md",
+          "target_entity_id": "fac.northern-jin-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yu-lu/content/00056",
+      "subject": "char.yu-lu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Се Линъюэ](xie-lingyue.md) · [Цуй Чань](cui-chan.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Се Линъюэ",
+          "target": "xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чань",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

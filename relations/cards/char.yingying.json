@@ -1,0 +1,647 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.yingying",
+  "source_path": "wiki/characters/yingying.md",
+  "source_sha256": "2b3f287d38b8c3dc31946907421e03613ab3fb4ae2037cebb658c8d29eb31feb",
+  "statements": [
+    {
+      "record_id": "char.yingying/frontmatter/0001",
+      "subject": "char.yingying",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.yingying",
+        "type": "character",
+        "zh": "莺莺",
+        "zh_aliases": [],
+        "pinyin": "Yingying",
+        "palladius": "Инъин",
+        "ru": "Инъин",
+        "ru_aliases": [
+          "хозяйка усадьбы"
+        ],
+        "gender": "female",
+        "first_chapter": 216,
+        "tags": [
+          "древесный-призрак",
+          "царство-цветных-одежд"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.yingying\ntype: character\nzh: 莺莺\nzh_aliases: []\npinyin: Yingying\npalladius: Инъин\nru: Инъин\nru_aliases: [\"хозяйка усадьбы\"]\ngender: female\nfirst_chapter: 216\ntags: [\"древесный-призрак\", \"царство-цветных-одежд\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/yingying.md",
+        "sha256": "2b3f287d38b8c3dc31946907421e03613ab3fb4ae2037cebb658c8d29eb31feb"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/id",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.yingying",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.yingying\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/type",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/zh",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "莺莺",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"莺莺\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/zh-aliases",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/pinyin",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yingying",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yingying\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/palladius",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Инъин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Инъин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/ru",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Инъин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Инъин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/ru-aliases",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "хозяйка усадьбы"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"хозяйка усадьбы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/gender",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/first-chapter",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 216,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 216",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/attribute/tags",
+      "subject": "char.yingying",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "древесный-призрак",
+        "царство-цветных-одежд"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"древесный-призрак\", \"царство-цветных-одежд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00012",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00013",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.инъин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Инъин (莺莺)",
+      "heading": "Инъин (莺莺)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Инъин (莺莺)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00014",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.инъин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Инъин (莺莺)",
+      "heading": "Инъин (莺莺)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00015",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.инъин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Инъин (莺莺)",
+      "heading": "Инъин (莺莺)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00016",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.инъин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Инъин (莺莺)",
+      "heading": "Инъин (莺莺)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00017",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00018",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00019",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Инъин**; имя звучит в главе 218. Ранее она представлена безымянной хозяйкой усадьбы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00020",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00021",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.главы-216-220",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 216–220",
+      "heading": "Главы 216–220",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 216–220\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00022",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.главы-216-220",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 216–220",
+      "heading": "Главы 216–220",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00023",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.главы-216-220",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 216–220",
+      "heading": "Главы 216–220",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Жена [Ян Хуана](yang-huang.md), древесная призрачная женщина. Её душа связана с сердцевиной древнего вяза Гуюя; супруги укрываются в старой усадьбе, где о них заботится служанка. В главе 220 очищение окрестных земель избавляет её от постоянного губительного влияния местности.\n",
+      "links": [
+        {
+          "label": "Ян Хуана",
+          "target": "yang-huang.md",
+          "target_entity_id": "char.yang-huang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00024",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.главы-216-220",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 216–220",
+      "heading": "Главы 216–220",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00025",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.главы-216-220",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 216–220",
+      "heading": "Главы 216–220",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На общем застолье она закрывает лицо плотной вуалью. По словам Ян Хуана, супруги решили покончить с собой, если порча души сделает её злым призраком, чтобы не причинить вреда людям. После преображения местности она впервые за сто лет свободно дышит чистой ци.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00026",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.главы-216-220",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 216–220",
+      "heading": "Главы 216–220",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00027",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.глава-226",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 226",
+      "heading": "Глава 226",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 226\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00028",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.глава-226",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 226",
+      "heading": "Глава 226",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00029",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.глава-226",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 226",
+      "heading": "Глава 226",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "После очищения земель её кожа начала заживать, а благодаря её восстановлению укрепилась и душа Ян Хуана. Она замечает над префектурой тёмную ци и через служанку предупреждает Чэнь Пинъаня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00030",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.глава-226",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 226",
+      "heading": "Глава 226",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00031",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 229\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00032",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.yingying/content/00033",
+      "subject": "char.yingying",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "После улучшения жизни супругов Чжао Лю приходит с извинениями. Ян Хуан принимает его учтиво, но захмелев вновь ругает старого даоса; Инъин тщетно просит мужа остановиться.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

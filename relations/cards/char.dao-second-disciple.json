@@ -1,0 +1,545 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.dao-second-disciple",
+  "source_path": "wiki/characters/daos-dao-second-disciple.md",
+  "source_sha256": "da924ddf0a07bacf46bda1ce838e297ce117ecaa1f138ec205526d76e4b316ef",
+  "statements": [
+    {
+      "record_id": "char.dao-second-disciple/frontmatter/0001",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.dao-second-disciple",
+        "type": "character",
+        "zh": "倒悬山大天君",
+        "zh_aliases": [
+          "高大道士"
+        ],
+        "pinyin": "Daoxuanshan da tianjun",
+        "palladius": "Великий небесный владыка Перевёрнутой Горы",
+        "ru": "Великий небесный владыка Перевёрнутой Горы",
+        "ru_aliases": [
+          "высокий даос Перевёрнутой Горы"
+        ],
+        "gender": "male",
+        "first_chapter": 266,
+        "tags": [
+          "перевёрнутая-гора",
+          "даосизм",
+          "главы-266-268"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.dao-second-disciple\"\ntype: \"character\"\nzh: \"倒悬山大天君\"\nzh_aliases: [\"高大道士\"]\npinyin: \"Daoxuanshan da tianjun\"\npalladius: \"Великий небесный владыка Перевёрнутой Горы\"\nru: \"Великий небесный владыка Перевёрнутой Горы\"\nru_aliases: [\"высокий даос Перевёрнутой Горы\"]\ngender: \"male\"\nfirst_chapter: 266\ntags: [\"перевёрнутая-гора\", \"даосизм\", \"главы-266-268\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/daos-dao-second-disciple.md",
+        "sha256": "da924ddf0a07bacf46bda1ce838e297ce117ecaa1f138ec205526d76e4b316ef"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/id",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.dao-second-disciple",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.dao-second-disciple\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/type",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/zh",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "倒悬山大天君",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"倒悬山大天君\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/zh-aliases",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "高大道士"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"高大道士\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/pinyin",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Daoxuanshan da tianjun",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Daoxuanshan da tianjun\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/palladius",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Великий небесный владыка Перевёрнутой Горы",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Великий небесный владыка Перевёрнутой Горы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/ru",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Великий небесный владыка Перевёрнутой Горы",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Великий небесный владыка Перевёрнутой Горы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/ru-aliases",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "высокий даос Перевёрнутой Горы"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"высокий даос Перевёрнутой Горы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/gender",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/first-chapter",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 266,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 266",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/attribute/tags",
+      "subject": "char.dao-second-disciple",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "перевёрнутая-гора",
+        "даосизм",
+        "главы-266-268"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"перевёрнутая-гора\", \"даосизм\", \"главы-266-268\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00012",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00013",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.великий-небесный-владыка-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "heading": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00014",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.великий-небесный-владыка-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "heading": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00015",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.великий-небесный-владыка-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "heading": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00016",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.великий-небесный-владыка-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "heading": "Великий небесный владыка Перевёрнутой Горы (倒悬山大天君)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00017",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00018",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00019",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Описательное обозначение **великий небесный владыка Перевёрнутой Горы**; его личное имя в главах 266–268 не раскрыто. Даос является учеником «второго старика Дао»; не отождествлять его с наставником.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00020",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00021",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00022",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00023",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Высокий даос наблюдает за Рвом, устроив там расчёт против Чэнь Пинъаня. Его золотой облик вступает в словесную схватку с Цзо Ю; в момент разрушения облика даос убивает золотого цзяо. Они договариваются сразиться у острова Бога Ветра. В главе 268 после пролёта белой радуги пассажирам острова Османтуса объявляют бесплатный проход к Перевёрнутой Горе и Великой стене; Чэнь заключает, что Цзо Ю победил.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00024",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00025",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00026",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dao-second-disciple/content/00027",
+      "subject": "char.dao-second-disciple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Цзо Ю](zuo-you.md) · [Перевёрнутая Гора](../locations/daoxuan-mountain.md) · [Золотой цзяо](golden-jiao-trench.md)\n",
+      "links": [
+        {
+          "label": "Цзо Ю",
+          "target": "zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Перевёрнутая Гора",
+          "target": "../locations/daoxuan-mountain.md",
+          "target_entity_id": "loc.daoxuan-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Золотой цзяо",
+          "target": "golden-jiao-trench.md",
+          "target_entity_id": "char.golden-jiao-trench",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

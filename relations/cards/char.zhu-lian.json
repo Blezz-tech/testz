@@ -1,0 +1,1185 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.zhu-lian",
+  "source_path": "wiki/characters/zhu-lian.md",
+  "source_sha256": "f6bcda938909a5c547d161de8666fd11bd96259b9e460f60f9064504320ff4c4",
+  "statements": [
+    {
+      "record_id": "char.zhu-lian/frontmatter/0001",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.zhu-lian",
+        "type": "character",
+        "zh": "朱敛",
+        "zh_aliases": [
+          "武疯子朱敛",
+          "老厨子"
+        ],
+        "pinyin": "Zhu Lian",
+        "palladius": "Чжу Лянь",
+        "ru": "Чжу Лянь",
+        "ru_aliases": [
+          "безумец боевых искусств"
+        ],
+        "gender": "male",
+        "first_chapter": 315,
+        "tags": [
+          "благословенная-земля",
+          "кухня",
+          "боевые-искусства",
+          "улыбка"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.zhu-lian\ntype: character\nzh: 朱敛\nzh_aliases: [\"武疯子朱敛\", \"老厨子\"]\npinyin: Zhu Lian\npalladius: Чжу Лянь\nru: Чжу Лянь\nru_aliases: [\"безумец боевых искусств\"]\ngender: male\nfirst_chapter: 315\ntags: [\"благословенная-земля\", \"кухня\", \"боевые-искусства\", \"улыбка\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/zhu-lian.md",
+        "sha256": "f6bcda938909a5c547d161de8666fd11bd96259b9e460f60f9064504320ff4c4"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/id",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.zhu-lian",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.zhu-lian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/type",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/zh",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "朱敛",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"朱敛\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/zh-aliases",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "武疯子朱敛",
+        "老厨子"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"武疯子朱敛\", \"老厨子\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/pinyin",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhu Lian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhu Lian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/palladius",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжу Лянь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжу Лянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/ru",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чжу Лянь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чжу Лянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/ru-aliases",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "безумец боевых искусств"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"безумец боевых искусств\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/gender",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/first-chapter",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 315,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 315",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/attribute/tags",
+      "subject": "char.zhu-lian",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "благословенная-земля",
+        "кухня",
+        "боевые-искусства",
+        "улыбка"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"благословенная-земля\", \"кухня\", \"боевые-искусства\", \"улыбка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00012",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00013",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.чжу-лянь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чжу Лянь (朱敛)",
+      "heading": "Чжу Лянь (朱敛)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чжу Лянь (朱敛)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00014",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.чжу-лянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжу Лянь (朱敛)",
+      "heading": "Чжу Лянь (朱敛)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00015",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.чжу-лянь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чжу Лянь (朱敛)",
+      "heading": "Чжу Лянь (朱敛)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00016",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.чжу-лянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжу Лянь (朱敛)",
+      "heading": "Чжу Лянь (朱敛)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00017",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.чжу-лянь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Чжу Лянь (朱敛)",
+      "heading": "Чжу Лянь (朱敛)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 朱敛 (*Zhū Liǎn*) |\n| **Пол** | Мужской |\n| **Прозвище** | **Безумец боевых искусств** (`武疯子`) — сильнейший человек [Благословенной земли](../locations/lotus-root-blessed-land.md) несколько десятилетий, до [Дин Ина](ding-ying.md) |\n| **Первое появление** | Глава 315 |\n",
+      "links": [
+        {
+          "label": "Благословенной земли",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дин Ина",
+          "target": "ding-ying.md",
+          "target_entity_id": "char.ding-ying",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00018",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.чжу-лянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжу Лянь (朱敛)",
+      "heading": "Чжу Лянь (朱敛)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00019",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00020",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Чжу Лянь** — имя склоняется (*Чжу Ляня, Чжу Ляню*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00021",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** мягкая, вежливая, с постоянной лёгкой улыбкой — и это самое страшное в нём.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00022",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Ключ:** он всегда носит слабую добрую улыбку, но именно он однажды почти перевернул мир боевых искусств благословенной земли.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00023",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00024",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00025",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00026",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Чжу Лянь → собеседнику | Собеседник → Чжу Лянь | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «вы» (*учтиво, как слуга*) | на «ты» (*с уважением*) | Хозяин, которому он служит поваром и телохранителем |\n| [Пэй Цянь](pei-qian.md) | на «ты» (*ласково*) | на «ты» (*«старик Чжу»*) | Девочка, которую он учит кухне и кулаку |\n| [Дин Ин](ding-ying.md) | на «ты» (*спокойно*) | на «вы» (*с ненавистью*) | Тот, кто занял его место первого человека земли |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пэй Цянь",
+          "target": "pei-qian.md",
+          "target_entity_id": "char.pei-qian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дин Ин",
+          "target": "ding-ying.md",
+          "target_entity_id": "char.ding-ying",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00027",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00028",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00029",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00030",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Выходец из по-настоящему богатого клана [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md). Практиковал **внешние** боевые искусства, намереваясь обратиться внутрь только после достижения вершины, — и пытался убить девять других великих мастеров своего поколения.\n",
+      "links": [
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00031",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00032",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Его звали **Безумцем боевых искусств**: несколько десятилетий он был сильнейшим человеком благословенной земли, пока его не сменил [Дин Ин](ding-ying.md). Позже он появляется в романе как старик-повар на [Горе Лопо](../locations/luopo-mountain.md).\n",
+      "links": [
+        {
+          "label": "Дин Ин",
+          "target": "ding-ying.md",
+          "target_entity_id": "char.ding-ying",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Горе Лопо",
+          "target": "../locations/luopo-mountain.md",
+          "target_entity_id": "loc.luopo-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00033",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00034",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00035",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00036",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Всегда с лёгкой доброй улыбкой — и это не маска: он действительно мягок с теми, кого любит. Просто его мягкость не мешает ему быть тем, кем он был.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00037",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00038",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он учит [Пэй Цянь](pei-qian.md) готовить и драться, и в его уроках нет разницы между этими двумя вещами: и то и другое — способ не пропасть.\n",
+      "links": [
+        {
+          "label": "Пэй Цянь",
+          "target": "pei-qian.md",
+          "target_entity_id": "char.pei-qian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00039",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00040",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00041",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00042",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 315,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 315–360\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00043",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 315,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Упоминается как легенда благословенной земли.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00044",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 315,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00045",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 460-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00046",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00047",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Появляется на Горе Лопо как повар и один из сильнейших её обитателей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00048",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- После ухода [Чжэн Дафэна](zheng-dafeng.md) и отъезда молодого хозяина именно Чжу Лянь остаётся главной опорой горы (`落魄山的主心骨`) — [Вэй Бо](wei-bo.md) прямо говорит об этом.\n",
+      "links": [
+        {
+          "label": "Чжэн Дафэна",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00049",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00050",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00051",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00052",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00053",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Гора Лопо](../locations/luopo-mountain.md) · [Благословенная земля Цветка Лотоса](../locations/lotus-root-blessed-land.md)\n",
+      "links": [
+        {
+          "label": "Гора Лопо",
+          "target": "../locations/luopo-mountain.md",
+          "target_entity_id": "loc.luopo-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Благословенная земля Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00054",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь: [Чистые мастера боевых искусств](../cultivation/martial-arts.md)\n",
+      "links": [
+        {
+          "label": "Чистые мастера боевых искусств",
+          "target": "../cultivation/martial-arts.md",
+          "target_entity_id": "cult.martial-arts",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhu-lian/content/00055",
+      "subject": "char.zhu-lian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Пэй Цянь](pei-qian.md) · [Цао Цинлан](cao-qinglang.md) · [Дин Ин](ding-ying.md) · [Вэй Бо](wei-bo.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пэй Цянь",
+          "target": "pei-qian.md",
+          "target_entity_id": "char.pei-qian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цао Цинлан",
+          "target": "cao-qinglang.md",
+          "target_entity_id": "char.cao-qinglang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дин Ин",
+          "target": "ding-ying.md",
+          "target_entity_id": "char.ding-ying",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

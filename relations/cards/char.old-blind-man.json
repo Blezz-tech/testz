@@ -1,0 +1,811 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.old-blind-man",
+  "source_path": "wiki/characters/old-blind-man.md",
+  "source_sha256": "fd508e7242133f443ab475a09b2e1fae373a42ae02279f42aeb875af237753bf",
+  "statements": [
+    {
+      "record_id": "char.old-blind-man/frontmatter/0001",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.old-blind-man",
+        "type": "character",
+        "zh": "老瞎子",
+        "zh_aliases": [],
+        "pinyin": "Lao Xiazi",
+        "palladius": "Лао Сяцзы",
+        "ru": "Старый Слепец",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 123,
+        "tags": [
+          "даосизм",
+          "прозвище",
+          "горные духи"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.old-blind-man\"\ntype: \"character\"\nzh: \"老瞎子\"\nzh_aliases: []\npinyin: \"Lao Xiazi\"\npalladius: \"Лао Сяцзы\"\nru: \"Старый Слепец\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 123\ntags: [\"даосизм\", \"прозвище\", \"горные духи\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/old-blind-man.md",
+        "sha256": "fd508e7242133f443ab475a09b2e1fae373a42ae02279f42aeb875af237753bf"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/id",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.old-blind-man",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.old-blind-man\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/type",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/zh",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "老瞎子",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"老瞎子\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/zh-aliases",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/pinyin",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lao Xiazi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lao Xiazi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/palladius",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лао Сяцзы",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лао Сяцзы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/ru",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Старый Слепец",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Старый Слепец\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/ru-aliases",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/gender",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/first-chapter",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 123,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 123",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/attribute/tags",
+      "subject": "char.old-blind-man",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даосизм",
+        "прозвище",
+        "горные духи"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даосизм\", \"прозвище\", \"горные духи\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00012",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00013",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.старый-слепец",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Старый Слепец (老瞎子)",
+      "heading": "Старый Слепец (老瞎子)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Старый Слепец (老瞎子)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00014",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.старый-слепец",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый Слепец (老瞎子)",
+      "heading": "Старый Слепец (老瞎子)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00015",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.старый-слепец",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Старый Слепец (老瞎子)",
+      "heading": "Старый Слепец (老瞎子)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00016",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.старый-слепец",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый Слепец (老瞎子)",
+      "heading": "Старый Слепец (老瞎子)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00017",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.старый-слепец",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Старый Слепец (老瞎子)",
+      "heading": "Старый Слепец (老瞎子)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | `老瞎子` |\n| **Пиньинь / Палладий** | Lao Xiazi / Лао Сяцзы |\n| **Пол** | Мужской |\n| **Первое упоминание в корпусе** | Глава 123 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00018",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.старый-слепец",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый Слепец (老瞎子)",
+      "heading": "Старый Слепец (老瞎子)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00019",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00020",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00021",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Старый Слепец** — прозвище. Не считать его физическую слепоту доказанной всякий раз, когда герой видит, «как старик смотрит»: в романе есть упоминание о его способности видеть сердечным зрением.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00022",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00023",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00024",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00025",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Старый даос, которого называют Слепцом. Уже в первом эпизоде с ним персонажи используют прозвище в прямом обращении; позднее его относят к числу древних мастеров, чьи способности далеко превосходят обычные мерки.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00026",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00027",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст и границы знания\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00028",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00029",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Имя-прозвище появляется в главе 123 в сцене с призраком и тремя наставниками. В главе 281 другой персонаж говорит о «картинах Старого Слепца», ставя его рядом с другими древними мудрецами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00030",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00031",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00032",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00033",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Биография и истинное положение Старого Слепца раскрываются фрагментами. Переводчику не следует достраивать их по одному прозвищу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00034",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00035",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00036",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00037",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00038",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00039",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Даосизм](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00040",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Старый Глухой](old-deaf-sword-immortal.md)\n",
+      "links": [
+        {
+          "label": "Старый Глухой",
+          "target": "old-deaf-sword-immortal.md",
+          "target_entity_id": "char.old-deaf-sword-immortal",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-blind-man/content/00041",
+      "subject": "char.old-blind-man",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Племя демонов](../cultivation/demon-tribe.md)\n",
+      "links": [
+        {
+          "label": "Племя демонов",
+          "target": "../cultivation/demon-tribe.md",
+          "target_entity_id": "cult.demon-tribe",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

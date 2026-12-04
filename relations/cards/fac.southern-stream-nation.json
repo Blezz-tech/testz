@@ -1,0 +1,727 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.southern-stream-nation",
+  "source_path": "wiki/factions/southern-stream-nation.md",
+  "source_sha256": "74893a9b76b970b8ce6ffaaaa8423de4b270e46da60fda5d979c8cc7312532aa",
+  "statements": [
+    {
+      "record_id": "fac.southern-stream-nation/frontmatter/0001",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.southern-stream-nation",
+        "type": "faction",
+        "zh": "南涧国",
+        "zh_aliases": [],
+        "pinyin": "Nanjian Guo",
+        "palladius": "Наньцзянь го",
+        "ru": "Царство Южного Ручья",
+        "ru_aliases": [
+          "Наньцзянь"
+        ],
+        "first_chapter": 16,
+        "tags": [
+          "держава",
+          "даосизм",
+          "божественный-эдикт"
+        ],
+        "subtype": "nation"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: fac.southern-stream-nation\ntype: faction\nzh: 南涧国\nzh_aliases: []\npinyin: Nanjian Guo\npalladius: Наньцзянь го\nru: Царство Южного Ручья\nru_aliases: [\"Наньцзянь\"]\nfirst_chapter: 16\ntags: [\"держава\", \"даосизм\", \"божественный-эдикт\"]\nsubtype: nation\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/southern-stream-nation.md",
+        "sha256": "74893a9b76b970b8ce6ffaaaa8423de4b270e46da60fda5d979c8cc7312532aa"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/id",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.southern-stream-nation",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.southern-stream-nation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/type",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/zh",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "南涧国",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"南涧国\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/zh-aliases",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/pinyin",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Nanjian Guo",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Nanjian Guo\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/palladius",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Наньцзянь го",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Наньцзянь го\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/ru",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Царство Южного Ручья",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Царство Южного Ручья\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/ru-aliases",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Наньцзянь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Наньцзянь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/first-chapter",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 16,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 16",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/tags",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "держава",
+        "даосизм",
+        "божественный-эдикт"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"держава\", \"даосизм\", \"божественный-эдикт\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/attribute/subtype",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "nation",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"nation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00012",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00013",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.царство-южного-ручья",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Царство Южного Ручья (南涧国)",
+      "heading": "Царство Южного Ручья (南涧国)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Царство Южного Ручья (南涧国)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00014",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.царство-южного-ручья",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Царство Южного Ручья (南涧国)",
+      "heading": "Царство Южного Ручья (南涧国)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00015",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.царство-южного-ручья",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Царство Южного Ручья (南涧国)",
+      "heading": "Царство Южного Ручья (南涧国)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00016",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.царство-южного-ручья",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Царство Южного Ручья (南涧国)",
+      "heading": "Царство Южного Ручья (南涧国)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00017",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.царство-южного-ручья",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Царство Южного Ручья (南涧国)",
+      "heading": "Царство Южного Ручья (南涧国)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 南涧国 (*Nánjiàn guó*) |\n| **Тип** | Держава [Восточного материка](../locations/eastern-treasured-vial-continent.md) |\n| **Главная секта** | [Секта Божественного Эдикта](sects-compendium.md) |\n| **Благословенная земля** | Пруд Отражений (`鉴池福地`) |\n",
+      "links": [
+        {
+          "label": "Восточного материка",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Секта Божественного Эдикта",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00018",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.царство-южного-ручья",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Царство Южного Ручья (南涧国)",
+      "heading": "Царство Южного Ручья (南涧国)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00019",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00020",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `南涧国` — **Царство Южного Ручья**. Транслитерацию «Наньцзянь» использовать лишь при необходимости; `涧` — горный ручей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00021",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00022",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00023",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00024",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Держава [Восточного материка](../locations/eastern-treasured-vial-continent.md), упоминаемая в ранней части странствий героя и связанная с даосскими традициями. Здесь находится [Секта Божественного Эдикта](sects-compendium.md) — одна из главных бессмертных сил материка, и её глава обладает значительной не только духовной, но и политической властью.\n",
+      "links": [
+        {
+          "label": "Восточного материка",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Секта Божественного Эдикта",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00025",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00026",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Религия и политика здесь переплетены: правитель и патриарх секты не могут не считаться друг с другом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00027",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00028",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00029",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00030",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В сценах при дворе этого царства **титулы религиозные и светские** смешаны: обращайте внимание, к кому именно обращаются — к чиновнику или к настоятелю.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00031",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00032",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00033",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Восточный материк Драгоценного Сосуда](../locations/eastern-treasured-vial-continent.md)\n",
+      "links": [
+        {
+          "label": "Восточный материк Драгоценного Сосуда",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00034",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Секта Божественного Эдикта](sects-compendium.md) · [Хэ Сяолян](../characters/he-xiaoliang.md)\n",
+      "links": [
+        {
+          "label": "Секта Божественного Эдикта",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Хэ Сяолян",
+          "target": "../characters/he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.southern-stream-nation/content/00035",
+      "subject": "fac.southern-stream-nation",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Даосизм](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

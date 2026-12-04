@@ -1,0 +1,544 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.daduan-emperor",
+  "source_path": "wiki/characters/daduan-emperor.md",
+  "source_sha256": "0a01a65b1d08eabf8b7209e96a102f02a53a75ea28b3ddc4a97bef8f818331ab",
+  "statements": [
+    {
+      "record_id": "char.daduan-emperor/frontmatter/0001",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.daduan-emperor",
+        "type": "character",
+        "zh": "大端皇帝",
+        "zh_aliases": [],
+        "pinyin": "Da Duan huangdi",
+        "palladius": "император Великой Дуань",
+        "ru": "Император Великой Дуань",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 270,
+        "tags": [
+          "срединный-материк",
+          "великая-дуань",
+          "главы-275-277"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.daduan-emperor\"\ntype: \"character\"\nzh: \"大端皇帝\"\nzh_aliases: []\npinyin: \"Da Duan huangdi\"\npalladius: \"император Великой Дуань\"\nru: \"Император Великой Дуань\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 270\ntags: [\"срединный-материк\", \"великая-дуань\", \"главы-275-277\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/daduan-emperor.md",
+        "sha256": "0a01a65b1d08eabf8b7209e96a102f02a53a75ea28b3ddc4a97bef8f818331ab"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/id",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.daduan-emperor",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.daduan-emperor\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/type",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/zh",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "大端皇帝",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"大端皇帝\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/zh-aliases",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/pinyin",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Da Duan huangdi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Da Duan huangdi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/palladius",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "император Великой Дуань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"император Великой Дуань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/ru",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Император Великой Дуань",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Император Великой Дуань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/ru-aliases",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/gender",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/first-chapter",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 270,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 270",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/attribute/tags",
+      "subject": "char.daduan-emperor",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "срединный-материк",
+        "великая-дуань",
+        "главы-275-277"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"срединный-материк\", \"великая-дуань\", \"главы-275-277\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00012",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00013",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.император-великой-дуань",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Император Великой Дуань (大端皇帝)",
+      "heading": "Император Великой Дуань (大端皇帝)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Император Великой Дуань (大端皇帝)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00014",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.император-великой-дуань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Император Великой Дуань (大端皇帝)",
+      "heading": "Император Великой Дуань (大端皇帝)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00015",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.император-великой-дуань",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Император Великой Дуань (大端皇帝)",
+      "heading": "Император Великой Дуань (大端皇帝)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00016",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.император-великой-дуань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Император Великой Дуань (大端皇帝)",
+      "heading": "Император Великой Дуань (大端皇帝)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00017",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00018",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00019",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Личное имя в главах 270–277 не сообщается. Сначала он появляется как безымянный император в сопровождении высокой государственной наставницы. В главе 275 названа его держава — **Великая Дуань**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00020",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00021",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00022",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00023",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Император советуется с [Пэй Бэй](tall-martial-goddess.md) по важнейшим делам, следует за ней на Перевёрнутую Гору и старается удержать от смертельной схватки с властителем Города Белого Императора. В главе 275 они посещают усадьбу Лю Ючжоу. Род Лю финансово поддерживал Дуань в войне против прежней династии Тайсюань; Лю Ючжоу дарит гостю понравившуюся картину.\n",
+      "links": [
+        {
+          "label": "Пэй Бэй",
+          "target": "tall-martial-goddess.md",
+          "target_entity_id": "char.tall-martial-goddess",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00024",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00025",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00026",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daduan-emperor/content/00027",
+      "subject": "char.daduan-emperor",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Великая Дуань](../factions/daduan-dynasty.md) · [Пэй Бэй](tall-martial-goddess.md) · [Лю Ючжоу](liu-youzhou.md)\n",
+      "links": [
+        {
+          "label": "Великая Дуань",
+          "target": "../factions/daduan-dynasty.md",
+          "target_entity_id": "faction.daduan-dynasty",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пэй Бэй",
+          "target": "tall-martial-goddess.md",
+          "target_entity_id": "char.tall-martial-goddess",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Ючжоу",
+          "target": "liu-youzhou.md",
+          "target_entity_id": "char.liu-youzhou",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

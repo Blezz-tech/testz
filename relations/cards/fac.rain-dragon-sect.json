@@ -1,0 +1,815 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.rain-dragon-sect",
+  "source_path": "wiki/factions/rain-dragon-sect.md",
+  "source_sha256": "0f18ca85fdeadeffcbfdd68385431dbada0dc08ada19aa29e368c1823db2231b",
+  "statements": [
+    {
+      "record_id": "fac.rain-dragon-sect/frontmatter/0001",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.rain-dragon-sect",
+        "type": "faction",
+        "zh": "雨龙宗",
+        "zh_aliases": [],
+        "pinyin": "Yulong Zong",
+        "palladius": "Юйлун цзун",
+        "ru": "Секта Дождевого Дракона",
+        "ru_aliases": [
+          "Юйлун цзун"
+        ],
+        "first_chapter": 623,
+        "tags": [
+          "секта",
+          "даосизм",
+          "переправа"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.rain-dragon-sect\"\ntype: \"faction\"\nzh: \"雨龙宗\"\nzh_aliases: []\npinyin: \"Yulong Zong\"\npalladius: \"Юйлун цзун\"\nru: \"Секта Дождевого Дракона\"\nru_aliases: [\"Юйлун цзун\"]\nfirst_chapter: 623\ntags: [\"секта\", \"даосизм\", \"переправа\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/rain-dragon-sect.md",
+        "sha256": "0f18ca85fdeadeffcbfdd68385431dbada0dc08ada19aa29e368c1823db2231b"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/id",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.rain-dragon-sect",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.rain-dragon-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/type",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/zh",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "雨龙宗",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"雨龙宗\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/zh-aliases",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/pinyin",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yulong Zong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yulong Zong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/palladius",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Юйлун цзун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Юйлун цзун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/ru",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Секта Дождевого Дракона",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Секта Дождевого Дракона\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/ru-aliases",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Юйлун цзун"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Юйлун цзун\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/first-chapter",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 623,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 623",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/tags",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "даосизм",
+        "переправа"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"даосизм\", \"переправа\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/attribute/subtype",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00012",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00013",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.секта-дождевого-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Секта Дождевого Дракона (雨龙宗)",
+      "heading": "Секта Дождевого Дракона (雨龙宗)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Секта Дождевого Дракона (雨龙宗)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00014",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.секта-дождевого-дракона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Дождевого Дракона (雨龙宗)",
+      "heading": "Секта Дождевого Дракона (雨龙宗)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00015",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.секта-дождевого-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Секта Дождевого Дракона (雨龙宗)",
+      "heading": "Секта Дождевого Дракона (雨龙宗)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00016",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.секта-дождевого-дракона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Дождевого Дракона (雨龙宗)",
+      "heading": "Секта Дождевого Дракона (雨龙宗)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00017",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.секта-дождевого-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Секта Дождевого Дракона (雨龙宗)",
+      "heading": "Секта Дождевого Дракона (雨龙宗)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `雨龙宗` (*Yulong Zong*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 623 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00018",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.секта-дождевого-дракона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Дождевого Дракона (雨龙宗)",
+      "heading": "Секта Дождевого Дракона (雨龙宗)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00019",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00020",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00021",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Секта Дождевого Дракона**. Не сокращать `雨龙` до «Водяного Дракона»: это другое название и отдельная секта.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00022",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00023",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00024",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00025",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Горная секта, в обители которой стоят изваяния божества дождя и небесного воина. При ней находится дворец Водяного Кристалла, а сама секта служит заметным узлом межконтинентальных перевозок.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00026",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00027",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00028",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00029",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Первое описание дано в главе 623: название появляется рядом с парными статуями, а дворец Водяного Кристалла назван её частным владением. В главе 624 её называют одним из богатых транспортных узлов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00030",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00031",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00032",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00033",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "В разных арках Секта Дождевого Дракона упоминается как инфраструктурная и религиозная сила. Не смешивать её с Сектой Водяного Дракона.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00034",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00035",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00036",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00037",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00038",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00039",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Десять больших грот-небес](../locations/ten-great-grotto-heavens.md)\n",
+      "links": [
+        {
+          "label": "Десять больших грот-небес",
+          "target": "../locations/ten-great-grotto-heavens.md",
+          "target_entity_id": "loc.ten-great-grotto-heavens",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00040",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Сводка великих сект](sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Сводка великих сект",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.rain-dragon-sect/content/00041",
+      "subject": "fac.rain-dragon-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Путь культиваторов ци](../cultivation/qi-refinement.md)\n",
+      "links": [
+        {
+          "label": "Путь культиваторов ци",
+          "target": "../cultivation/qi-refinement.md",
+          "target_entity_id": "cult.qi-refinement",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

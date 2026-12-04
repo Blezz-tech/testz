@@ -1,0 +1,935 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "cult.qi-refinement",
+  "source_path": "wiki/cultivation/qi-refinement.md",
+  "source_sha256": "870e717fd6960bf15a8fdb8d6d0e8749dc5640078190d60535c5d26cc82eb492",
+  "statements": [
+    {
+      "record_id": "cult.qi-refinement/frontmatter/0001",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "cult.qi-refinement",
+        "type": "cultivation",
+        "zh": "练气士",
+        "zh_aliases": [
+          "山上神仙",
+          "谱牒仙师",
+          "山泽野修",
+          "地仙",
+          "窍穴"
+        ],
+        "pinyin": "Lianqishi",
+        "palladius": "Ляньциши",
+        "ru": "Путь культиваторов ци",
+        "ru_aliases": [
+          "культиватор ци",
+          "практик ци",
+          "горный бессмертный"
+        ],
+        "branch": "qi_refiner",
+        "first_chapter": 10,
+        "tags": [
+          "культивация",
+          "система-мира",
+          "дао"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: cult.qi-refinement\ntype: cultivation\nzh: 练气士\nzh_aliases: [\"山上神仙\", \"谱牒仙师\", \"山泽野修\", \"地仙\", \"窍穴\"]\npinyin: Lianqishi\npalladius: Ляньциши\nru: Путь культиваторов ци\nru_aliases: [\"культиватор ци\", \"практик ци\", \"горный бессмертный\"]\nbranch: qi_refiner\nfirst_chapter: 10\ntags: [\"культивация\", \"система-мира\", \"дао\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/cultivation/qi-refinement.md",
+        "sha256": "870e717fd6960bf15a8fdb8d6d0e8749dc5640078190d60535c5d26cc82eb492"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/id",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "cult.qi-refinement",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"cult.qi-refinement\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/type",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "cultivation",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"cultivation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/zh",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "练气士",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"练气士\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/zh-aliases",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "山上神仙",
+        "谱牒仙师",
+        "山泽野修",
+        "地仙",
+        "窍穴"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"山上神仙\", \"谱牒仙师\", \"山泽野修\", \"地仙\", \"窍穴\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/pinyin",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lianqishi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lianqishi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/palladius",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ляньциши",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ляньциши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/ru",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Путь культиваторов ци",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Путь культиваторов ци\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/ru-aliases",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "культиватор ци",
+        "практик ци",
+        "горный бессмертный"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"культиватор ци\", \"практик ци\", \"горный бессмертный\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/branch",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.branch",
+      "kind": "entity_attribute",
+      "field": "branch",
+      "value": "qi_refiner",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "branch: \"qi_refiner\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/first-chapter",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 10,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 10",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/attribute/tags",
+      "subject": "cult.qi-refinement",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "культивация",
+        "система-мира",
+        "дао"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"культивация\", \"система-мира\", \"дао\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00012",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00013",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.путь-культиваторов-ци",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Путь культиваторов ци (练气士)",
+      "heading": "Путь культиваторов ци (练气士)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Путь культиваторов ци (练气士)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00014",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.путь-культиваторов-ци",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Путь культиваторов ци (练气士)",
+      "heading": "Путь культиваторов ци (练气士)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00015",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.путь-культиваторов-ци",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Путь культиваторов ци (练气士)",
+      "heading": "Путь культиваторов ци (练气士)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00016",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.путь-культиваторов-ци",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Путь культиваторов ци (练气士)",
+      "heading": "Путь культиваторов ци (练气士)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00017",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.путь-культиваторов-ци",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Путь культиваторов ци (练气士)",
+      "heading": "Путь культиваторов ци (练气士)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Культиваторы ци** (`练气士`, букв. «мужи, выплавляющие дыхание-ци») — основное сословие сверхъестественного мира 《剑来》, объединяющее даосов, конфуцианцев, буддийских монахов, заклинателей стихий, мастеров талисманов, призрачных практиков и [культиваторов меча](sword-cultivator.md).\n",
+      "links": [
+        {
+          "label": "культиваторов меча",
+          "target": "sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00018",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.путь-культиваторов-ци",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Путь культиваторов ци (练气士)",
+      "heading": "Путь культиваторов ци (练气士)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00019",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.правила-перевода-и-ключевая-терминология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и ключевая терминология",
+      "heading": "Правила перевода и ключевая терминология",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и ключевая терминология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00020",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.правила-перевода-и-ключевая-терминология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и ключевая терминология",
+      "heading": "Правила перевода и ключевая терминология",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`练气士` → культиватор ци** (множ. *культиваторы ци*; в торжественной речи допустимо *практик ци*, но **не** калька «очиститель ци» из англ. *Qi refiner*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00021",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.правила-перевода-и-ключевая-терминология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и ключевая терминология",
+      "heading": "Правила перевода и ключевая терминология",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`山上神仙` / `山上人` → небожители с гор / люди с гор** — идиоматическое обозначение мира культиваторов в противовес `山下` — миру смертных и светских держав «у подножия гор».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00022",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.правила-перевода-и-ключевая-терминология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и ключевая терминология",
+      "heading": "Правила перевода и ключевая терминология",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`谱牒仙师` → реестровый наставник бессмертных** — член официально признанной секты с родословной записью, пользующийся покровительством династий и [Храма Культуры](confucianism.md).\n",
+      "links": [
+        {
+          "label": "Храма Культуры",
+          "target": "confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00023",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.правила-перевода-и-ключевая-терминология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и ключевая терминология",
+      "heading": "Правила перевода и ключевая терминология",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`山泽野修` → дикий культиватор гор и болот** — вольный практик-одиночка без секты и родословной (как [Лю Чжимао](../characters/liu-zhimao.md) или [Лю Лаочэн](../characters/liu-laocheng.md)).\n",
+      "links": [
+        {
+          "label": "Лю Чжимао",
+          "target": "../characters/liu-zhimao.md",
+          "target_entity_id": "char.liu-zhimao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Лаочэн",
+          "target": "../characters/liu-laocheng.md",
+          "target_entity_id": "char.liu-laocheng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00024",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.правила-перевода-и-ключевая-терминология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и ключевая терминология",
+      "heading": "Правила перевода и ключевая терминология",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`地仙` → земной бессмертный** — почётный рубеж девятой–десятой ступени: Золотого ядра и Зарождающейся души.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00025",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.правила-перевода-и-ключевая-терминология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и ключевая терминология",
+      "heading": "Правила перевода и ключевая терминология",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00026",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Внутренняя механика совершенствования\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00027",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "1. **Небесный дар и предопределённость (`机缘`):** в отличие от [чистых мастеров боевых искусств](martial-arts.md), культиваторы ци критически зависят от врождённого духовного корня, [судьбоносной удачи](../concepts/qiyun.md), богатства (см. [монеты бессмертных](../concepts/currency.md)) и числа открытых в теле **акупунктурных гротов-узлов (`窍穴`)**.\n",
+      "links": [
+        {
+          "label": "чистых мастеров боевых искусств",
+          "target": "martial-arts.md",
+          "target_entity_id": "cult.martial-arts",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "судьбоносной удачи",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "монеты бессмертных",
+          "target": "../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00028",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "2. **Тело как сосуд и печь:** на Пяти нижних ступенях ([Медная кожа → Литейный горн](realms-overview.md)) практик укрепляет меридианы и возводит [Мост Бессмертия](../concepts/mountain-seals-and-bridges.md) (`长生桥`). Если Мост разбит — как случилось с [Чэнь Пинъанем](../characters/chen-pingan.md) в детстве и повторно от руки [Цай Цзиньцзянь](../characters/cai-jinjian.md), — обычный путь поглощения небесной ци оказывается почти наглухо перекрыт.\n",
+      "links": [
+        {
+          "label": "Медная кожа → Литейный горн",
+          "target": "realms-overview.md",
+          "target_entity_id": "cult.realms-overview",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мост Бессмертия",
+          "target": "../concepts/mountain-seals-and-bridges.md",
+          "target_entity_id": "concept.mountain-seals",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъанем",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цай Цзиньцзянь",
+          "target": "../characters/cai-jinjian.md",
+          "target_entity_id": "char.cai-jinjian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00029",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "3. **Пять стихий и микрокосм внутренних органов:** на средних ступенях культиваторы взращивают духовные предметы (`本命物`) в главных гротах пяти плотных органов — сердца, печени, селезёнки, лёгких и почек, — превращая тело в малую вселенную.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00030",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "4. **Запреты и небесное подавление:** внутри многих [малых грот-небес](../locations/small-grotto-heavens.md) (включая [Грот-небеса Личжу](../locations/lizhu-grotto-heaven.md) при жизни [Ци Цзинчуня](../characters/qi-jingchun.md)) и в столицах могущественных империй вроде [Великой Ли](../factions/great-li-empire.md) действуют формации, сковывающие магию культиваторов ци до уровня обычных людей.\n",
+      "links": [
+        {
+          "label": "малых грот-небес",
+          "target": "../locations/small-grotto-heavens.md",
+          "target_entity_id": "loc.small-grotto-heavens",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Грот-небеса Личжу",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчуня",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00031",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00032",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "5. **Ярусы выше: одиннадцатый, двенадцатый, тринадцатый.** В главах 112–114 уточняется, что «верхние пять пределов» считают не ступенями, а **ярусами** (`楼`): «средние пять», «высшие пять», «одиннадцатый ярус», «двенадцатый». [А-Лян](../characters/aliang.md) держится на вершине двенадцатого, а перед уходом поднимается на тринадцатый — и это выше всего, что есть в мире людей.\n",
+      "links": [
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00033",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "6. **`飞升境` — предел взлёта** (второй из двух высших): дальше дороги нет. Небо признаёт такого практика вором своих основ и принуждает вознестись; поэтому они скрываются тщательнее всех. Десятый предел чистых бойцов — их подобие: тоже «настоящий предел, за которым нет проторённой дороги».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00034",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "7. **Исключение — башня.** [Столица Белого Нефрита](../locations/white-jade-capital.md) в [столице Великой Ли](../locations/great-li-capital.md) заменяет личную силу государственной: двенадцать мечей, по одному на ярус, бьют за тысячи ли. «Всё, что ниже тринадцатого предела, можно убить» — так формулирует это император [Сун Чжэнчунь](../characters/song-zhengchun.md).\n",
+      "links": [
+        {
+          "label": "Столица Белого Нефрита",
+          "target": "../locations/white-jade-capital.md",
+          "target_entity_id": "loc.white-jade-capital",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "столице Великой Ли",
+          "target": "../locations/great-li-capital.md",
+          "target_entity_id": "loc.great-li-capital",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Чжэнчунь",
+          "target": "../characters/song-zhengchun.md",
+          "target_entity_id": "char.song-zhengchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00035",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.внутренняя-механика-совершенствования",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Внутренняя механика совершенствования",
+      "heading": "Внутренняя механика совершенствования",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00036",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00037",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Сводная таблица всех пятнадцати ступеней: [Иерархия ступеней совершенствования](realms-overview.md)\n",
+      "links": [
+        {
+          "label": "Иерархия ступеней совершенствования",
+          "target": "realms-overview.md",
+          "target_entity_id": "cult.realms-overview",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00038",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Альтернативный путь тела и кулака: [Чистые мастера боевых искусств](martial-arts.md)\n",
+      "links": [
+        {
+          "label": "Чистые мастера боевых искусств",
+          "target": "martial-arts.md",
+          "target_entity_id": "cult.martial-arts",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00039",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Боевая элита среди практиков ци: [Мечник и Культиватор меча](sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.qi-refinement/content/00040",
+      "subject": "cult.qi-refinement",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Экономика совершенствования: [Денежная система и монеты бессмертных](../concepts/currency.md)\n",
+      "links": [
+        {
+          "label": "Денежная система и монеты бессмертных",
+          "target": "../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

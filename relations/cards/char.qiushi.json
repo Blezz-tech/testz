@@ -1,0 +1,633 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.qiushi",
+  "source_path": "wiki/characters/qiushi.md",
+  "source_sha256": "83ae939f12a6e96d6e552ff4424cd872c03b1ab6b69856338f95ff55b7ee0836",
+  "statements": [
+    {
+      "record_id": "char.qiushi/frontmatter/0001",
+      "subject": "char.qiushi",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.qiushi",
+        "type": "character",
+        "zh": "秋实",
+        "zh_aliases": [],
+        "pinyin": "Qiushi",
+        "palladius": "Цюши",
+        "ru": "Цюши",
+        "ru_aliases": [],
+        "gender": "female",
+        "first_chapter": 207,
+        "tags": [
+          "дацзяо",
+          "корабль-кунь",
+          "служанка"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.qiushi\ntype: character\nzh: 秋实\nzh_aliases: []\npinyin: Qiushi\npalladius: Цюши\nru: Цюши\nru_aliases: []\ngender: female\nfirst_chapter: 207\ntags: [\"дацзяо\", \"корабль-кунь\", \"служанка\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/qiushi.md",
+        "sha256": "83ae939f12a6e96d6e552ff4424cd872c03b1ab6b69856338f95ff55b7ee0836"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/id",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.qiushi",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.qiushi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/type",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/zh",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "秋实",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"秋实\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/zh-aliases",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/pinyin",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qiushi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qiushi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/palladius",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цюши",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цюши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/ru",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цюши",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цюши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/ru-aliases",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/gender",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/first-chapter",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 207,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 207",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/attribute/tags",
+      "subject": "char.qiushi",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "дацзяо",
+        "корабль-кунь",
+        "служанка"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"дацзяо\", \"корабль-кунь\", \"служанка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00012",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00013",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.цюши",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цюши (秋实)",
+      "heading": "Цюши (秋实)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цюши (秋实)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00014",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.цюши",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цюши (秋实)",
+      "heading": "Цюши (秋实)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00015",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.цюши",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цюши (秋实)",
+      "heading": "Цюши (秋实)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00016",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.цюши",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цюши (秋实)",
+      "heading": "Цюши (秋实)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00017",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00018",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00019",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Цюши** — имя не склоняется; младшая сестра-близнец [Чуньшуй](chunshui.md). В главе 208 в одном предложении встречается ошибочное написание `谢实`; далее снова `秋实`. Не путать с [Се Ши](xie-shi.md).\n",
+      "links": [
+        {
+          "label": "Чуньшуй",
+          "target": "chunshui.md",
+          "target_entity_id": "char.chunshui",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Ши",
+          "target": "xie-shi.md",
+          "target_entity_id": "char.xie-shi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00020",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00021",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 207–208\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00022",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00023",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Служанка небесных покоев [корабля-куня](../artifacts/kun-ship.md), практик второго предела Горы Дацзяо. Стройнее и прямолинейнее сестры. Шутливо предлагает [А-Ляну](aliang.md) принять её в ученицы, не веря, что он и есть бессмертный, упавший с неба.\n",
+      "links": [
+        {
+          "label": "корабля-куня",
+          "target": "../artifacts/kun-ship.md",
+          "target_entity_id": "artifact.kun-ship",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Ляну",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00024",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-207-208",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 207–208",
+      "heading": "Главы 207–208",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 208,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00025",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-209-211",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 209–211",
+      "heading": "Главы 209–211",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 209,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 209–211\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00026",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-209-211",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 209–211",
+      "heading": "Главы 209–211",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 209,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00027",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-209-211",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 209–211",
+      "heading": "Главы 209–211",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 209,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Рассказывает [Чэнь Пинъаню](chen-pingan.md) новости корабля, помогает отправить письма и радуется, когда он решает посмотреть бой по волшебному свитку. Дразнит застенчивого даоса Чжан Шаня горьким чаем.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00028",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.главы-209-211",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 209–211",
+      "heading": "Главы 209–211",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 209,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00029",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.глава-222",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 222",
+      "heading": "Глава 222",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 222,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 222\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00030",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.глава-222",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 222",
+      "heading": "Глава 222",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 222,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qiushi/content/00031",
+      "subject": "char.qiushi",
+      "predicate": "wiki.content.глава-222",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 222",
+      "heading": "Глава 222",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 222,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "После гибели корабля-куня Чэнь Пинъань больше не сможет встретиться с Цюши. Последняя сцена о сёстрах не называет живую и погибшую по имени; не приписывать ей конкретные действия без оговорки.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

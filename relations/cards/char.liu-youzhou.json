@@ -1,0 +1,765 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.liu-youzhou",
+  "source_path": "wiki/characters/liu-youzhou.md",
+  "source_sha256": "14dde4d69e9f972658ed1d46df4b4e6c05aa90099aa6ea43fea8a18f47de3205",
+  "statements": [
+    {
+      "record_id": "char.liu-youzhou/frontmatter/0001",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.liu-youzhou",
+        "type": "character",
+        "zh": "刘幽州",
+        "zh_aliases": [],
+        "pinyin": "Liu Youzhou",
+        "palladius": "Лю Ючжоу",
+        "ru": "Лю Ючжоу",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 264,
+        "tags": [
+          "айай",
+          "остров-османтуса",
+          "главы-266-268"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.liu-youzhou\"\ntype: \"character\"\nzh: \"刘幽州\"\nzh_aliases: []\npinyin: \"Liu Youzhou\"\npalladius: \"Лю Ючжоу\"\nru: \"Лю Ючжоу\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 264\ntags: [\"айай\", \"остров-османтуса\", \"главы-266-268\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/liu-youzhou.md",
+        "sha256": "14dde4d69e9f972658ed1d46df4b4e6c05aa90099aa6ea43fea8a18f47de3205"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/id",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.liu-youzhou",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.liu-youzhou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/type",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/zh",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "刘幽州",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"刘幽州\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/zh-aliases",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/pinyin",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Liu Youzhou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Liu Youzhou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/palladius",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лю Ючжоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лю Ючжоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/ru",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Лю Ючжоу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Лю Ючжоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/ru-aliases",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/gender",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/first-chapter",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 264,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 264",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/attribute/tags",
+      "subject": "char.liu-youzhou",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "айай",
+        "остров-османтуса",
+        "главы-266-268"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"айай\", \"остров-османтуса\", \"главы-266-268\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00012",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00013",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.лю-ючжоу",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Лю Ючжоу (刘幽州)",
+      "heading": "Лю Ючжоу (刘幽州)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Лю Ючжоу (刘幽州)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00014",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.лю-ючжоу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лю Ючжоу (刘幽州)",
+      "heading": "Лю Ючжоу (刘幽州)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00015",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.лю-ючжоу",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Лю Ючжоу (刘幽州)",
+      "heading": "Лю Ючжоу (刘幽州)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00016",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.лю-ючжоу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лю Ючжоу (刘幽州)",
+      "heading": "Лю Ючжоу (刘幽州)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00017",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00018",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00019",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Лю Ючжоу** — юный пассажир с материка Айай, сопровождаемый бабушкой Лю; имя он сообщает в главе 267. Не смешивать с другими представителями рода Лю.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00020",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00021",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00022",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00023",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Во время бедствия в Рву цзяолунов юноша восхищается отвагой Чэнь Пинъаня. Спутница подчёркивает, что он имеет высокое положение, и готова пожертвовать собой ради него, но он хочет вернуться с ней домой. Позднее Лю Ючжоу лично благодарит Чэня. На нём бамбуковая мантия, название которой в главах 264 и 267 передано по-разному.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00024",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00025",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00026",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00027",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Бабушка Лю](granny-liu-osmanthus.md) · [Мантия «Прохлада»](../artifacts/coolness-bamboo-robe.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Бабушка Лю",
+          "target": "granny-liu-osmanthus.md",
+          "target_entity_id": "char.granny-liu-osmanthus",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мантия «Прохлада»",
+          "target": "../artifacts/coolness-bamboo-robe.md",
+          "target_entity_id": "art.coolness-bamboo-robe",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00028",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00029",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 269–270",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 269,
+        "chapter_to": 270,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 269–270\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00030",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 269–270",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 269,
+        "chapter_to": 270,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00031",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 269–270",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 269,
+        "chapter_to": 270,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На Перевёрнутой Горе Лю Ючжоу приглашает Чэня к себе в усадьбу Обезьян. Цзиньсу рассказывает, что род Лю — богатейший на материке Айай, а усадьба входит в четвёрку крупнейших частных владений горы. Отец или иное родство нынешнего главы рода с юношей здесь не уточняется.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00032",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 269–270",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 269,
+        "chapter_to": 270,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00033",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 274",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 274,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 274\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00034",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 274",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 274,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00035",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 274",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 274,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Хозяин винной лавки называет Лю Ючжоу будущим главой рода Лю и мальчиком Множества сокровищ. Юноша хотел купить домой вино Забвения печали, но цена его ошеломила.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00036",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 274",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 274,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00037",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 275",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 275\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00038",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 275",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-youzhou/content/00039",
+      "subject": "char.liu-youzhou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 275",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Отец Лю Ючжоу — богатейший и сильнейший практик Айай; юноше запрещено посещать Стену. Он принимает императора и наставницу Великой Дуань, дарит правителю ценную картину и соглашается взять с собой ученика наставницы на Айай.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

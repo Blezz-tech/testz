@@ -1,0 +1,588 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.nine-bastion-towers",
+  "source_path": "wiki/locations/nine-bastion-towers.md",
+  "source_sha256": "98af0781376b873cb11d3ea736407e5645fb9d7a8449c8195dc67ce115f1df98",
+  "statements": [
+    {
+      "record_id": "loc.nine-bastion-towers/frontmatter/0001",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.nine-bastion-towers",
+        "type": "location",
+        "zh": "雄镇楼",
+        "zh_aliases": [
+          "镇海楼"
+        ],
+        "pinyin": "Xiongzhenlou",
+        "palladius": "Сюнчжэньлоу",
+        "ru": "Девять башен-оплотов",
+        "ru_aliases": [
+          "Башня Усмирения Моря"
+        ],
+        "first_chapter": 185,
+        "tags": [
+          "башни",
+          "удача",
+          "поднебесная"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.nine-bastion-towers\ntype: location\nzh: 雄镇楼\nzh_aliases: [\"镇海楼\"]\npinyin: Xiongzhenlou\npalladius: Сюнчжэньлоу\nru: Девять башен-оплотов\nru_aliases: [\"Башня Усмирения Моря\"]\nfirst_chapter: 185\ntags: [\"башни\", \"удача\", \"поднебесная\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/nine-bastion-towers.md",
+        "sha256": "98af0781376b873cb11d3ea736407e5645fb9d7a8449c8195dc67ce115f1df98"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/id",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.nine-bastion-towers",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.nine-bastion-towers\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/type",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/zh",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "雄镇楼",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"雄镇楼\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/zh-aliases",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "镇海楼"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"镇海楼\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/pinyin",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Xiongzhenlou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Xiongzhenlou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/palladius",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Сюнчжэньлоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Сюнчжэньлоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/ru",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Девять башен-оплотов",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Девять башен-оплотов\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/ru-aliases",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Башня Усмирения Моря"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Башня Усмирения Моря\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/first-chapter",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 185,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 185",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/attribute/tags",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "башни",
+        "удача",
+        "поднебесная"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"башни\", \"удача\", \"поднебесная\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00011",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00012",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.девять-башен-оплотов",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Девять башен-оплотов (雄镇楼)",
+      "heading": "Девять башен-оплотов (雄镇楼)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Девять башен-оплотов (雄镇楼)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00013",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.девять-башен-оплотов",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Девять башен-оплотов (雄镇楼)",
+      "heading": "Девять башен-оплотов (雄镇楼)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00014",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.девять-башен-оплотов",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Девять башен-оплотов (雄镇楼)",
+      "heading": "Девять башен-оплотов (雄镇楼)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00015",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.девять-башен-оплотов",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Девять башен-оплотов (雄镇楼)",
+      "heading": "Девять башен-оплотов (雄镇楼)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00016",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.девять-башен-оплотов",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Девять башен-оплотов (雄镇楼)",
+      "heading": "Девять башен-оплотов (雄镇楼)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 雄镇楼 — великие башни-оплоты |\n| **Первое упоминание** | Глава 185 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00017",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.девять-башен-оплотов",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Девять башен-оплотов (雄镇楼)",
+      "heading": "Девять башен-оплотов (雄镇楼)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00018",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00019",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00020",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Башня Усмирения Моря** — `镇海楼`; на Южном континенте Посо, у моря, поблизости от дома [Цао Си](../characters/cao-xi.md).\n",
+      "links": [
+        {
+          "label": "Цао Си",
+          "target": "../characters/cao-xi.md",
+          "target_entity_id": "char.cao-xi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00021",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Перечень в главе 185: башни Усмирения Гор, Государства, Моря, Демонов, Нечисти, Бессмертных, Мечей и Драконов. Название девятой Цао Си не успевает произнести; в главе 189 оно раскрыто как **«Усмиряющая Бай Цзэ»** (`镇白泽`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00022",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00023",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00024",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00025",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "По рассказу Цао Си, в мире стоят девять огромных башен удачи, возведённых неизвестно кем. Восемь из них имеют двухзнаковые названия и почти достигают небес; девятая названа тремя знаками.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00026",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00027",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.глава-195",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 195",
+      "heading": "Глава 195",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 195\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00028",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.глава-195",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 195",
+      "heading": "Глава 195",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.nine-bastion-towers/content/00029",
+      "subject": "loc.nine-bastion-towers",
+      "predicate": "wiki.content.глава-195",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 195",
+      "heading": "Глава 195",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "По словам [старика Яна](../characters/old-man-yang.md), настоящая Башня Усмирения Меча — [Крабовая арка](twelve-legged-archway.md) в городке; одноимённая башня на континенте Золотой Брони — подделка.\n",
+      "links": [
+        {
+          "label": "старика Яна",
+          "target": "../characters/old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Крабовая арка",
+          "target": "twelve-legged-archway.md",
+          "target_entity_id": "loc.twelve-legged-archway",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

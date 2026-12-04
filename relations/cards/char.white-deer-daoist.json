@@ -1,0 +1,452 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.white-deer-daoist",
+  "source_path": "wiki/characters/white-deer-daoist.md",
+  "source_sha256": "a0529f8c0c4be337b4ff770bbed43d4e35938fd91c2748504965af88274dba71",
+  "statements": [
+    {
+      "record_id": "char.white-deer-daoist/frontmatter/0001",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.white-deer-daoist",
+        "type": "character",
+        "zh": "白鹿道人",
+        "zh_aliases": [],
+        "pinyin": "Bailu Daoren",
+        "palladius": "Даос Белого Оленя",
+        "ru": "Даос Белого Оленя",
+        "ru_aliases": [
+          "даос Белого Оленя"
+        ],
+        "gender": "male",
+        "first_chapter": 216,
+        "tags": [
+          "даос",
+          "самочинное-святилище",
+          "царство-цветных-одежд"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.white-deer-daoist\ntype: character\nzh: 白鹿道人\nzh_aliases: []\npinyin: Bailu Daoren\npalladius: Даос Белого Оленя\nru: Даос Белого Оленя\nru_aliases: [\"даос Белого Оленя\"]\ngender: male\nfirst_chapter: 216\ntags: [\"даос\", \"самочинное-святилище\", \"царство-цветных-одежд\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/white-deer-daoist.md",
+        "sha256": "a0529f8c0c4be337b4ff770bbed43d4e35938fd91c2748504965af88274dba71"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/id",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.white-deer-daoist",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.white-deer-daoist\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/type",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/zh",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "白鹿道人",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"白鹿道人\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/zh-aliases",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/pinyin",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Bailu Daoren",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Bailu Daoren\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/palladius",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Даос Белого Оленя",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Даос Белого Оленя\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/ru",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Даос Белого Оленя",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Даос Белого Оленя\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/ru-aliases",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "даос Белого Оленя"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"даос Белого Оленя\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/gender",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/first-chapter",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 216,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 216",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/attribute/tags",
+      "subject": "char.white-deer-daoist",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даос",
+        "самочинное-святилище",
+        "царство-цветных-одежд"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даос\", \"самочинное-святилище\", \"царство-цветных-одежд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00012",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00013",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.даос-белого-оленя",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Даос Белого Оленя (白鹿道人)",
+      "heading": "Даос Белого Оленя (白鹿道人)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Даос Белого Оленя (白鹿道人)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00014",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.даос-белого-оленя",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Даос Белого Оленя (白鹿道人)",
+      "heading": "Даос Белого Оленя (白鹿道人)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00015",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.даос-белого-оленя",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Даос Белого Оленя (白鹿道人)",
+      "heading": "Даос Белого Оленя (白鹿道人)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00016",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.даос-белого-оленя",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Даос Белого Оленя (白鹿道人)",
+      "heading": "Даос Белого Оленя (白鹿道人)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00017",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00018",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00019",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Даос Белого Оленя** — прозвание, названное в конце главы 216. В ранней сцене он описан лишь как даос средних лет; не вкладывать в неё ещё не произнесённое имя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00020",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00021",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.главы-216-217",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 216–217",
+      "heading": "Главы 216–217",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 216–217\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00022",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.главы-216-217",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 216–217",
+      "heading": "Главы 216–217",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.white-deer-daoist/content/00023",
+      "subject": "char.white-deer-daoist",
+      "predicate": "wiki.content.главы-216-217",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 216–217",
+      "heading": "Главы 216–217",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Занимается злым искусством и с горным богом и книжником Чу замышляет нападение на усадьбу. Его призрак в бумажном зонте уничтожен Чэнь Пинъанем. Даос хочет завладеть телом призрачной женщины. Волосную метёлку он превращает в белого оленя, на котором спасается, увидев летящий меч юноши.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,927 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.bamboo-leaf-pavilion",
+  "source_path": "wiki/factions/bamboo-leaf-pavilion.md",
+  "source_sha256": "23c59c6b7d5bee8d03b6e9f4946f37f2a3085cd85a52fb83e9f62256d467c9b5",
+  "statements": [
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/frontmatter/0001",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.bamboo-leaf-pavilion",
+        "type": "faction",
+        "zh": "竹叶亭",
+        "zh_aliases": [
+          "甲字高手",
+          "谍子"
+        ],
+        "pinyin": "Zhuye Ting",
+        "palladius": "Чжуе тин",
+        "ru": "Беседка Бамбукового Листа",
+        "ru_aliases": [
+          "Беседка Бамбукового листа"
+        ],
+        "first_chapter": 93,
+        "tags": [
+          "великая-ли",
+          "тайная-служба",
+          "госпожа",
+          "убийцы",
+          "разряды"
+        ],
+        "subtype": "agency"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: fac.bamboo-leaf-pavilion\ntype: faction\nzh: 竹叶亭\nzh_aliases: [\"甲字高手\", \"谍子\"]\npinyin: Zhuye Ting\npalladius: Чжуе тин\nru: Беседка Бамбукового Листа\nru_aliases: [\"Беседка Бамбукового листа\"]\nfirst_chapter: 93\ntags: [\"великая-ли\", \"тайная-служба\", \"госпожа\", \"убийцы\", \"разряды\"]\nsubtype: agency\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/bamboo-leaf-pavilion.md",
+        "sha256": "23c59c6b7d5bee8d03b6e9f4946f37f2a3085cd85a52fb83e9f62256d467c9b5"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/id",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.bamboo-leaf-pavilion",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.bamboo-leaf-pavilion\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/type",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/zh",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "竹叶亭",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"竹叶亭\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/zh-aliases",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "甲字高手",
+        "谍子"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"甲字高手\", \"谍子\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/pinyin",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhuye Ting",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhuye Ting\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/palladius",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжуе тин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжуе тин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/ru",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Беседка Бамбукового Листа",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Беседка Бамбукового Листа\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/ru-aliases",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Беседка Бамбукового листа"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Беседка Бамбукового листа\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/first-chapter",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 93,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 93",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/tags",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-ли",
+        "тайная-служба",
+        "госпожа",
+        "убийцы",
+        "разряды"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-ли\", \"тайная-служба\", \"госпожа\", \"убийцы\", \"разряды\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/attribute/subtype",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "agency",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"agency\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00012",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00013",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.беседка-бамбукового-листа",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Беседка Бамбукового Листа (竹叶亭)",
+      "heading": "Беседка Бамбукового Листа (竹叶亭)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Беседка Бамбукового Листа (竹叶亭)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00014",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.беседка-бамбукового-листа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Беседка Бамбукового Листа (竹叶亭)",
+      "heading": "Беседка Бамбукового Листа (竹叶亭)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00015",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.беседка-бамбукового-листа",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Беседка Бамбукового Листа (竹叶亭)",
+      "heading": "Беседка Бамбукового Листа (竹叶亭)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00016",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.беседка-бамбукового-листа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Беседка Бамбукового Листа (竹叶亭)",
+      "heading": "Беседка Бамбукового Листа (竹叶亭)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00017",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.беседка-бамбукового-листа",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Беседка Бамбукового Листа (竹叶亭)",
+      "heading": "Беседка Бамбукового Листа (竹叶亭)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 竹叶亭 (*Zhúyè Tíng*) |\n| **Тип** | Тайная служба великолиской госпожи |\n| **Глава первого упоминания** | 93 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00018",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.беседка-бамбукового-листа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Беседка Бамбукового Листа (竹叶亭)",
+      "heading": "Беседка Бамбукового Листа (竹叶亭)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00019",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00020",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `竹叶亭` — **Беседка Бамбукового Листа**; в дальнейшем тексте допустимо коротко — **Беседка**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00021",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Разряды:** `甲字高手` — **мастер класса «цзя»** (первый из десяти стволов); не «первосортный убийца».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00022",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`谍子`** — **соглядатай**, **тайный дозорный**; это же слово в главе 94 обозначает великолиских лазутчиков в городке.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00023",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00024",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00025",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00026",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Закрытая служба при великолиской госпоже ([госпожа Великой Ли](../characters/great-li-empress.md)): её руками делается то, чего двор не делает открыто. Лучшие исполнители носят разряд `甲` — «цзя» — и ставятся выше обычных мастеров.\n",
+      "links": [
+        {
+          "label": "госпожа Великой Ли",
+          "target": "../characters/great-li-empress.md",
+          "target_entity_id": "char.great-li-empress",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00027",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00028",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 93 двое таких мастеров — **Ли Хоу** (воин седьмой ступени, кулак и ближний бой) и **Ху Инлинь** (практик восьмого этажа, летающий меч и даоские талисманы) — убиты одним ударом на склоне уезда Драконьего Родника. За двадцать лет вдвоём они убили шестерых и ни разу не промахнулись; на их счёту — [Е Цин](../characters/ye-qing.md).\n",
+      "links": [
+        {
+          "label": "Е Цин",
+          "target": "../characters/ye-qing.md",
+          "target_entity_id": "char.ye-qing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00029",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00030",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.как-устроена",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Как устроена",
+      "heading": "Как устроена",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Как устроена\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00031",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.как-устроена",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как устроена",
+      "heading": "Как устроена",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Подчиняется лично госпоже, а не Министерству обрядов и не войску.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00032",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.как-устроена",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как устроена",
+      "heading": "Как устроена",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Держит своих людей и на границе, и в уездах; после падения державы Лу пополнялась и перебежчиками, но доверия им нет.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00033",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.как-устроена",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как устроена",
+      "heading": "Как устроена",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Пограничные тайные дела — то, куда госпоже «неудобно вмешиваться»: там своя вертикаль и свои соглядатаи.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00034",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.как-устроена",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Как устроена",
+      "heading": "Как устроена",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00035",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00036",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Слово `亭` здесь — не «павильон для отдыха», а название ведомства; потому в тексте не «Бамбуковый павильон». Рядом стоят другие ведомства двора: [Палата астрономических наблюдений](../factions/imperial-court.md), Министерство обрядов.\n",
+      "links": [
+        {
+          "label": "Палата астрономических наблюдений",
+          "target": "../factions/imperial-court.md",
+          "target_entity_id": "faction.imperial-court",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00037",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00038",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.глава-117-передача",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 117: передача",
+      "heading": "Глава 117: передача",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 117,
+        "chapter_to": 117,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 117: передача\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00039",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.глава-117-передача",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Глава 117: передача",
+      "heading": "Глава 117: передача",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 117,
+        "chapter_to": 117,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- После провала облавы на [А-Ляна](../characters/aliang.md) великолиский государь указом передаёт **все бумаги Беседки** государственному наставнику [Цуй Чаню](../characters/cui-chan.md): госпожа Великой Ли отправляется совершенствоваться во [Дворец Вечной Весны](../factions/sects-compendium.md) и вернуться сможет, лишь войдя в высшие пять пределов.\n",
+      "links": [
+        {
+          "label": "А-Ляна",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чаню",
+          "target": "../characters/cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дворец Вечной Весны",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00040",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.глава-117-передача",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Глава 117: передача",
+      "heading": "Глава 117: передача",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 117,
+        "chapter_to": 117,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Для неё это «тень-опора державы», почти третий сын; для Цуй Чаня — власть, которая не приносит радости: связь с юным телом, в котором он жил, потеряна.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00041",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.глава-117-передача",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 117: передача",
+      "heading": "Глава 117: передача",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 117,
+        "chapter_to": 117,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00042",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00043",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Держава: [Великая Ли](../factions/great-li-empire.md)\n",
+      "links": [
+        {
+          "label": "Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.bamboo-leaf-pavilion/content/00044",
+      "subject": "fac.bamboo-leaf-pavilion",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Госпожа Великой Ли](../characters/great-li-empress.md) · [Сюй Хуньжань](../characters/xu-hunran.md) · [Ван Ифу](../characters/wang-yifu.md) · [Е Цин](../characters/ye-qing.md)\n",
+      "links": [
+        {
+          "label": "Госпожа Великой Ли",
+          "target": "../characters/great-li-empress.md",
+          "target_entity_id": "char.great-li-empress",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сюй Хуньжань",
+          "target": "../characters/xu-hunran.md",
+          "target_entity_id": "char.xu-hunran",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ван Ифу",
+          "target": "../characters/wang-yifu.md",
+          "target_entity_id": "char.wang-yifu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Е Цин",
+          "target": "../characters/ye-qing.md",
+          "target_entity_id": "char.ye-qing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.fu-yu",
+  "source_path": "wiki/characters/fu-yu.md",
+  "source_sha256": "8eda98311bcfccac3c837b72ab824ec90e2546f2690d052aaecba6374775e9c3",
+  "statements": [
+    {
+      "record_id": "char.fu-yu/frontmatter/0001",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.fu-yu",
+        "type": "character",
+        "zh": "傅玉",
+        "zh_aliases": [
+          "傅大人",
+          "小傅"
+        ],
+        "pinyin": "Fu Yu",
+        "palladius": "Фу Юй",
+        "ru": "Фу Юй",
+        "ru_aliases": [
+          "Фу Юй",
+          "писарь Фу"
+        ],
+        "gender": "male",
+        "first_chapter": 131,
+        "needs_endnote": false,
+        "tags": [
+          "великая-ли",
+          "чиновник",
+          "писарь",
+          "род-фу",
+          "друг"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.fu-yu\ntype: character\nzh: 傅玉\nzh_aliases: [\"傅大人\", \"小傅\"]\npinyin: Fu Yu\npalladius: Фу Юй\nru: Фу Юй\nru_aliases: [\"Фу Юй\", \"писарь Фу\"]\ngender: male\nfirst_chapter: 131\nneeds_endnote: false\ntags: [\"великая-ли\", \"чиновник\", \"писарь\", \"род-фу\", \"друг\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/fu-yu.md",
+        "sha256": "8eda98311bcfccac3c837b72ab824ec90e2546f2690d052aaecba6374775e9c3"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/id",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.fu-yu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.fu-yu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/type",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/zh",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "傅玉",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"傅玉\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/zh-aliases",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "傅大人",
+        "小傅"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"傅大人\", \"小傅\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/pinyin",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fu Yu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fu Yu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/palladius",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фу Юй",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фу Юй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/ru",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Фу Юй",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Фу Юй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/ru-aliases",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Фу Юй",
+        "писарь Фу"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Фу Юй\", \"писарь Фу\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/gender",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/first-chapter",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 131,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 131",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/needs-endnote",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": false,
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: false",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/attribute/tags",
+      "subject": "char.fu-yu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-ли",
+        "чиновник",
+        "писарь",
+        "род-фу",
+        "друг"
+      ],
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-ли\", \"чиновник\", \"писарь\", \"род-фу\", \"друг\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00013",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00014",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.фу-юй",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Фу Юй (傅玉)",
+      "heading": "Фу Юй (傅玉)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Фу Юй (傅玉)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00015",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.фу-юй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фу Юй (傅玉)",
+      "heading": "Фу Юй (傅玉)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00016",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.фу-юй",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Фу Юй (傅玉)",
+      "heading": "Фу Юй (傅玉)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00017",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.фу-юй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фу Юй (傅玉)",
+      "heading": "Фу Юй (傅玉)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00018",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.фу-юй",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Фу Юй (傅玉)",
+      "heading": "Фу Юй (傅玉)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 傅玉 (*Fù Yù*) |\n| **Пол** | Мужской |\n| **Род** | Фу — знатный дом, о котором говорят «золото да бирюза, яшма да коралл» |\n| **Должность** | Писарь-секретарь при [уездном начальнике У Юане](wu-yuan.md); всё ещё числится «мелким писцом» |\n| **Первое появление** | Глава 131 |\n",
+      "links": [
+        {
+          "label": "уездном начальнике У Юане",
+          "target": "wu-yuan.md",
+          "target_entity_id": "char.wu-yuan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00019",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.фу-юй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фу Юй (傅玉)",
+      "heading": "Фу Юй (傅玉)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00020",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00021",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Фу Юй** — не склоняется (*с Фу Юем* → в проекте: *с Фу Юй*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00022",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к [У Юаню](wu-yuan.md) — *«господин У»*, *«господин начальник уезда»*; в сердцах, когда тот зарвётся, — просто *«У Юань!»*. У Юань зовёт его по имени, без чинов.\n",
+      "links": [
+        {
+          "label": "У Юаню",
+          "target": "wu-yuan.md",
+          "target_entity_id": "char.wu-yuan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00023",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** живая, чуть книжная, с самоиронией; он умеет и подольститься, и сказать в лицо неприятную правду. Краснеет за род, но не отрекается от него.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00024",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Не путать** с [Фу Наньхуа](fu-nanhua.md) из Старого Драконьего Города: другая фамилия-омоним `苻` и другой человек.\n",
+      "links": [
+        {
+          "label": "Фу Наньхуа",
+          "target": "fu-nanhua.md",
+          "target_entity_id": "char.fu-nanhua",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00025",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00026",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00027",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Отпрыск знатного столичного рода Фу, служащий мелким писарем при уездном начальнике [уезда Драконьего Родника](../locations/dragon-spring-prefecture.md). Он привык, что начальник пьёт в долг «на счёт господина Фу», и сам говорит о себе: «я человек, который умеет подать мыслишку, а решать не умеет».\n",
+      "links": [
+        {
+          "label": "уезда Драконьего Родника",
+          "target": "../locations/dragon-spring-prefecture.md",
+          "target_entity_id": "loc.dragon-spring-prefecture",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00028",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00029",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Фу Юй — тот самый собеседник, в разговоре с которым [У Юань](wu-yuan.md) выговаривает свою настоящую веру: делай дело, которым сам будешь гордиться, а признают его или нет — не твоя забота.\n",
+      "links": [
+        {
+          "label": "У Юань",
+          "target": "wu-yuan.md",
+          "target_entity_id": "char.wu-yuan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00030",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00031",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00032",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Тёплый, насмешливый, преданный без пафоса. Он любит простые вещи: утренние мясные пампушки и сласти, разливное вино, цзинь тушёного мяса и блюдечко солений, — и говорит, что маленький уездный город ему милее шумной столицы именно потому, что там всё это в получасе ходьбы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00033",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00034",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "При этом он не трус: видя, куда ведут мысли начальника, он хватает его за руку и шепчет, что за такие слова о законах Дао можно нажить смерть.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00035",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00036",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00037",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00038",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Фу Юй → собеседнику | Собеседник → Фу Юй | Контекст |\n| :--- | :--- | :--- | :--- |\n| [У Юань](wu-yuan.md) | на «вы» (*«господин У»*) | на «ты» (*по-дружески, по-свойски*) | Начальник и единственный настоящий друг |\n| [Цуй Чань](cui-chan.md) | на «вы», издалека | не замечает его | «Господин» начальника, перед которым Фу Юй робеет |\n",
+      "links": [
+        {
+          "label": "У Юань",
+          "target": "wu-yuan.md",
+          "target_entity_id": "char.wu-yuan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чань",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00039",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00040",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00041",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00042",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 131",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 131,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 131\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00043",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 131",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 131,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Идёт с У Юанем от усадьбы рода Ли, прикрывает начальника собой, когда тот разувается посреди Проспекта Фортуны.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00044",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 131",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 131,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Случайно предлагает снять запрет с «весёлых домов» — и получает от У Юаня это поручение всерьёз.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00045",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 131",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 131,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В ответ на мрачные предсказания У Юаня обещает: «тогда я, не говоря ни слова, влеплю министру У оплеуху».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00046",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 131",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 131,
+        "chapter_to": 131,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00047",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00048",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место службы: [Уезд Драконьего Родника](../locations/dragon-spring-prefecture.md) · [Проспект Фортуны](../locations/fortune-street.md)\n",
+      "links": [
+        {
+          "label": "Уезд Драконьего Родника",
+          "target": "../locations/dragon-spring-prefecture.md",
+          "target_entity_id": "loc.dragon-spring-prefecture",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Проспект Фортуны",
+          "target": "../locations/fortune-street.md",
+          "target_entity_id": "loc.fortune-street",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-yu/content/00049",
+      "subject": "char.fu-yu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [У Юань](wu-yuan.md) · [Цуй Чань](cui-chan.md) · [Великая Ли](../factions/great-li-empire.md)\n",
+      "links": [
+        {
+          "label": "У Юань",
+          "target": "wu-yuan.md",
+          "target_entity_id": "char.wu-yuan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чань",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

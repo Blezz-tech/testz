@@ -1,0 +1,1021 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "art.sword-nurturing-gourd",
+  "source_path": "wiki/artifacts/sword-nurturing-gourd.md",
+  "source_sha256": "96faf969ec60ec55b281e764b17e5fda601b4bd67401157293adb63eedd4df99",
+  "statements": [
+    {
+      "record_id": "art.sword-nurturing-gourd/frontmatter/0001",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "art.sword-nurturing-gourd",
+        "type": "artifact",
+        "zh": "养剑葫",
+        "zh_aliases": [
+          "葫芦"
+        ],
+        "pinyin": "Yangjian Hu",
+        "palladius": "Янцзянь ху",
+        "ru": "Горлянка для взращивания меча",
+        "ru_aliases": [
+          "горлянка для взращивания меча",
+          "фляга для выращивания мечей",
+          "винная горлянка"
+        ],
+        "first_chapter": 57,
+        "tags": [
+          "артефакт",
+          "сосуд",
+          "мечи",
+          "горлянка"
+        ],
+        "subtype": "container"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: art.sword-nurturing-gourd\ntype: artifact\nzh: 养剑葫\nzh_aliases: [\"葫芦\"]\npinyin: Yangjian Hu\npalladius: Янцзянь ху\nru: Горлянка для взращивания меча\nru_aliases: [\"горлянка для взращивания меча\", \"фляга для выращивания мечей\", \"винная горлянка\"]\nfirst_chapter: 57\ntags: [\"артефакт\", \"сосуд\", \"мечи\", \"горлянка\"]\nsubtype: container\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/sword-nurturing-gourd.md",
+        "sha256": "96faf969ec60ec55b281e764b17e5fda601b4bd67401157293adb63eedd4df99"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/id",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "art.sword-nurturing-gourd",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"art.sword-nurturing-gourd\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/type",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/zh",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "养剑葫",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"养剑葫\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/zh-aliases",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "葫芦"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"葫芦\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/pinyin",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yangjian Hu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yangjian Hu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/palladius",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Янцзянь ху",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Янцзянь ху\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/ru",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Горлянка для взращивания меча",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Горлянка для взращивания меча\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/ru-aliases",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "горлянка для взращивания меча",
+        "фляга для выращивания мечей",
+        "винная горлянка"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"горлянка для взращивания меча\", \"фляга для выращивания мечей\", \"винная горлянка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/first-chapter",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 57,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 57",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/tags",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "артефакт",
+        "сосуд",
+        "мечи",
+        "горлянка"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"артефакт\", \"сосуд\", \"мечи\", \"горлянка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/attribute/subtype",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "container",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"container\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00012",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00013",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.горлянка-для-взращивания-меча",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Горлянка для взращивания меча (养剑葫)",
+      "heading": "Горлянка для взращивания меча (养剑葫)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Горлянка для взращивания меча (养剑葫)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00014",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.горлянка-для-взращивания-меча",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горлянка для взращивания меча (养剑葫)",
+      "heading": "Горлянка для взращивания меча (养剑葫)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00015",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.горлянка-для-взращивания-меча",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Горлянка для взращивания меча (养剑葫)",
+      "heading": "Горлянка для взращивания меча (养剑葫)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00016",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.горлянка-для-взращивания-меча",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горлянка для взращивания меча (养剑葫)",
+      "heading": "Горлянка для взращивания меча (养剑葫)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00017",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.горлянка-для-взращивания-меча",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Горлянка для взращивания меча (养剑葫)",
+      "heading": "Горлянка для взращивания меча (养剑葫)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 养剑葫 (*yǎngjiàn hú*) |\n| **Тип** | Сосуд для мечей |\n| **Функция** | В ней «растят» мечи, как растения |\n| **Владелец** | [Чэнь Пинъань](../characters/chen-pingan.md) |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00018",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.горлянка-для-взращивания-меча",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горлянка для взращивания меча (养剑葫)",
+      "heading": "Горлянка для взращивания меча (养剑葫)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00019",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00020",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача (принято в переводе):** `养剑葫` — **горлянка для взращивания меча**; в абзаце дальше — **горлянка**. Прежний вариант «фляга для выращивания мечей» оставлен как синоним для поиска, но в главах не используется.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00021",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Не «тыква»:** `葫` — горлянка, но в романе это **сосуд**, и «тыква» в русском звучит как овощ. Допустимо «горлянка» там, где важна форма.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00022",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00023",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00024",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00025",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Маленькая тыква-горлянка, в которой **выращивают мечи**. Меч не просто хранится внутри — он там «зреет», набирает силу, как растение в горшке.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00026",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00027",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.почему-это-важно-для-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Почему это важно для перевода",
+      "heading": "Почему это важно для перевода",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Почему это важно для перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00028",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.почему-это-важно-для-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно для перевода",
+      "heading": "Почему это важно для перевода",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00029",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.почему-это-важно-для-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Почему это важно для перевода",
+      "heading": "Почему это важно для перевода",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "`养` — «выращивать, питать». В русском «фляга для мечей» теряет этот смысл, а «фляга для выращивания» — громоздко, но точно. Компромисс: при первом появлении — **фляга для выращивания мечей**, дальше — **фляга**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00030",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.почему-это-важно-для-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно для перевода",
+      "heading": "Почему это важно для перевода",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00031",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## В сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00032",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00033",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 57:** первое упоминание как термина (в примечании).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00034",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 88:** [А-Лян](../characters/aliang.md) пьёт из неё «напиток небожителя Куйгана»; [мастер Жуань](../characters/master-ruan.md) проверяет ци внутри и по ней заключает, что незнакомец не убийца [Вэй Цзиня](../characters/wei-jin.md).\n",
+      "links": [
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Цзиня",
+          "target": "../characters/wei-jin.md",
+          "target_entity_id": "char.wei-jin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00035",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 91:** А-Лян объясняет: горлянку ему отдал сам Вэй Цзинь за один приём высшего мечевого искусства, после которого тот прорвал затор и ушёл в затвор; осёл остался А-Ляну «на присмотр».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00036",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 93:** серебристую горлянку видят пятеро «небожителей» на реке — и убегают; по целой изначальной мечевой ци в горлянке А-Лян объясняет, почему Жуань Цюн не распознал убийцу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00037",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Вина в ней держат наравне с мечом:** для А-Ляна это прежде всего походная фляга, и это часть шутки.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00038",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00039",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00040",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00041",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Никогда не называйте её «мечом в бутылке» и не описывайте как «магический инвентарь». Это **сосуд-сад**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00042",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00043",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00044",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Мечи Чэнь Пинъаня](chen-pingans-swords.md) · [Чуи и Шиу](chuyi-and-shiwu.md)\n",
+      "links": [
+        {
+          "label": "Мечи Чэнь Пинъаня",
+          "target": "chen-pingans-swords.md",
+          "target_entity_id": "art.chen-pingans-swords",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чуи и Шиу",
+          "target": "chuyi-and-shiwu.md",
+          "target_entity_id": "art.chuyi-and-shiwu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00045",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чэнь Пинъань](../characters/chen-pingan.md) · [Путь меча](../cultivation/sword-cultivator.md) · [Ци Цзинчунь](../characters/qi-jingchun.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Путь меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчунь",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00046",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00047",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 202: горлянка Цзян",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 202,
+        "chapter_to": 202,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 202: горлянка Цзян\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00048",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 202: горлянка Цзян",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 202,
+        "chapter_to": 202,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.sword-nurturing-gourd/content/00049",
+      "subject": "art.sword-nurturing-gourd",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 202: горлянка Цзян",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 202,
+        "chapter_to": 202,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "[Вэй Бо](../characters/wei-bo.md) обменивает пять даров Великой Ли за горы Чэнь Пинъаня на киноварную горлянку среднего качества. На дне написано **«Горлянка Цзян»** (`姜壶`): название созвучно `江湖` — цзянху. В ней уже есть вино; Чэнь Пинъань помещает внутрь [Чуи и Шиу](chuyi-and-shiwu.md). При первом появлении игры слов нужна сноска.\n",
+      "links": [
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чуи и Шиу",
+          "target": "chuyi-and-shiwu.md",
+          "target_entity_id": "art.chuyi-and-shiwu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "media.author",
+  "source_path": "wiki/media/author.md",
+  "source_sha256": "3bb49d6214b0eee35aa3b68cec720bcc9edbe720175507e4da351fb87fc9a37e",
+  "statements": [
+    {
+      "record_id": "media.author/frontmatter/0001",
+      "subject": "media.author",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "media.author",
+        "type": "media",
+        "zh": "烽火戏诸侯",
+        "zh_aliases": [],
+        "pinyin": "Fenghuo Xi Zhuhou",
+        "palladius": "Фэнхо Си Чжухоу",
+        "ru": "Фэнхо Си Чжухоу (автор)",
+        "ru_aliases": [
+          "автор 《剑来》"
+        ],
+        "first_chapter": 0,
+        "tags": [
+          "медиа",
+          "автор",
+          "сеть",
+          "псевдоним"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: media.author\ntype: media\nzh: 烽火戏诸侯\nzh_aliases: []\npinyin: Fenghuo Xi Zhuhou\npalladius: Фэнхо Си Чжухоу\nru: Фэнхо Си Чжухоу (автор)\nru_aliases: [\"автор 《剑来》\"]\nfirst_chapter: 0\ntags: [\"медиа\", \"автор\", \"сеть\", \"псевдоним\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/media/author.md",
+        "sha256": "3bb49d6214b0eee35aa3b68cec720bcc9edbe720175507e4da351fb87fc9a37e"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/id",
+      "subject": "media.author",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "media.author",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"media.author\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/type",
+      "subject": "media.author",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "media",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"media\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/zh",
+      "subject": "media.author",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "烽火戏诸侯",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"烽火戏诸侯\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/zh-aliases",
+      "subject": "media.author",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/pinyin",
+      "subject": "media.author",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fenghuo Xi Zhuhou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fenghuo Xi Zhuhou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/palladius",
+      "subject": "media.author",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фэнхо Си Чжухоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фэнхо Си Чжухоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/ru",
+      "subject": "media.author",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Фэнхо Си Чжухоу (автор)",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Фэнхо Си Чжухоу (автор)\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/ru-aliases",
+      "subject": "media.author",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "автор 《剑来》"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"автор 《剑来》\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/first-chapter",
+      "subject": "media.author",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 0,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 0",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/attribute/tags",
+      "subject": "media.author",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "медиа",
+        "автор",
+        "сеть",
+        "псевдоним"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"медиа\", \"автор\", \"сеть\", \"псевдоним\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00011",
+      "subject": "media.author",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00012",
+      "subject": "media.author",
+      "predicate": "wiki.content.фэнхо-си-чжухоу-автор",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "heading": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Фэнхо Си Чжухоу (автор) (烽火戏诸侯)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00013",
+      "subject": "media.author",
+      "predicate": "wiki.content.фэнхо-си-чжухоу-автор",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "heading": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00014",
+      "subject": "media.author",
+      "predicate": "wiki.content.фэнхо-си-чжухоу-автор",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "heading": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00015",
+      "subject": "media.author",
+      "predicate": "wiki.content.фэнхо-си-чжухоу-автор",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "heading": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00016",
+      "subject": "media.author",
+      "predicate": "wiki.content.фэнхо-си-чжухоу-автор",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "heading": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 烽火戏诸侯 |\n| **Тип** | Китайский сетевой писатель |\n| **Известен** | 《剑来》 («Грядущий меч»), 《雪中悍刀行》 и др. |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00017",
+      "subject": "media.author",
+      "predicate": "wiki.content.фэнхо-си-чжухоу-автор",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "heading": "Фэнхо Си Чжухоу (автор) (烽火戏诸侯)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00018",
+      "subject": "media.author",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00019",
+      "subject": "media.author",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `烽火戏诸侯` — литературный псевдоним; транслитерация **Фэнхо Си Чжухоу**. Буквальный смысл — «зажечь сигнальные огни, чтобы обмануть удельных князей» (отсылка к историческому анекдоту о государе, который шутил с сигнальными кострами и потерял доверие войск).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00020",
+      "subject": "media.author",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Не переводить** псевдоним в тексте: читателю нужно имя, а не притча. Смысл — только в сноске при первом упоминании.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00021",
+      "subject": "media.author",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00022",
+      "subject": "media.author",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00023",
+      "subject": "media.author",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00024",
+      "subject": "media.author",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Китайский писатель, работающий в сети: автор 《剑来》 («Грядущий меч») и ряда других крупных романов. Его стиль узнаваем: длинные философские диалоги, притчи, вставные истории и очень плотная работа с культурным контекстом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00025",
+      "subject": "media.author",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00026",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Почему это важно переводчику\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00027",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00028",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Автор **сознательно играет с читателем, знающим китайскую классику**. Большая часть шуток, отсылок и горьких ироний рассчитана на человека, который узнаёт цитату с полуслова.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00029",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00030",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Это значит:\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00031",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00032",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Сноски неизбежны** — но их должно быть столько, чтобы чтение не превратилось в справочник.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00033",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Притчи нельзя сокращать**: они часто важнее сюжета.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00034",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Не «улучшать» стиль**: длинноты автора — часть замысла.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00035",
+      "subject": "media.author",
+      "predicate": "wiki.content.почему-это-важно-переводчику",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно переводчику",
+      "heading": "Почему это важно переводчику",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00036",
+      "subject": "media.author",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00037",
+      "subject": "media.author",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00038",
+      "subject": "media.author",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В русском тексте — **Фэнхо Си Чжухоу**; в примечании — краткое объяснение псевдонима и его связи с притчей о сигнальных огнях.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00039",
+      "subject": "media.author",
+      "predicate": "wiki.content.правило",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило",
+      "heading": "Правило",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00040",
+      "subject": "media.author",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "media.author/content/00041",
+      "subject": "media.author",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [О романе](novel.md) · [Философские притчи и идиомы](../idioms/daoli-and-benxin.md)\n",
+      "links": [
+        {
+          "label": "О романе",
+          "target": "novel.md",
+          "target_entity_id": "media.novel",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Философские притчи и идиомы",
+          "target": "../idioms/daoli-and-benxin.md",
+          "target_entity_id": "idiom.daoli-and-benxin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

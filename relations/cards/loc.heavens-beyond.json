@@ -1,0 +1,747 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.heavens-beyond",
+  "source_path": "wiki/locations/heavens-beyond.md",
+  "source_sha256": "ad3695c9d5d8f7b549d69f64f2af93ef951c9856a4be3089d83d54d3380307ab",
+  "statements": [
+    {
+      "record_id": "loc.heavens-beyond/frontmatter/0001",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.heavens-beyond",
+        "type": "location",
+        "zh": "天外天",
+        "zh_aliases": [],
+        "pinyin": "Tianwaitian",
+        "palladius": "Тяньвайтянь",
+        "ru": "Небеса за пределами Небес",
+        "ru_aliases": [
+          "Тяньвайтянь"
+        ],
+        "first_chapter": 112,
+        "tags": [
+          "космология",
+          "запредельное"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.heavens-beyond\ntype: location\nzh: 天外天\nzh_aliases: []\npinyin: Tianwaitian\npalladius: Тяньвайтянь\nru: Небеса за пределами Небес\nru_aliases: [\"Тяньвайтянь\"]\nfirst_chapter: 112\ntags: [\"космология\", \"запредельное\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/heavens-beyond.md",
+        "sha256": "ad3695c9d5d8f7b549d69f64f2af93ef951c9856a4be3089d83d54d3380307ab"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/id",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.heavens-beyond",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.heavens-beyond\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/type",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/zh",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "天外天",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"天外天\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/zh-aliases",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/pinyin",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Tianwaitian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Tianwaitian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/palladius",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Тяньвайтянь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Тяньвайтянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/ru",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Небеса за пределами Небес",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Небеса за пределами Небес\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/ru-aliases",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Тяньвайтянь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Тяньвайтянь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/first-chapter",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 112,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 112",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/attribute/tags",
+      "subject": "loc.heavens-beyond",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "космология",
+        "запредельное"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"космология\", \"запредельное\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00011",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00012",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.небеса-за-пределами-небес",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Небеса за пределами Небес (天外天)",
+      "heading": "Небеса за пределами Небес (天外天)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Небеса за пределами Небес (天外天)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00013",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.небеса-за-пределами-небес",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Небеса за пределами Небес (天外天)",
+      "heading": "Небеса за пределами Небес (天外天)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00014",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.небеса-за-пределами-небес",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Небеса за пределами Небес (天外天)",
+      "heading": "Небеса за пределами Небес (天外天)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00015",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.небеса-за-пределами-небес",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Небеса за пределами Небес (天外天)",
+      "heading": "Небеса за пределами Небес (天外天)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00016",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.небеса-за-пределами-небес",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Небеса за пределами Небес (天外天)",
+      "heading": "Небеса за пределами Небес (天外天)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 天外天 (*Tiānwài tiān*) |\n| **Тип** | Запредельные области над всеми мирами |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00017",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.небеса-за-пределами-небес",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Небеса за пределами Небес (天外天)",
+      "heading": "Небеса за пределами Небес (天外天)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00018",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00019",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `天外天` — **Небеса за пределами Небес** (вариант: *Занебесье*). Выбирать один вариант и держать его во всём тексте.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00020",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00021",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00022",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00023",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Области **над** всеми мирами — то, что лежит за [Лазурной Поднебесной](heavenly-world.md) и за [Поднебесной Необъятного Света](majestic-world.md). Здесь нет ни империй, ни академий: только те, кто вышел за пределы собственного мира.\n",
+      "links": [
+        {
+          "label": "Лазурной Поднебесной",
+          "target": "heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Поднебесной Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00024",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00025",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Само слово устроено как матрёшка: «небо за пределами неба». В переводе важно сохранять именно эту вложенность, а не превращать термин в «высшие сферы».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00026",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00027",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.кто-там-бывает",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто там бывает",
+      "heading": "Кто там бывает",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто там бывает\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00028",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.кто-там-бывает",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто там бывает",
+      "heading": "Кто там бывает",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00029",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.кто-там-бывает",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто там бывает",
+      "heading": "Кто там бывает",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Только существа высших ступеней — те, для кого мир стал слишком тесен. В романе это всегда событие, а не фон.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00030",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.кто-там-бывает",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто там бывает",
+      "heading": "Кто там бывает",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00031",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00032",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00033",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Когда текст переходит в эти области, **регистр речи меняется**: метафоры становятся короче, время — условным, а имена — титулами. Не сохранять бытовую лексику в сценах «за небесами».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00034",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00035",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00036",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Лазурная Поднебесная](heavenly-world.md) · [Поднебесная Необъятного Света](majestic-world.md)\n",
+      "links": [
+        {
+          "label": "Лазурная Поднебесная",
+          "target": "heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavens-beyond/content/00037",
+      "subject": "loc.heavens-beyond",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Ступени культивации](../cultivation/realms-overview.md)\n",
+      "links": [
+        {
+          "label": "Ступени культивации",
+          "target": "../cultivation/realms-overview.md",
+          "target_entity_id": "cult.realms-overview",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

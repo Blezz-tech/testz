@@ -1,0 +1,465 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.dilong-mountain",
+  "source_path": "wiki/locations/dilong-mountain.md",
+  "source_sha256": "f6b0b9bfb130d0ad933157a2116868830c399e340efb25aed3a386331ac7d04e",
+  "statements": [
+    {
+      "record_id": "loc.dilong-mountain/frontmatter/0001",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.dilong-mountain",
+        "type": "location",
+        "zh": "地龙山",
+        "zh_aliases": [],
+        "pinyin": "Dilong Shan",
+        "palladius": "Гора Дилун",
+        "ru": "Гора Дилун",
+        "ru_aliases": [],
+        "first_chapter": 235,
+        "tags": [
+          "гора",
+          "царство-шушуй",
+          "переправа"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.dilong-mountain\ntype: location\nzh: 地龙山\nzh_aliases: []\npinyin: Dilong Shan\npalladius: Гора Дилун\nru: Гора Дилун\nru_aliases: []\nfirst_chapter: 235\ntags: [\"гора\", \"царство-шушуй\", \"переправа\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/dilong-mountain.md",
+        "sha256": "f6b0b9bfb130d0ad933157a2116868830c399e340efb25aed3a386331ac7d04e"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/id",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.dilong-mountain",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.dilong-mountain\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/type",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/zh",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "地龙山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"地龙山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/zh-aliases",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/pinyin",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Dilong Shan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Dilong Shan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/palladius",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Гора Дилун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Гора Дилун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/ru",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Гора Дилун",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Гора Дилун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/ru-aliases",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/first-chapter",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 235,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 235",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/attribute/tags",
+      "subject": "loc.dilong-mountain",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "гора",
+        "царство-шушуй",
+        "переправа"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"гора\", \"царство-шушуй\", \"переправа\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00011",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00012",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.гора-дилун",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Гора Дилун (地龙山)",
+      "heading": "Гора Дилун (地龙山)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Гора Дилун (地龙山)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00013",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.гора-дилун",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Дилун (地龙山)",
+      "heading": "Гора Дилун (地龙山)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00014",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.гора-дилун",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Гора Дилун (地龙山)",
+      "heading": "Гора Дилун (地龙山)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00015",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.гора-дилун",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Дилун (地龙山)",
+      "heading": "Гора Дилун (地龙山)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00016",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00017",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00018",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Гора Дилун** — гора в Царстве Шушуй. Не путать с другими местами, в названии которых встречается слово «дракон».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00019",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00020",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 235\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00021",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00022",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Правитель префектуры Румян сообщает о странной не зарегистрированной властями переправе на горе. Чэнь Пинъань рассчитывает найти на ней корабль бессмертных, летающий над облаками; Сюй Юанься намеревается здесь проститься со спутниками и затем идти на юго-восток пешком.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00023",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.dilong-mountain/content/00024",
+      "subject": "loc.dilong-mountain",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На момент упоминания существование переправы не подтверждено: это лишь известие, которое правитель передал перед отъездом путешественников.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

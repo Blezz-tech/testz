@@ -1,0 +1,1363 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.luopo-mountain",
+  "source_path": "wiki/locations/luopo-mountain.md",
+  "source_sha256": "87b2a50220acc7a00a1c36a0b32c9cd877c7178cafd222c896f67f3f03453b02",
+  "statements": [
+    {
+      "record_id": "loc.luopo-mountain/frontmatter/0001",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.luopo-mountain",
+        "type": "location",
+        "zh": "落魄山",
+        "zh_aliases": [
+          "落落魄山"
+        ],
+        "pinyin": "Luopo Shan",
+        "palladius": "Лопо шань",
+        "ru": "Гора Лопо",
+        "ru_aliases": [
+          "гора Лопо",
+          "Лопошань"
+        ],
+        "first_chapter": 80,
+        "tags": [
+          "гора",
+          "дом-героя",
+          "школа",
+          "убежище"
+        ],
+        "parent_location": "loc.dragon-spring-prefecture"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.luopo-mountain\ntype: location\nzh: 落魄山\nzh_aliases: [\"落落魄山\"]\npinyin: Luopo Shan\npalladius: Лопо шань\nru: Гора Лопо\nru_aliases: [\"гора Лопо\", \"Лопошань\"]\nfirst_chapter: 80\ntags: [\"гора\", \"дом-героя\", \"школа\", \"убежище\"]\nparent_location: loc.dragon-spring-prefecture\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/luopo-mountain.md",
+        "sha256": "87b2a50220acc7a00a1c36a0b32c9cd877c7178cafd222c896f67f3f03453b02"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/id",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.luopo-mountain",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.luopo-mountain\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/type",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/zh",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "落魄山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"落魄山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/zh-aliases",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "落落魄山"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"落落魄山\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/pinyin",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Luopo Shan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Luopo Shan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/palladius",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лопо шань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лопо шань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/ru",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Гора Лопо",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Гора Лопо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/ru-aliases",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "гора Лопо",
+        "Лопошань"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"гора Лопо\", \"Лопошань\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/first-chapter",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 80,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 80",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/tags",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "гора",
+        "дом-героя",
+        "школа",
+        "убежище"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"гора\", \"дом-героя\", \"школа\", \"убежище\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/attribute/parent-location",
+      "subject": "loc.luopo-mountain",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.dragon-spring-prefecture",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.dragon-spring-prefecture\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00012",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00013",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.гора-лопо",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Гора Лопо (落魄山)",
+      "heading": "Гора Лопо (落魄山)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Гора Лопо (落魄山)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00014",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.гора-лопо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Лопо (落魄山)",
+      "heading": "Гора Лопо (落魄山)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00015",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.гора-лопо",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Гора Лопо (落魄山)",
+      "heading": "Гора Лопо (落魄山)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00016",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.гора-лопо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Лопо (落魄山)",
+      "heading": "Гора Лопо (落魄山)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00017",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.гора-лопо",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Гора Лопо (落魄山)",
+      "heading": "Гора Лопо (落魄山)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 落魄山 (*Luòpò shān*) |\n| **Тип** | Гора, купленная [Чэнь Пинъанем](../characters/chen-pingan.md) |\n| **Статус** | Дом, школа и политическая сила |\n| **Появилась** | Глава 80 |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъанем",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00018",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.гора-лопо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Лопо (落魄山)",
+      "heading": "Гора Лопо (落魄山)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00019",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00020",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `落魄` — «унылый, потерявший опору, неудачливый». **Гора Лопо** — с сохранением иронии: герой покупает «никчёмную» гору и превращает её в дом. Не переводить как «Гора Уныния»: это звучит как приговор, а название — скорее самоирония.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00021",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Титул хозяина:** `陈山主` — **хозяин горы**, а не «горный господин».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00022",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00023",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00024",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00025",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Гора, которую [Чэнь Пинъань](../characters/chen-pingan.md) купил одной из пяти после падения [грот-небес](lizhu-grotto-heaven.md), — и которая становится **домом** для десятков существ: повара-безумца, огненного питона, водяной змеи, девочки с улицы, водяного духа из далёкого озера.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "грот-небес",
+          "target": "lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00026",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00027",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Гора Лопо — не просто локация. Это ответ романа на вопрос, можно ли построить место, где людям (и нелюдям) не нужно друг друга есть.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00028",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00029",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.обитатели",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Обитатели",
+      "heading": "Обитатели",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Обитатели\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00030",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.обитатели",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Обитатели",
+      "heading": "Обитатели",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00031",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.обитатели",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Обитатели",
+      "heading": "Обитатели",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Кто | Роль |\n| :--- | :--- |\n| [Чжу Лянь](../characters/zhu-lian.md) | Повар и главная опора, «безумец боевых искусств» |\n| [Чэнь Нуаньшу](../characters/chen-nuanshu.md) | Экономка, казначей, самая надёжная |\n| [Чэнь Линцзюнь](../characters/chen-lingjun.md) | Хвастун, водяная змея |\n| [Чжоу Мили](../characters/zhou-mili.md) | Малышка-водяной дух |\n| [Пэй Цянь](../characters/pei-qian.md) | Старшая ученица |\n| [Вэй Бо](../characters/wei-bo.md) | Северный горный бог, союзник и сосед |\n",
+      "links": [
+        {
+          "label": "Чжу Лянь",
+          "target": "../characters/zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Нуаньшу",
+          "target": "../characters/chen-nuanshu.md",
+          "target_entity_id": "char.chen-nuanshu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Линцзюнь",
+          "target": "../characters/chen-lingjun.md",
+          "target_entity_id": "char.chen-lingjun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжоу Мили",
+          "target": "../characters/zhou-mili.md",
+          "target_entity_id": "char.zhou-mili",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пэй Цянь",
+          "target": "../characters/pei-qian.md",
+          "target_entity_id": "char.pei-qian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00032",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.обитатели",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Обитатели",
+      "heading": "Обитатели",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00033",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00034",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00035",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 80,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 80–84\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00036",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 80,
+        "chapter_to": 80,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 80: [Чэнь Пинъань](../characters/chen-pingan.md) выбирает Лопо по примете — птичий помёт упал на карте ровно на три знака «гора Лопо», а [старик Яо](../characters/old-man-yao.md) говаривал, что «в горах и водах есть боги». Цена невысока: [мастер Жуань](../characters/master-ruan.md) говорит, что покупка сказочно выгодна, а [старик Ян](../characters/old-man-yang.md) — что, кроме [Пиюня](piyun-mountain.md) и Горы Благовонного огня, эта вершина самая «жевательная» и что геоманты двора этого пока не видят.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "старик Яо",
+          "target": "../characters/old-man-yao.md",
+          "target_entity_id": "char.old-man-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "старик Ян",
+          "target": "../characters/old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пиюня",
+          "target": "piyun-mountain.md",
+          "target_entity_id": "loc.piyun-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00037",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 80,
+        "chapter_to": 80,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 80: условия сделки — срок в триста лет, тайный архив финансового приказа с записью наследников, продажа только с согласия трёх сил через управу [Великой Ли](../factions/great-li-empire.md).\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00038",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 83,
+        "chapter_to": 83,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 83: [Жуань Сю](../characters/ruan-xiu.md) передаёт, что к тридцати вершинам двор прикладывает по «призу», и что у Горы Божественной красоты и у Лопо приз будет наверняка; на Лопо, как и на её Лампадной террасе, двор, возможно, пожалует горного бога.\n",
+      "links": [
+        {
+          "label": "Жуань Сю",
+          "target": "../characters/ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00039",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 84,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 84: в завещании Чэнь Пинъаня гора отходит [Лю Сяньяну](../characters/liu-xianyang.md) — вместе с обязанностью держать её триста лет, если сам хозяин не вернётся.\n",
+      "links": [
+        {
+          "label": "Лю Сяньяну",
+          "target": "../characters/liu-xianyang.md",
+          "target_entity_id": "char.liu-xianyang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00040",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 80,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00041",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 471,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 470-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00042",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 471,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00043",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 471,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Гора заселяется духами и учениками; формируется её «двор».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00044",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 471,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- [Сунь Цзяшу](../characters/sun-jiashu.md) ссужает Горе Лопо триста монет Хлебных Дождей — сумму, сопоставимую с годовым бюджетом небольшой державы.\n",
+      "links": [
+        {
+          "label": "Сунь Цзяшу",
+          "target": "../characters/sun-jiashu.md",
+          "target_entity_id": "char.sun-jiashu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00045",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 471,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00046",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 471,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00047",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00048",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 661,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 660-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00049",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 661,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00050",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 661,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Молодой хозяин в отъезде, [Чжэн Дафэн](../characters/zheng-dafeng.md) отсутствует, и [Вэй Бо](../characters/wei-bo.md) прямо говорит: «главная опора Горы Лопо теперь один [Чжу Лянь](../characters/zhu-lian.md)».\n",
+      "links": [
+        {
+          "label": "Чжэн Дафэн",
+          "target": "../characters/zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Лянь",
+          "target": "../characters/zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00051",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 661,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00052",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 661,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00053",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00054",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00055",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Горы близ городка](mountains-near-town.md) · [Префектура Драконьего Родника](dragon-spring-prefecture.md)\n",
+      "links": [
+        {
+          "label": "Горы близ городка",
+          "target": "mountains-near-town.md",
+          "target_entity_id": "loc.mountains-near-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Префектура Драконьего Родника",
+          "target": "dragon-spring-prefecture.md",
+          "target_entity_id": "loc.dragon-spring-prefecture",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00056",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чжу Лянь](../characters/zhu-lian.md) · [Чэнь Нуаньшу](../characters/chen-nuanshu.md) · [Пэй Цянь](../characters/pei-qian.md)\n",
+      "links": [
+        {
+          "label": "Чжу Лянь",
+          "target": "../characters/zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Нуаньшу",
+          "target": "../characters/chen-nuanshu.md",
+          "target_entity_id": "char.chen-nuanshu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пэй Цянь",
+          "target": "../characters/pei-qian.md",
+          "target_entity_id": "char.pei-qian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00057",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Денежная система](../concepts/currency.md) · [Судьбоносная удача](../concepts/qiyun.md)\n",
+      "links": [
+        {
+          "label": "Денежная система",
+          "target": "../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Судьбоносная удача",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00058",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00059",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 192",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": 192,
+        "chapter_to": 192,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 192\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00060",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 192",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": 192,
+        "chapter_to": 192,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.luopo-mountain/content/00061",
+      "subject": "loc.luopo-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 192",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": 192,
+        "chapter_to": 192,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "После того как Ли Сишэн написал на бамбуковом доме строки и талисманы, гора за ночь осела больше чем на чи. [Вэй Бо](../characters/wei-bo.md) наблюдал это с соседней вершины.\n",
+      "links": [
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

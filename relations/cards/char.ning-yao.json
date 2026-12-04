@@ -1,0 +1,2980 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.ning-yao",
+  "source_path": "wiki/characters/ning-yao.md",
+  "source_sha256": "92684597c522f6f15b690108c72c8b2191db63af075453c6ace6055773deeec7",
+  "statements": [
+    {
+      "record_id": "char.ning-yao/frontmatter/0001",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.ning-yao",
+        "type": "character",
+        "zh": "宁姚",
+        "zh_aliases": [
+          "宁姑娘",
+          "小宁",
+          "宁小姐"
+        ],
+        "pinyin": "Ning Yao",
+        "palladius": "Нин Яо",
+        "ru": "Нин Яо",
+        "ru_aliases": [
+          "госпожа Нин"
+        ],
+        "gender": "female",
+        "first_chapter": 15,
+        "tags": [
+          "главная-героиня",
+          "меч",
+          "великая-стена"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.ning-yao\ntype: character\nzh: 宁姚\nzh_aliases: [\"宁姑娘\", \"小宁\", \"宁小姐\"]\npinyin: Ning Yao\npalladius: Нин Яо\nru: Нин Яо\nru_aliases: [\"госпожа Нин\"]\ngender: female\nfirst_chapter: 15\ntags: [\"главная-героиня\", \"меч\", \"великая-стена\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/ning-yao.md",
+        "sha256": "92684597c522f6f15b690108c72c8b2191db63af075453c6ace6055773deeec7"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/id",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.ning-yao",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.ning-yao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/type",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/zh",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "宁姚",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"宁姚\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/zh-aliases",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "宁姑娘",
+        "小宁",
+        "宁小姐"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"宁姑娘\", \"小宁\", \"宁小姐\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/pinyin",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Ning Yao",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Ning Yao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/palladius",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Нин Яо",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Нин Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/ru",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Нин Яо",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Нин Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/ru-aliases",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "госпожа Нин"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"госпожа Нин\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/gender",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/first-chapter",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 15,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 15",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/attribute/tags",
+      "subject": "char.ning-yao",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главная-героиня",
+        "меч",
+        "великая-стена"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главная-героиня\", \"меч\", \"великая-стена\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00012",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00013",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Нин Яо (宁姚)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00014",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00015",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00016",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00017",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 宁姚 (*Níng Yáo*) |\n| **Обращения** | госпожа Нин, Нин-гунцзы, «малая Нин» (только от близких) |\n| **Пол** | Женский |\n| **Род** | Нин и Яо с [Великой стены мечевой ци](../locations/sword-qi-great-wall.md) — два враждовавших рода, соединённых её именем |\n| **Первое появление** | Глава 15 |\n| **Путь** | [Культиватор меча](../cultivation/sword-cultivator.md); натальный меч — «Небесная Истина» (`天真`) |\n",
+      "links": [
+        {
+          "label": "Великой стены мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00018",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00019",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> **Подстраницы:** [Культивация](ning-yao/cultivation.md) · [История пути](ning-yao/history.md) · [Отношения](ning-yao/relationships.md)\n",
+      "links": [
+        {
+          "label": "Культивация",
+          "target": "ning-yao/cultivation.md",
+          "target_entity_id": "char.ning-yao.cultivation",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "История пути",
+          "target": "ning-yao/history.md",
+          "target_entity_id": "char.ning-yao.history",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Отношения",
+          "target": "ning-yao/relationships.md",
+          "target_entity_id": "char.ning-yao.relationships",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00020",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.нин-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Нин Яо (宁姚)",
+      "heading": "Нин Яо (宁姚)",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00021",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00022",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Нин Яо** — не изменяется по падежам (*с Нин Яо, к Нин Яо, о Нин Яо*). В разговоре допустимо *«госпожа Нин»*.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00023",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Этимология:** имя сложено из фамилий отца (Нин) и матери (Яо) — жест примирения двух враждовавших родов, живущих на [Великой стене мечевой ци](../locations/sword-qi-great-wall.md) через две улицы друг от друга.\n",
+      "links": [
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00024",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** короткая, рубленая, без обиняков. Она **не** смягчает приговоров и не повторяет дважды. Если в русском тексте у неё появляется вводное «может быть» — это ошибка переводчика.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00025",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — по имени, ровно; к старшим — уважительно, но без заискивания; к незнакомцам — на «ты» независимо от ранга (это её характерная черта).\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00026",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00027",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00028",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00029",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Нин Яо → собеседнику | Собеседник → Нин Яо | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*резко, насмешливо, но с теплом*) | на «ты» (*ровно*) | От подранка на его кровати до жениха |\n| [А-Лян](aliang.md) | на «ты» (*фамильярно, как с родным дядькой*) | на «ты» (*подшучивая*) | Её наставник в кулачном искусстве «Восемнадцать остановок» |\n| [Бай Ляньшуан](bai-lianshuang.md) | на «вы» (*бабушка Бай*) | на «ты» (*сухо, с любовью*) | Старшая опекунша после гибели родителей |\n| [Налань Есин](nalan-yexing.md) | на «вы» (*дедушка Налань*) | на «ты» (*как с внучкой*) | Второй опекун |\n| [Дун Хуафу](dong-huafu.md) | на «ты» | на «ты» | Друг детства по прозвищу «Уголёк» |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Бай Ляньшуан",
+          "target": "bai-lianshuang.md",
+          "target_entity_id": "char.bai-lianshuang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Налань Есин",
+          "target": "nalan-yexing.md",
+          "target_entity_id": "char.nalan-yexing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дун Хуафу",
+          "target": "dong-huafu.md",
+          "target_entity_id": "char.dong-huafu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00030",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00031",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00032",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00033",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Дочь двух бессмертных меча двенадцатой ступени с [Великой стены мечевой ци](../locations/sword-qi-great-wall.md), сирота, выросшая среди мечей и чужих ожиданий. В [городок](../locations/small-town.md) она попадает тяжело раненной: её выхаживает [Лу Чэнь](lu-chen.md) и оставляет на попечение [Чэнь Пинъаня](chen-pingan.md), который выкармливает её последним рисом.\n",
+      "links": [
+        {
+          "label": "Великой стены мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лу Чэнь",
+          "target": "lu-chen.md",
+          "target_entity_id": "char.lu-chen",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00034",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00035",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "К моменту их второй встречи она — общепризнанный первый гений своего поколения на Стене, и её имя произносят с той же интонацией, с какой произносят имена великих бессмертных меча.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00036",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00037",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00038",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00039",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Прямолинейная до грубости, гордая до высокомерия и при этом до щепетильности честная. Она уверена, что станет **сильнейшей** бессмертной меча под небесами — не «одной из», а именно сильнейшей, — и говорит об этом спокойно, как о погоде.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00040",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00041",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "За этой бронёй — старомодное, почти деревенское чувство справедливости: на Стене, объясняет она Чэнь Пинъаню, никого не волнует, чьи у тебя родители, — только то, сможешь ли ты победить в честном бою. Она ненавидит, когда её жалеют, и пресекает любые разговоры о смерти родителей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00042",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00043",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Оружие и реликвии\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00044",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00045",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **«Небесная Истина» (`天真`)** — её натальный летящий меч; имя означает «небесная первозданная искренность» и исчерпывающе описывает её характер.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00046",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Родовое сокровище в отметине на лбу** — дар матери, спрятанный в знаке между бровями.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00047",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Утёс Казни Драконов (`斩龙崖`)** — родовая святыня дома Нин, за которую сватались все женихи Стены.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00048",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00049",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Подробнее: [Натальный меч «Небесная Истина» и реликвии Нин Яо](../artifacts/heavenly-truths-swords.md).\n",
+      "links": [
+        {
+          "label": "Натальный меч «Небесная Истина» и реликвии Нин Яо",
+          "target": "../artifacts/heavenly-truths-swords.md",
+          "target_entity_id": "art.heavenly-truths-swords",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00050",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.оружие-и-реликвии",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Оружие и реликвии",
+      "heading": "Оружие и реликвии",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00051",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00052",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00053",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 15",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 15\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00054",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 15",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Появляется в доме Чэнь Пинъаня — чёрный халат, шляпа с вуалью, белые ножны меча и зелёные ножны сабли у пояса.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00055",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 15",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00056",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 25–28",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": 25,
+        "chapter_to": 28,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 25–28\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00057",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 25–28",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": 25,
+        "chapter_to": 25,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 25: советует Чэнь Пинъаню взять деньги Гу Цаня и объясняет, почему нельзя оставлять у мальчика чувство вины.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00058",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 25–28",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": 26,
+        "chapter_to": 26,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 26: торгуется — один мешочек за одного врага, два за двоих; признаёт, что не станет драться насмерть, и называет Чэнь Пинъаня добряком. Оценивает его как «прирождённую заготовку меча» и советует добиваться ученичества у [Жуань Цюна](master-ruan.md).\n",
+      "links": [
+        {
+          "label": "Жуань Цюна",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00059",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 25–28",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": 28,
+        "chapter_to": 28,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 28: перечисляет опаснейших приезжих — старика с [Горы Истинного Солнца](../factions/sects-compendium.md), евнуха из Суй, [Лю Чжимао](liu-zhimao.md) и улыбчивую женщину — и велит в случае стычки тянуть время.\n",
+      "links": [
+        {
+          "label": "Горы Истинного Солнца",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Чжимао",
+          "target": "liu-zhimao.md",
+          "target_entity_id": "char.liu-zhimao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00060",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 25–28",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": 25,
+        "chapter_to": 28,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00061",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 29–34",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": 29,
+        "chapter_to": 34,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 29–34\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00062",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 29–34",
+      "order": 62,
+      "chapter_scope": {
+        "chapter_from": 33,
+        "chapter_to": 33,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 33: объясняет Чэнь Пинъаню, почему вежливый сильный страшнее грубого; ругает себя за то, что не может передать ему тайное семейное учение.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00063",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 29–34",
+      "order": 63,
+      "chapter_scope": {
+        "chapter_from": 34,
+        "chapter_to": 34,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 34: советует ему поскорее уйти из городка с листом софоры; он отказывается, пока не увидит Лю Сяньяна учеником кузнеца.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00064",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 29–34",
+      "order": 64,
+      "chapter_scope": {
+        "chapter_from": 37,
+        "chapter_to": 37,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 37: оскорбляется, когда он отодвигает книгу, но прощает; читает ему предисловие «Канона Потрясающей горы» и объясняет три способа передачи знания. Её шутка «одной рукой побью сотню Чэнь Пинъаней» станет мерой силы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00065",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 29–34",
+      "order": 65,
+      "chapter_scope": {
+        "chapter_from": 38,
+        "chapter_to": 38,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 38: рассказывает о девяти пределах боевого Дао; признаётся себе, что не умеет учить, — она с рождения тело мечника-бессмертного.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00066",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 29–34",
+      "order": 66,
+      "chapter_scope": {
+        "chapter_from": 29,
+        "chapter_to": 34,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00067",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 24",
+      "order": 67,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 24,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 24\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00068",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 24",
+      "order": 68,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 24,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В застывшем городке погружается в «утробное дыхание», а её летящий меч чертит вокруг неё талисманы, стягивая к хозяйке изначальную духовную силу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00069",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 24",
+      "order": 69,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 24,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00070",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 16–53",
+      "order": 70,
+      "chapter_scope": {
+        "chapter_from": 16,
+        "chapter_to": 53,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 16–53\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00071",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 16–53",
+      "order": 71,
+      "chapter_scope": {
+        "chapter_from": 16,
+        "chapter_to": 53,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Помогает Чэнь Пинъаню противостоять [Обезьяне, Двигающей Горы](mountain-moving-ape.md).\n",
+      "links": [
+        {
+          "label": "Обезьяне, Двигающей Горы",
+          "target": "mountain-moving-ape.md",
+          "target_entity_id": "char.mountain-moving-ape",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00072",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 16–53",
+      "order": 72,
+      "chapter_scope": {
+        "chapter_from": 16,
+        "chapter_to": 53,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Уходит из городка, получив письмо с [Горы Даосюань](../locations/daoxuan-mountain.md), и уносит с собой его ножны.\n",
+      "links": [
+        {
+          "label": "Горы Даосюань",
+          "target": "../locations/daoxuan-mountain.md",
+          "target_entity_id": "loc.daoxuan-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00073",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 16–53",
+      "order": 73,
+      "chapter_scope": {
+        "chapter_from": 16,
+        "chapter_to": 53,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00074",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 253–275",
+      "order": 74,
+      "chapter_scope": {
+        "chapter_from": 253,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 253–275\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00075",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 253–275",
+      "order": 75,
+      "chapter_scope": {
+        "chapter_from": 253,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Встреча на [Великой стене мечевой ци](../locations/sword-qi-great-wall.md): Чэнь Пинъань приносит ей меч, выкованный [Жуань Цюном](master-ruan.md), и впервые признаётся в чувствах.\n",
+      "links": [
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Жуань Цюном",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00076",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 253–275",
+      "order": 76,
+      "chapter_scope": {
+        "chapter_from": 253,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00077",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 77,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 60–64\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00078",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 78,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 60,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 60: у городской стены слушает [старика Яна](old-man-yang.md) о восемнадцати знаках и от одного его слова пробивает предел.\n",
+      "links": [
+        {
+          "label": "старика Яна",
+          "target": "old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00079",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 79,
+      "chapter_scope": {
+        "chapter_from": 62,
+        "chapter_to": 62,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 62: торгуется со стариком Яном за цену лечения, называет её «грабежом на пожаре», но уступает; забирает из земли свою узкую саблю.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00080",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 80,
+      "chapter_scope": {
+        "chapter_from": 63,
+        "chapter_to": 63,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 63: говорит, что «старик Ян очень непростой», и не хочет здороваться с [Жуань Сю](ruan-xiu.md).\n",
+      "links": [
+        {
+          "label": "Жуань Сю",
+          "target": "ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00081",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 81,
+      "chapter_scope": {
+        "chapter_from": 64,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 64: живёт в доме Чэнь Пинъаня; [мастер Жуань](master-ruan.md) берётся отлить ей меч — полгода при удаче, десять лет при неудаче; отпирает чужими ключами дом [Сун Цзисиня](song-jixin.md); варит лекарство и получает горшок угольев; выторговывает у [Чэнь Дуй](chen-dui.md) два мешка монет золотой эссенции и идёт в горы, не доверяя «двум Чэням».\n",
+      "links": [
+        {
+          "label": "мастер Жуань",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисиня",
+          "target": "song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Дуй",
+          "target": "chen-dui.md",
+          "target_entity_id": "char.chen-dui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00082",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 82,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00083",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 83,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 65–69\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00084",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 84,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 65,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 65: в пути поддевает [Лю Бацяо](liu-baqiao.md) и отказывается есть с ним из одной трубки.\n",
+      "links": [
+        {
+          "label": "Лю Бацяо",
+          "target": "liu-baqiao.md",
+          "target_entity_id": "char.liu-baqiao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00085",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 85,
+      "chapter_scope": {
+        "chapter_from": 67,
+        "chapter_to": 67,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 67: у подножия горы сидит с Чэнь Пинъанем спиной к спине, бьёт его ножнами; пробует дикий плод и говорит, что он «невкусный»; рассказывает о дереве кай и о знаке скорого конфуцианского святого.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00086",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 86,
+      "chapter_scope": {
+        "chapter_from": 69,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 69: обедает с Чэнь Пинъанем у колодца; дивится, отчего [мастер Жуань](master-ruan.md) так к ней любезен, и решает, что он вряд ли разгадал её происхождение; уходит в свою мазанку.\n",
+      "links": [
+        {
+          "label": "мастер Жуань",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00087",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 87,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00088",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 88,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 570-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00089",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 89,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00090",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 90,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Становится невестой Чэнь Пинъаня по обычаям Стены; в роли свата выступает [Чэнь Цинду](chen-qingdu.md).\n",
+      "links": [
+        {
+          "label": "Чэнь Цинду",
+          "target": "chen-qingdu.md",
+          "target_entity_id": "char.chen-qingdu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00091",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 91,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Выходит за Чэнь Пинъаня, сохраняя собственную линию меча и собственную гордость.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00092",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 92,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00093",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 93,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00094",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 94,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 43,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 43: идёт с Чэнь Пинъанем к дому Лю Сяньяна; на его «о чувствах» отвечает холодно, но признаёт, что он выживет и на чужбине. Готова сама разобраться с Горой Истинного Солнца.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00095",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 95,
+      "chapter_scope": {
+        "chapter_from": 46,
+        "chapter_to": 46,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 46: возвращает Чэнь Пинъаню два мешочка монет, признаёт вину и отдаёт прижимной нож, решив идти с ним против Горы Истинного Солнца.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00096",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 96,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00097",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 97,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 50: ждёт Чэнь Пинъаня у ручья и признаёт, что без его затеи с обезьяной ничего бы не вышло.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00098",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 98,
+      "chapter_scope": {
+        "chapter_from": 51,
+        "chapter_to": 51,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 51: выходит против обезьяны одна — две атаки, саблей и мечом, отбиты предплечьем; бросает: «Раз не ценишь милости — иди как знаешь».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00099",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 99,
+      "chapter_scope": {
+        "chapter_from": 52,
+        "chapter_to": 52,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 52: в бою теряет саблю и прыгает по летающему мечу, как по ступеням, чтобы уйти в ночь; решив, что Чэнь Пинъань погиб, прикладывает пальцы к межбровью и велит старому мечу под мостом «разрубить этот мир».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00100",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 100,
+      "chapter_scope": {
+        "chapter_from": 53,
+        "chapter_to": 53,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 53: признаётся, что в отверстии межбровья у неё натальная вещь — подарок матери на десятилетие; дарит Чэнь Пинъаню пустые белые ножны: «Раз есть и ножны — далеко ли до мечника-бессмертного?»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00101",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 101,
+      "chapter_scope": {
+        "chapter_from": 54,
+        "chapter_to": 54,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 54: предупреждает Чэнь Пинъаня, что летающий меч не проходит туда, где стоит [Ма Кусюань](ma-kuxuan.md).\n",
+      "links": [
+        {
+          "label": "Ма Кусюань",
+          "target": "ma-kuxuan.md",
+          "target_entity_id": "char.ma-kuxuan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00102",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 102,
+      "chapter_scope": {
+        "chapter_from": 55,
+        "chapter_to": 55,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 55: стоит рядом во время боя с [Ма Кусюанем](ma-kuxuan.md) и подбадривает Чэнь Пинъаня, когда тот остаётся с ножом против безоружного.\n",
+      "links": [
+        {
+          "label": "Ма Кусюанем",
+          "target": "ma-kuxuan.md",
+          "target_entity_id": "char.ma-kuxuan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00103",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 103,
+      "chapter_scope": {
+        "chapter_from": 56,
+        "chapter_to": 56,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 56: «берёт в долг» три чи каменного постамента у изваяния Лингуаня и верит Чэнь Пинъаню на слово, что бодисатва кивнул; половину камня для мечей отдаёт ему.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00104",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 104,
+      "chapter_scope": {
+        "chapter_from": 58,
+        "chapter_to": 58,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 58: несёт Чэнь Пинъаня на спине и требует у [Ци Цзинчуню](qi-jingchun.md) только одного — как его спасти; ответ на вопрос о пределе не получает.\n",
+      "links": [
+        {
+          "label": "Ци Цзинчуню",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00105",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 105,
+      "chapter_scope": {
+        "chapter_from": 59,
+        "chapter_to": 59,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 59: тащит его в лавку рода Ян, бросив саблю на дороге у ручья.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00106",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 106,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00107",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 107,
+      "chapter_scope": {
+        "chapter_from": 70,
+        "chapter_to": 74,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 70–74\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00108",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 108,
+      "chapter_scope": {
+        "chapter_from": 70,
+        "chapter_to": 70,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 70: объясняет Чэнь Пинъаню, что [Личжу](../locations/lizhu-grotto-heaven.md) — самый малый из тридцати шести малых грот-небес, что выше стоят десять больших; рассказывает про сокровища-грот-небеса и называет тех, с кем у неё свои счёты.\n",
+      "links": [
+        {
+          "label": "Личжу",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00109",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 109,
+      "chapter_scope": {
+        "chapter_from": 71,
+        "chapter_to": 71,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 71: уходит из городка ещё до рассвета, получив письмо на летающем мече с [Горы Даосюань](../locations/daoxuan-mountain.md); через [Жуань Сю](ruan-xiu.md) передаёт, что белые ножны берёт на время и вернёт.\n",
+      "links": [
+        {
+          "label": "Горы Даосюань",
+          "target": "../locations/daoxuan-mountain.md",
+          "target_entity_id": "loc.daoxuan-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Жуань Сю",
+          "target": "ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00110",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 110,
+      "chapter_scope": {
+        "chapter_from": 72,
+        "chapter_to": 72,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 72: прилетает на мече против потока небесных мечей, чтобы попрощаться, и тут же уносится прочь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00111",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 70–74",
+      "order": 111,
+      "chapter_scope": {
+        "chapter_from": 70,
+        "chapter_to": 74,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00112",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 112,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00113",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 113,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь меча: [Мечник и Культиватор меча](../cultivation/sword-cultivator.md) · [Великая стена мечевой ци](../locations/sword-qi-great-wall.md)\n",
+      "links": [
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00114",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 114,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Реликвии: [Натальный меч «Небесная Истина»](../artifacts/heavenly-truths-swords.md)\n",
+      "links": [
+        {
+          "label": "Натальный меч «Небесная Истина»",
+          "target": "../artifacts/heavenly-truths-swords.md",
+          "target_entity_id": "art.heavenly-truths-swords",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00115",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 115,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Близкие: [Чэнь Пинъань](chen-pingan.md) · [А-Лян](aliang.md) · [Бай Ляньшуан](bai-lianshuang.md) · [Налань Есин](nalan-yexing.md) · [Дун Хуафу](dong-huafu.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Бай Ляньшуан",
+          "target": "bai-lianshuang.md",
+          "target_entity_id": "char.bai-lianshuang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Налань Есин",
+          "target": "nalan-yexing.md",
+          "target_entity_id": "char.nalan-yexing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дун Хуафу",
+          "target": "dong-huafu.md",
+          "target_entity_id": "char.dong-huafu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00116",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 116,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00117",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 206",
+      "heading": "Глава 206",
+      "order": 117,
+      "chapter_scope": {
+        "chapter_from": 206,
+        "chapter_to": 206,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 206\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00118",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Глава 206",
+      "order": 118,
+      "chapter_scope": {
+        "chapter_from": 206,
+        "chapter_to": 206,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00119",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 206",
+      "heading": "Глава 206",
+      "order": 119,
+      "chapter_scope": {
+        "chapter_from": 206,
+        "chapter_to": 206,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "После боя у Великой стены мечевой ци сидит с молодыми мечниками, получившими шесть клинков от А-Ляна. Она проливает вино на меч «Облачный узор» в память о погибшем Маленьком Сверчке и вспоминает Чэнь Пинъаня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00120",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Глава 206",
+      "order": 120,
+      "chapter_scope": {
+        "chapter_from": 206,
+        "chapter_to": 206,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00121",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 206",
+      "heading": "Глава 254",
+      "order": 121,
+      "chapter_scope": {
+        "chapter_from": 254,
+        "chapter_to": 254,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 254\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00122",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Глава 254",
+      "order": 122,
+      "chapter_scope": {
+        "chapter_from": 254,
+        "chapter_to": 254,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00123",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 206",
+      "heading": "Глава 254",
+      "order": 123,
+      "chapter_scope": {
+        "chapter_from": 254,
+        "chapter_to": 254,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "После очередного сражения Нин Яо пьёт с друзьями у Великой стены мечевой ци и останавливает их ссору с молодыми мечниками. Вернувшись домой, она ждёт Чэнь Пинъаня, который, согласно письму, несёт ей меч.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00124",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Глава 254",
+      "order": 124,
+      "chapter_scope": {
+        "chapter_from": 254,
+        "chapter_to": 254,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00125",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 206",
+      "heading": "Глава 271",
+      "order": 125,
+      "chapter_scope": {
+        "chapter_from": 271,
+        "chapter_to": 271,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 271\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00126",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Глава 271",
+      "order": 126,
+      "chapter_scope": {
+        "chapter_from": 271,
+        "chapter_to": 271,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00127",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 206",
+      "heading": "Глава 271",
+      "order": 127,
+      "chapter_scope": {
+        "chapter_from": 271,
+        "chapter_to": 271,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "У копий мечей родителей в [Павильоне Почитания меча](../locations/sword-reverence-pavilion.md) Чэнь узнаёт, что они пали в бою. После этого Нин Яо находит его на ступенях павильона. Их мечи — [«Чжуюй» и «Юхуан»](../artifacts/zhuyu-youhuang-swords.md).\n",
+      "links": [
+        {
+          "label": "Павильоне Почитания меча",
+          "target": "../locations/sword-reverence-pavilion.md",
+          "target_entity_id": "loc.sword-reverence-pavilion",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "«Чжуюй» и «Юхуан»",
+          "target": "../artifacts/zhuyu-youhuang-swords.md",
+          "target_entity_id": "artifact.zhuyu-youhuang-swords",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00128",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Глава 271",
+      "order": 128,
+      "chapter_scope": {
+        "chapter_from": 271,
+        "chapter_to": 271,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00129",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 206",
+      "heading": "Главы 272–274",
+      "order": 129,
+      "chapter_scope": {
+        "chapter_from": 272,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 272–274\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00130",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Главы 272–274",
+      "order": 130,
+      "chapter_scope": {
+        "chapter_from": 272,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00131",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 206",
+      "heading": "Главы 272–274",
+      "order": 131,
+      "chapter_scope": {
+        "chapter_from": 272,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чэнь признаётся Нин Яо и передаёт ей меч, но не получает ясного ответа. Вернувшись на Стену, она говорит наедине, что не равнодушна к нему. Чэнь, напротив, решает, будто она его отвергла; девушка снова возвращается на Перевёрнутую Гору. В эти главы также появляются [её родители](ning-yao-parents.md), скрывающие внешность чарами.\n",
+      "links": [
+        {
+          "label": "её родители",
+          "target": "ning-yao-parents.md",
+          "target_entity_id": "char.ning-yao-parents",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00132",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Главы 272–274",
+      "order": 132,
+      "chapter_scope": {
+        "chapter_from": 272,
+        "chapter_to": 274,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00133",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 206",
+      "heading": "Главы 275–277",
+      "order": 133,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 277,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 275–277\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00134",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Главы 275–277",
+      "order": 134,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 277,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00135",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 206",
+      "heading": "Главы 275–277",
+      "order": 135,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 277,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Старый бессмертный ненадолго переносит Чэня на Стену. Вернувшись, Нин Яо признаётся ему во взаимности; они допивают вино, встречают Цао Цы и вместе с Цзиньсу гуляют по Перевёрнутой Горе.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00136",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Главы 275–277",
+      "order": 136,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 277,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00137",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 206",
+      "heading": "Главы 278–280",
+      "order": 137,
+      "chapter_scope": {
+        "chapter_from": 278,
+        "chapter_to": 280,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 278–280\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00138",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Главы 278–280",
+      "order": 138,
+      "chapter_scope": {
+        "chapter_from": 278,
+        "chapter_to": 280,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao/content/00139",
+      "subject": "char.ning-yao",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 206",
+      "heading": "Главы 278–280",
+      "order": 139,
+      "chapter_scope": {
+        "chapter_from": 278,
+        "chapter_to": 280,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Она приводит Чэнь Пинъаня на Стену, поддерживает после трёх поражений от Цао Цы и показывает свой город издали. У семьи пытаются купить помост для рубки драконов, но Нин Яо не желает продавать.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.twelve-legged-archway",
+  "source_path": "wiki/locations/twelve-legged-archway.md",
+  "source_sha256": "c0c24ccc9b544855e224cf437d5cbe9a0520978caa162caf49b3998c16496938",
+  "statements": [
+    {
+      "record_id": "loc.twelve-legged-archway/frontmatter/0001",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.twelve-legged-archway",
+        "type": "location",
+        "zh": "十二脚牌坊楼",
+        "zh_aliases": [
+          "牌坊楼",
+          "牌坊"
+        ],
+        "pinyin": "Shi'er Jiao Paifang Lou",
+        "palladius": "Шиэр цзяо пайфан лоу",
+        "ru": "Арка на двенадцати опорах",
+        "ru_aliases": [
+          "двенадцатиногая арка"
+        ],
+        "first_chapter": 23,
+        "tags": [
+          "ориентир",
+          "городок",
+          "роды",
+          "таблицы"
+        ],
+        "parent_location": "loc.small-town"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.twelve-legged-archway\ntype: location\nzh: 十二脚牌坊楼\nzh_aliases: [\"牌坊楼\", \"牌坊\"]\npinyin: Shi'er Jiao Paifang Lou\npalladius: Шиэр цзяо пайфан лоу\nru: Арка на двенадцати опорах\nru_aliases: [\"двенадцатиногая арка\"]\nfirst_chapter: 23\ntags: [\"ориентир\", \"городок\", \"роды\", \"таблицы\"]\nparent_location: loc.small-town\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/twelve-legged-archway.md",
+        "sha256": "c0c24ccc9b544855e224cf437d5cbe9a0520978caa162caf49b3998c16496938"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/id",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.twelve-legged-archway",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.twelve-legged-archway\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/type",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/zh",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "十二脚牌坊楼",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"十二脚牌坊楼\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/zh-aliases",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "牌坊楼",
+        "牌坊"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"牌坊楼\", \"牌坊\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/pinyin",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Shi'er Jiao Paifang Lou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Shi'er Jiao Paifang Lou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/palladius",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Шиэр цзяо пайфан лоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Шиэр цзяо пайфан лоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/ru",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Арка на двенадцати опорах",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Арка на двенадцати опорах\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/ru-aliases",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "двенадцатиногая арка"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"двенадцатиногая арка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/first-chapter",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 23,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 23",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/tags",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "ориентир",
+        "городок",
+        "роды",
+        "таблицы"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"ориентир\", \"городок\", \"роды\", \"таблицы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/attribute/parent-location",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.small-town",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.small-town\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00012",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00013",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.арка-на-двенадцати-опорах",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "heading": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Арка на двенадцати опорах (十二脚牌坊楼)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00014",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.арка-на-двенадцати-опорах",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "heading": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00015",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.арка-на-двенадцати-опорах",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "heading": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Локации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00016",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.арка-на-двенадцати-опорах",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "heading": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00017",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.арка-на-двенадцати-опорах",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "heading": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 十二脚牌坊楼 (*shí'èr jiǎo páifāng lóu*) |\n| **Тип** | Парадные ворота-пайфан в [городке](small-town.md) |\n| **Первое появление** | Глава 23 |\n",
+      "links": [
+        {
+          "label": "городке",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00018",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.арка-на-двенадцати-опорах",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "heading": "Арка на двенадцати опорах (十二脚牌坊楼)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00019",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00020",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`牌坊`** — *пайфан*, парадная арка в честь добродетели или заслуг рода; по-русски — **арка** (не «ворота» и не «обелиск»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00021",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`十二脚`** — «двенадцать ног», то есть двенадцать каменных столпов; в тексте — **арка на двенадцати опорах**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00022",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Таблицы с надписями (`匾额`) — **таблицы** или **доски с надписями**, не «вывески».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00023",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00024",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00025",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00026",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Каменная арка на двенадцати столпах, поставленная в честь городка и его родов: основания столпов — девять диковинных зверей, сыновей дракона, а сверх них три стража сторон света — Белый тигр, Чёрная черепаха и Красная птица. На арке висят таблицы с конфуцианскими изречениями, в том числе «Не уступай в человеколюбии» (`当仁不让`) и «Дух пронзает созвездия» (`气冲斗牛`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00027",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00028",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Для горожан арка давно стала обыденностью: они проходят под ней не поднимая головы. Именно поэтому она служит мерилом взгляда «со стороны»: приезжие и те, кто вырос в городке и вот-вот его покинет, смотрят на неё иначе.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00029",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00030",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00031",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00032",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Глава 23",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 23,
+        "chapter_to": 23,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 23\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00033",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Глава 23",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 23,
+        "chapter_to": 23,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Мимо арки Ци Цзинчунь ведёт Чэнь Пинъаня через застывший городок.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00034",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Глава 23",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 23,
+        "chapter_to": 23,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00035",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Глава 27",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 27,
+        "chapter_to": 27,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 27\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00036",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Глава 27",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 27,
+        "chapter_to": 27,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Из окна винного дома Чжао Яо видит на арке таблицу «Не уступай в человеколюбии».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00037",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Глава 27",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 27,
+        "chapter_to": 27,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Сун Цзисинь и Чжигуй проходят под аркой; Чжигуй поднимает голову и смотрит на таблицу «Дух пронзает созвездия» — «как дряхлая старуха».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00038",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Глава 27",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 27,
+        "chapter_to": 27,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00039",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00040",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Городок](small-town.md) · [Проспект Фортуны](fortune-street.md) · [Переулок Глиняных Кувшинов](niping-alley.md)\n",
+      "links": [
+        {
+          "label": "Городок",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Проспект Фортуны",
+          "target": "fortune-street.md",
+          "target_entity_id": "loc.fortune-street",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Переулок Глиняных Кувшинов",
+          "target": "niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00041",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Сун Цзисинь](../characters/song-jixin.md) · [Чжигуй](../characters/zhigui.md) · [Чжао Яо](../characters/zhao-yao.md)\n",
+      "links": [
+        {
+          "label": "Сун Цзисинь",
+          "target": "../characters/song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжигуй",
+          "target": "../characters/zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжао Яо",
+          "target": "../characters/zhao-yao.md",
+          "target_entity_id": "char.zhao-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00042",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00043",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 195",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 195\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.twelve-legged-archway/content/00044",
+      "subject": "loc.twelve-legged-archway",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 195",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- [Старик Ян](../characters/old-man-yang.md) сообщает, что Крабовая арка — настоящая **Башня Усмирения Меча**, одна из [девяти башен-оплотов](nine-bastion-towers.md). На континенте Золотой Брони стоит её искусная подделка; изначально здесь находилась площадка вознесения.\n",
+      "links": [
+        {
+          "label": "Старик Ян",
+          "target": "../characters/old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "девяти башен-оплотов",
+          "target": "nine-bastion-towers.md",
+          "target_entity_id": "loc.nine-bastion-towers",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

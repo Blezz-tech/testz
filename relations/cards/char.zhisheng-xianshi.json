@@ -1,0 +1,843 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.zhisheng-xianshi",
+  "source_path": "wiki/characters/zhisheng-xianshi.md",
+  "source_sha256": "2c33786b19d12896653fc3858d7c05ddc7245a069557ff09d42550fbfbe96cdf",
+  "statements": [
+    {
+      "record_id": "char.zhisheng-xianshi/frontmatter/0001",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.zhisheng-xianshi",
+        "type": "character",
+        "zh": "至圣先师",
+        "zh_aliases": [],
+        "pinyin": "Zhisheng Xianshi",
+        "palladius": "Чжишэн Сяньши",
+        "ru": "Высший Святой — Первый Учитель",
+        "ru_aliases": [
+          "Высший Святой",
+          "Первый Учитель"
+        ],
+        "gender": "male",
+        "first_chapter": 11,
+        "tags": [
+          "конфуцианство",
+          "святые",
+          "титул"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.zhisheng-xianshi\"\ntype: \"character\"\nzh: \"至圣先师\"\nzh_aliases: []\npinyin: \"Zhisheng Xianshi\"\npalladius: \"Чжишэн Сяньши\"\nru: \"Высший Святой — Первый Учитель\"\nru_aliases: [\"Высший Святой\", \"Первый Учитель\"]\ngender: \"male\"\nfirst_chapter: 11\ntags: [\"конфуцианство\", \"святые\", \"титул\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/zhisheng-xianshi.md",
+        "sha256": "2c33786b19d12896653fc3858d7c05ddc7245a069557ff09d42550fbfbe96cdf"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/id",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.zhisheng-xianshi",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.zhisheng-xianshi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/type",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/zh",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "至圣先师",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"至圣先师\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/zh-aliases",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/pinyin",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhisheng Xianshi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhisheng Xianshi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/palladius",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжишэн Сяньши",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжишэн Сяньши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/ru",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Высший Святой — Первый Учитель",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Высший Святой — Первый Учитель\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/ru-aliases",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Высший Святой",
+        "Первый Учитель"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Высший Святой\", \"Первый Учитель\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/gender",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/first-chapter",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 11,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 11",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/attribute/tags",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "конфуцианство",
+        "святые",
+        "титул"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"конфуцианство\", \"святые\", \"титул\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00012",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00013",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.высший-святой-первый-учитель",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Высший Святой — Первый Учитель (至圣先师)",
+      "heading": "Высший Святой — Первый Учитель (至圣先师)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Высший Святой — Первый Учитель (至圣先师)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00014",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.высший-святой-первый-учитель",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Высший Святой — Первый Учитель (至圣先师)",
+      "heading": "Высший Святой — Первый Учитель (至圣先师)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00015",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.высший-святой-первый-учитель",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Высший Святой — Первый Учитель (至圣先师)",
+      "heading": "Высший Святой — Первый Учитель (至圣先师)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00016",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.высший-святой-первый-учитель",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Высший Святой — Первый Учитель (至圣先师)",
+      "heading": "Высший Святой — Первый Учитель (至圣先师)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00017",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.высший-святой-первый-учитель",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Высший Святой — Первый Учитель (至圣先师)",
+      "heading": "Высший Святой — Первый Учитель (至圣先师)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | `至圣先师` |\n| **Пиньинь / Палладий** | Zhisheng Xianshi / Чжишэн Сяньши |\n| **Пол** | Мужской |\n| **Первое упоминание в корпусе** | Глава 11 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00018",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.высший-святой-первый-учитель",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Высший Святой — Первый Учитель (至圣先师)",
+      "heading": "Высший Святой — Первый Учитель (至圣先师)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00019",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00020",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00021",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Это **почётный титул**, а не личное имя: в основном тексте — **Высший Святой — Первый Учитель**; не заменять одним словом «Конфуций», если роман говорит титулом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00022",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00023",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00024",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00025",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Первый из конфуцианских святых, о котором говорят как о высшем учителе. В главе 11 его упоминают в разговоре о границах нравственных запретов; позднее становится ясно, что это не отвлечённая легенда, а действующее лицо мироустройства.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00026",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00027",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст и границы знания\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00028",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00029",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Точное сочетание `至圣先师` встречается уже в главе 11. Соседние фрагменты книги различают Высшего Святого, Святого Ритуала и Второго Святого — не сводите их к одному персонажу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00030",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00031",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00032",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00033",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "В главе 849 Чэнь Пинъань рассказывает о личной встрече с Высшим Святым. Эту встречу и связанные с нею решения держать за спойлерной границей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00034",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00035",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00036",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00037",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00038",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00039",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Конфуцианство](../cultivation/confucianism.md)\n",
+      "links": [
+        {
+          "label": "Конфуцианство",
+          "target": "../cultivation/confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00040",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Святой Ритуала](li-sheng.md)\n",
+      "links": [
+        {
+          "label": "Святой Ритуала",
+          "target": "li-sheng.md",
+          "target_entity_id": "char.li-sheng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00041",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Святой Словесности](scholarly-sage.md)\n",
+      "links": [
+        {
+          "label": "Святой Словесности",
+          "target": "scholarly-sage.md",
+          "target_entity_id": "char.scholarly-sage",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhisheng-xianshi/content/00042",
+      "subject": "char.zhisheng-xianshi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Три учения](../cultivation/three-teachings.md)\n",
+      "links": [
+        {
+          "label": "Три учения",
+          "target": "../cultivation/three-teachings.md",
+          "target_entity_id": "cult.three-teachings",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

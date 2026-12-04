@@ -1,0 +1,999 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.blind-daoist",
+  "source_path": "wiki/characters/blind-daoist.md",
+  "source_sha256": "d7356531c182136e84d94fe27448c141682ff7ba575ada53264a03f85d943a95",
+  "statements": [
+    {
+      "record_id": "char.blind-daoist/frontmatter/0001",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.blind-daoist",
+        "type": "character",
+        "zh": "目盲老道",
+        "zh_aliases": [
+          "目盲道人",
+          "老道人",
+          "牛鼻子老道",
+          "徐莹震",
+          "玄谷子"
+        ],
+        "pinyin": "Mumang laodao",
+        "palladius": "Ман лаодао",
+        "ru": "Слепой даос",
+        "ru_aliases": [
+          "слепой старик",
+          "даос с бычьим носом"
+        ],
+        "gender": "male",
+        "first_chapter": 122,
+        "tags": [
+          "даос",
+          "бродяга",
+          "громовое-искусство",
+          "жестокость"
+        ],
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.blind-daoist\ntype: character\nzh: 目盲老道\nzh_aliases: [\"目盲道人\", \"老道人\", \"牛鼻子老道\", \"徐莹震\", \"玄谷子\"]\npinyin: Mumang laodao\npalladius: Ман лаодао\nru: Слепой даос\nru_aliases: [\"слепой старик\", \"даос с бычьим носом\"]\ngender: male\nfirst_chapter: 122\ntags: [\"даос\", \"бродяга\", \"громовое-искусство\", \"жестокость\"]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/blind-daoist.md",
+        "sha256": "d7356531c182136e84d94fe27448c141682ff7ba575ada53264a03f85d943a95"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/id",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.blind-daoist",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.blind-daoist\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/type",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/zh",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "目盲老道",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"目盲老道\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/zh-aliases",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "目盲道人",
+        "老道人",
+        "牛鼻子老道",
+        "徐莹震",
+        "玄谷子"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"目盲道人\", \"老道人\", \"牛鼻子老道\", \"徐莹震\", \"玄谷子\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/pinyin",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Mumang laodao",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Mumang laodao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/palladius",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ман лаодао",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ман лаодао\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/ru",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Слепой даос",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Слепой даос\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/ru-aliases",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "слепой старик",
+        "даос с бычьим носом"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"слепой старик\", \"даос с бычьим носом\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/gender",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/first-chapter",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 122,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 122",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/tags",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даос",
+        "бродяга",
+        "громовое-искусство",
+        "жестокость"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даос\", \"бродяга\", \"громовое-искусство\", \"жестокость\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/attribute/needs-endnote",
+      "subject": "char.blind-daoist",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00013",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00014",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.слепой-даос",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Слепой даос (目盲老道)",
+      "heading": "Слепой даос (目盲老道)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Слепой даос (目盲老道)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00015",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.слепой-даос",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Слепой даос (目盲老道)",
+      "heading": "Слепой даос (目盲老道)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00016",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.слепой-даос",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Слепой даос (目盲老道)",
+      "heading": "Слепой даос (目盲老道)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00017",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.слепой-даос",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Слепой даос (目盲老道)",
+      "heading": "Слепой даос (目盲老道)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00018",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.слепой-даос",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Слепой даос (目盲老道)",
+      "heading": "Слепой даос (目盲老道)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 目盲老道 (*Mùmáng lǎodào*) — «слепой старый даос» |\n| **Пол** | Мужской |\n| **Статус** | Бродячий вольный практик; слеп от расплаты за неполное [громовое искусство](../cultivation/thunder-magic.md) |\n| **Ученики** | [Цзюэр](jiu-er.md) (圆脸小姑娘) и хромой юноша (小跛子) |\n| **Имя и школа** | Мирское имя Сюй Инчжэнь (`徐莹震`), даосское имя Сюаньгу-цзы (`玄谷子`); обитель Поиска истины (`求真观`) в державе Наньцзянь — не истинная передача, а «похожая видом» линия пяти громов из печени и жёлчного пузыря |\n| **Первое появление** | Глава 122 |\n",
+      "links": [
+        {
+          "label": "громовое искусство",
+          "target": "../cultivation/thunder-magic.md",
+          "target_entity_id": "cultivation.thunder-magic",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цзюэр",
+          "target": "jiu-er.md",
+          "target_entity_id": "char.jiu-er",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00019",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.слепой-даос",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Слепой даос (目盲老道)",
+      "heading": "Слепой даос (目盲老道)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00020",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00021",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **слепой даос**, **старый даос**, в его собственных устах — **бедный даос** (`贫道`). В насмешку от других — **даос с бычьим носом** (`牛鼻子`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00022",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** хвастливая, с присловьями, с внезапными переходами от елея к ярости; величает себя «бедным даосом», а нечисть — «мелкими тварями». С учениками — то ласково, то кулаком.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00023",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** его «сердечное око» (`心眼`) и полная слепота — не приём, а цена ремесла; и то, и другое надо пояснять один раз, при первом появлении.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00024",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00025",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00026",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Даос-бродяга с мечом из персикового дерева, стягом «Изгоняю бесов, ловлю чертей, истребляю демонов, храню Путь» и компасом на четыре слоя. Ходит по свету, за плату «вершит справедливость небес» и горько жалуется, что заказчики не платят. Держит при себе двух детей: круглолицую Цзюэр, чью кровь тратит на киноварь для талисманов, и хромого юношу, в которого впускает знаки со стяга.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00027",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00028",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00029",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Хвастун, скряга и трус до первого удара — и всё же не окончательный злодей: жалеет детей по-своему, кормит и поучает. Его «охота на нечисть» в горах Вышитого Цветка оборачивается катастрофой: он сам полез на [госпожу Чу](lady-chu.md) и был раздавлен, как букашка.\n",
+      "links": [
+        {
+          "label": "госпожу Чу",
+          "target": "lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00030",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00031",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00032",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00033",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Главы 122–124",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 122–124\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00034",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 122–124",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В горах на юге уезда Ваньпин чует дыхание нечисти, полмесяца ищет её логово.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00035",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 122–124",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Встречает отряд [Чэнь Пинъаня](chen-pingan.md): предрекает «кровопролитие позади и настоящую беду впереди» — и не понимает, отчего его обычная наглая манера не сработала.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00036",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 122–124",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Выманивает демона, выжигает мелкую нечисть громом, а затем встречает призрачную невесту — и проигрывает вчистую.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00037",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 122–124",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В 124, спасённый и унесённый, притворяется мёртвым, потом бьёт себя по щекам и оплакивает собственную глупость.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00038",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Главы 122–124",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00039",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Главы 125–129",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 125,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 125–129\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00040",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 125–129",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 125,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В 125–126 подбивает отряд идти дальше вместе и объясняет, почему его громовое искусство не ровня настоящему: у него нет ни истинной передачи, ни чистых пяти органов — только печень и жёлчный пузырь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00041",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 125–129",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 125,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В 129 дарит Чэнь Пинъаню родовой «Свиток обыска гор» и рассказывает, как живут практики с кривых троп: без связей, без заказчиков, вечно в убытке.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00042",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Главы 125–129",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 125,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00043",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Глава 130",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 130,
+        "chapter_to": 130,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 130\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00044",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Глава 130",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 130,
+        "chapter_to": 130,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- С даосским именем Сюаньгу-цзы (`玄谷子`) всю дорогу молчит, и девчушке [Цзюэр](jiu-er.md) это даже непривычно. Хромому юноше возвращает гладкий камешек змеиной желчи: «Хромой, это твой удел. Наставник его не отнимет; а отниму — выйдет только хуже». Объясняет, что Чэнь Пинъань велел слать письмо в уезд Драконьего Родника через почтовую станцию не зря: явись они в лавки «Тайсуй» и «Травяной побег» — и камень из рук достал бы он, а не юноша.\n",
+      "links": [
+        {
+          "label": "Цзюэр",
+          "target": "jiu-er.md",
+          "target_entity_id": "char.jiu-er",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00045",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Глава 130",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 130,
+        "chapter_to": 130,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00046",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00047",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Умение: [Громовое искусство](../cultivation/thunder-magic.md) · [Талисман прорыва преград](../artifacts/barrier-breaking-talisman.md)\n",
+      "links": [
+        {
+          "label": "Громовое искусство",
+          "target": "../cultivation/thunder-magic.md",
+          "target_entity_id": "cultivation.thunder-magic",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Талисман прорыва преград",
+          "target": "../artifacts/barrier-breaking-talisman.md",
+          "target_entity_id": "art.barrier-breaking-talisman",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.blind-daoist/content/00048",
+      "subject": "char.blind-daoist",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Цзюэр](jiu-er.md) · [Госпожа Чу](lady-chu.md) · [Линь Шоуи](lin-shouyi.md)\n",
+      "links": [
+        {
+          "label": "Цзюэр",
+          "target": "jiu-er.md",
+          "target_entity_id": "char.jiu-er",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Госпожа Чу",
+          "target": "lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Линь Шоуи",
+          "target": "lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

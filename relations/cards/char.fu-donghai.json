@@ -1,0 +1,573 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.fu-donghai",
+  "source_path": "wiki/characters/fu-donghai.md",
+  "source_sha256": "6e973173e140502d15f396d89e9e659a54a7631c9ec1532716a4c5e185f27524",
+  "statements": [
+    {
+      "record_id": "char.fu-donghai/frontmatter/0001",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.fu-donghai",
+        "type": "character",
+        "zh": "苻东海",
+        "zh_aliases": [],
+        "pinyin": "Fu Donghai",
+        "palladius": "Фу Дунхай",
+        "ru": "Фу Дунхай",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 255,
+        "tags": [
+          "старый-драконий-город",
+          "главы-254-256"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.fu-donghai\"\ntype: \"character\"\nzh: \"苻东海\"\nzh_aliases: []\npinyin: \"Fu Donghai\"\npalladius: \"Фу Дунхай\"\nru: \"Фу Дунхай\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 255\ntags: [\"старый-драконий-город\", \"главы-254-256\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/fu-donghai.md",
+        "sha256": "6e973173e140502d15f396d89e9e659a54a7631c9ec1532716a4c5e185f27524"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/id",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.fu-donghai",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.fu-donghai\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/type",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/zh",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "苻东海",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"苻东海\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/zh-aliases",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/pinyin",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fu Donghai",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fu Donghai\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/palladius",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фу Дунхай",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фу Дунхай\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/ru",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Фу Дунхай",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Фу Дунхай\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/ru-aliases",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/gender",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/first-chapter",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 255,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 255",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/attribute/tags",
+      "subject": "char.fu-donghai",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "старый-драконий-город",
+        "главы-254-256"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"старый-драконий-город\", \"главы-254-256\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00012",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00013",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.фу-дунхай",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Фу Дунхай (苻东海)",
+      "heading": "Фу Дунхай (苻东海)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Фу Дунхай (苻东海)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00014",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.фу-дунхай",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фу Дунхай (苻东海)",
+      "heading": "Фу Дунхай (苻东海)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00015",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.фу-дунхай",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Фу Дунхай (苻东海)",
+      "heading": "Фу Дунхай (苻东海)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00016",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.фу-дунхай",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фу Дунхай (苻东海)",
+      "heading": "Фу Дунхай (苻东海)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00017",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00018",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00019",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Фу Дунхай** — старший сын Фу Ци и претендент на драконий халат.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00020",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00021",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00022",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00023",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мастер Золотого ядра, опытный в бою и сопровождении корабля к Перевёрнутой Горе. Около ста лет он занимался отношениями рода Фу с Северным Цзюйлу и пытался переманить одного из хранителей усадьбы Суней. Наряду с сестрой Фу Чуньхуа и младшим братом Фу Наньхуа он участвует в борьбе за наследование рода.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00024",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00025",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00026",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00027",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Фу Ци](fu-qi.md) · [Фу Чуньхуа](fu-chunhua.md) · [Сунь Цзяшу](sun-jiashu.md)\n",
+      "links": [
+        {
+          "label": "Фу Ци",
+          "target": "fu-qi.md",
+          "target_entity_id": "char.fu-qi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Фу Чуньхуа",
+          "target": "fu-chunhua.md",
+          "target_entity_id": "char.fu-chunhua",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сунь Цзяшу",
+          "target": "sun-jiashu.md",
+          "target_entity_id": "char.sun-jiashu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00028",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fu-donghai/content/00029",
+      "subject": "char.fu-donghai",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В споре с Фу Наньхуа его сестра учитывает возможные последствия для семейных союзов и для его переговоров с хранителем Суней.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

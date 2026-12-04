@@ -1,0 +1,851 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.fortune-street",
+  "source_path": "wiki/locations/fortune-street.md",
+  "source_sha256": "10217edfd3d48c1759ee8dbb9428fc5bfd382fe085de0f34fa3fb468a3a0f82f",
+  "statements": [
+    {
+      "record_id": "loc.fortune-street/frontmatter/0001",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.fortune-street",
+        "type": "location",
+        "zh": "福禄街",
+        "zh_aliases": [
+          "福鹿街"
+        ],
+        "pinyin": "Fulu Jie",
+        "palladius": "Фулу цзе",
+        "ru": "Проспект Фортуны",
+        "ru_aliases": [
+          "улица Фортуны",
+          "Фулуцзе"
+        ],
+        "first_chapter": 5,
+        "tags": [
+          "улица",
+          "богатство",
+          "четыре-рода"
+        ],
+        "parent_location": "loc.small-town"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.fortune-street\ntype: location\nzh: 福禄街\nzh_aliases: [\"福鹿街\"]\npinyin: Fulu Jie\npalladius: Фулу цзе\nru: Проспект Фортуны\nru_aliases: [\"улица Фортуны\", \"Фулуцзе\"]\nfirst_chapter: 5\ntags: [\"улица\", \"богатство\", \"четыре-рода\"]\nparent_location: loc.small-town\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/fortune-street.md",
+        "sha256": "10217edfd3d48c1759ee8dbb9428fc5bfd382fe085de0f34fa3fb468a3a0f82f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/id",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.fortune-street",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.fortune-street\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/type",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/zh",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "福禄街",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"福禄街\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/zh-aliases",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "福鹿街"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"福鹿街\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/pinyin",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fulu Jie",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fulu Jie\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/palladius",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фулу цзе",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фулу цзе\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/ru",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Проспект Фортуны",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Проспект Фортуны\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/ru-aliases",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "улица Фортуны",
+        "Фулуцзе"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"улица Фортуны\", \"Фулуцзе\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/first-chapter",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 5,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 5",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/tags",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "улица",
+        "богатство",
+        "четыре-рода"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"улица\", \"богатство\", \"четыре-рода\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/attribute/parent-location",
+      "subject": "loc.fortune-street",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.small-town",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.small-town\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00012",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00013",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.проспект-фортуны",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Проспект Фортуны (福禄街)",
+      "heading": "Проспект Фортуны (福禄街)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Проспект Фортуны (福禄街)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00014",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.проспект-фортуны",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Проспект Фортуны (福禄街)",
+      "heading": "Проспект Фортуны (福禄街)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00015",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.проспект-фортуны",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Проспект Фортуны (福禄街)",
+      "heading": "Проспект Фортуны (福禄街)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00016",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.проспект-фортуны",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Проспект Фортуны (福禄街)",
+      "heading": "Проспект Фортуны (福禄街)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00017",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.проспект-фортуны",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Проспект Фортуны (福禄街)",
+      "heading": "Проспект Фортуны (福禄街)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 福禄街 (*Fúlù jiē*) |\n| **Тип** | Улица |\n| **Кто живёт** | Роды Лу, Ли, Чжао, Сун |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00018",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.проспект-фортуны",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Проспект Фортуны (福禄街)",
+      "heading": "Проспект Фортуны (福禄街)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00019",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00020",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `福禄街` — **Проспект Фортуны**. `福禄` — «счастье и достаток», стандартная благопожелательная пара иероглифов; «Проспект Фортуны» передаёт и смысл, и социальный контраст с бедными переулками.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00021",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Вариант написания:** в исходниках глав 3–4 встречается `福鹿街`; передавать тем же каноническим названием — **Проспект Фортуны**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00022",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00023",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00024",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00025",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Улица богатых усадеб в [городке](small-town.md), где стоят дома четырёх великих родов — **Лу, Ли, Чжао и Сун**. Здесь каменные стены, привратники, слуги и запах достатка; отсюда видно, насколько беден [Переулок Глиняных Кувшинов](niping-alley.md).\n",
+      "links": [
+        {
+          "label": "городке",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Переулок Глиняных Кувшинов",
+          "target": "niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00026",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00027",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Отсюда родом [Ли Баопин](../characters/li-baoping.md), [Ли Хуай](../characters/li-huai.md), [Ли Сишэн](../characters/li-xisheng.md), [Ли Баочжэнь](../characters/li-baozhen.md), [Чжао Яо](../characters/zhao-yao.md), [Сун Цзисинь](../characters/song-jixin.md).\n",
+      "links": [
+        {
+          "label": "Ли Баопин",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Хуай",
+          "target": "../characters/li-huai.md",
+          "target_entity_id": "char.li-huai",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Сишэн",
+          "target": "../characters/li-xisheng.md",
+          "target_entity_id": "char.li-xisheng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баочжэнь",
+          "target": "../characters/li-baozhen.md",
+          "target_entity_id": "char.li-baozhen",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжао Яо",
+          "target": "../characters/zhao-yao.md",
+          "target_entity_id": "char.zhao-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисинь",
+          "target": "../characters/song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00028",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00029",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.четыре-рода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Четыре рода",
+      "heading": "Четыре рода",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Четыре рода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00030",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.четыре-рода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Четыре рода",
+      "heading": "Четыре рода",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00031",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.четыре-рода",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Четыре рода",
+      "heading": "Четыре рода",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Род | Положение |\n| :--- | :--- |\n| **Лу** | Глава «четырёх фамилий» внутри городка — и самый слабый за его пределами: держава Лу, на которую они ставили, уничтожена [Великой Ли](../factions/great-li-empire.md) |\n| **Ли** | Богатый и осторожный род; дал [Ли Баопин](../characters/li-baoping.md) и её братьев |\n| **Чжао** | Держит богатство в тайне, гордится учёностью |\n| **Сун** | Императорский род: [Сун Цзисинь](../characters/song-jixin.md) — его отпрыск |\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баопин",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисинь",
+          "target": "../characters/song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00032",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.четыре-рода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Четыре рода",
+      "heading": "Четыре рода",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00033",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00034",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00035",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "`福禄` не переводить как «богатство и чины» в названии улицы. Устойчивое **«Проспект Фортуны»** работает лучше и не выбивается из ряда «Переулок Глиняных Кувшинов — Проспект Фортуны».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00036",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00037",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00038",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Городок](small-town.md) · [Переулок Глиняных Кувшинов](niping-alley.md)\n",
+      "links": [
+        {
+          "label": "Городок",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Переулок Глиняных Кувшинов",
+          "target": "niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fortune-street/content/00039",
+      "subject": "loc.fortune-street",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Кланы и великие роды](../factions/clans-compendium.md) · [Род Чэнь](../factions/chen-clan.md)\n",
+      "links": [
+        {
+          "label": "Кланы и великие роды",
+          "target": "../factions/clans-compendium.md",
+          "target_entity_id": "fac.clans-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Род Чэнь",
+          "target": "../factions/chen-clan.md",
+          "target_entity_id": "fac.chen-clan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

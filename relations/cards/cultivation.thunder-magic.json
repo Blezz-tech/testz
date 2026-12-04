@@ -1,0 +1,791 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "cultivation.thunder-magic",
+  "source_path": "wiki/cultivation/thunder-magic.md",
+  "source_sha256": "1a7c160883434f1f199d75e7cbe0fe6a0362bef9dbfdf9a7f1e0f77a701b062a",
+  "statements": [
+    {
+      "record_id": "cultivation.thunder-magic/frontmatter/0001",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "cultivation.thunder-magic",
+        "type": "cultivation",
+        "zh": "雷法",
+        "zh_aliases": [
+          "五雷正法",
+          "五雷轰顶"
+        ],
+        "pinyin": "Leifa",
+        "palladius": "Лэйфа",
+        "ru": "Громовое искусство",
+        "ru_aliases": [
+          "громовое искусство",
+          "истинный закон пяти громов",
+          "удар пяти громов"
+        ],
+        "branch": "daoshu",
+        "first_chapter": 122,
+        "tags": [
+          "даосизм",
+          "гром",
+          "талисманы",
+          "расплата"
+        ],
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: cultivation.thunder-magic\ntype: cultivation\nzh: 雷法\nzh_aliases: [\"五雷正法\", \"五雷轰顶\"]\npinyin: Leifa\npalladius: Лэйфа\nru: Громовое искусство\nru_aliases: [\"громовое искусство\", \"истинный закон пяти громов\", \"удар пяти громов\"]\nbranch: daoshu\nfirst_chapter: 122\ntags: [\"даосизм\", \"гром\", \"талисманы\", \"расплата\"]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/cultivation/thunder-magic.md",
+        "sha256": "1a7c160883434f1f199d75e7cbe0fe6a0362bef9dbfdf9a7f1e0f77a701b062a"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/id",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "cultivation.thunder-magic",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"cultivation.thunder-magic\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/type",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "cultivation",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"cultivation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/zh",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "雷法",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"雷法\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/zh-aliases",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "五雷正法",
+        "五雷轰顶"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"五雷正法\", \"五雷轰顶\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/pinyin",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Leifa",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Leifa\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/palladius",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лэйфа",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лэйфа\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/ru",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Громовое искусство",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Громовое искусство\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/ru-aliases",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "громовое искусство",
+        "истинный закон пяти громов",
+        "удар пяти громов"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"громовое искусство\", \"истинный закон пяти громов\", \"удар пяти громов\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/branch",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.branch",
+      "kind": "entity_attribute",
+      "field": "branch",
+      "value": "daoshu",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "branch: \"daoshu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/first-chapter",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 122,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 122",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/tags",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даосизм",
+        "гром",
+        "талисманы",
+        "расплата"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даосизм\", \"гром\", \"талисманы\", \"расплата\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/attribute/needs-endnote",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00013",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00014",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.громовое-искусство",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Громовое искусство (雷法)",
+      "heading": "Громовое искусство (雷法)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Громовое искусство (雷法)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00015",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.громовое-искусство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Громовое искусство (雷法)",
+      "heading": "Громовое искусство (雷法)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00016",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.громовое-искусство",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Громовое искусство (雷法)",
+      "heading": "Громовое искусство (雷法)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Культивация](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Культивация",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00017",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.громовое-искусство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Громовое искусство (雷法)",
+      "heading": "Громовое искусство (雷法)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00018",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.громовое-искусство",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Громовое искусство (雷法)",
+      "heading": "Громовое искусство (雷法)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Громовое искусство** (`雷法`, *лэйфа*) — даосское боевое искусство, тысячу лет стоящее на первом месте среди десяти тысяч даосских способов: удар, вызываемый с ладони или с неба, бьёт по иньским тварям, бесам и оборотням как свет солнца по плесени. Высшая и самая каноническая его форма — **истинный закон пяти громов** (`五雷正法`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00019",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.громовое-искусство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Громовое искусство (雷法)",
+      "heading": "Громовое искусство (雷法)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00020",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00021",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`雷法` → громовое искусство** (в тексте — «громовое искусство», «громовой удар»; не «магия молний»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00022",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`五雷正法` → истинный закон пяти громов** — с пояснением в сноске: пять громов = пять стихий/пять направлений удара.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00023",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`五雷轰顶` → удар пяти громов по макушке**: и казнь, и поговорка о внезапной каре.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00024",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`雷法` в устах даоса не хвалится силой, а звучит как служба:** он «вершит справедливость небес», а не «показывает приём».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00025",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00026",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.как-это-работает-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Как это работает в романе",
+      "heading": "Как это работает в романе",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Как это работает в романе\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00027",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.как-это-работает-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как это работает в романе",
+      "heading": "Как это работает в романе",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "1. **Удар с ладони.** Мастер чертит талисман на ладони (в главе 122 — киноварью из крови ученицы) и «выбрасывает» его; каждая черта вспыхивает золотом, в ладони рокочет гром, а сгусток золота накрывает цель сетью.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00028",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.как-это-работает-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как это работает в романе",
+      "heading": "Как это работает в романе",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "2. **Удар с неба.** После полного заклятия и «небесной поступи» сверху бьёт белый гром толщиной в ведро; в ненастье он виден за несколько ли.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00029",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.как-это-работает-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как это работает в романе",
+      "heading": "Как это работает в романе",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "3. **Расплата.** Истинный закон пяти громов на [Материке Драгоценного Сосуда](../locations/eastern-treasured-vial-continent.md) усвоен лишь в считаных даосских школах. У неполных линий школа неполна — «похоже видом, но без духа» — каждый удар отдаётся в самого мастера: год за годом жизненные силы иссякают, и это становится источником ранней смерти. Слепота [слепого даоса](../characters/blind-daoist.md) из глав 122–124, возможно, именно от этого.\n",
+      "links": [
+        {
+          "label": "Материке Драгоценного Сосуда",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "слепого даоса",
+          "target": "../characters/blind-daoist.md",
+          "target_entity_id": "char.blind-daoist",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00030",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.как-это-работает-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как это работает в романе",
+      "heading": "Как это работает в романе",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "4. **Противник.** Громовое искусство грозно против нечисти, но против великого демона вроде [госпожи Чу](../characters/lady-chu.md) его мало: она раскрывает масляный зонт и держит удары зонтом, как дождём.\n",
+      "links": [
+        {
+          "label": "госпожи Чу",
+          "target": "../characters/lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00031",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.как-это-работает-в-романе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Как это работает в романе",
+      "heading": "Как это работает в романе",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00032",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Где встречается\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00033",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00034",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Глава | Контекст |\n| :--- | :--- |\n| 122 | Слепой даос выжигает мелкую нечисть, похваляясь «неизмеримыми заслугами»; попутно объясняется цена неполной школы. |\n| 123 | Против госпожи Чу гром бьёт впустую; даос читает полное заклятие «Выдох — облака и дождь, смех — гром и молния». |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00035",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00036",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00037",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Учение: [Даосизм](daoism.md) · Талисманы: [Талисман прорыва преград](../artifacts/barrier-breaking-talisman.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Талисман прорыва преград",
+          "target": "../artifacts/barrier-breaking-talisman.md",
+          "target_entity_id": "art.barrier-breaking-talisman",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cultivation.thunder-magic/content/00038",
+      "subject": "cultivation.thunder-magic",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Прочее: [Путь культиваторов ци](qi-refinement.md) · [«Книга звона над облаками»](../artifacts/cloud-ringing-book.md)\n",
+      "links": [
+        {
+          "label": "Путь культиваторов ци",
+          "target": "qi-refinement.md",
+          "target_entity_id": "cult.qi-refinement",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "«Книга звона над облаками»",
+          "target": "../artifacts/cloud-ringing-book.md",
+          "target_entity_id": "art.cloud-ringing-book",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

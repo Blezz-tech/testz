@@ -1,0 +1,618 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.snowy-continent",
+  "source_path": "wiki/locations/snowy-continent.md",
+  "source_sha256": "3574045340460c66eca9cd7949f8c4c9c3d9e247b02a77de1e70226af1cf0620",
+  "statements": [
+    {
+      "record_id": "loc.snowy-continent/frontmatter/0001",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.snowy-continent",
+        "type": "location",
+        "zh": "皑皑洲",
+        "zh_aliases": [],
+        "pinyin": "Aiai Zhou",
+        "palladius": "Айай чжоу",
+        "ru": "Материк Белых Снегов",
+        "ru_aliases": [
+          "Айай"
+        ],
+        "first_chapter": 210,
+        "tags": [
+          "материк",
+          "север",
+          "снег"
+        ],
+        "parent_location": "loc.majestic-world"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.snowy-continent\ntype: location\nzh: 皑皑洲\nzh_aliases: []\npinyin: Aiai Zhou\npalladius: Айай чжоу\nru: Материк Белых Снегов\nru_aliases: [\"Айай\"]\nfirst_chapter: 210\ntags: [\"материк\", \"север\", \"снег\"]\nparent_location: loc.majestic-world\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/snowy-continent.md",
+        "sha256": "3574045340460c66eca9cd7949f8c4c9c3d9e247b02a77de1e70226af1cf0620"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/id",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.snowy-continent",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.snowy-continent\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/type",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/zh",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "皑皑洲",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"皑皑洲\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/zh-aliases",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/pinyin",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Aiai Zhou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Aiai Zhou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/palladius",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Айай чжоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Айай чжоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/ru",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Материк Белых Снегов",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Материк Белых Снегов\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/ru-aliases",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Айай"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Айай\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/first-chapter",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 210,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 210",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/tags",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "материк",
+        "север",
+        "снег"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"материк\", \"север\", \"снег\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/attribute/parent-location",
+      "subject": "loc.snowy-continent",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.majestic-world",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.majestic-world\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00012",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00013",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.материк-белых-снегов",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Материк Белых Снегов (皑皑洲)",
+      "heading": "Материк Белых Снегов (皑皑洲)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Материк Белых Снегов (皑皑洲)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00014",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.материк-белых-снегов",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Материк Белых Снегов (皑皑洲)",
+      "heading": "Материк Белых Снегов (皑皑洲)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00015",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.материк-белых-снегов",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Материк Белых Снегов (皑皑洲)",
+      "heading": "Материк Белых Снегов (皑皑洲)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00016",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.материк-белых-снегов",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Материк Белых Снегов (皑皑洲)",
+      "heading": "Материк Белых Снегов (皑皑洲)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00017",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.материк-белых-снегов",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Материк Белых Снегов (皑皑洲)",
+      "heading": "Материк Белых Снегов (皑皑洲)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 皑皑洲 (*Ái'ái zhōu*) |\n| **Тип** | Материк |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00018",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.материк-белых-снегов",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Материк Белых Снегов (皑皑洲)",
+      "heading": "Материк Белых Снегов (皑皑洲)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00019",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00020",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `皑皑洲` — **Материк Белых Снегов**. `皑皑` — «белоснежный, сверкающий»; повтор иероглифа передаётся усилительным «белых-белых», но в названии достаточно «Белых Снегов».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00021",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00022",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00023",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00024",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Северный материк [Поднебесная Необъятного Света](majestic-world.md), покрытый снегами. Здесь живут свои практики и свои боги, и климат определяет и нравы, и школу боя.\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00025",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00026",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00027",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00028",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "«Снежные» описания не должны превращаться в клише: у автора снег — это **условие выживания**, а не декорация. Если персонаж идёт по снегу, в тексте важны следы, холод, дыхание.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00029",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00030",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.snowy-continent/content/00031",
+      "subject": "loc.snowy-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Поднебесная Необъятного Света](majestic-world.md) · [Северный Цзюйлу](northern-juilu-continent.md)\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Северный Цзюйлу",
+          "target": "northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

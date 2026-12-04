@@ -1,0 +1,913 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.daoxuan-mountain",
+  "source_path": "wiki/locations/daoxuan-mountain.md",
+  "source_sha256": "e72fa27affe67ea2272dcc5627226ed3ca181358a0af629346fde33538cd79f8",
+  "statements": [
+    {
+      "record_id": "loc.daoxuan-mountain/frontmatter/0001",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.daoxuan-mountain",
+        "type": "location",
+        "zh": "倒悬山",
+        "zh_aliases": [],
+        "pinyin": "Daoxuan Shan",
+        "palladius": "Даосюань шань",
+        "ru": "Гора Даосюань",
+        "ru_aliases": [
+          "Перевёрнутая гора"
+        ],
+        "first_chapter": 16,
+        "tags": [
+          "гора",
+          "печать",
+          "врата",
+          "даосизм"
+        ],
+        "parent_location": "loc.majestic-world"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.daoxuan-mountain\ntype: location\nzh: 倒悬山\nzh_aliases: []\npinyin: Daoxuan Shan\npalladius: Даосюань шань\nru: Гора Даосюань\nru_aliases: [\"Перевёрнутая гора\"]\nfirst_chapter: 16\ntags: [\"гора\", \"печать\", \"врата\", \"даосизм\"]\nparent_location: loc.majestic-world\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/daoxuan-mountain.md",
+        "sha256": "e72fa27affe67ea2272dcc5627226ed3ca181358a0af629346fde33538cd79f8"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/id",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.daoxuan-mountain",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.daoxuan-mountain\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/type",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/zh",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "倒悬山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"倒悬山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/zh-aliases",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/pinyin",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Daoxuan Shan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Daoxuan Shan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/palladius",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Даосюань шань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Даосюань шань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/ru",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Гора Даосюань",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Гора Даосюань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/ru-aliases",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Перевёрнутая гора"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Перевёрнутая гора\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/first-chapter",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 16,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 16",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/tags",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "гора",
+        "печать",
+        "врата",
+        "даосизм"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"гора\", \"печать\", \"врата\", \"даосизм\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/attribute/parent-location",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.majestic-world",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.majestic-world\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00012",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00013",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.гора-даосюань",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Гора Даосюань (倒悬山)",
+      "heading": "Гора Даосюань (倒悬山)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Гора Даосюань (倒悬山)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00014",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.гора-даосюань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Даосюань (倒悬山)",
+      "heading": "Гора Даосюань (倒悬山)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00015",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.гора-даосюань",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Гора Даосюань (倒悬山)",
+      "heading": "Гора Даосюань (倒悬山)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00016",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.гора-даосюань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Даосюань (倒悬山)",
+      "heading": "Гора Даосюань (倒悬山)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00017",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.гора-даосюань",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Гора Даосюань (倒悬山)",
+      "heading": "Гора Даосюань (倒悬山)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 倒悬山 (*Dàoxuán shān*) |\n| **Тип** | Парящая гора-печать |\n| **Принадлежность** | Линия второго ученика Патриарха Дао |\n| **Роль** | Врата к [Великой стене мечевой ци](sword-qi-great-wall.md) |\n",
+      "links": [
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00018",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.гора-даосюань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Даосюань (倒悬山)",
+      "heading": "Гора Даосюань (倒悬山)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00019",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00020",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `倒悬山` — **Гора Даосюань**. Смысл имени — «перевёрнутая, висящая вниз», и это важно: гора действительно висит вершиной вниз. При первом появлении стоит дать сноску, но в тексте держать транслитерацию как имя собственное.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00021",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Как это устроено:** это **крупнейшая в мире печать-гора** (`山字印`), а не природная скала. См. [Печати гор и мостов](../concepts/mountain-seals-and-bridges.md).\n",
+      "links": [
+        {
+          "label": "Печати гор и мостов",
+          "target": "../concepts/mountain-seals-and-bridges.md",
+          "target_entity_id": "concept.mountain-seals",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00022",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00023",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00024",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00025",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Гигантская гора, **висящая над морем у южного берега [Южного Посо](southern-posha-continent.md)**, вершиной вниз. На самом деле это не скала, а **величайшая в мире печать-гора**: когда-то она была маленькой изящной печатью, но, спустившись с неба, разрослась до размеров горы.\n",
+      "links": [
+        {
+          "label": "Южного Посо",
+          "target": "southern-posha-continent.md",
+          "target_entity_id": "loc.southern-posha-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00026",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00027",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Гора принадлежит линии второго ученика Патриарха Дао и стоит на границе между [Необъятным Светом](majestic-world.md) и [Пустошью](savage-world.md), служа **вратами к [Великой стене мечевой ци](sword-qi-great-wall.md)**.\n",
+      "links": [
+        {
+          "label": "Необъятным Светом",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пустошью",
+          "target": "savage-world.md",
+          "target_entity_id": "loc.savage-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00028",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00029",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.роль-в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Роль в сюжете",
+      "heading": "Роль в сюжете",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Роль в сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00030",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.роль-в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Роль в сюжете",
+      "heading": "Роль в сюжете",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00031",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.роль-в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Роль в сюжете",
+      "heading": "Роль в сюжете",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Именно сюда [Чэнь Пинъань](../characters/chen-pingan.md) приходит впервые — чтобы передать меч [Нин Яо](../characters/ning-yao.md). И именно здесь выясняется, что до Стены ещё нужно добраться.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "../characters/ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00032",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.роль-в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Роль в сюжете",
+      "heading": "Роль в сюжете",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00033",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00034",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00035",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Не объясняйте устройство горы в тексте: читатель должен узнать о печати из сюжета. В переводе держите **гору как гору** — с её странностью, но без лекции.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00036",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00037",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00038",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Печати гор и мостов](../concepts/mountain-seals-and-bridges.md) · [Великая стена мечевой ци](sword-qi-great-wall.md)\n",
+      "links": [
+        {
+          "label": "Печати гор и мостов",
+          "target": "../concepts/mountain-seals-and-bridges.md",
+          "target_entity_id": "concept.mountain-seals",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00039",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Южный Посо](southern-posha-continent.md) · [Даосизм](../cultivation/daoism.md) · [Чэнь Пинъань](../characters/chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Южный Посо",
+          "target": "southern-posha-continent.md",
+          "target_entity_id": "loc.southern-posha-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00040",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00041",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 198",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 198,
+        "chapter_to": 198,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 198\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00042",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 198",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 198,
+        "chapter_to": 198,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.daoxuan-mountain/content/00043",
+      "subject": "loc.daoxuan-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 198",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 198,
+        "chapter_to": 198,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Те, кто идёт через гору к Великой стене мечевой ци, должны заключить «горный обет». По распространённым рассказам, некоторые увиденные на горе сведения запрещено разглашать; за нарушением следят последователи одного из глав даосского учения.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

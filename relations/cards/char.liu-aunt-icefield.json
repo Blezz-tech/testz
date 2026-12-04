@@ -1,0 +1,535 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.liu-aunt-icefield",
+  "source_path": "wiki/characters/liu-aunt-icefield.md",
+  "source_sha256": "86575655e9a78c748fd8aa5b406eb41cdeea56bd03ca3d788cb08fe1479dc857",
+  "statements": [
+    {
+      "record_id": "char.liu-aunt-icefield/frontmatter/0001",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.liu-aunt-icefield",
+        "type": "character",
+        "zh": "柳姨",
+        "zh_aliases": [],
+        "pinyin": "Liu Yi",
+        "palladius": "тётушка Лю",
+        "ru": "Тётушка Лю с ледяных равнин",
+        "ru_aliases": [
+          "тётушка Лю"
+        ],
+        "gender": "female",
+        "first_chapter": 275,
+        "tags": [
+          "айай",
+          "воин",
+          "главы-275-277"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.liu-aunt-icefield\"\ntype: \"character\"\nzh: \"柳姨\"\nzh_aliases: []\npinyin: \"Liu Yi\"\npalladius: \"тётушка Лю\"\nru: \"Тётушка Лю с ледяных равнин\"\nru_aliases: [\"тётушка Лю\"]\ngender: \"female\"\nfirst_chapter: 275\ntags: [\"айай\", \"воин\", \"главы-275-277\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/liu-aunt-icefield.md",
+        "sha256": "86575655e9a78c748fd8aa5b406eb41cdeea56bd03ca3d788cb08fe1479dc857"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/id",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.liu-aunt-icefield",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.liu-aunt-icefield\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/type",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/zh",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "柳姨",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"柳姨\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/zh-aliases",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/pinyin",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Liu Yi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Liu Yi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/palladius",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "тётушка Лю",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"тётушка Лю\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/ru",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Тётушка Лю с ледяных равнин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Тётушка Лю с ледяных равнин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/ru-aliases",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "тётушка Лю"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"тётушка Лю\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/gender",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/first-chapter",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 275,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 275",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/attribute/tags",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "айай",
+        "воин",
+        "главы-275-277"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"айай\", \"воин\", \"главы-275-277\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00012",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00013",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.тетушка-лю-с-ледяных-равнин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Тётушка Лю с ледяных равнин (柳姨)",
+      "heading": "Тётушка Лю с ледяных равнин (柳姨)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Тётушка Лю с ледяных равнин (柳姨)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00014",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.тетушка-лю-с-ледяных-равнин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Тётушка Лю с ледяных равнин (柳姨)",
+      "heading": "Тётушка Лю с ледяных равнин (柳姨)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00015",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.тетушка-лю-с-ледяных-равнин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Тётушка Лю с ледяных равнин (柳姨)",
+      "heading": "Тётушка Лю с ледяных равнин (柳姨)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00016",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.тетушка-лю-с-ледяных-равнин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Тётушка Лю с ледяных равнин (柳姨)",
+      "heading": "Тётушка Лю с ледяных равнин (柳姨)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00017",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00018",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00019",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Тётушка Лю** — женщина-воин, о которой говорят Лю Ючжоу и бабушка Лю. Её личное имя и родство со старухой в главе 275 не раскрыты; не смешивать её с другими персонажами по фамилии Лю.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00020",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00021",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00022",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00023",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Она путешествует по северным ледяным равнинам и обещала взять с собой Лю Ючжоу, достигнув девятого воинского предела. Его отец считает её восьмой предел сильнейшим и советовал не торопиться с прорывом. Бабушка Лю гордится ею; сама тётушка часто спрашивает о достойных мужчинах.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00024",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00025",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00026",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-aunt-icefield/content/00027",
+      "subject": "char.liu-aunt-icefield",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Лю Ючжоу](liu-youzhou.md) · [Бабушка Лю](granny-liu-osmanthus.md)\n",
+      "links": [
+        {
+          "label": "Лю Ючжоу",
+          "target": "liu-youzhou.md",
+          "target_entity_id": "char.liu-youzhou",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Бабушка Лю",
+          "target": "granny-liu-osmanthus.md",
+          "target_entity_id": "char.granny-liu-osmanthus",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

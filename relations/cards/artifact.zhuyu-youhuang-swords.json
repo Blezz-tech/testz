@@ -1,0 +1,528 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.zhuyu-youhuang-swords",
+  "source_path": "wiki/artifacts/zhuyu-youhuang-swords.md",
+  "source_sha256": "886d669230714aae1b22c4a614f6ef701826094b9c7649a56fe6342b83ceb71f",
+  "statements": [
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/frontmatter/0001",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.zhuyu-youhuang-swords",
+        "type": "artifact",
+        "zh": "茱萸、幽篁",
+        "zh_aliases": [
+          "茱萸",
+          "幽篁"
+        ],
+        "pinyin": "Zhuyu, Youhuang",
+        "palladius": "Чжуюй, Юхуан",
+        "ru": "Мечи «Чжуюй» и «Юхуан»",
+        "ru_aliases": [],
+        "first_chapter": 271,
+        "tags": [
+          "мечи",
+          "великая-стена",
+          "главы-269-271"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"artifact.zhuyu-youhuang-swords\"\ntype: \"artifact\"\nzh: \"茱萸、幽篁\"\nzh_aliases: [\"茱萸\", \"幽篁\"]\npinyin: \"Zhuyu, Youhuang\"\npalladius: \"Чжуюй, Юхуан\"\nru: \"Мечи «Чжуюй» и «Юхуан»\"\nru_aliases: []\nfirst_chapter: 271\ntags: [\"мечи\", \"великая-стена\", \"главы-269-271\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/zhuyu-youhuang-swords.md",
+        "sha256": "886d669230714aae1b22c4a614f6ef701826094b9c7649a56fe6342b83ceb71f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/id",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.zhuyu-youhuang-swords",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.zhuyu-youhuang-swords\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/type",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/zh",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "茱萸、幽篁",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"茱萸、幽篁\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/zh-aliases",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "茱萸",
+        "幽篁"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"茱萸\", \"幽篁\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/pinyin",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhuyu, Youhuang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhuyu, Youhuang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/palladius",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжуюй, Юхуан",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжуюй, Юхуан\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/ru",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Мечи «Чжуюй» и «Юхуан»",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Мечи «Чжуюй» и «Юхуан»\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/ru-aliases",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/first-chapter",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 271,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 271",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/attribute/tags",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "мечи",
+        "великая-стена",
+        "главы-269-271"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"мечи\", \"великая-стена\", \"главы-269-271\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00011",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00012",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.мечи-чжуюй-и-юхуан",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "heading": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00013",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.мечи-чжуюй-и-юхуан",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "heading": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00014",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.мечи-чжуюй-и-юхуан",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "heading": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00015",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.мечи-чжуюй-и-юхуан",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "heading": "Мечи «Чжуюй» и «Юхуан» (茱萸、幽篁)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00016",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00017",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00018",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Названия передаются **«Чжуюй»** и **«Юхуан»**, не склоняются. Первое означает кизил, второе — укромную бамбуковую рощу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00019",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00020",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00021",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00022",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Копии мечей родителей Нин Яо выставлены в последней комнате первого этажа Павильона Почитания меча без изображений владельцев. Вместе их владельцы убили одиннадцать великих демонов высших пяти пределов; оба пали в бою за Стеной. Чэнь Пинъань узнаёт об их судьбе по фамилиям Нин и Яо и вытирает оскорбительные плевки с копий.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00023",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00024",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00025",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhuyu-youhuang-swords/content/00026",
+      "subject": "artifact.zhuyu-youhuang-swords",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Нин Яо](../characters/ning-yao.md) · [Павильон Почитания меча](../locations/sword-reverence-pavilion.md) · [Великая стена мечевой ци](../locations/sword-qi-great-wall.md)\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "../characters/ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Павильон Почитания меча",
+          "target": "../locations/sword-reverence-pavilion.md",
+          "target_entity_id": "loc.sword-reverence-pavilion",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

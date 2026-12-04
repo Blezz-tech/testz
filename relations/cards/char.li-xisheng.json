@@ -1,0 +1,1110 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.li-xisheng",
+  "source_path": "wiki/characters/li-xisheng.md",
+  "source_sha256": "cc7cdc2928aaf3e6c8080ed6b460fb50ac0f2af25c0f9a2ee62329727a36e2db",
+  "statements": [
+    {
+      "record_id": "char.li-xisheng/frontmatter/0001",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.li-xisheng",
+        "type": "character",
+        "zh": "李希圣",
+        "zh_aliases": [
+          "希圣"
+        ],
+        "pinyin": "Li Xisheng",
+        "palladius": "Ли Сишэн",
+        "ru": "Ли Сишэн",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 127,
+        "tags": [
+          "фортуна-стрит",
+          "конфуцианство",
+          "скромность",
+          "наследник"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.li-xisheng\ntype: character\nzh: 李希圣\nzh_aliases: [\"希圣\"]\npinyin: Li Xisheng\npalladius: Ли Сишэн\nru: Ли Сишэн\nru_aliases: []\ngender: male\nfirst_chapter: 127\ntags: [\"фортуна-стрит\", \"конфуцианство\", \"скромность\", \"наследник\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/li-xisheng.md",
+        "sha256": "cc7cdc2928aaf3e6c8080ed6b460fb50ac0f2af25c0f9a2ee62329727a36e2db"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/id",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.li-xisheng",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.li-xisheng\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/type",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/zh",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "李希圣",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"李希圣\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/zh-aliases",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "希圣"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"希圣\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/pinyin",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Li Xisheng",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Li Xisheng\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/palladius",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ли Сишэн",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ли Сишэн\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/ru",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Ли Сишэн",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Ли Сишэн\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/ru-aliases",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/gender",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/first-chapter",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 127,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 127",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/attribute/tags",
+      "subject": "char.li-xisheng",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "фортуна-стрит",
+        "конфуцианство",
+        "скромность",
+        "наследник"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"фортуна-стрит\", \"конфуцианство\", \"скромность\", \"наследник\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00012",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00013",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.ли-сишэн",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Ли Сишэн (李希圣)",
+      "heading": "Ли Сишэн (李希圣)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Ли Сишэн (李希圣)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00014",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.ли-сишэн",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ли Сишэн (李希圣)",
+      "heading": "Ли Сишэн (李希圣)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00015",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.ли-сишэн",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Ли Сишэн (李希圣)",
+      "heading": "Ли Сишэн (李希圣)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00016",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.ли-сишэн",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ли Сишэн (李希圣)",
+      "heading": "Ли Сишэн (李希圣)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00017",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.ли-сишэн",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Ли Сишэн (李希圣)",
+      "heading": "Ли Сишэн (李希圣)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 李希圣 (*Lǐ Xīshèng*) |\n| **Пол** | Мужской |\n| **Род** | Старший сын [Ли Хуна](li-hun.md), наследник рода Ли с [Проспекта Фортуны](../locations/small-town.md) |\n| **Первое появление** | Глава 127 |\n",
+      "links": [
+        {
+          "label": "Ли Хуна",
+          "target": "li-hun.md",
+          "target_entity_id": "char.li-hun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Проспекта Фортуны",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00018",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.ли-сишэн",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ли Сишэн (李希圣)",
+      "heading": "Ли Сишэн (李希圣)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00019",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00020",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Ли Сишэн** — имя склоняется (*Ли Сишэна, Ли Сишэну*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00021",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00022",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00023",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00024",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Старший сын главы рода Ли и наследник, выросший в усадьбе на [Проспекте Фортуны](../locations/small-town.md). Отец часто читает с ним книги, пока пьёт с [Ли Баочжэнем](li-baozhen.md).\n",
+      "links": [
+        {
+          "label": "Проспекте Фортуны",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баочжэнем",
+          "target": "li-baozhen.md",
+          "target_entity_id": "char.li-baozhen",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00025",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00026",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Их дед, сильно продвинувшийся после снятия ограничений грот-небес, добыл для рода две «защищённые» должности в [Великой Ли](../factions/great-li-empire.md).\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00027",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00028",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00029",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00030",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Тёплый, терпеливый, скромный и учтивый со всеми. Рядом с обаятельным младшим братом он кажется занудой и тихоней — и слуги рода действительно любят его меньше.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00031",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00032",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Но именно он — тот, кто держит слово и не предаёт, когда это невыгодно.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00033",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00034",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00035",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00036",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 127,
+        "chapter_to": 200,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 127–200\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00037",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 127,
+        "chapter_to": 200,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Остаётся в городке и в роду; его линия — тихая.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00038",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 127,
+        "chapter_to": 200,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00039",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 200-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00040",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00041",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его роль в роду и в судьбе сестры Ли Баопин раскрывается в поздних главах.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00042",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00043",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00044",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 127–200",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00045",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 189",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 189,
+        "chapter_to": 189,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 189\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00046",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 189",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 189,
+        "chapter_to": 189,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Идёт к Лопо с учеником [Цуй Цы](cui-ci.md), рассуждает с ним о трёх учениях и называет девятую башню-оплот «Усмиряющая Бай Цзэ».\n",
+      "links": [
+        {
+          "label": "Цуй Цы",
+          "target": "cui-ci.md",
+          "target_entity_id": "char.cui-ci",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00047",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 189",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 189,
+        "chapter_to": 189,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00048",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00049",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Род: [Кланы и великие роды](../factions/clans-compendium.md)\n",
+      "links": [
+        {
+          "label": "Кланы и великие роды",
+          "target": "../factions/clans-compendium.md",
+          "target_entity_id": "fac.clans-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00050",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Ли Баочжэнь](li-baozhen.md) · [Ли Баопин](li-baoping.md) · [Ци Цзинчунь](qi-jingchun.md)\n",
+      "links": [
+        {
+          "label": "Ли Баочжэнь",
+          "target": "li-baozhen.md",
+          "target_entity_id": "char.li-baozhen",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баопин",
+          "target": "li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчунь",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00051",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00052",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 191–192",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 191,
+        "chapter_to": 192,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 191–192\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00053",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 191–192",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 191,
+        "chapter_to": 192,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Просит Чэнь Пинъаня пощадить Ли Баочжэня при решительном преимуществе и предлагает ему персиковый талисман; юноша от подарка отказывается.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-xisheng/content/00054",
+      "subject": "char.li-xisheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 191–192",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 191,
+        "chapter_to": 192,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Учит Чэнь Пинъаня начертанию талисманов и дарит ему кисть [«Ветер и снег — малое шило»](../artifacts/fengxue-xiaozhui.md). Уходит из городка с Цуй Цы; по просьбе старика Яна советует Чэнь Пинъаню скорее отправиться на юг.\n",
+      "links": [
+        {
+          "label": "«Ветер и снег — малое шило»",
+          "target": "../artifacts/fengxue-xiaozhui.md",
+          "target_entity_id": "artifact.fengxue-xiaozhui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

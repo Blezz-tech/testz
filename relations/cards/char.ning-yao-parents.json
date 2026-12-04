@@ -1,0 +1,598 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.ning-yao-parents",
+  "source_path": "wiki/characters/ning-yao-parents.md",
+  "source_sha256": "b7b67461d7b1de1bf3e1ed53fd2b222bf0f4412acf34af74ad61226696e325ae",
+  "statements": [
+    {
+      "record_id": "char.ning-yao-parents/frontmatter/0001",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.ning-yao-parents",
+        "type": "character",
+        "zh": "宁姚父母",
+        "zh_aliases": [],
+        "pinyin": "Ning Yao fumu",
+        "palladius": "родители Нин Яо",
+        "ru": "Родители Нин Яо",
+        "ru_aliases": [],
+        "first_chapter": 254,
+        "tags": [
+          "великая-стена",
+          "мечи",
+          "главы-272-274"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.ning-yao-parents\"\ntype: \"character\"\nzh: \"宁姚父母\"\nzh_aliases: []\npinyin: \"Ning Yao fumu\"\npalladius: \"родители Нин Яо\"\nru: \"Родители Нин Яо\"\nru_aliases: []\nfirst_chapter: 254\ntags: [\"великая-стена\", \"мечи\", \"главы-272-274\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/ning-yao-parents.md",
+        "sha256": "b7b67461d7b1de1bf3e1ed53fd2b222bf0f4412acf34af74ad61226696e325ae"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/id",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.ning-yao-parents",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.ning-yao-parents\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/type",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/zh",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "宁姚父母",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"宁姚父母\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/zh-aliases",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/pinyin",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Ning Yao fumu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Ning Yao fumu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/palladius",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "родители Нин Яо",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"родители Нин Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/ru",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Родители Нин Яо",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Родители Нин Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/ru-aliases",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/first-chapter",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 254,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 254",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/attribute/tags",
+      "subject": "char.ning-yao-parents",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-стена",
+        "мечи",
+        "главы-272-274"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-стена\", \"мечи\", \"главы-272-274\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00011",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00012",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.родители-нин-яо",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Родители Нин Яо",
+      "heading": "Родители Нин Яо",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Родители Нин Яо\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00013",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.родители-нин-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Родители Нин Яо",
+      "heading": "Родители Нин Яо",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00014",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.родители-нин-яо",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Родители Нин Яо",
+      "heading": "Родители Нин Яо",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00015",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.родители-нин-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Родители Нин Яо",
+      "heading": "Родители Нин Яо",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00016",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00017",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00018",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Отец Нин Яо носил фамилию Нин, мать — Яо; личные имена в главах 271–274 не названы. Их мечи — соответственно «Чжуюй» и «Юхуан». В главе 275 дедушка Чэнь объясняет, что силой собрал остатки их душ; не уточнять сверх текста природу их появления.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00019",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00020",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00021",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00022",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Оба великих бессмертных меча погибли в бою за Великой стеной. В павильоне копии их мечей выставлены без портретов. В конце главы 272 на горе появляются супруги в простом облике, и Чэнь проводит их по павильону. В главе 273 после вина их маскировка рассеивается; они говорят о своей дочери Нин Яо. Муж считает, что они виноваты только перед ней.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00023",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00024",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00025",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00026",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Нин Яо](ning-yao.md) · [Мечи «Чжуюй» и «Юхуан»](../artifacts/zhuyu-youhuang-swords.md) · [Павильон Почитания меча](../locations/sword-reverence-pavilion.md)\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мечи «Чжуюй» и «Юхуан»",
+          "target": "../artifacts/zhuyu-youhuang-swords.md",
+          "target_entity_id": "artifact.zhuyu-youhuang-swords",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Павильон Почитания меча",
+          "target": "../locations/sword-reverence-pavilion.md",
+          "target_entity_id": "loc.sword-reverence-pavilion",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00027",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00028",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 275",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 275\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00029",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 275",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao-parents/content/00030",
+      "subject": "char.ning-yao-parents",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 275",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 275,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На Стене они просят дедушку Чэня помочь Чэнь Пинъаню, чей мост долголетия разрушен. После обсуждения опасностей восстановления старик на мгновение переносит юношу к себе на стену и возвращает обратно.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

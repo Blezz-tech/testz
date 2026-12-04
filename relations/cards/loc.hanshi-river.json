@@ -1,0 +1,951 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.hanshi-river",
+  "source_path": "wiki/locations/hanshi-river.md",
+  "source_sha256": "7b6c9a13fbde769b095c40f4bef9325a410b0c7239c0e48b6f0792bb35bd353c",
+  "statements": [
+    {
+      "record_id": "loc.hanshi-river/frontmatter/0001",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.hanshi-river",
+        "type": "location",
+        "zh": "寒食江",
+        "zh_aliases": [],
+        "pinyin": "Hanshi Jiang",
+        "palladius": "Ханьши цзян",
+        "ru": "Река Ханьши",
+        "ru_aliases": [],
+        "first_chapter": 139,
+        "tags": [
+          "река",
+          "жёлтый-двор",
+          "север",
+          "водяное-божество"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.hanshi-river\ntype: location\nzh: 寒食江\nzh_aliases: []\npinyin: Hanshi Jiang\npalladius: Ханьши цзян\nru: Река Ханьши\nru_aliases: []\nfirst_chapter: 139\ntags: [\"река\", \"жёлтый-двор\", \"север\", \"водяное-божество\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/hanshi-river.md",
+        "sha256": "7b6c9a13fbde769b095c40f4bef9325a410b0c7239c0e48b6f0792bb35bd353c"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/id",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.hanshi-river",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.hanshi-river\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/type",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/zh",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "寒食江",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"寒食江\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/zh-aliases",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/pinyin",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Hanshi Jiang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Hanshi Jiang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/palladius",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ханьши цзян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ханьши цзян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/ru",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Река Ханьши",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Река Ханьши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/ru-aliases",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/first-chapter",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 139,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 139",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/attribute/tags",
+      "subject": "loc.hanshi-river",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "река",
+        "жёлтый-двор",
+        "север",
+        "водяное-божество"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"река\", \"жёлтый-двор\", \"север\", \"водяное-божество\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00011",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00012",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "География",
+      "heading": "География",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# География\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00013",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "География",
+      "heading": "География",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00014",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "География",
+      "heading": "География",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[[Индекс локаций]] ← [README](../README.md) · [INDEX](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "README",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "INDEX",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00015",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "География",
+      "heading": "География",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00016",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "География",
+      "heading": "География",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Река Ханьши (寒食江)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00017",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "География",
+      "heading": "География",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00018",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "География",
+      "heading": "География",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| | |\n| --- | --- |\n| Идентификатор | `loc.hanshi-river` |\n| Категория | location, подтип — |\n| Тип / форма | большая река |\n| Происхождение | Жёлтый Двор |\n| Территория | север Жёлтого Двора |\n| Правящий состав | — |\n| Преследуемые | — |\n| Символ | — |\n| Родственники | — |\n| Культы | — |\n| Вассалы | — |\n| Титул | — |\n| Оружие / сила | — |\n| Время основания | — |\n| Актуальность | действует на момент главы 139 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00019",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.география",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "География",
+      "heading": "География",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00020",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00021",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00022",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 寒食江 → **Река Ханьши**: транскрипция 寒食 = ханьши + родовое «река». Буквальный смысл (праздник холодной пищи, 寒食节) раскрывается при первом упоминании в тексте, в названии не использовать.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00023",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 不 переводить как «Река Холодной Пищи» — имя реки наследует календарный смысл.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00024",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 関連:寒食江水神 → «водяной бог Реки Ханьши»;大典祭祀 → «великое торжество обряда в храме водяного божества».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00025",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00026",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00027",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00028",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Одна из больших рек севера Жёлтого Двора: в эпоху Цзялу (второй год — десять лет назад) «все большие реки севера, включая Реку Ханьши, бушевали», и в одном только округе управителя утонуло почти сто человек.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00029",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00030",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "У реки — собственное водяное божество, «истинное божество» (正神), пожалованное государём Жёлтого Двора. С божеством связаны:\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00031",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00032",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- «долг на благовониях веры» со [Школой Духовной Грации](../factions/lingyun-school.md) — свыше двухсот лет ежегодных визитов с дарами (гл. 139);\n",
+      "links": [
+        {
+          "label": "Школой Духовной Грации",
+          "target": "../factions/lingyun-school.md",
+          "target_entity_id": "fac.lingyun-school",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00033",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- личные сношения с управителем округа: божество знало место укрытия вольного практика за день до того, как его нашёл управитель, и предупреждало: во Двор стучать не станет (гл. 139);\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00034",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- «ближайший ставленник» божества — вооружённый коротким глефом мужчина в доспехах, исполняющий казни и носящий вести управителю (гл. 139).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00035",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00036",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00037",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00038",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- СPOILERS GATE: только факты, открытые на главу 139 включительно; последующие главы дописываются по мере перевода -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00039",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00040",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 139 — первое упоминание: ночной разговор управляющей постоялого двора «Осенний Тростник» с управителем округа; явление ставленника водяного божества и казнь вольного практика.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00041",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00042",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- /SPOILERS GATE -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00043",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00044",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00045",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00046",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Жёлтый Двор](../factions/yellow-court-nation.md) — держава, чьим государем божество пожаловано.\n",
+      "links": [
+        {
+          "label": "Жёлтый Двор",
+          "target": "../factions/yellow-court-nation.md",
+          "target_entity_id": "fac.yellow-court-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00047",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Школа Духовной Грации](../factions/lingyun-school.md) — держатель долга на благовониях веры.\n",
+      "links": [
+        {
+          "label": "Школа Духовной Грации",
+          "target": "../factions/lingyun-school.md",
+          "target_entity_id": "fac.lingyun-school",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.hanshi-river/content/00048",
+      "subject": "loc.hanshi-river",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Боги гор и вод](../concepts/mountain-and-river-gods.md) — система, в которой божество занимает место «истинного бога» (см. также `wiki/characters/xuhua-river-god.md`, понятие 正神).\n",
+      "links": [
+        {
+          "label": "Боги гор и вод",
+          "target": "../concepts/mountain-and-river-gods.md",
+          "target_entity_id": "concept.mountain-and-river-gods",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

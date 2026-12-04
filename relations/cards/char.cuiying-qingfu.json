@@ -1,0 +1,565 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.cuiying-qingfu",
+  "source_path": "wiki/characters/cuiying-qingfu.md",
+  "source_sha256": "5b1de62594fcaae9592722540728497f4f860b2f1b5c044a85180c9d37dd1eb1",
+  "statements": [
+    {
+      "record_id": "char.cuiying-qingfu/frontmatter/0001",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.cuiying-qingfu",
+        "type": "character",
+        "zh": "翠莹",
+        "zh_aliases": [],
+        "pinyin": "Cuiying",
+        "palladius": "Цуйин",
+        "ru": "Цуйин",
+        "ru_aliases": [],
+        "gender": "female",
+        "first_chapter": 249,
+        "tags": [
+          "главы-248-250"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.cuiying-qingfu\"\ntype: \"character\"\nzh: \"翠莹\"\nzh_aliases: []\npinyin: \"Cuiying\"\npalladius: \"Цуйин\"\nru: \"Цуйин\"\nru_aliases: []\ngender: \"female\"\nfirst_chapter: 249\ntags: [\"главы-248-250\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/cuiying-qingfu.md",
+        "sha256": "5b1de62594fcaae9592722540728497f4f860b2f1b5c044a85180c9d37dd1eb1"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/id",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.cuiying-qingfu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.cuiying-qingfu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/type",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/zh",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "翠莹",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"翠莹\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/zh-aliases",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/pinyin",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Cuiying",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Cuiying\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/palladius",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цуйин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цуйин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/ru",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цуйин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цуйин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/ru-aliases",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/gender",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/first-chapter",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 249,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 249",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/attribute/tags",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-248-250"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-248-250\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00012",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00013",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.цуйин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цуйин (翠莹)",
+      "heading": "Цуйин (翠莹)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цуйин (翠莹)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00014",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.цуйин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цуйин (翠莹)",
+      "heading": "Цуйин (翠莹)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00015",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.цуйин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цуйин (翠莹)",
+      "heading": "Цуйин (翠莹)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00016",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.цуйин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цуйин (翠莹)",
+      "heading": "Цуйин (翠莹)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00017",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00018",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00019",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Цуйин** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00020",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00021",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00022",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00023",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Сотрудница лавки Цинфуфан на переправе Шушуя и Сунси. Она сопровождает Чэнь Пинъаня и его друзей, а два зелёных насекомых заглушают разговор от посторонних. После оценки бамбуковых палочек относит их второму хозяину для подтверждения цены, затем показывает гостям магические мечи. Получив прибыль от сделки, она притворяется перед коллегами разочарованной.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00024",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00025",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00026",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00027",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Хун Янбо](hong-yangbo.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Хун Янбо",
+          "target": "hong-yangbo.md",
+          "target_entity_id": "char.hong-yangbo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00028",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cuiying-qingfu/content/00029",
+      "subject": "char.cuiying-qingfu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Её заработок зависит от удачных покупок гостей. В отличие от первого впечатления о простом юноше в соломенных сандалиях, в ходе сделки она замечает его достаток.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

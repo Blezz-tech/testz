@@ -1,0 +1,818 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.lin-jiangxian",
+  "source_path": "wiki/characters/lin-jiangxian.md",
+  "source_sha256": "f8e03722f8d5520181cef1d752053ad26cc1060873ae8776008e6514fb4a9d63",
+  "statements": [
+    {
+      "record_id": "char.lin-jiangxian/frontmatter/0001",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.lin-jiangxian",
+        "type": "character",
+        "zh": "林江仙",
+        "zh_aliases": [],
+        "pinyin": "Lin Jiangxian",
+        "palladius": "Линь Цзянсянь",
+        "ru": "Линь Цзянсянь",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 876,
+        "tags": [
+          "Лазурная Поднебесная",
+          "武夫",
+          "рейтинг"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.lin-jiangxian\"\ntype: \"character\"\nzh: \"林江仙\"\nzh_aliases: []\npinyin: \"Lin Jiangxian\"\npalladius: \"Линь Цзянсянь\"\nru: \"Линь Цзянсянь\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 876\ntags: [\"Лазурная Поднебесная\", \"武夫\", \"рейтинг\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/lin-jiangxian.md",
+        "sha256": "f8e03722f8d5520181cef1d752053ad26cc1060873ae8776008e6514fb4a9d63"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/id",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.lin-jiangxian",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.lin-jiangxian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/type",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/zh",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "林江仙",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"林江仙\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/zh-aliases",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/pinyin",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lin Jiangxian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lin Jiangxian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/palladius",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Линь Цзянсянь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Линь Цзянсянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/ru",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Линь Цзянсянь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Линь Цзянсянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/ru-aliases",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/gender",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/first-chapter",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 876,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 876",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/attribute/tags",
+      "subject": "char.lin-jiangxian",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "Лазурная Поднебесная",
+        "武夫",
+        "рейтинг"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"Лазурная Поднебесная\", \"武夫\", \"рейтинг\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00012",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00013",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.линь-цзянсянь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Линь Цзянсянь (林江仙)",
+      "heading": "Линь Цзянсянь (林江仙)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Линь Цзянсянь (林江仙)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00014",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.линь-цзянсянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Линь Цзянсянь (林江仙)",
+      "heading": "Линь Цзянсянь (林江仙)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00015",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.линь-цзянсянь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Линь Цзянсянь (林江仙)",
+      "heading": "Линь Цзянсянь (林江仙)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00016",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.линь-цзянсянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Линь Цзянсянь (林江仙)",
+      "heading": "Линь Цзянсянь (林江仙)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00017",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.линь-цзянсянь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Линь Цзянсянь (林江仙)",
+      "heading": "Линь Цзянсянь (林江仙)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | `林江仙` |\n| **Пиньинь / Палладий** | Lin Jiangxian / Линь Цзянсянь |\n| **Пол** | Мужской |\n| **Первое упоминание в корпусе** | Глава 876 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00018",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.линь-цзянсянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Линь Цзянсянь (林江仙)",
+      "heading": "Линь Цзянсянь (林江仙)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00019",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00020",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00021",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Линь Цзянсянь**; не переводить `江仙` отдельно как «речной бессмертный» — это часть имени.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00022",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00023",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00024",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00025",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мастер боевых искусств из [Лазурной Поднебесной](../locations/heavenly-world.md). Его называют сильнейшим воином этого мира и говорят, что он почти три столетия удерживает первое место.\n",
+      "links": [
+        {
+          "label": "Лазурной Поднебесной",
+          "target": "../locations/heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00026",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00027",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст и границы знания\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00028",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00029",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Первое упоминание — глава 876, где персонажи обсуждают тройку сильнейших мастеров боевых искусств Цинмин-тянься.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00030",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00031",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00032",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00033",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Раннее описание — чужая оценка его силы, а не сцена прямого поединка. Сохраняйте дистанцию рассказчика: «его считают первым», а не безусловное авторское ранжирование.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00034",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00035",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00036",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00037",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00038",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00039",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Лазурная Поднебесная](../locations/heavenly-world.md)\n",
+      "links": [
+        {
+          "label": "Лазурная Поднебесная",
+          "target": "../locations/heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00040",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чистые мастера боевых искусств](../cultivation/martial-arts.md)\n",
+      "links": [
+        {
+          "label": "Чистые мастера боевых искусств",
+          "target": "../cultivation/martial-arts.md",
+          "target_entity_id": "cult.martial-arts",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-jiangxian/content/00041",
+      "subject": "char.lin-jiangxian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Иерархия ступеней](../cultivation/realms-overview.md)\n",
+      "links": [
+        {
+          "label": "Иерархия ступеней",
+          "target": "../cultivation/realms-overview.md",
+          "target_entity_id": "cult.realms-overview",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "faction.imperial-court",
+  "source_path": "wiki/factions/imperial-court.md",
+  "source_sha256": "62b24fb27c697ed7bf80ed060a801b9bdd264b0a062e4aeb0000c7480bcc4522",
+  "statements": [
+    {
+      "record_id": "faction.imperial-court/frontmatter/0001",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "faction.imperial-court",
+        "type": "faction",
+        "zh": "朝廷",
+        "zh_aliases": [
+          "本朝",
+          "言官",
+          "清流"
+        ],
+        "pinyin": "Chaoting",
+        "palladius": "Чаотин",
+        "ru": "Императорский двор (Нынешняя династия)",
+        "ru_aliases": [
+          "двор",
+          "нынешняя династия"
+        ],
+        "first_chapter": 1,
+        "tags": [
+          "государство",
+          "политика"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: faction.imperial-court\ntype: faction\nzh: 朝廷\nzh_aliases: [\"本朝\", \"言官\", \"清流\"]\npinyin: Chaoting\npalladius: Чаотин\nru: Императорский двор (Нынешняя династия)\nru_aliases: [\"двор\", \"нынешняя династия\"]\nfirst_chapter: 1\ntags: [\"государство\", \"политика\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/imperial-court.md",
+        "sha256": "62b24fb27c697ed7bf80ed060a801b9bdd264b0a062e4aeb0000c7480bcc4522"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/id",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "faction.imperial-court",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"faction.imperial-court\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/type",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/zh",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "朝廷",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"朝廷\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/zh-aliases",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "本朝",
+        "言官",
+        "清流"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"本朝\", \"言官\", \"清流\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/pinyin",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Chaoting",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Chaoting\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/palladius",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чаотин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чаотин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/ru",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Императорский двор (Нынешняя династия)",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Императорский двор (Нынешняя династия)\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/ru-aliases",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "двор",
+        "нынешняя династия"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"двор\", \"нынешняя династия\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/first-chapter",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/attribute/tags",
+      "subject": "faction.imperial-court",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "государство",
+        "политика"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"государство\", \"политика\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00011",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00012",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.императорский-двор-нынешняя-династия",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Императорский двор / Нынешняя династия (朝廷 / 本朝)",
+      "heading": "Императорский двор / Нынешняя династия (朝廷 / 本朝)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Императорский двор / Нынешняя династия (朝廷 / 本朝)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00013",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.императорский-двор-нынешняя-династия",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Императорский двор / Нынешняя династия (朝廷 / 本朝)",
+      "heading": "Императорский двор / Нынешняя династия (朝廷 / 本朝)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00014",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода (ВАЖНО: защита от спойлеров!)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00015",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- В Главе 1 государство ещё не названо собственным династическим именем — упоминаются лишь `本朝` (**нынешняя династия**), `朝廷` (**императорский двор / казна / власти**) и `京城` (**столица**). Не подставлять собственное имя империи до главы, где оно впервые произносится в оригинале.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00016",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Придворные термины Главы 1:\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00017",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  - `清流` (*цинлю*, букв. «чистый поток») → **круги ревнителей чистоты нравов** (влиятельная прослойка конфуцианских учёных-сановников, осуждавших коррупцию и распущенность).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00018",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  - `言官` (*яньгуань*) → **чиновники-цензоры** (сановники, имевшие право подавать государю обличительные доклады-импичменты `弹劾`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00019",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.правила-перевода-важно-защита-от-спойлеров",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "heading": "Правила перевода (ВАЖНО: защита от спойлеров!)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00020",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.связанные-статьи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Связанные статьи",
+      "heading": "Связанные статьи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Связанные статьи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00021",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.связанные-статьи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Связанные статьи",
+      "heading": "Связанные статьи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Подведомственный промысел: [Казённые гончарные печи](../concepts/imperial-kilns.md) в [городке](../locations/lizhu-grotto-heaven.md).\n",
+      "links": [
+        {
+          "label": "Казённые гончарные печи",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "городке",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00022",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.связанные-статьи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Связанные статьи",
+      "heading": "Связанные статьи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Побочный потомок столичного сановника: [Сун Цзисинь](../characters/song-jixin.md).\n",
+      "links": [
+        {
+          "label": "Сун Цзисинь",
+          "target": "../characters/song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00023",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.связанные-статьи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Связанные статьи",
+      "heading": "Связанные статьи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00024",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00025",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 1\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.imperial-court/content/00026",
+      "subject": "faction.imperial-court",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Со дня основания династии держал в [городке](../locations/lizhu-grotto-heaven.md) постоянных чиновников для надзора за обжигом ритуального фарфора, но внезапно лишил городок статуса казённого промысла.\n",
+      "links": [
+        {
+          "label": "городке",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

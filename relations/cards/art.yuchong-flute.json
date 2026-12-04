@@ -1,0 +1,788 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "art.yuchong-flute",
+  "source_path": "wiki/artifacts/yuchong-flute.md",
+  "source_sha256": "630b2562aa477de48ad0431daef56c944468b889e5e74ef75c9a7b2b116429f0",
+  "statements": [
+    {
+      "record_id": "art.yuchong-flute/frontmatter/0001",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "art.yuchong-flute",
+        "type": "artifact",
+        "zh": "鱼虫笛",
+        "zh_aliases": [
+          "竹笛",
+          "卢氏王朝的宫中秘藏"
+        ],
+        "pinyin": "Yuchong di",
+        "palladius": "Юйчун ди",
+        "ru": "Дудка «рыб и насекомых»",
+        "ru_aliases": [
+          "бамбуковая дудочка",
+          "дудка «рыб и насекомых»"
+        ],
+        "first_chapter": 133,
+        "tags": [
+          "артефакт",
+          "музыка",
+          "падение-лу",
+          "договор",
+          "плата"
+        ],
+        "subtype": "instrument"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: art.yuchong-flute\ntype: artifact\nzh: 鱼虫笛\nzh_aliases: [\"竹笛\", \"卢氏王朝的宫中秘藏\"]\npinyin: Yuchong di\npalladius: Юйчун ди\nru: Дудка «рыб и насекомых»\nru_aliases: [\"бамбуковая дудочка\", \"дудка «рыб и насекомых»\"]\nfirst_chapter: 133\ntags: [\"артефакт\", \"музыка\", \"падение-лу\", \"договор\", \"плата\"]\nsubtype: instrument\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/yuchong-flute.md",
+        "sha256": "630b2562aa477de48ad0431daef56c944468b889e5e74ef75c9a7b2b116429f0"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/id",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "art.yuchong-flute",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"art.yuchong-flute\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/type",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/zh",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "鱼虫笛",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"鱼虫笛\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/zh-aliases",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "竹笛",
+        "卢氏王朝的宫中秘藏"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"竹笛\", \"卢氏王朝的宫中秘藏\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/pinyin",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yuchong di",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yuchong di\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/palladius",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Юйчун ди",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Юйчун ди\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/ru",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Дудка «рыб и насекомых»",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Дудка «рыб и насекомых»\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/ru-aliases",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "бамбуковая дудочка",
+        "дудка «рыб и насекомых»"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"бамбуковая дудочка\", \"дудка «рыб и насекомых»\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/first-chapter",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 133,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 133",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/tags",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "артефакт",
+        "музыка",
+        "падение-лу",
+        "договор",
+        "плата"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"артефакт\", \"музыка\", \"падение-лу\", \"договор\", \"плата\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/attribute/subtype",
+      "subject": "art.yuchong-flute",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "instrument",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"instrument\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00012",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00013",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.дудка-рыб-и-насекомых",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "heading": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Дудка «рыб и насекомых» (鱼虫笛)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00014",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.дудка-рыб-и-насекомых",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "heading": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00015",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.дудка-рыб-и-насекомых",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "heading": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Артефакты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Артефакты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00016",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.дудка-рыб-и-насекомых",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "heading": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00017",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.дудка-рыб-и-насекомых",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "heading": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 鱼虫笛 (*Yúchóng dí*) |\n| **Тип** | Бамбуковая дудка, некогда тайное сокровище дворца державы Лу |\n| **Значение** | Один из первых договорных знаков — залог союза горной школы с основателем державы Лу |\n| **Нынешний владелец** | [Цуй Дуншань](../characters/cui-dongshan.md), затем [Се Линъюэ](../characters/xie-lingyue.md) |\n| **Первое появление** | Глава 133 |\n",
+      "links": [
+        {
+          "label": "Цуй Дуншань",
+          "target": "../characters/cui-dongshan.md",
+          "target_entity_id": "char.cui-dongshan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Линъюэ",
+          "target": "../characters/xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00018",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.дудка-рыб-и-насекомых",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "heading": "Дудка «рыб и насекомых» (鱼虫笛)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00019",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00020",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **дудка «рыб и насекомых»** — по резьбе; в тексте допустимо просто *дудочка*. Не «флейта Юйчун».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00021",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Важно:** это не боевое сокровище и не меч. Ценность её — в красоте и в том, что она была **договорным знаком**: по ней видно, какая школа первой пошла на союз с основателем державы Лу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00022",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00023",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00024",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Бамбуковая дудка из тайного дворцового собрания державы Лу, украшенная резьбой с рыбами и насекомыми. [Цуй Дуншань](../characters/cui-dongshan.md) показывает её [Се Линъюэ](../characters/xie-lingyue.md) как плату: девушка должна замолвить за него слово перед [Чэнь Пинъанем](../characters/chen-pingan.md).\n",
+      "links": [
+        {
+          "label": "Цуй Дуншань",
+          "target": "../characters/cui-dongshan.md",
+          "target_entity_id": "char.cui-dongshan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Линъюэ",
+          "target": "../characters/xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъанем",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00025",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00026",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Настоящую цену он при этом не скрывает от себя самого: для Се Линъюэ, последней из рода Фэншэнь Се, погибшего за державу Лу, эта вещь — не украшение, а память о том, что было до падения.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00027",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00028",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00029",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00030",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 133–135",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 135,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 133–135\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00031",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 133–135",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 133,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 133: Цуй Дуншань обещает дудку, если Се Се поможет ему примириться с Чэнь Пинъанем; та честно предупреждает, что просто «поговорит».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00032",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 133–135",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 133,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 133 (вечер): Цуй Дуншань швыряет дудку через ветви, Се Се ловит её, и на лице у неё сложная смесь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00033",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 133–135",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 134: следом Цуй Дуншань напоминает ей, что она «снова ему жизнью обязана».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00034",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 133–135",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 135,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00035",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00036",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Владельцы: [Цуй Дуншань](../characters/cui-dongshan.md) · [Се Линъюэ](../characters/xie-lingyue.md)\n",
+      "links": [
+        {
+          "label": "Цуй Дуншань",
+          "target": "../characters/cui-dongshan.md",
+          "target_entity_id": "char.cui-dongshan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Линъюэ",
+          "target": "../characters/xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.yuchong-flute/content/00037",
+      "subject": "art.yuchong-flute",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Падение державы Лу](../factions/northern-jin-nation.md) · [Чэнь Пинъань](../characters/chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Падение державы Лу",
+          "target": "../factions/northern-jin-nation.md",
+          "target_entity_id": "fac.northern-jin-nation",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

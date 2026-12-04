@@ -1,0 +1,516 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.wind-god-island",
+  "source_path": "wiki/locations/wind-god-island.md",
+  "source_sha256": "350c108b93ac14e6772c849564c854532050c96a4dcc8241370b5b389713a154",
+  "statements": [
+    {
+      "record_id": "loc.wind-god-island/frontmatter/0001",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.wind-god-island",
+        "type": "location",
+        "zh": "风神岛",
+        "zh_aliases": [],
+        "pinyin": "Fengshen Dao",
+        "palladius": "Фэншэнь дао",
+        "ru": "Остров Бога Ветра",
+        "ru_aliases": [],
+        "first_chapter": 267,
+        "tags": [
+          "море",
+          "поединок",
+          "главы-266-268"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"loc.wind-god-island\"\ntype: \"location\"\nzh: \"风神岛\"\nzh_aliases: []\npinyin: \"Fengshen Dao\"\npalladius: \"Фэншэнь дао\"\nru: \"Остров Бога Ветра\"\nru_aliases: []\nfirst_chapter: 267\ntags: [\"море\", \"поединок\", \"главы-266-268\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/wind-god-island.md",
+        "sha256": "350c108b93ac14e6772c849564c854532050c96a4dcc8241370b5b389713a154"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/id",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.wind-god-island",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.wind-god-island\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/type",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/zh",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "风神岛",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"风神岛\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/zh-aliases",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/pinyin",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fengshen Dao",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fengshen Dao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/palladius",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фэншэнь дао",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фэншэнь дао\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/ru",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Остров Бога Ветра",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Остров Бога Ветра\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/ru-aliases",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/first-chapter",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 267,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 267",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/attribute/tags",
+      "subject": "loc.wind-god-island",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "море",
+        "поединок",
+        "главы-266-268"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"море\", \"поединок\", \"главы-266-268\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00011",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00012",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.остров-бога-ветра",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Остров Бога Ветра (风神岛)",
+      "heading": "Остров Бога Ветра (风神岛)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Остров Бога Ветра (风神岛)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00013",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.остров-бога-ветра",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Остров Бога Ветра (风神岛)",
+      "heading": "Остров Бога Ветра (风神岛)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00014",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.остров-бога-ветра",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Остров Бога Ветра (风神岛)",
+      "heading": "Остров Бога Ветра (风神岛)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00015",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.остров-бога-ветра",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Остров Бога Ветра (风神岛)",
+      "heading": "Остров Бога Ветра (风神岛)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00016",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00017",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00018",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Остров Бога Ветра** — географическое название. Не смешивать с островом Османтуса, который является межматериковым кораблём.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00019",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00020",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00021",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00022",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 267 даос Перевёрнутой Горы предлагает Цзо Ю сразиться в водах возле острова, где им не придётся сдерживаться из-за Чэнь Пинъаня. Мечник отправляется туда в юго-западные моря; сам поединок в этих главах не описан. Приглашение прозвучало после того, как золотой облик даоса был разбит мечевой ци, а сам он предложил место, где бойцы смогут не сдерживать силу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00023",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00024",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00025",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.wind-god-island/content/00026",
+      "subject": "loc.wind-god-island",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Цзо Ю](../characters/zuo-you.md) · [Великий небесный владыка](../characters/daos-dao-second-disciple.md)\n",
+      "links": [
+        {
+          "label": "Цзо Ю",
+          "target": "../characters/zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великий небесный владыка",
+          "target": "../characters/daos-dao-second-disciple.md",
+          "target_entity_id": "char.dao-second-disciple",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

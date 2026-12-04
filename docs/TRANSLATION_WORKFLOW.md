@@ -33,7 +33,7 @@ chapters/zh/NNNN.md + chapters/zh/index.json
 [6] Примечания (1–6)                   ── фильтр трёх вопросов
         │
         ▼
-[7] Обновление вики + build + check
+[7] Обновление relations/ + сборка и проверка wiki/
         │
         ▼
 chapters/ru/NNNN.md
@@ -188,15 +188,17 @@ python3 scripts/semantic_ast.py check-translation \
 - Новый собеседник → в матрицу «ты / вы».
 - Изменение отношений → отметить главу и обновить обе карточки (двусторонняя ссылка).
 
-### 6.3. Сборка и проверка
+### 6.3. Обновление машиночитаемой базы и сборка вики
+
+Карточки в `wiki/` теперь генерируются из `relations/cards/`. Новые факты и отношения добавляются в записи источника; перед сборкой предложения с привязкой к оригиналу должны быть проверены.
 
 ```bash
-python3 scripts/wiki_tool.py build   # пересобрать wiki/_index.json
-python3 scripts/wiki_tool.py check   # YAML, типы, битые ссылки, дубли, заглушки
-python3 scripts/wiki_tool.py index   # перегенерировать wiki/INDEX.md
+python3 scripts/wiki_records.py build   # собрать карточки и индексы из relations/
+python3 scripts/wiki_records.py check   # проверить точное соответствие карточек записям
+python3 scripts/wiki_tool.py check      # YAML, типы, битые ссылки, дубли и другие проверки
 ```
 
-`check` должен пройти **без ошибок**. Предупреждения о дублях `zh` разбираются: либо это подстраница (`parent`), либо ошибка — один ключ не должен вести к двум сущностям.
+Сборка должна проходить **без ошибок**. Не редактируйте сгенерированные `wiki/**/*.md` напрямую: в следующую сборку эти изменения не попадут.
 
 ### 6.4. Файл перевода
 
@@ -234,8 +236,8 @@ python3 scripts/wiki_tool.py scan chapters/zh/0512.md --max-chapter 512
 python3 scripts/wiki_tool.py lookup 落魄山
 python3 scripts/wiki_tool.py lookup "Гора Лопо"
 
-# проверить и пересобрать
-python3 scripts/wiki_tool.py build && python3 scripts/wiki_tool.py check
+# пересобрать вики из машиночитаемых записей и проверить результат
+python3 scripts/wiki_records.py build && python3 scripts/wiki_tool.py check
 
 # оглавления
 python3 scripts/wiki_tool.py index

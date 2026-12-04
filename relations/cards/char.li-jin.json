@@ -1,0 +1,798 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.li-jin",
+  "source_path": "wiki/characters/li-jin.md",
+  "source_sha256": "d612c88b468702b7457b068cd58d81421ed331a4b14ac58ce24122b8eda43efc",
+  "statements": [
+    {
+      "record_id": "char.li-jin/frontmatter/0001",
+      "subject": "char.li-jin",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.li-jin",
+        "type": "character",
+        "zh": "李锦",
+        "zh_aliases": [
+          "年轻店主",
+          "年轻公子哥",
+          "书铺主人"
+        ],
+        "pinyin": "Li Jin",
+        "palladius": "Ли Цзинь",
+        "ru": "Ли Цзинь",
+        "ru_aliases": [
+          "хозяин книжной лавки",
+          "молодой господин"
+        ],
+        "gender": "male",
+        "first_chapter": 106,
+        "tags": [
+          "нечисть",
+          "книжная-лавка",
+          "красные-свечи",
+          "цинмин",
+          "чудак"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.li-jin\ntype: character\nzh: 李锦\nzh_aliases: [\"年轻店主\", \"年轻公子哥\", \"书铺主人\"]\npinyin: Li Jin\npalladius: Ли Цзинь\nru: Ли Цзинь\nru_aliases: [\"хозяин книжной лавки\", \"молодой господин\"]\ngender: male\nfirst_chapter: 106\ntags: [\"нечисть\", \"книжная-лавка\", \"красные-свечи\", \"цинмин\", \"чудак\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/li-jin.md",
+        "sha256": "d612c88b468702b7457b068cd58d81421ed331a4b14ac58ce24122b8eda43efc"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/id",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.li-jin",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.li-jin\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/type",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/zh",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "李锦",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"李锦\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/zh-aliases",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "年轻店主",
+        "年轻公子哥",
+        "书铺主人"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"年轻店主\", \"年轻公子哥\", \"书铺主人\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/pinyin",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Li Jin",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Li Jin\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/palladius",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ли Цзинь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ли Цзинь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/ru",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Ли Цзинь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Ли Цзинь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/ru-aliases",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "хозяин книжной лавки",
+        "молодой господин"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"хозяин книжной лавки\", \"молодой господин\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/gender",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/first-chapter",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 106,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 106",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/attribute/tags",
+      "subject": "char.li-jin",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "нечисть",
+        "книжная-лавка",
+        "красные-свечи",
+        "цинмин",
+        "чудак"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"нечисть\", \"книжная-лавка\", \"красные-свечи\", \"цинмин\", \"чудак\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00012",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00013",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.ли-цзинь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Ли Цзинь (李锦)",
+      "heading": "Ли Цзинь (李锦)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Ли Цзинь (李锦)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00014",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.ли-цзинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ли Цзинь (李锦)",
+      "heading": "Ли Цзинь (李锦)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00015",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.ли-цзинь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Ли Цзинь (李锦)",
+      "heading": "Ли Цзинь (李锦)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00016",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.ли-цзинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ли Цзинь (李锦)",
+      "heading": "Ли Цзинь (李锦)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00017",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.ли-цзинь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Ли Цзинь (李锦)",
+      "heading": "Ли Цзинь (李锦)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 李锦 (*Lǐ Jǐn*) — имя, взятое вместо настоящего |\n| **Пол** | Мужской |\n| **Кто** | Хозяин книжной лавки в [Городке Красных Свечей](../locations/red-candle-town.md), «из иных, не людей» |\n| **Первое появление** | Глава 106 |\n",
+      "links": [
+        {
+          "label": "Городке Красных Свечей",
+          "target": "../locations/red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00018",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.ли-цзинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ли Цзинь (李锦)",
+      "heading": "Ли Цзинь (李锦)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00019",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00020",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Ли Цзинь**; в описании — **молодой хозяин лавки**, **молодой господин**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00021",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** лениво-насмешливая, с достоинством; перед сильными — почтительная, но без потери себя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00022",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Важно:** это не человек. Раз в двадцать-тридцать лет он меняет лицо и облик, а «родиться человеком» для его породы — великое счастье.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00023",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00024",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00025",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00026",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Хозяин маленькой книжной лавки в переулке между улицами Созерцания гор и Созерцания вод: дверной проём в два чжана, две стены книг и цены, от которых стонут даже сановники. Торга не терпит: кто заикнётся — того выставит вон, не глядя на чин.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00027",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00028",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Сто лет назад он ушёл с [реки Чундань](../locations/chundan-river.md) в [Городок Красных Свечей](../locations/red-candle-town.md) и обжился там так, что знает водные пути лучше городского бога, а городские слухи — лучше двух речных богов. Сто лет добивается места истинного бога Чундани — и всё без толку. Держит двух редких рыб «`青冥`»: с ними он един духом и волей, и что видят их глаза — видит он.\n",
+      "links": [
+        {
+          "label": "реки Чундань",
+          "target": "../locations/chundan-river.md",
+          "target_entity_id": "loc.chundan-river",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Городок Красных Свечей",
+          "target": "../locations/red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00029",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00030",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## В сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00031",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 106:** отказывается торговаться с [Ли Хуаем](../characters/li-huai.md), но продаёт книгу; [А-Лян](../characters/aliang.md) чует в нём неладное: «настоящая беда ещё впереди».\n",
+      "links": [
+        {
+          "label": "Ли Хуаем",
+          "target": "../characters/li-huai.md",
+          "target_entity_id": "char.li-huai",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00032",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 108:** принимает в лавке того старика из Ведомства обрядов: тот предлагает ему слежку за человеком в шляпе в обмен на государеву память. Ли Цзинь берётся: «за богатством иду на риск».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00033",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00034",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00035",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Места: [Река Чундань](../locations/chundan-river.md) · [Городок Красных Свечей](../locations/red-candle-town.md)\n",
+      "links": [
+        {
+          "label": "Река Чундань",
+          "target": "../locations/chundan-river.md",
+          "target_entity_id": "loc.chundan-river",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Городок Красных Свечей",
+          "target": "../locations/red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00036",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Артефакты: [«Рассекающая воду круча»](../artifacts/shuduan-cliff.md)\n",
+      "links": [
+        {
+          "label": "«Рассекающая воду круча»",
+          "target": "../artifacts/shuduan-cliff.md",
+          "target_entity_id": "art.shuduan-cliff",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-jin/content/00037",
+      "subject": "char.li-jin",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Ли Хуай](../characters/li-huai.md) · [Чэн Шэн](../characters/cheng-sheng.md) · [А-Лян](../characters/aliang.md)\n",
+      "links": [
+        {
+          "label": "Ли Хуай",
+          "target": "../characters/li-huai.md",
+          "target_entity_id": "char.li-huai",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэн Шэн",
+          "target": "../characters/cheng-sheng.md",
+          "target_entity_id": "char.cheng-sheng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

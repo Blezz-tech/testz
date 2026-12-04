@@ -1,0 +1,635 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.fengyang-city",
+  "source_path": "wiki/locations/fengyang-city.md",
+  "source_sha256": "e447559f2b742a0226948ecb90cdbb23223367dff7227ff390b9baecfe841c51",
+  "statements": [
+    {
+      "record_id": "loc.fengyang-city/frontmatter/0001",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.fengyang-city",
+        "type": "location",
+        "zh": "丰阳",
+        "zh_aliases": [
+          "丰阳城"
+        ],
+        "pinyin": "Fengyang",
+        "palladius": "Фэнъян",
+        "ru": "Фэнъян",
+        "ru_aliases": [],
+        "first_chapter": 176,
+        "tags": [
+          "город",
+          "столица",
+          "южный ручей"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.fengyang-city\ntype: location\nzh: 丰阳\nzh_aliases: [\"丰阳城\"]\npinyin: Fengyang\npalladius: Фэнъян\nru: Фэнъян\nru_aliases: []\nfirst_chapter: 176\ntags: [\"город\", \"столица\", \"южный ручей\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/fengyang-city.md",
+        "sha256": "e447559f2b742a0226948ecb90cdbb23223367dff7227ff390b9baecfe841c51"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/id",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.fengyang-city",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.fengyang-city\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/type",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/zh",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "丰阳",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"丰阳\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/zh-aliases",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "丰阳城"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"丰阳城\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/pinyin",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fengyang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fengyang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/palladius",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фэнъян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фэнъян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/ru",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Фэнъян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Фэнъян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/ru-aliases",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/first-chapter",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 176,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 176",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/attribute/tags",
+      "subject": "loc.fengyang-city",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "город",
+        "столица",
+        "южный ручей"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"город\", \"столица\", \"южный ручей\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00011",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00012",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.фэнъян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Фэнъян (丰阳)",
+      "heading": "Фэнъян (丰阳)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Фэнъян (丰阳)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00013",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.фэнъян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фэнъян (丰阳)",
+      "heading": "Фэнъян (丰阳)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00014",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.фэнъян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Фэнъян (丰阳)",
+      "heading": "Фэнъян (丰阳)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Локации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00015",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.фэнъян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Фэнъян (丰阳)",
+      "heading": "Фэнъян (丰阳)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00016",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00017",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00018",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Название столицы передаётся **Фэнъян**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00019",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00020",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00021",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00022",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Столица [царства Южного Ручья](../factions/southern-stream-nation.md). В главе 176 [Вэй Цзинь](../characters/wei-jin.md) входит в город, предъявив у ворот дорожные документы; на одной из улиц он встречает молодого даоса-гадателя.\n",
+      "links": [
+        {
+          "label": "царства Южного Ручья",
+          "target": "../factions/southern-stream-nation.md",
+          "target_entity_id": "fac.southern-stream-nation",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Цзинь",
+          "target": "../characters/wei-jin.md",
+          "target_entity_id": "char.wei-jin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00023",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00024",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст главы 176\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00025",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00026",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Вэй Цзинь приезжает в столицу верхом на белом осле после разговора с Хэ Сяолян. Он ищет местное братство «Героический ветер»: его приятель по странствиям был сыном главы этого братства. Гадатель принимает посетителей за столиком на улице; девушка, отказавшаяся от его услуг, собирается обратиться к даосу в переулке Ширмы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00027",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00028",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00029",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00030",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Вэй Цзинь](../characters/wei-jin.md)\n",
+      "links": [
+        {
+          "label": "Вэй Цзинь",
+          "target": "../characters/wei-jin.md",
+          "target_entity_id": "char.wei-jin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fengyang-city/content/00031",
+      "subject": "loc.fengyang-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Царство Южного Ручья](../factions/southern-stream-nation.md)\n",
+      "links": [
+        {
+          "label": "Царство Южного Ручья",
+          "target": "../factions/southern-stream-nation.md",
+          "target_entity_id": "fac.southern-stream-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

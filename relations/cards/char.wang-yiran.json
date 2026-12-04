@@ -1,0 +1,483 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.wang-yiran",
+  "source_path": "wiki/characters/wang-yiran.md",
+  "source_sha256": "0ee59d04397d8e8f2d220074fb4f1fe2094f7dd05dbba84c2e5d565b60c53da2",
+  "statements": [
+    {
+      "record_id": "char.wang-yiran/frontmatter/0001",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.wang-yiran",
+        "type": "character",
+        "zh": "王毅然",
+        "zh_aliases": [],
+        "pinyin": "Wang Yiran",
+        "palladius": "Ван Ижань",
+        "ru": "Ван Ижань",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 241,
+        "tags": [
+          "главы-239-241"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.wang-yiran\"\ntype: \"character\"\nzh: \"王毅然\"\nzh_aliases: []\npinyin: \"Wang Yiran\"\npalladius: \"Ван Ижань\"\nru: \"Ван Ижань\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 241\ntags: [\"главы-239-241\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/wang-yiran.md",
+        "sha256": "0ee59d04397d8e8f2d220074fb4f1fe2094f7dd05dbba84c2e5d565b60c53da2"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/id",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.wang-yiran",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.wang-yiran\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/type",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/zh",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "王毅然",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"王毅然\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/zh-aliases",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/pinyin",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Wang Yiran",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Wang Yiran\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/palladius",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ван Ижань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ван Ижань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/ru",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Ван Ижань",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Ван Ижань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/ru-aliases",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/gender",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/first-chapter",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 241,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 241",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/attribute/tags",
+      "subject": "char.wang-yiran",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-239-241"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-239-241\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00012",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00013",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.ван-ижань",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Ван Ижань (王毅然)",
+      "heading": "Ван Ижань (王毅然)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Ван Ижань (王毅然)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00014",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.ван-ижань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ван Ижань (王毅然)",
+      "heading": "Ван Ижань (王毅然)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00015",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.ван-ижань",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Ван Ижань (王毅然)",
+      "heading": "Ван Ижань (王毅然)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00016",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.ван-ижань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ван Ижань (王毅然)",
+      "heading": "Ван Ижань (王毅然)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00017",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00018",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00019",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Ван Ижань** — передача в этой сцене.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00020",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00021",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00022",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00023",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Хозяин [Усадьбы Поперечной Сабли](../locations/hengdao-manor.md), прославленный мастер Царства Шушуй. Носит саблю в обратном положении, выступает за воинскую добродетель и готов передать усадьбу единственной дочери Шаньху. У водопада извиняется за её грубость и разрешает состязание с Чэнь Пинъанем лишь при условии, что оно не будет насмерть.\n",
+      "links": [
+        {
+          "label": "Усадьбы Поперечной Сабли",
+          "target": "../locations/hengdao-manor.md",
+          "target_entity_id": "loc.hengdao-manor",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00024",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-yiran/content/00025",
+      "subject": "char.wang-yiran",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Его мастерство высоко оценивал старый Святой меча Сун Юйшао.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

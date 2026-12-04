@@ -1,0 +1,452 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.zhao-shuxia",
+  "source_path": "wiki/characters/zhao-shuxia.md",
+  "source_sha256": "196bb42f819bab58d907342fc554d36fd6a20996d921463c7d2b8d0cd0eda2a9",
+  "statements": [
+    {
+      "record_id": "char.zhao-shuxia/frontmatter/0001",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.zhao-shuxia",
+        "type": "character",
+        "zh": "赵树下",
+        "zh_aliases": [],
+        "pinyin": "Zhao Shuxia",
+        "palladius": "Чжао Шуся",
+        "ru": "Чжао Шуся",
+        "ru_aliases": [
+          "мальчик из усадьбы Чжао"
+        ],
+        "gender": "male",
+        "first_chapter": 233,
+        "tags": [
+          "ребёнок",
+          "префектура-румян",
+          "усадьба-чжао"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.zhao-shuxia\ntype: character\nzh: 赵树下\nzh_aliases: []\npinyin: Zhao Shuxia\npalladius: Чжао Шуся\nru: Чжао Шуся\nru_aliases: [\"мальчик из усадьбы Чжао\"]\ngender: male\nfirst_chapter: 233\ntags: [\"ребёнок\", \"префектура-румян\", \"усадьба-чжао\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/zhao-shuxia.md",
+        "sha256": "196bb42f819bab58d907342fc554d36fd6a20996d921463c7d2b8d0cd0eda2a9"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/id",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.zhao-shuxia",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.zhao-shuxia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/type",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/zh",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "赵树下",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"赵树下\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/zh-aliases",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/pinyin",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhao Shuxia",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhao Shuxia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/palladius",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжао Шуся",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжао Шуся\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/ru",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чжао Шуся",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чжао Шуся\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/ru-aliases",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "мальчик из усадьбы Чжао"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"мальчик из усадьбы Чжао\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/gender",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/first-chapter",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 233,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 233",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/attribute/tags",
+      "subject": "char.zhao-shuxia",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "ребёнок",
+        "префектура-румян",
+        "усадьба-чжао"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"ребёнок\", \"префектура-румян\", \"усадьба-чжао\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00012",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00013",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.чжао-шуся",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чжао Шуся (赵树下)",
+      "heading": "Чжао Шуся (赵树下)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чжао Шуся (赵树下)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00014",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.чжао-шуся",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжао Шуся (赵树下)",
+      "heading": "Чжао Шуся (赵树下)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00015",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.чжао-шуся",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чжао Шуся (赵树下)",
+      "heading": "Чжао Шуся (赵树下)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Полный указатель](../INDEX.md) · [Портал Вики](../README.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00016",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.чжао-шуся",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжао Шуся (赵树下)",
+      "heading": "Чжао Шуся (赵树下)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00017",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00018",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00019",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Чжао Шуся** — имя названо в главе 235. В главе 233 он появляется без имени; не путать с другими носителями фамилии Чжао. Его подругу сначала называют Луаньлуань.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00020",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00021",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.главы-233-235",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 233–235",
+      "heading": "Главы 233–235",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 233–235\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00022",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.главы-233-235",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 233–235",
+      "heading": "Главы 233–235",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhao-shuxia/content/00023",
+      "subject": "char.zhao-shuxia",
+      "predicate": "wiki.content.главы-233-235",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 233–235",
+      "heading": "Главы 233–235",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Мальчик заслоняет заражённую девочку от сабли Доу и помогает Чэнь Пинъаню отнести её к лекарю. Впоследствии оба освобождены от зависимого положения и переданы господину Рыбаку. Шуся наблюдает, как Чэнь упражняется, и получает от него наставление повторить стойку сто тысяч раз, не торопясь и исправляя ошибки.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

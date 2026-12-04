@@ -1,0 +1,1265 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.chen-qingdu",
+  "source_path": "wiki/characters/chen-qingdu.md",
+  "source_sha256": "c0e95487d01c29d9fd063cb33a1aa7f1987ae03cd886a943a0cd85a2c9fcbd2e",
+  "statements": [
+    {
+      "record_id": "char.chen-qingdu/frontmatter/0001",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.chen-qingdu",
+        "type": "character",
+        "zh": "陈清都",
+        "zh_aliases": [
+          "老剑仙",
+          "陈老剑仙",
+          "老大剑仙",
+          "陈爷爷"
+        ],
+        "pinyin": "Chen Qingdu",
+        "palladius": "Чэнь Цинду",
+        "ru": "Чэнь Цинду",
+        "ru_aliases": [
+          "старый великий бессмертный меча"
+        ],
+        "gender": "male",
+        "first_chapter": 275,
+        "tags": [
+          "меч",
+          "великая-стена",
+          "патриарх",
+          "древность"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.chen-qingdu\ntype: character\nzh: 陈清都\nzh_aliases: [\"老剑仙\", \"陈老剑仙\", \"老大剑仙\", \"陈爷爷\"]\npinyin: Chen Qingdu\npalladius: Чэнь Цинду\nru: Чэнь Цинду\nru_aliases: [\"старый великий бессмертный меча\"]\ngender: male\nfirst_chapter: 275\ntags: [\"меч\", \"великая-стена\", \"патриарх\", \"древность\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/chen-qingdu.md",
+        "sha256": "c0e95487d01c29d9fd063cb33a1aa7f1987ae03cd886a943a0cd85a2c9fcbd2e"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/id",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.chen-qingdu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.chen-qingdu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/type",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/zh",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "陈清都",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"陈清都\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/zh-aliases",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "老剑仙",
+        "陈老剑仙",
+        "老大剑仙",
+        "陈爷爷"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"老剑仙\", \"陈老剑仙\", \"老大剑仙\", \"陈爷爷\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/pinyin",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Chen Qingdu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Chen Qingdu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/palladius",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чэнь Цинду",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чэнь Цинду\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/ru",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чэнь Цинду",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чэнь Цинду\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/ru-aliases",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "старый великий бессмертный меча"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"старый великий бессмертный меча\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/gender",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/first-chapter",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 275,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 275",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/attribute/tags",
+      "subject": "char.chen-qingdu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "меч",
+        "великая-стена",
+        "патриарх",
+        "древность"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"меч\", \"великая-стена\", \"патриарх\", \"древность\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00012",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00013",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.чэнь-цинду",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чэнь Цинду (陈清都)",
+      "heading": "Чэнь Цинду (陈清都)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чэнь Цинду (陈清都)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00014",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.чэнь-цинду",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Цинду (陈清都)",
+      "heading": "Чэнь Цинду (陈清都)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00015",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.чэнь-цинду",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чэнь Цинду (陈清都)",
+      "heading": "Чэнь Цинду (陈清都)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00016",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.чэнь-цинду",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Цинду (陈清都)",
+      "heading": "Чэнь Цинду (陈清都)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00017",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.чэнь-цинду",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Чэнь Цинду (陈清都)",
+      "heading": "Чэнь Цинду (陈清都)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 陈清都 (*Chén Qīngdū*) |\n| **Пол** | Мужской |\n| **Статус** | Древнейший [великий бессмертный меча](../cultivation/sword-cultivator.md), патриарх [Великой стены мечевой ци](../locations/sword-qi-great-wall.md) |\n| **Первое появление** | Глава 275 |\n",
+      "links": [
+        {
+          "label": "великий бессмертный меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великой стены мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00018",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.чэнь-цинду",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Цинду (陈清都)",
+      "heading": "Чэнь Цинду (陈清都)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00019",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00020",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Чэнь Цинду** — фамилия *Чэнь* неизменяема, имя *Цинду* не склоняется (*с Чэнь Цинду, к Чэнь Цинду*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00021",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** тихая, редкая, с внезапной грубоватой шуткой. Он говорит мало, но когда говорит — всё замолкает.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00022",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — *«малой»*, *«парень»*; к [Нин Яо](ning-yao.md) — по имени, по-стариковски тепло.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00023",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00024",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00025",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00026",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Чэнь Цинду → собеседнику | Собеседник → Чэнь Цинду | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*по-стариковски*) | на «вы» (*«старейшина», с огромным уважением*) | Молодой мечник, которого он взял под крыло |\n| [Нин Яо](ning-yao.md) | на «ты» | на «вы» (*«старейшина Чэнь»*) | Дочь его старых соратников |\n| [Цзо Ю](zuo-you.md) | на «ты» (*с подначками*) | на «вы» (*с уважением*) | Равный собеседник |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цзо Ю",
+          "target": "zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00027",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00028",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00029",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00030",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Один из первых людей, обучившихся мечу, и старейший из живущих [великих бессмертных меча](../cultivation/sword-cultivator.md). Его линия — одна из четырёх изначальных мечевых школ — обладает самой разрушительной силой из всех.\n",
+      "links": [
+        {
+          "label": "великих бессмертных меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00031",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00032",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В древности он был среди тех, кто поднялся против богов, державших человечество как скот. С тех пор он стоит на [Великой стене мечевой ци](../locations/sword-qi-great-wall.md) — и вот уже десять тысяч лет не сходит с неё.\n",
+      "links": [
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00033",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00034",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00035",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00036",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Немногословный, но с сухим, порой грубым юмором; он становится неожиданно разговорчивым с теми, кто ему по-настоящему нравится. Любит подкалывать [Цзо Ю](zuo-you.md) насчёт его меча, искренне уважая его мастерство.\n",
+      "links": [
+        {
+          "label": "Цзо Ю",
+          "target": "zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00037",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00038",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он один из самых опасных людей в мире — и один из самых усталых.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00039",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00040",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00041",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00042",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 275–277",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 277,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 275–277\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00043",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 275–277",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 277,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В главе 275 старика на Стене называют дедушкой Чэнем и старшим бессмертным меча, без личного имени. Он собрал остатки душ родителей Нин Яо и на мгновение переносит Чэнь Пинъаня на Стену. В главе 277 к нему приходит Цао Цы, живущий в хижине рядом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00044",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 275–277",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 275,
+        "chapter_to": 277,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00045",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 278–280",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 278,
+        "chapter_to": 280,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 278–280\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00046",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 278–280",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 278,
+        "chapter_to": 280,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Помогает Нин Яо и Чэнь Пинъаню попасть на Стену, предлагает юноше три боя с Цао Цы. В главе 280 впервые представляется как Чэнь Цинду и показывает, как порой можно не рассуждать с людьми, подняв руку к городу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00047",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 278–280",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 278,
+        "chapter_to": 280,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00048",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 281,
+        "chapter_to": 300,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 281–300\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00049",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 281,
+        "chapter_to": 300,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Продолжение отношений с Чэнь Пинъанем.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00050",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 281,
+        "chapter_to": 300,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00051",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 570-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00052",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00053",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Выступает сватом на свадьбе Чэнь Пинъаня и Нин Яо.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00054",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- В решающих битвах за Стену его слово определяет исход.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00055",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00056",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00057",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 281–300",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00058",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00059",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь: [Мечник и Культиватор меча](../cultivation/sword-cultivator.md) · [Великая стена мечевой ци](../locations/sword-qi-great-wall.md)\n",
+      "links": [
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-qingdu/content/00060",
+      "subject": "char.chen-qingdu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Нин Яо](ning-yao.md) · [Цзо Ю](zuo-you.md) · [А-Лян](aliang.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цзо Ю",
+          "target": "zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

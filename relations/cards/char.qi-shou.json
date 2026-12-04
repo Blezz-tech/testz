@@ -1,0 +1,756 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.qi-shou",
+  "source_path": "wiki/characters/qi-shou.md",
+  "source_sha256": "5456a42f37ebe3246d08b48f2626dd8b81600f63db5b24d7f8f4030793d2e05a",
+  "statements": [
+    {
+      "record_id": "char.qi-shou/frontmatter/0001",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.qi-shou",
+        "type": "character",
+        "zh": "齐狩",
+        "zh_aliases": [],
+        "pinyin": "Qi Shou",
+        "palladius": "Ци Шоу",
+        "ru": "Ци Шоу",
+        "ru_aliases": [],
+        "first_chapter": 578,
+        "tags": [
+          "великая-стена",
+          "меч",
+          "молодой-гений",
+          "соперник"
+        ],
+        "gender": "male"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.qi-shou\ntype: character\nzh: 齐狩\nzh_aliases: []\npinyin: Qi Shou\npalladius: Ци Шоу\nru: Ци Шоу\nru_aliases: []\nfirst_chapter: 578\ntags: [\"великая-стена\", \"меч\", \"молодой-гений\", \"соперник\"]\ngender: male\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/qi-shou.md",
+        "sha256": "5456a42f37ebe3246d08b48f2626dd8b81600f63db5b24d7f8f4030793d2e05a"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/id",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.qi-shou",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.qi-shou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/type",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/zh",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "齐狩",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"齐狩\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/zh-aliases",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/pinyin",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qi Shou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qi Shou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/palladius",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ци Шоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ци Шоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/ru",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Ци Шоу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Ци Шоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/ru-aliases",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/first-chapter",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 578,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 578",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/tags",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-стена",
+        "меч",
+        "молодой-гений",
+        "соперник"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-стена\", \"меч\", \"молодой-гений\", \"соперник\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/attribute/gender",
+      "subject": "char.qi-shou",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00012",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00013",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.ци-шоу",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Ци Шоу (齐狩)",
+      "heading": "Ци Шоу (齐狩)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Ци Шоу (齐狩)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00014",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.ци-шоу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ци Шоу (齐狩)",
+      "heading": "Ци Шоу (齐狩)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00015",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.ци-шоу",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Ци Шоу (齐狩)",
+      "heading": "Ци Шоу (齐狩)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00016",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.ци-шоу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ци Шоу (齐狩)",
+      "heading": "Ци Шоу (齐狩)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00017",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.ци-шоу",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Ци Шоу (齐狩)",
+      "heading": "Ци Шоу (齐狩)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 齐狩 (*Qí Shòu*) |\n| **Пол** | Мужской |\n| **Статус** | Один из трёх сильнейших молодых мечников [Великой стены мечевой ци](../locations/sword-qi-great-wall.md) — вместе с [Пан Юаньцзи](../characters/pang-yuanji.md) и Гао Ехоу |\n",
+      "links": [
+        {
+          "label": "Великой стены мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пан Юаньцзи",
+          "target": "../characters/pang-yuanji.md",
+          "target_entity_id": "char.pang-yuanji",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00018",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.ци-шоу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ци Шоу (齐狩)",
+      "heading": "Ци Шоу (齐狩)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00019",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00020",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Ци Шоу** — имя не склоняется (*у Ци Шоу*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00021",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00022",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00023",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00024",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Молодой мечник Стены из той же тройки, что [Пан Юаньцзи](../characters/pang-yuanji.md) и Гао Ехоу. [Янь Чжо](../characters/yan-zhuo.md) называет его «не тем, кем стоит быть» (`不是个玩意儿`) — и в романе он действительно ведёт себя как человек, которому важнее уязвить, чем победить.\n",
+      "links": [
+        {
+          "label": "Пан Юаньцзи",
+          "target": "../characters/pang-yuanji.md",
+          "target_entity_id": "char.pang-yuanji",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Янь Чжо",
+          "target": "../characters/yan-zhuo.md",
+          "target_entity_id": "char.yan-zhuo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00025",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00026",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00027",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00028",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Задиристый, завистливый, мелочный. Именно он первым «нацеливается» на [Чэнь Пинъаня](../characters/chen-pingan.md), когда тот появляется на Стене.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00029",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00030",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00031",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00032",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "`不是个玩意儿` — грубая идиома; в переводе лучше **«не тот, с кем стоит водиться»**, а не буквальное «не вещь».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00033",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00034",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00035",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Великая стена мечевой ци](../locations/sword-qi-great-wall.md) · [Путь меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Путь меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qi-shou/content/00036",
+      "subject": "char.qi-shou",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Пан Юаньцзи](../characters/pang-yuanji.md) · [Чэнь Пинъань](../characters/chen-pingan.md) · [Нин Яо](../characters/ning-yao.md)\n",
+      "links": [
+        {
+          "label": "Пан Юаньцзи",
+          "target": "../characters/pang-yuanji.md",
+          "target_entity_id": "char.pang-yuanji",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "../characters/ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

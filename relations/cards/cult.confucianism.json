@@ -1,0 +1,1032 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "cult.confucianism",
+  "source_path": "wiki/cultivation/confucianism.md",
+  "source_sha256": "cb5a1188e6787f21d01d479a56b25d9c1dbf4649589322d4d944288d3b5726e6",
+  "statements": [
+    {
+      "record_id": "cult.confucianism/frontmatter/0001",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "cult.confucianism",
+        "type": "cultivation",
+        "zh": "儒家",
+        "zh_aliases": [
+          "文庙",
+          "七十二书院",
+          "君子",
+          "贤人",
+          "圣人",
+          "浩然正气",
+          "本命字"
+        ],
+        "pinyin": "Rujia / Wenmiao",
+        "palladius": "Жуцзя / Вэньмяо",
+        "ru": "Конфуцианство и Храм Культуры",
+        "ru_aliases": [
+          "конфуцианцы",
+          "Храм Культуры",
+          "учёные мужи"
+        ],
+        "branch": "confucian",
+        "first_chapter": 11,
+        "tags": [
+          "три-учения",
+          "конфуцианство",
+          "академии",
+          "система-мира"
+        ],
+        "scan_hints": [
+          "`圣人` / `君子` / `贤人` — в романе это и ранги, и просто похвала: омонимия намеренная."
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: cult.confucianism\ntype: cultivation\nzh: 儒家\nzh_aliases: [\"文庙\", \"七十二书院\", \"君子\", \"贤人\", \"圣人\", \"浩然正气\", \"本命字\"]\npinyin: Rujia / Wenmiao\npalladius: Жуцзя / Вэньмяо\nru: Конфуцианство и Храм Культуры\nru_aliases: [\"конфуцианцы\", \"Храм Культуры\", \"учёные мужи\"]\nbranch: confucian\nfirst_chapter: 11\ntags: [\"три-учения\", \"конфуцианство\", \"академии\", \"система-мира\"]\nscan_hints:\n  - \"`圣人` / `君子` / `贤人` — в романе это и ранги, и просто похвала: омонимия намеренная.\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/cultivation/confucianism.md",
+        "sha256": "cb5a1188e6787f21d01d479a56b25d9c1dbf4649589322d4d944288d3b5726e6"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/id",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "cult.confucianism",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"cult.confucianism\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/type",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "cultivation",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"cultivation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/zh",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "儒家",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"儒家\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/zh-aliases",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "文庙",
+        "七十二书院",
+        "君子",
+        "贤人",
+        "圣人",
+        "浩然正气",
+        "本命字"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"文庙\", \"七十二书院\", \"君子\", \"贤人\", \"圣人\", \"浩然正气\", \"本命字\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/pinyin",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Rujia / Wenmiao",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Rujia / Wenmiao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/palladius",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Жуцзя / Вэньмяо",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Жуцзя / Вэньмяо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/ru",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Конфуцианство и Храм Культуры",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Конфуцианство и Храм Культуры\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/ru-aliases",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "конфуцианцы",
+        "Храм Культуры",
+        "учёные мужи"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"конфуцианцы\", \"Храм Культуры\", \"учёные мужи\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/branch",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.branch",
+      "kind": "entity_attribute",
+      "field": "branch",
+      "value": "confucian",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "branch: \"confucian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/first-chapter",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 11,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 11",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/tags",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "три-учения",
+        "конфуцианство",
+        "академии",
+        "система-мира"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"три-учения\", \"конфуцианство\", \"академии\", \"система-мира\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/attribute/scan-hints",
+      "subject": "cult.confucianism",
+      "predicate": "entity.attribute.scan-hints",
+      "kind": "entity_attribute",
+      "field": "scan_hints",
+      "value": [
+        "`圣人` / `君子` / `贤人` — в романе это и ранги, и просто похвала: омонимия намеренная."
+      ],
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "scan_hints: [\"`圣人` / `君子` / `贤人` — в романе это и ранги, и просто похвала: омонимия намеренная.\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00013",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00014",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.конфуцианство-и-храм-культуры",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "heading": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Конфуцианство и Храм Культуры (儒家 / 文庙)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00015",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.конфуцианство-и-храм-культуры",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "heading": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00016",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.конфуцианство-и-храм-культуры",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "heading": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00017",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.конфуцианство-и-храм-культуры",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "heading": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00018",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.конфуцианство-и-храм-культуры",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "heading": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Конфуцианство** (`儒家`) — главенствующее из [Трёх Учений](three-teachings.md) в [Поднебесной Необъятного Света (`浩然天下`)](../locations/majestic-world.md). Именно конфуцианские святые выковали моральный, правовой и космологический каркас девяти материков, укротили произвол древних божеств и установили правила сосуществования мирских династий и горных сект.\n",
+      "links": [
+        {
+          "label": "Трёх Учений",
+          "target": "three-teachings.md",
+          "target_entity_id": "cult.three-teachings",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Поднебесной Необъятного Света (`浩然天下`)",
+          "target": "../locations/majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00019",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.конфуцианство-и-храм-культуры",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "heading": "Конфуцианство и Храм Культуры (儒家 / 文庙)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00020",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и внутренние ранги\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00021",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`文庙` → Храм Культуры** (верховное святилище конфуцианства; не «Литературный храм» и не «Храм письменности»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00022",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Четыре верховных престола Храма Культуры:**\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00023",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  1. `至圣先师` → **Совершенномудрый Первоучитель**;\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00024",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  2. `亚圣` → **Второй Святой** (образ Мэн-цзы, даровавший миру `浩然正气` — *необъятное праведное дыхание*);\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00025",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  3. `礼圣` → **Святой Ритуала** (хранитель небесных и земных установлений `规矩`);\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00026",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  4. `文圣` → **[Святой Словесности](../characters/scholarly-sage.md)** («старый сюцай»), лишённый престола в Храме Культуры после бунта старшего ученика [Цуй Чаня](../characters/cui-chan.md), но сохранивший линию наследования через [Цзо Ю](../characters/zuo-you.md), [Ци Цзинчуня](../characters/qi-jingchun.md) и [Чэнь Пинъаня](../characters/chen-pingan.md).\n",
+      "links": [
+        {
+          "label": "Святой Словесности",
+          "target": "../characters/scholarly-sage.md",
+          "target_entity_id": "char.scholarly-sage",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чаня",
+          "target": "../characters/cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цзо Ю",
+          "target": "../characters/zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчуня",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00027",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Три ступени конфуцианского достоинства** (параллельны высоким рангам культиваторов ци):\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00028",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  - `君子` → **благородный муж** (вершина средних ступеней на территории академии);\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00029",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  - `贤人` → **мудрец** (уровень Неогранённого нефрита / Бессмертного);\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00030",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "  - `圣人` → **святой** (вершина власти над словом и принципами мира).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00031",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`三宫七十二书院` → Три Дворца и семьдесят две академии** (например, [Академия Горного Обрыва](../factions/mountain-cliff-academy.md), Академия Созерцания Озера `观湖书院`, Академия Великого Покоя `大伏书院`).\n",
+      "links": [
+        {
+          "label": "Академия Горного Обрыва",
+          "target": "../factions/mountain-cliff-academy.md",
+          "target_entity_id": "fac.mountain-cliff-academy",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00032",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`本命字` → заветный (натальный) иероглиф** — иероглиф, связанный с Дао конфуцианского святого: всякий раз, когда смертный произносит или пишет его с чистым помыслом, святой обретает крупицу духовной силы (у [Ци Цзинчуня](../characters/qi-jingchun.md) их было сразу два — `静` «Безмятежность» и `春` «Весна»).\n",
+      "links": [
+        {
+          "label": "Ци Цзинчуня",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00033",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`言出法随` → «слово сказано — закон следует»** (идиома; передавать живой формулой, а не канцелярским «речевой акт влечёт последствия»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00034",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.правила-перевода-и-внутренние-ранги",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и внутренние ранги",
+      "heading": "Правила перевода и внутренние ранги",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00035",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.философское-ядро-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Философское ядро в романе",
+      "heading": "Философское ядро в романе",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Философское ядро в романе\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00036",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.философское-ядро-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Философское ядро в романе",
+      "heading": "Философское ядро в романе",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Конфуцианцы《剑来》сражаются не столько заклинаниями стихий, сколько **словом-законом**, кистью, книгой, печатью и верностью [Четырём заветам](../idioms/hengqu-four-sentences.md) и [изначальному сердцу](../idioms/daoli-and-benxin.md). При этом роман без прикрас показывает и оборотную сторону академий: косность догматиков, политические интриги вокруг реформы письменности и трагедию линии Святого Словесности.\n",
+      "links": [
+        {
+          "label": "Четырём заветам",
+          "target": "../idioms/hengqu-four-sentences.md",
+          "target_entity_id": "idiom.hengqu-four-sentences",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "изначальному сердцу",
+          "target": "../idioms/daoli-and-benxin.md",
+          "target_entity_id": "idiom.daoli-and-benxin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00037",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.философское-ядро-в-романе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Философское ядро в романе",
+      "heading": "Философское ядро в романе",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00038",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.положение-сил-в-начале-книги",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Положение сил в начале книги",
+      "heading": "Положение сил в начале книги",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Положение сил в начале книги\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00039",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.положение-сил-в-начале-книги",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Положение сил в начале книги",
+      "heading": "Положение сил в начале книги",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "На [Восточном материке Драгоценного Сосуда](../locations/eastern-treasured-vial-continent.md) конфуцианство представлено двумя академиями — [Горного Обрыва](../factions/mountain-cliff-academy.md) на севере и Созерцания Озера в центре, — а также бесчисленными уездными школами. Именно поэтому появление в глухом [городке](../locations/small-town.md) сельского учителя [Ци Цзинчуня](../characters/qi-jingchun.md), способного удержать на своих плечах целый [грот-небесный мир](../locations/lizhu-grotto-heaven.md), становится для всех сторон таким потрясением.\n",
+      "links": [
+        {
+          "label": "Восточном материке Драгоценного Сосуда",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Горного Обрыва",
+          "target": "../factions/mountain-cliff-academy.md",
+          "target_entity_id": "fac.mountain-cliff-academy",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "городке",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчуня",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "грот-небесный мир",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00040",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.положение-сил-в-начале-книги",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Положение сил в начале книги",
+      "heading": "Положение сил в начале книги",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00041",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00042",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Ключевые фигуры линии Святого Словесности: [Святой Словесности](../characters/scholarly-sage.md) · [Ци Цзинчунь](../characters/qi-jingchun.md) · [Цзо Ю](../characters/zuo-you.md) · [Цуй Чань](../characters/cui-chan.md) · [Мао Сяодун](../characters/mao-xiaodong.md) · [Чэнь Пинъань](../characters/chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Святой Словесности",
+          "target": "../characters/scholarly-sage.md",
+          "target_entity_id": "char.scholarly-sage",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчунь",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цзо Ю",
+          "target": "../characters/zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чань",
+          "target": "../characters/cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мао Сяодун",
+          "target": "../characters/mao-xiaodong.md",
+          "target_entity_id": "char.mao-xiaodong",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00043",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Учебная обитель: [Академия Горного Обрыва](../factions/mountain-cliff-academy.md)\n",
+      "links": [
+        {
+          "label": "Академия Горного Обрыва",
+          "target": "../factions/mountain-cliff-academy.md",
+          "target_entity_id": "fac.mountain-cliff-academy",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.confucianism/content/00044",
+      "subject": "cult.confucianism",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Другие учения: [Даосизм](daoism.md) · [Буддизм](buddhism.md) · [Сто школ мысли](hundred-schools.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Буддизм",
+          "target": "buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сто школ мысли",
+          "target": "hundred-schools.md",
+          "target_entity_id": "cult.hundred-schools",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

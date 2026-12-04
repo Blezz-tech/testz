@@ -1,0 +1,818 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.huan-yun",
+  "source_path": "wiki/characters/huan-yun.md",
+  "source_sha256": "7976b678f3508a57b07f8e79a46d7f9926abad642119c32fe2f2968e1bf23dae",
+  "statements": [
+    {
+      "record_id": "char.huan-yun/frontmatter/0001",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.huan-yun",
+        "type": "character",
+        "zh": "桓云",
+        "zh_aliases": [],
+        "pinyin": "Huan Yun",
+        "palladius": "Хуань Юнь",
+        "ru": "Хуань Юнь",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 542,
+        "tags": [
+          "даосизм",
+          "符箓",
+          "Северный Цзюйлу"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.huan-yun\"\ntype: \"character\"\nzh: \"桓云\"\nzh_aliases: []\npinyin: \"Huan Yun\"\npalladius: \"Хуань Юнь\"\nru: \"Хуань Юнь\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 542\ntags: [\"даосизм\", \"符箓\", \"Северный Цзюйлу\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/huan-yun.md",
+        "sha256": "7976b678f3508a57b07f8e79a46d7f9926abad642119c32fe2f2968e1bf23dae"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/id",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.huan-yun",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.huan-yun\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/type",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/zh",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "桓云",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"桓云\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/zh-aliases",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/pinyin",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Huan Yun",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Huan Yun\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/palladius",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Хуань Юнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Хуань Юнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/ru",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Хуань Юнь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Хуань Юнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/ru-aliases",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/gender",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/first-chapter",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 542,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 542",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/attribute/tags",
+      "subject": "char.huan-yun",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даосизм",
+        "符箓",
+        "Северный Цзюйлу"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даосизм\", \"符箓\", \"Северный Цзюйлу\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00012",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00013",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.хуань-юнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хуань Юнь (桓云)",
+      "heading": "Хуань Юнь (桓云)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Хуань Юнь (桓云)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00014",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.хуань-юнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хуань Юнь (桓云)",
+      "heading": "Хуань Юнь (桓云)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00015",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.хуань-юнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хуань Юнь (桓云)",
+      "heading": "Хуань Юнь (桓云)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00016",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.хуань-юнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хуань Юнь (桓云)",
+      "heading": "Хуань Юнь (桓云)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00017",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.хуань-юнь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Хуань Юнь (桓云)",
+      "heading": "Хуань Юнь (桓云)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | `桓云` |\n| **Пиньинь / Палладий** | Huan Yun / Хуань Юнь |\n| **Пол** | Мужской |\n| **Первое упоминание в корпусе** | Глава 542 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00018",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.хуань-юнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хуань Юнь (桓云)",
+      "heading": "Хуань Юнь (桓云)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00019",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00020",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00021",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Хуань Юнь**; не сокращать до «старый Хуань» в авторском повествовании, если оригинал употребляет имя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00022",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00023",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00024",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00025",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Пожилой даосский мастер с [Северного Цзюйлу](../locations/northern-juilu-continent.md), известный талисманами, широкими связями и гостеприимством. Сам он не славится боевой силой: уважение к нему держится на старшинстве, знаниях и людских связях.\n",
+      "links": [
+        {
+          "label": "Северного Цзюйлу",
+          "target": "../locations/northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00026",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00027",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст и границы знания\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00028",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00029",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Глава 542 даёт подробный портрет Хуань Юня: он — почитаемый даосский наставник, умеющий обращаться с талисманами, а не мастер, который ищет любой повод для драки.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00030",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00031",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00032",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00033",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Первая сцена с Хуань Юнем строится на его попытке избежать столкновения между несколькими группами. Сохраняйте его осторожный, рассудительный тон.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00034",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00035",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00036",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00037",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00038",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00039",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Северный Цзюйлу](../locations/northern-juilu-continent.md)\n",
+      "links": [
+        {
+          "label": "Северный Цзюйлу",
+          "target": "../locations/northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00040",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Даосизм](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.huan-yun/content/00041",
+      "subject": "char.huan-yun",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Путь культиваторов ци](../cultivation/qi-refinement.md)\n",
+      "links": [
+        {
+          "label": "Путь культиваторов ци",
+          "target": "../cultivation/qi-refinement.md",
+          "target_entity_id": "cult.qi-refinement",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

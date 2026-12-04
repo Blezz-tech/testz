@@ -1,0 +1,532 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "concept.dharma-ending-land",
+  "source_path": "wiki/concepts/dharma-ending-land.md",
+  "source_sha256": "a00d852c46e390116405e8dfa0f642e5a53be9b8448c147a25bb08e3e32bff3a",
+  "statements": [
+    {
+      "record_id": "concept.dharma-ending-land/frontmatter/0001",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "concept.dharma-ending-land",
+        "type": "concept",
+        "zh": "末法之地",
+        "zh_aliases": [
+          "末法"
+        ],
+        "pinyin": "Mofazhidi",
+        "palladius": "Мо-фа чжи ди",
+        "ru": "Земля конца Дхармы",
+        "ru_aliases": [
+          "земля эпохи Заката Дхармы"
+        ],
+        "first_chapter": 17,
+        "needs_endnote": true,
+        "tags": [
+          "буддизм",
+          "ограничение-сил",
+          "городок"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: concept.dharma-ending-land\ntype: concept\nzh: 末法之地\nzh_aliases: [\"末法\"]\npinyin: Mofazhidi\npalladius: Мо-фа чжи ди\nru: Земля конца Дхармы\nru_aliases: [\"земля эпохи Заката Дхармы\"]\nfirst_chapter: 17\nneeds_endnote: true\ntags: [\"буддизм\", \"ограничение-сил\", \"городок\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/concepts/dharma-ending-land.md",
+        "sha256": "a00d852c46e390116405e8dfa0f642e5a53be9b8448c147a25bb08e3e32bff3a"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/id",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "concept.dharma-ending-land",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"concept.dharma-ending-land\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/type",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "concept",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"concept\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/zh",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "末法之地",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"末法之地\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/zh-aliases",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "末法"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"末法\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/pinyin",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Mofazhidi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Mofazhidi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/palladius",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Мо-фа чжи ди",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Мо-фа чжи ди\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/ru",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Земля конца Дхармы",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Земля конца Дхармы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/ru-aliases",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "земля эпохи Заката Дхармы"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"земля эпохи Заката Дхармы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/first-chapter",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 17,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 17",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/needs-endnote",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/attribute/tags",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "буддизм",
+        "ограничение-сил",
+        "городок"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"буддизм\", \"ограничение-сил\", \"городок\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00012",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00013",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.земля-конца-дхармы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Земля конца Дхармы (末法之地)",
+      "heading": "Земля конца Дхармы (末法之地)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Земля конца Дхармы (末法之地)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00014",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.земля-конца-дхармы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Земля конца Дхармы (末法之地)",
+      "heading": "Земля конца Дхармы (末法之地)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00015",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.земля-конца-дхармы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Земля конца Дхармы (末法之地)",
+      "heading": "Земля конца Дхармы (末法之地)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Концепции](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Концепции",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00016",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.земля-конца-дхармы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Земля конца Дхармы (末法之地)",
+      "heading": "Земля конца Дхармы (末法之地)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00017",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00018",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`末法之地` → «земля конца Дхармы»**. Сохранять буддийское звучание термина; не подменять его общими выражениями вроде «запретная зона».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00019",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- При первом появлении нужна сноска: буквальный смысл и контекст важны для понимания реплики.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00020",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00021",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00022",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00023",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Впервые Нин Яо называет так место действия в главе 17. В её реплике это земля, где возможности приезжих культиваторов ограничены; полного объяснения механизма на этом этапе ещё нет, поэтому не дополнять его сведениями из поздних глав.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00024",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00025",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.dharma-ending-land/content/00026",
+      "subject": "concept.dharma-ending-land",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Нин Яо](../characters/ning-yao.md) · [Городок](../locations/small-town.md) · [Буддизм и Поднебесная Лотоса](../cultivation/buddhism.md)\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "../characters/ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Буддизм и Поднебесная Лотоса",
+          "target": "../cultivation/buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

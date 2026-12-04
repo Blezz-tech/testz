@@ -1,0 +1,472 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.red-fox-cao-jun",
+  "source_path": "wiki/characters/red-fox-cao-jun.md",
+  "source_sha256": "b6459b8abddd7018a8085fd65085ddff77d9f51c74ac8164f74b51934b71f2f6",
+  "statements": [
+    {
+      "record_id": "char.red-fox-cao-jun/frontmatter/0001",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.red-fox-cao-jun",
+        "type": "character",
+        "zh": "火红狐狸",
+        "zh_aliases": [],
+        "pinyin": "Huohong Huli",
+        "palladius": "Огненно-рыжая лисица",
+        "ru": "Огненно-рыжая лисица Цао Цзюня",
+        "ru_aliases": [
+          "красная лисица Цао Цзюня"
+        ],
+        "gender": "female",
+        "first_chapter": 184,
+        "tags": [
+          "лисы-демоны",
+          "южный-континент-посо",
+          "род-цао"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.red-fox-cao-jun\ntype: character\nzh: 火红狐狸\nzh_aliases: []\npinyin: Huohong Huli\npalladius: Огненно-рыжая лисица\nru: Огненно-рыжая лисица Цао Цзюня\nru_aliases: [\"красная лисица Цао Цзюня\"]\ngender: female\nfirst_chapter: 184\ntags: [\"лисы-демоны\", \"южный-континент-посо\", \"род-цао\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/red-fox-cao-jun.md",
+        "sha256": "b6459b8abddd7018a8085fd65085ddff77d9f51c74ac8164f74b51934b71f2f6"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/id",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.red-fox-cao-jun",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.red-fox-cao-jun\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/type",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/zh",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "火红狐狸",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"火红狐狸\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/zh-aliases",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/pinyin",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Huohong Huli",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Huohong Huli\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/palladius",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Огненно-рыжая лисица",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Огненно-рыжая лисица\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/ru",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Огненно-рыжая лисица Цао Цзюня",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Огненно-рыжая лисица Цао Цзюня\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/ru-aliases",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "красная лисица Цао Цзюня"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"красная лисица Цао Цзюня\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/gender",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/first-chapter",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 184,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 184",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/attribute/tags",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "лисы-демоны",
+        "южный-континент-посо",
+        "род-цао"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"лисы-демоны\", \"южный-континент-посо\", \"род-цао\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00012",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00013",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.огненно-рыжая-лисица-цао-цзюня",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "heading": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Огненно-рыжая лисица Цао Цзюня (火红狐狸)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00014",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.огненно-рыжая-лисица-цао-цзюня",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "heading": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00015",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.огненно-рыжая-лисица-цао-цзюня",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "heading": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00016",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.огненно-рыжая-лисица-цао-цзюня",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "heading": "Огненно-рыжая лисица Цао Цзюня (火红狐狸)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00017",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00018",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00019",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главах 184–195 её имя не названо: употреблять **рыжая лисица** или **красная лисица**, не приписывая ей имени без подтверждения. Не путать её с младшей сестрой [Цинъин](qing-ying.md).\n",
+      "links": [
+        {
+          "label": "Цинъин",
+          "target": "qing-ying.md",
+          "target_entity_id": "char.qing-ying",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00020",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00021",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.главы-184-195",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 184–195",
+      "heading": "Главы 184–195",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 184,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 184–195\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00022",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.главы-184-195",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 184–195",
+      "heading": "Главы 184–195",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 184,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.red-fox-cao-jun/content/00023",
+      "subject": "char.red-fox-cao-jun",
+      "predicate": "wiki.content.главы-184-195",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 184–195",
+      "heading": "Главы 184–195",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 184,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Лисица сопровождает мечника [Цао Цзюня](cao-jun.md), передаёт ему предостережение [Цао Си](cao-xi.md) и ссорится с обоими. В главе 195 она называет себя и Цинъин прародительницами лисьего рода, которые могут отрастить девятый хвост. За неосторожные слова о господине Бае Цао Си наказывает её мечевой ци; Цао Цзюнь напоминает ему, что он многим ей обязан.\n",
+      "links": [
+        {
+          "label": "Цао Цзюня",
+          "target": "cao-jun.md",
+          "target_entity_id": "char.cao-jun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цао Си",
+          "target": "cao-xi.md",
+          "target_entity_id": "char.cao-xi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

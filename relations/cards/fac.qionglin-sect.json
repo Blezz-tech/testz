@@ -1,0 +1,822 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.qionglin-sect",
+  "source_path": "wiki/factions/qionglin-sect.md",
+  "source_sha256": "30820db667b3823b04fc0aff7f5181cd0d6a762453ed98826cb30922cd2a8191",
+  "statements": [
+    {
+      "record_id": "fac.qionglin-sect/frontmatter/0001",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.qionglin-sect",
+        "type": "faction",
+        "zh": "琼林宗",
+        "zh_aliases": [],
+        "pinyin": "Qionglin Zong",
+        "palladius": "Цюнлинь цзун",
+        "ru": "Секта Нефритового Леса",
+        "ru_aliases": [
+          "Секта Цюнлинь"
+        ],
+        "first_chapter": 497,
+        "tags": [
+          "секта",
+          "Северный-Цзюйлу",
+          "недвижимость"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.qionglin-sect\"\ntype: \"faction\"\nzh: \"琼林宗\"\nzh_aliases: []\npinyin: \"Qionglin Zong\"\npalladius: \"Цюнлинь цзун\"\nru: \"Секта Нефритового Леса\"\nru_aliases: [\"Секта Цюнлинь\"]\nfirst_chapter: 497\ntags: [\"секта\", \"Северный-Цзюйлу\", \"недвижимость\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/qionglin-sect.md",
+        "sha256": "30820db667b3823b04fc0aff7f5181cd0d6a762453ed98826cb30922cd2a8191"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/id",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.qionglin-sect",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.qionglin-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/type",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/zh",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "琼林宗",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"琼林宗\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/zh-aliases",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/pinyin",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qionglin Zong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qionglin Zong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/palladius",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цюнлинь цзун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цюнлинь цзун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/ru",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Секта Нефритового Леса",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Секта Нефритового Леса\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/ru-aliases",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Секта Цюнлинь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Секта Цюнлинь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/first-chapter",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 497,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 497",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/tags",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "Северный-Цзюйлу",
+        "недвижимость"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"Северный-Цзюйлу\", \"недвижимость\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/attribute/subtype",
+      "subject": "fac.qionglin-sect",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00012",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00013",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.секта-нефритового-леса",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Секта Нефритового Леса (琼林宗)",
+      "heading": "Секта Нефритового Леса (琼林宗)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Секта Нефритового Леса (琼林宗)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00014",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.секта-нефритового-леса",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Нефритового Леса (琼林宗)",
+      "heading": "Секта Нефритового Леса (琼林宗)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00015",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.секта-нефритового-леса",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Секта Нефритового Леса (琼林宗)",
+      "heading": "Секта Нефритового Леса (琼林宗)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00016",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.секта-нефритового-леса",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Нефритового Леса (琼林宗)",
+      "heading": "Секта Нефритового Леса (琼林宗)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00017",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.секта-нефритового-леса",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Секта Нефритового Леса (琼林宗)",
+      "heading": "Секта Нефритового Леса (琼林宗)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `琼林宗` (*Qionglin Zong*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 497 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00018",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.секта-нефритового-леса",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Нефритового Леса (琼林宗)",
+      "heading": "Секта Нефритового Леса (琼林宗)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00019",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00020",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00021",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Каноническая форма — **Секта Нефритового Леса**; допустимая транскрипция **Цюнлинь** уместна в именах и там, где важно звучание. Не превращать `琼林` в обычный лес.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00022",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00023",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00024",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00025",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Секта [Северного Цзюйлу](../locations/northern-juilu-continent.md), которая успешно зарабатывает на военных передвижениях и размещении приезжих. Её владения у горы Байцюань включают множество построенных для аренды горных домов.\n",
+      "links": [
+        {
+          "label": "Северного Цзюйлу",
+          "target": "../locations/northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00026",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00027",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00028",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00029",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Название встречается в главе 497 в контексте прибыли от войны. Глава 504 описывает гору Байцюань и тысячи резиденций, которые Секта Нефритового Леса сдаёт в долгосрочную аренду.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00030",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00031",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00032",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00033",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Экономическая роль секты особенно заметна в военной и послевоенной арке; не переводить её появление как случайную торговую лавку.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00034",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00035",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00036",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00037",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00038",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00039",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Северный Цзюйлу](../locations/northern-juilu-continent.md)\n",
+      "links": [
+        {
+          "label": "Северный Цзюйлу",
+          "target": "../locations/northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00040",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Концепция денег](../concepts/currency.md)\n",
+      "links": [
+        {
+          "label": "Концепция денег",
+          "target": "../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.qionglin-sect/content/00041",
+      "subject": "fac.qionglin-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Сводка великих сект](sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Сводка великих сект",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

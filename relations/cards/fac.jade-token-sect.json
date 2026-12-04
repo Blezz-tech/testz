@@ -1,0 +1,848 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.jade-token-sect",
+  "source_path": "wiki/factions/jade-token-sect.md",
+  "source_sha256": "1593aa9130c065de2cc4bf562af7e6d95f495e1a63a0ab08d996b61861ff7a9f",
+  "statements": [
+    {
+      "record_id": "fac.jade-token-sect/frontmatter/0001",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.jade-token-sect",
+        "type": "faction",
+        "zh": "玉圭宗",
+        "zh_aliases": [],
+        "pinyin": "Yugui Zong",
+        "palladius": "Юйгуй цзун",
+        "ru": "Секта Юйгуй",
+        "ru_aliases": [
+          "Секта Нефритовой Бирки"
+        ],
+        "first_chapter": 262,
+        "tags": [
+          "секта",
+          "Тунговый-Лист",
+          "Цзян-Шанчжэнь"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.jade-token-sect\"\ntype: \"faction\"\nzh: \"玉圭宗\"\nzh_aliases: []\npinyin: \"Yugui Zong\"\npalladius: \"Юйгуй цзун\"\nru: \"Секта Юйгуй\"\nru_aliases: [\"Секта Нефритовой Бирки\"]\nfirst_chapter: 262\ntags: [\"секта\", \"Тунговый-Лист\", \"Цзян-Шанчжэнь\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/jade-token-sect.md",
+        "sha256": "1593aa9130c065de2cc4bf562af7e6d95f495e1a63a0ab08d996b61861ff7a9f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/id",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.jade-token-sect",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.jade-token-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/type",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/zh",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "玉圭宗",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"玉圭宗\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/zh-aliases",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/pinyin",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yugui Zong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yugui Zong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/palladius",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Юйгуй цзун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Юйгуй цзун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/ru",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Секта Юйгуй",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Секта Юйгуй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/ru-aliases",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Секта Нефритовой Бирки"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Секта Нефритовой Бирки\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/first-chapter",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 262,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 262",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/tags",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "Тунговый-Лист",
+        "Цзян-Шанчжэнь"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"Тунговый-Лист\", \"Цзян-Шанчжэнь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/attribute/subtype",
+      "subject": "fac.jade-token-sect",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00012",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00013",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.секта-юйгуй",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Секта Юйгуй (玉圭宗)",
+      "heading": "Секта Юйгуй (玉圭宗)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Секта Юйгуй (玉圭宗)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00014",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.секта-юйгуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Юйгуй (玉圭宗)",
+      "heading": "Секта Юйгуй (玉圭宗)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00015",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.секта-юйгуй",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Секта Юйгуй (玉圭宗)",
+      "heading": "Секта Юйгуй (玉圭宗)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00016",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.секта-юйгуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Юйгуй (玉圭宗)",
+      "heading": "Секта Юйгуй (玉圭宗)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00017",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.секта-юйгуй",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Секта Юйгуй (玉圭宗)",
+      "heading": "Секта Юйгуй (玉圭宗)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `玉圭宗` (*Yugui Zong*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 262 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00018",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.секта-юйгуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Юйгуй (玉圭宗)",
+      "heading": "Секта Юйгуй (玉圭宗)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00019",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00020",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00021",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Каноническая форма — **Секта Юйгуй**; буквальный образ `玉圭` — нефритовая бирка-знак власти. Не переводить каждый раз, когда имя уже стало собственным.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00022",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00023",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00024",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00025",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Одна из двух крупнейших сект [материка Тунгового Листа](../locations/parasol-leaf-continent.md). В тексте она соперничает с Сектой Тунгового Листа и имеет собственных влиятельных старейшин и представителей рода Цзян.\n",
+      "links": [
+        {
+          "label": "материка Тунгового Листа",
+          "target": "../locations/parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00026",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00027",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00028",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00029",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Первые упоминания находятся в главе 262. Уже в следующей главе персонажи прямо называют Юйгуй и Тунговый Лист давними врагами, а обе секты — двумя противостоящими центрами силы материка.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00030",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00031",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00032",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00033",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "В поздней арке Юйгуй оказывается втянута в войну за Тунговый Лист. Сведения о Цзян Шанчжэне и судьбе секты держать за спойлерной границей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00034",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00035",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00036",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00037",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00038",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00039",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Материк Тунгового Листа](../locations/parasol-leaf-continent.md)\n",
+      "links": [
+        {
+          "label": "Материк Тунгового Листа",
+          "target": "../locations/parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00040",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Цзян Шанчжэнь](../characters/jiang-shangzhen.md)\n",
+      "links": [
+        {
+          "label": "Цзян Шанчжэнь",
+          "target": "../characters/jiang-shangzhen.md",
+          "target_entity_id": "char.jiang-shangzhen",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00041",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Озеро Бамбуковых Свитков](../locations/bamboo-scroll-lake.md)\n",
+      "links": [
+        {
+          "label": "Озеро Бамбуковых Свитков",
+          "target": "../locations/bamboo-scroll-lake.md",
+          "target_entity_id": "loc.bamboo-scroll-lake",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.jade-token-sect/content/00042",
+      "subject": "fac.jade-token-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Сводка великих сект](sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Сводка великих сект",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

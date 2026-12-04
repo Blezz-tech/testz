@@ -1,0 +1,685 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.cao-fu",
+  "source_path": "wiki/characters/cao-fu.md",
+  "source_sha256": "bb6b741b500a1899c42e0afaa79b60721ad2d89330af56b30d2ed9b2b870847f",
+  "statements": [
+    {
+      "record_id": "char.cao-fu/frontmatter/0001",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.cao-fu",
+        "type": "character",
+        "zh": "曹赋",
+        "zh_aliases": [],
+        "pinyin": "Cao Fu",
+        "palladius": "Цао Фу",
+        "ru": "Цао Фу",
+        "ru_aliases": [],
+        "first_chapter": 520,
+        "tags": [
+          "десять-держав",
+          "ученик-бессмертного",
+          "прошлое"
+        ],
+        "gender": "male"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.cao-fu\ntype: character\nzh: 曹赋\nzh_aliases: []\npinyin: Cao Fu\npalladius: Цао Фу\nru: Цао Фу\nru_aliases: []\nfirst_chapter: 520\ntags: [\"десять-держав\", \"ученик-бессмертного\", \"прошлое\"]\ngender: male\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/cao-fu.md",
+        "sha256": "bb6b741b500a1899c42e0afaa79b60721ad2d89330af56b30d2ed9b2b870847f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/id",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.cao-fu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.cao-fu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/type",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/zh",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "曹赋",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"曹赋\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/zh-aliases",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/pinyin",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Cao Fu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Cao Fu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/palladius",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цао Фу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цао Фу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/ru",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цао Фу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цао Фу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/ru-aliases",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/first-chapter",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 520,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 520",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/tags",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "десять-держав",
+        "ученик-бессмертного",
+        "прошлое"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"десять-держав\", \"ученик-бессмертного\", \"прошлое\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/attribute/gender",
+      "subject": "char.cao-fu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00012",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00013",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.цао-фу",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цао Фу (曹赋)",
+      "heading": "Цао Фу (曹赋)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цао Фу (曹赋)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00014",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.цао-фу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цао Фу (曹赋)",
+      "heading": "Цао Фу (曹赋)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00015",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.цао-фу",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цао Фу (曹赋)",
+      "heading": "Цао Фу (曹赋)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00016",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.цао-фу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цао Фу (曹赋)",
+      "heading": "Цао Фу (曹赋)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00017",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.цао-фу",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Цао Фу (曹赋)",
+      "heading": "Цао Фу (曹赋)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 曹赋 (*Cáo Fù*) |\n| **Пол** | Мужской |\n| **Статус** | Практик, ученик горного бессмертного одного из малых царств |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00018",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.цао-фу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цао Фу (曹赋)",
+      "heading": "Цао Фу (曹赋)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00019",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00020",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Цао Фу** — имя склоняется (*Цао Фу, Цао Фу*; в проекте **не склоняется**).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00021",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00022",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00023",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00024",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Человек, чья история — типичная для романа: странствующий посредственный боец из царства Ланьфан, который вдруг стал **учеником старого бессмертного** в царстве Цинцы и обрёл имя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00025",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00026",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В Главе 520 он появляется перед [Суй Цзинчэн](../characters/sui-jingcheng.md) и её преследователями, и его прошлое оказывается связано с её судьбой.\n",
+      "links": [
+        {
+          "label": "Суй Цзинчэн",
+          "target": "../characters/sui-jingcheng.md",
+          "target_entity_id": "char.sui-jingcheng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00027",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00028",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00029",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00030",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Названия малых царств (`兰房国`, `青祠国`) в этой сцене — **отдельные от больших держав**; не путать с [Восточным материком](../locations/eastern-treasured-vial-continent.md).\n",
+      "links": [
+        {
+          "label": "Восточным материком",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00031",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00032",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00033",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Суй Цзинчэн](../characters/sui-jingcheng.md) · [Царство Цветных Одежд](../factions/azure-phoenix-nation.md)\n",
+      "links": [
+        {
+          "label": "Суй Цзинчэн",
+          "target": "../characters/sui-jingcheng.md",
+          "target_entity_id": "char.sui-jingcheng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Царство Цветных Одежд",
+          "target": "../factions/azure-phoenix-nation.md",
+          "target_entity_id": "fac.azure-phoenix-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cao-fu/content/00034",
+      "subject": "char.cao-fu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Бессмертные и ступени](../cultivation/realms-overview.md)\n",
+      "links": [
+        {
+          "label": "Бессмертные и ступени",
+          "target": "../cultivation/realms-overview.md",
+          "target_entity_id": "cult.realms-overview",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

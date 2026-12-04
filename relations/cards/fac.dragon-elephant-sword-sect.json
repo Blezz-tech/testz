@@ -1,0 +1,822 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.dragon-elephant-sword-sect",
+  "source_path": "wiki/factions/dragon-elephant-sword-sect.md",
+  "source_sha256": "d004300ee2c30203867dbe63f6796e76596c46e9e2f64211a8cd97bcd899ae50",
+  "statements": [
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/frontmatter/0001",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.dragon-elephant-sword-sect",
+        "type": "faction",
+        "zh": "龙象剑宗",
+        "zh_aliases": [],
+        "pinyin": "Longxiang Jianzong",
+        "palladius": "Лунсян цзяньцзун",
+        "ru": "Секта Меча Дракона и Слона",
+        "ru_aliases": [
+          "Лунсян цзяньцзун"
+        ],
+        "first_chapter": 784,
+        "tags": [
+          "секта",
+          "меч",
+          "Южный-Посо"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.dragon-elephant-sword-sect\"\ntype: \"faction\"\nzh: \"龙象剑宗\"\nzh_aliases: []\npinyin: \"Longxiang Jianzong\"\npalladius: \"Лунсян цзяньцзун\"\nru: \"Секта Меча Дракона и Слона\"\nru_aliases: [\"Лунсян цзяньцзун\"]\nfirst_chapter: 784\ntags: [\"секта\", \"меч\", \"Южный-Посо\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/dragon-elephant-sword-sect.md",
+        "sha256": "d004300ee2c30203867dbe63f6796e76596c46e9e2f64211a8cd97bcd899ae50"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/id",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.dragon-elephant-sword-sect",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.dragon-elephant-sword-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/type",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/zh",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "龙象剑宗",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"龙象剑宗\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/zh-aliases",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/pinyin",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Longxiang Jianzong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Longxiang Jianzong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/palladius",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лунсян цзяньцзун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лунсян цзяньцзун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/ru",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Секта Меча Дракона и Слона",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Секта Меча Дракона и Слона\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/ru-aliases",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Лунсян цзяньцзун"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Лунсян цзяньцзун\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/first-chapter",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 784,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 784",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/tags",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "меч",
+        "Южный-Посо"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"меч\", \"Южный-Посо\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/attribute/subtype",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00012",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00013",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.секта-меча-дракона-и-слона",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "heading": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Секта Меча Дракона и Слона (龙象剑宗)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00014",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.секта-меча-дракона-и-слона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "heading": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00015",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.секта-меча-дракона-и-слона",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "heading": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00016",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.секта-меча-дракона-и-слона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "heading": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00017",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.секта-меча-дракона-и-слона",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "heading": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `龙象剑宗` (*Longxiang Jianzong*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 784 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00018",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.секта-меча-дракона-и-слона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "heading": "Секта Меча Дракона и Слона (龙象剑宗)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00019",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00020",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00021",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Закрепить **Секта Меча Дракона и Слона**; не смешивать образ `龙象` с названием ступени или отдельным боевым приёмом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00022",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00023",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00024",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00025",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Молодая мечная секта [Южного Посо](../locations/southern-posha-continent.md). Впервые она появляется в описании межконтинентального корабля, принадлежащего недавно созданному дому.\n",
+      "links": [
+        {
+          "label": "Южного Посо",
+          "target": "../locations/southern-posha-continent.md",
+          "target_entity_id": "loc.southern-posha-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00026",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00027",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00028",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00029",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Глава 784 говорит, что секта была основана всего несколько лет назад и владеет собственным кораблём. В следующих главах с ней связан старый мечник Ци Тинцзи.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00030",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00031",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00032",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00033",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Сведения о её основании, войне и роли Ци Тинцзи развиваются позднее. Не приписывать ей статус древней секты: текст особо отмечает её молодость.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00034",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00035",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00036",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00037",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00038",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00039",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Ци Тинцзи](../characters/qi-tingji.md)\n",
+      "links": [
+        {
+          "label": "Ци Тинцзи",
+          "target": "../characters/qi-tingji.md",
+          "target_entity_id": "char.qi-tingji",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00040",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Южный материк Посо](../locations/southern-posha-continent.md)\n",
+      "links": [
+        {
+          "label": "Южный материк Посо",
+          "target": "../locations/southern-posha-continent.md",
+          "target_entity_id": "loc.southern-posha-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.dragon-elephant-sword-sect/content/00041",
+      "subject": "fac.dragon-elephant-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

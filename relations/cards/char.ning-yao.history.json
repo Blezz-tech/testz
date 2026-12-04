@@ -1,0 +1,1057 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.ning-yao.history",
+  "source_path": "wiki/characters/ning-yao/history.md",
+  "source_sha256": "49c3e807398b1ba5720b24b641ef8def1759220a446d55bb2692b2ed0f71b793",
+  "statements": [
+    {
+      "record_id": "char.ning-yao.history/frontmatter/0001",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.ning-yao.history",
+        "type": "character",
+        "zh": "宁姚",
+        "ru": "Нин Яо",
+        "first_chapter": 15,
+        "parent": "char.ning-yao"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.ning-yao.history\ntype: character\nzh: 宁姚\nru: Нин Яо\nfirst_chapter: 15\nparent: char.ning-yao\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/ning-yao/history.md",
+        "sha256": "49c3e807398b1ba5720b24b641ef8def1759220a446d55bb2692b2ed0f71b793"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/attribute/id",
+      "subject": "char.ning-yao.history",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.ning-yao.history",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.ning-yao.history\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/attribute/type",
+      "subject": "char.ning-yao.history",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/attribute/zh",
+      "subject": "char.ning-yao.history",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "宁姚",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"宁姚\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/attribute/ru",
+      "subject": "char.ning-yao.history",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Нин Яо",
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Нин Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/attribute/first-chapter",
+      "subject": "char.ning-yao.history",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 15,
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 15",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/attribute/parent",
+      "subject": "char.ning-yao.history",
+      "predicate": "entity.attribute.parent",
+      "kind": "entity_attribute",
+      "field": "parent",
+      "value": "char.ning-yao",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent: \"char.ning-yao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00007",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 7,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00008",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.нин-яо-история-пути",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Нин Яо — история пути (宁姚)",
+      "heading": "Нин Яо — история пути (宁姚)",
+      "order": 8,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Нин Яо — история пути (宁姚)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00009",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.нин-яо-история-пути",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Нин Яо — история пути (宁姚)",
+      "heading": "Нин Яо — история пути (宁姚)",
+      "order": 9,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00010",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.нин-яо-история-пути",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Нин Яо — история пути (宁姚)",
+      "heading": "Нин Яо — история пути (宁姚)",
+      "order": 10,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> [← Нин Яо](../ning-yao.md) · [Портал Вики](../../README.md) · [Указатель](../../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Нин Яо",
+          "target": "../ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Указатель",
+          "target": "../../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00011",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.нин-яо-история-пути",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Нин Яо — история пути (宁姚)",
+      "heading": "Нин Яо — история пути (宁姚)",
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00012",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.до-романа",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "До романа",
+      "heading": "До романа",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## До романа\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00013",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.до-романа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "До романа",
+      "heading": "До романа",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00014",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.до-романа",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "До романа",
+      "heading": "До романа",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Родилась на [Великой стене мечевой ци](../../locations/sword-qi-great-wall.md) в семье, где отец был из рода Нин, а мать — из рода Яо. Два рода враждовали; её имя стало **жестом примирения** — и одновременно напоминанием о цене этого примирения.\n",
+      "links": [
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "../../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00015",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.до-романа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "До романа",
+      "heading": "До романа",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00016",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.до-романа",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "До романа",
+      "heading": "До романа",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Родители погибли. Её воспитанием занялись [Бай Ляньшуан](../bai-lianshuang.md) и [Налань Есин](../nalan-yexing.md), а наставником в кулачном искусстве стал [А-Лян](../aliang.md), обучивший её «Восемнадцати остановкам».\n",
+      "links": [
+        {
+          "label": "Бай Ляньшуан",
+          "target": "../bai-lianshuang.md",
+          "target_entity_id": "char.bai-lianshuang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Налань Есин",
+          "target": "../nalan-yexing.md",
+          "target_entity_id": "char.nalan-yexing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "../aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00017",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.до-романа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "До романа",
+      "heading": "До романа",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00018",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.глава-15",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 15",
+      "heading": "Глава 15",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 15\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00019",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.глава-15",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 15",
+      "heading": "Глава 15",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00020",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.глава-15",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 15",
+      "heading": "Глава 15",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Появляется в доме [Чэнь Пинъаня](../chen-pingan.md) тяжело раненной. С этого момента их судьбы связаны.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00021",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.глава-15",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 15",
+      "heading": "Глава 15",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00022",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.глава-15",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Глава 15",
+      "heading": "Глава 15",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 80-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00023",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.глава-15",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 15",
+      "heading": "Глава 15",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00024",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.возвращение-на-стену",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Возвращение на Стену",
+      "heading": "Возвращение на Стену",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "## Возвращение на Стену\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00025",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.возвращение-на-стену",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Возвращение на Стену",
+      "heading": "Возвращение на Стену",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00026",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.возвращение-на-стену",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Возвращение на Стену",
+      "heading": "Возвращение на Стену",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "После падения [грот-небес](../../locations/lizhu-grotto-heaven.md) она возвращается на Стену. Годы разлуки с Чэнь Пинъанем — время, когда оба растут отдельно, и роман намеренно не сокращает эту дистанцию.\n",
+      "links": [
+        {
+          "label": "грот-небес",
+          "target": "../../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00027",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.возвращение-на-стену",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Возвращение на Стену",
+      "heading": "Возвращение на Стену",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00028",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "## Молодое поколение Стены\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00029",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00030",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "Круг её друзей: [Чэнь Саньцю](../chen-sanqiu.md), [Дэ Чжан](../die-zhang.md), [Янь Чжо](../yan-zhuo.md), [Дун Хуафу](../dong-huafu.md) («Уголёк»). Все они с детства знают, что их поколение готовят как приманку в большой игре, — и все принимают это.\n",
+      "links": [
+        {
+          "label": "Чэнь Саньцю",
+          "target": "../chen-sanqiu.md",
+          "target_entity_id": "char.chen-sanqiu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дэ Чжан",
+          "target": "../die-zhang.md",
+          "target_entity_id": "char.die-zhang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Янь Чжо",
+          "target": "../yan-zhuo.md",
+          "target_entity_id": "char.yan-zhuo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дун Хуафу",
+          "target": "../dong-huafu.md",
+          "target_entity_id": "char.dong-huafu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00031",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00032",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 81,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00033",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00034",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 570-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00035",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.молодое-поколение-стены",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Молодое поколение Стены",
+      "heading": "Молодое поколение Стены",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00036",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "## Сватовство\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00037",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00038",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "По обычаям Стены сватовство требует согласия старших и определённых обрядов. [Чэнь Цинду](../chen-qingdu.md) выступает сватом; [Бай Ляньшуан](../bai-lianshuang.md) и [Налань Есин](../nalan-yexing.md) дают согласие.\n",
+      "links": [
+        {
+          "label": "Чэнь Цинду",
+          "target": "../chen-qingdu.md",
+          "target_entity_id": "char.chen-qingdu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Бай Ляньшуан",
+          "target": "../bai-lianshuang.md",
+          "target_entity_id": "char.bai-lianshuang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Налань Есин",
+          "target": "../nalan-yexing.md",
+          "target_entity_id": "char.nalan-yexing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00039",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00040",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "> **Пометка для переводчика.** Свадебные обычаи Стены описаны как **военные**: без пышности, с точными формулами согласия. Не добавлять «китайской экзотики» — текст намеренно сухой.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00041",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00042",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 571,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00043",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00044",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 701,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 700-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00045",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.сватовство",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сватовство",
+      "heading": "Сватовство",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 701,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00046",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.после-стены",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "После Стены",
+      "heading": "После Стены",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 701,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "## После Стены\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00047",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.после-стены",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "После Стены",
+      "heading": "После Стены",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 701,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00048",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.после-стены",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "После Стены",
+      "heading": "После Стены",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 701,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "Судьба Нин Яо после решающих битв — одна из самых обсуждаемых линий романа. В переводе важно не «дорисовывать» её мотивы там, где автор оставляет их невысказанными: её характер строится на том, чего она **не** говорит.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00049",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.после-стены",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "После Стены",
+      "heading": "После Стены",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 701,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ning-yao.history/content/00050",
+      "subject": "char.ning-yao.history",
+      "predicate": "wiki.content.после-стены",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "После Стены",
+      "heading": "После Стены",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 701,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "cult.three-teachings",
+  "source_path": "wiki/cultivation/three-teachings.md",
+  "source_sha256": "80d745b5102e84e1ceb732722abd1dfd2d5c886dea71becce55576938f2d499d",
+  "statements": [
+    {
+      "record_id": "cult.three-teachings/frontmatter/0001",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "cult.three-teachings",
+        "type": "cultivation",
+        "zh": "三教",
+        "zh_aliases": [
+          "三教祖师",
+          "三教圣人"
+        ],
+        "pinyin": "Sanjiao",
+        "palladius": "Саньцзяо",
+        "ru": "Три Учения (конфуцианство, даосизм, буддизм)",
+        "ru_aliases": [
+          "Три Учения",
+          "патриархи Трёх Учений"
+        ],
+        "branch": "system",
+        "first_chapter": 11,
+        "tags": [
+          "три-учения",
+          "космология",
+          "система-мира"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: cult.three-teachings\ntype: cultivation\nzh: 三教\nzh_aliases: [\"三教祖师\", \"三教圣人\"]\npinyin: Sanjiao\npalladius: Саньцзяо\nru: Три Учения (конфуцианство, даосизм, буддизм)\nru_aliases: [\"Три Учения\", \"патриархи Трёх Учений\"]\nbranch: system\nfirst_chapter: 11\ntags: [\"три-учения\", \"космология\", \"система-мира\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/cultivation/three-teachings.md",
+        "sha256": "80d745b5102e84e1ceb732722abd1dfd2d5c886dea71becce55576938f2d499d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/id",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "cult.three-teachings",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"cult.three-teachings\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/type",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "cultivation",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"cultivation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/zh",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "三教",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"三教\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/zh-aliases",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "三教祖师",
+        "三教圣人"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"三教祖师\", \"三教圣人\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/pinyin",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Sanjiao",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Sanjiao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/palladius",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Саньцзяо",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Саньцзяо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/ru",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Три Учения (конфуцианство, даосизм, буддизм)",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Три Учения (конфуцианство, даосизм, буддизм)\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/ru-aliases",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Три Учения",
+        "патриархи Трёх Учений"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Три Учения\", \"патриархи Трёх Учений\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/branch",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.branch",
+      "kind": "entity_attribute",
+      "field": "branch",
+      "value": "system",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "branch: \"system\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/first-chapter",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 11,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 11",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/attribute/tags",
+      "subject": "cult.three-teachings",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "три-учения",
+        "космология",
+        "система-мира"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"три-учения\", \"космология\", \"система-мира\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00012",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00013",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.три-учения-столпы-мирового-порядка",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Три Учения — столпы мирового порядка (三教)",
+      "heading": "Три Учения — столпы мирового порядка (三教)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Три Учения — столпы мирового порядка (三教)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00014",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.три-учения-столпы-мирового-порядка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три Учения — столпы мирового порядка (三教)",
+      "heading": "Три Учения — столпы мирового порядка (三教)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00015",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.три-учения-столпы-мирового-порядка",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Три Учения — столпы мирового порядка (三教)",
+      "heading": "Три Учения — столпы мирового порядка (三教)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00016",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.три-учения-столпы-мирового-порядка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три Учения — столпы мирового порядка (三教)",
+      "heading": "Три Учения — столпы мирового порядка (三教)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00017",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.три-учения-столпы-мирового-порядка",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Три Учения — столпы мирового порядка (三教)",
+      "heading": "Три Учения — столпы мирового порядка (三教)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Три Учения** (`三教`) — верховный триумвират духовной и космологической власти в мире 《剑来》:**[конфуцианство](confucianism.md)** (`儒家`), **[даосизм](daoism.md)** (`道家`) и **[буддизм](buddhism.md)** (`佛家`).\n",
+      "links": [
+        {
+          "label": "конфуцианство",
+          "target": "confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "даосизм",
+          "target": "daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "буддизм",
+          "target": "buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00018",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.три-учения-столпы-мирового-порядка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три Учения — столпы мирового порядка (三教)",
+      "heading": "Три Учения — столпы мирового порядка (三教)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00019",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00020",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`三教` → Три Учения** (с прописной буквы, как устойчивое собственное наименование высшей триады мира; **не** «Три религии»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00021",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`三教祖师` → Первопатриархи Трёх Учений** — три существа Пятнадцатой ступени, некогда совместно установившие границы миров после крушения древнего Небесного Двора богов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00022",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`三教圣人` → святые Трёх Учений** — собирательное почтительное именование высших фигур каждой ветви.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00023",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00024",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.распределение-сфер-влияния-в-космологии",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Распределение сфер влияния в космологии",
+      "heading": "Распределение сфер влияния в космологии",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Распределение сфер влияния в космологии\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00025",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.распределение-сфер-влияния-в-космологии",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Распределение сфер влияния в космологии",
+      "heading": "Распределение сфер влияния в космологии",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "1. **[Конфуцианство](confucianism.md)** управляет девятью материками [Поднебесной Необъятного Света](../locations/majestic-world.md), надзирая за порядком через [Храм Культуры](confucianism.md) и семьдесят две академии.\n",
+      "links": [
+        {
+          "label": "Конфуцианство",
+          "target": "confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Поднебесной Необъятного Света",
+          "target": "../locations/majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Храм Культуры",
+          "target": "confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00026",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.распределение-сфер-влияния-в-космологии",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Распределение сфер влияния в космологии",
+      "heading": "Распределение сфер влияния в космологии",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "2. **[Даосизм](daoism.md)** безраздельно правит [Лазурной Поднебесной](../locations/heavenly-world.md) со своей двенадцатиярусной Столицей Белого Нефрита и держит могучие ордена на материках людей.\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лазурной Поднебесной",
+          "target": "../locations/heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00027",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.распределение-сфер-влияния-в-космологии",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Распределение сфер влияния в космологии",
+      "heading": "Распределение сфер влияния в космологии",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "3. **[Буддизм](buddhism.md)** владеет обширной Поднебесной Лотоса на западе мироздания.\n",
+      "links": [
+        {
+          "label": "Буддизм",
+          "target": "buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00028",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.распределение-сфер-влияния-в-космологии",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Распределение сфер влияния в космологии",
+      "heading": "Распределение сфер влияния в космологии",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "4. Все [Десять великих грот-небес](../locations/ten-great-grotto-heavens.md) и ключевые узлы [судьбоносной удачи](../concepts/qiyun.md) исторически поделены или курируются святыми Трёх Учений при участии [Ста школ мысли](hundred-schools.md).\n",
+      "links": [
+        {
+          "label": "Десять великих грот-небес",
+          "target": "../locations/ten-great-grotto-heavens.md",
+          "target_entity_id": "loc.ten-great-grotto-heavens",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "судьбоносной удачи",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ста школ мысли",
+          "target": "hundred-schools.md",
+          "target_entity_id": "cult.hundred-schools",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00029",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.распределение-сфер-влияния-в-космологии",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Распределение сфер влияния в космологии",
+      "heading": "Распределение сфер влияния в космологии",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00030",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00031",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Ветви триады: [Конфуцианство](confucianism.md) · [Даосизм](daoism.md) · [Буддизм](buddhism.md)\n",
+      "links": [
+        {
+          "label": "Конфуцианство",
+          "target": "confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Даосизм",
+          "target": "daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Буддизм",
+          "target": "buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.three-teachings/content/00032",
+      "subject": "cult.three-teachings",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Другие силы мира: [Школа Военных](militarians.md) · [Сто школ мысли](hundred-schools.md) · [Сводный обзор сект](../factions/sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Школа Военных",
+          "target": "militarians.md",
+          "target_entity_id": "cult.militarians",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сто школ мысли",
+          "target": "hundred-schools.md",
+          "target_entity_id": "cult.hundred-schools",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сводный обзор сект",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

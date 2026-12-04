@@ -1,0 +1,998 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.xie-shi",
+  "source_path": "wiki/characters/xie-shi.md",
+  "source_sha256": "7dfb9e545b6910fccfe0348aec8120662f8d990b37744dd572f00d3528648b6c",
+  "statements": [
+    {
+      "record_id": "char.xie-shi/frontmatter/0001",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.xie-shi",
+        "type": "character",
+        "zh": "谢实",
+        "zh_aliases": [],
+        "pinyin": "Xie Shi",
+        "palladius": "Се Ши",
+        "ru": "Се Ши",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 24,
+        "tags": [
+          "личжу",
+          "桃叶巷",
+          "честность",
+          "спасение"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.xie-shi\ntype: character\nzh: 谢实\nzh_aliases: []\npinyin: Xie Shi\npalladius: Се Ши\nru: Се Ши\nru_aliases: []\ngender: male\nfirst_chapter: 24\ntags: [\"личжу\", \"桃叶巷\", \"честность\", \"спасение\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/xie-shi.md",
+        "sha256": "7dfb9e545b6910fccfe0348aec8120662f8d990b37744dd572f00d3528648b6c"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/id",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.xie-shi",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.xie-shi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/type",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/zh",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "谢实",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"谢实\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/zh-aliases",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/pinyin",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Xie Shi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Xie Shi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/palladius",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Се Ши",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Се Ши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/ru",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Се Ши",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Се Ши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/ru-aliases",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/gender",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/first-chapter",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 24,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 24",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/attribute/tags",
+      "subject": "char.xie-shi",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "личжу",
+        "桃叶巷",
+        "честность",
+        "спасение"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"личжу\", \"桃叶巷\", \"честность\", \"спасение\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00012",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00013",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.се-ши",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Се Ши (谢实)",
+      "heading": "Се Ши (谢实)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Се Ши (谢实)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00014",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.се-ши",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Се Ши (谢实)",
+      "heading": "Се Ши (谢实)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00015",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.се-ши",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Се Ши (谢实)",
+      "heading": "Се Ши (谢实)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00016",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.се-ши",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Се Ши (谢实)",
+      "heading": "Се Ши (谢实)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00017",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.се-ши",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Се Ши (谢实)",
+      "heading": "Се Ши (谢实)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 谢实 (*Xiè Shí*) |\n| **Пол** | Мужской |\n| **Статус** | Мальчик с [Переулка Персиковых Листьев](../locations/small-town.md), выросший в честного мужа |\n| **Первое появление** | Глава 24 |\n",
+      "links": [
+        {
+          "label": "Переулка Персиковых Листьев",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00018",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.се-ши",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Се Ши (谢实)",
+      "heading": "Се Ши (谢实)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00019",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00020",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Се Ши** — имя не склоняется (*у Се Ши, к Се Ши*). Не путать с [Се Линъюэ](xie-lingyue.md) — общая только фамилия.\n",
+      "links": [
+        {
+          "label": "Се Линъюэ",
+          "target": "xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00021",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00022",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00023",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00024",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мальчик из рода Се с [Переулка Персиковых Листьев](../locations/small-town.md). В детстве он вместе с другими детьми, вроде [Цао Си](cao-xi.md), писал своё имя на стене маленького храма.\n",
+      "links": [
+        {
+          "label": "Переулка Персиковых Листьев",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цао Си",
+          "target": "cao-xi.md",
+          "target_entity_id": "char.cao-xi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00025",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00026",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В городке он дважды был на волоске от смерти — и оба раза его спасала [Чжигуй](zhigui.md).\n",
+      "links": [
+        {
+          "label": "Чжигуй",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00027",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00028",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00029",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00030",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "На нескольких материках его знают как человека честного и прямого, никогда не поступающего против совести. Люди сравнивают его с солнцем в небе — и это не преувеличение, а его репутация.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00031",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00032",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00033",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00034",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 24–82\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00035",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Живёт в городке; дважды спасается Чжигуй.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00036",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00037",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 82-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00038",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00039",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Уходит из грот-небес и становится известен на нескольких материках своей честностью.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00040",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00041",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00042",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 24–82",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00043",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00044",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Переулок Персиковых Листьев](../locations/small-town.md)\n",
+      "links": [
+        {
+          "label": "Переулок Персиковых Листьев",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00045",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чжигуй](zhigui.md) · [Цао Си](cao-xi.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Чжигуй",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цао Си",
+          "target": "cao-xi.md",
+          "target_entity_id": "char.cao-xi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00046",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00047",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 236",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 236,
+        "chapter_to": 236,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 236\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00048",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 236",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 236,
+        "chapter_to": 236,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xie-shi/content/00049",
+      "subject": "char.xie-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 236",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 236,
+        "chapter_to": 236,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Лу Чэнь дарит длиннобровому потомку Се Ши семицветную пагоду и велит самому Се Ши защищать Ли Сишэна. После ухода Лу Чэня раскрывается участие Се Ши в замысле вокруг гибели корабля-куня и планах Великой Ли.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

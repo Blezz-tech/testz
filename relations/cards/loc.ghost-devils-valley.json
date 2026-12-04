@@ -1,0 +1,829 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.ghost-devils-valley",
+  "source_path": "wiki/locations/ghost-devils-valley.md",
+  "source_sha256": "8ba1566eef01392ae598462c4ff019b3d49b35d94e19edc27ce07c3e2f6dd738",
+  "statements": [
+    {
+      "record_id": "loc.ghost-devils-valley/frontmatter/0001",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.ghost-devils-valley",
+        "type": "location",
+        "zh": "鬼蜮谷",
+        "zh_aliases": [],
+        "pinyin": "Guiyu Gu",
+        "palladius": "Гуйюй гу",
+        "ru": "Долина Призрачных Тварей",
+        "ru_aliases": [],
+        "first_chapter": 488,
+        "tags": [
+          "долина",
+          "Северный-Цзюйлу",
+          "призраки"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"loc.ghost-devils-valley\"\ntype: \"location\"\nzh: \"鬼蜮谷\"\nzh_aliases: []\npinyin: \"Guiyu Gu\"\npalladius: \"Гуйюй гу\"\nru: \"Долина Призрачных Тварей\"\nru_aliases: []\nfirst_chapter: 488\ntags: [\"долина\", \"Северный-Цзюйлу\", \"призраки\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/ghost-devils-valley.md",
+        "sha256": "8ba1566eef01392ae598462c4ff019b3d49b35d94e19edc27ce07c3e2f6dd738"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/id",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.ghost-devils-valley",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.ghost-devils-valley\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/type",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/zh",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "鬼蜮谷",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"鬼蜮谷\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/zh-aliases",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/pinyin",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Guiyu Gu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Guiyu Gu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/palladius",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Гуйюй гу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Гуйюй гу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/ru",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Долина Призрачных Тварей",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Долина Призрачных Тварей\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/ru-aliases",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/first-chapter",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 488,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 488",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/attribute/tags",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "долина",
+        "Северный-Цзюйлу",
+        "призраки"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"долина\", \"Северный-Цзюйлу\", \"призраки\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00011",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00012",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.долина-призрачных-тварей",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Долина Призрачных Тварей (鬼蜮谷)",
+      "heading": "Долина Призрачных Тварей (鬼蜮谷)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Долина Призрачных Тварей (鬼蜮谷)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00013",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.долина-призрачных-тварей",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Долина Призрачных Тварей (鬼蜮谷)",
+      "heading": "Долина Призрачных Тварей (鬼蜮谷)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00014",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.долина-призрачных-тварей",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Долина Призрачных Тварей (鬼蜮谷)",
+      "heading": "Долина Призрачных Тварей (鬼蜮谷)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Локации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00015",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.долина-призрачных-тварей",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Долина Призрачных Тварей (鬼蜮谷)",
+      "heading": "Долина Призрачных Тварей (鬼蜮谷)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00016",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.долина-призрачных-тварей",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Долина Призрачных Тварей (鬼蜮谷)",
+      "heading": "Долина Призрачных Тварей (鬼蜮谷)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | `鬼蜮谷` (*Guiyu Gu*) |\n| **Тип** | Топоним / место действия |\n| **Первое упоминание в корпусе** | Глава 488 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00017",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.долина-призрачных-тварей",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Долина Призрачных Тварей (鬼蜮谷)",
+      "heading": "Долина Призрачных Тварей (鬼蜮谷)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00018",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00019",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00020",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Долина Призрачных Тварей** (`鬼蜮谷`). Не переводить как «долина призраков» в сценах, где речь идёт о злых духах и опасных призрачных сущностях; здесь важно ощущение угрозы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00021",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00022",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00023",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00024",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Опасная область у Костяного Берега на [Северном Цзюйлу](northern-juilu-continent.md). Секта Пима сводит сюда трудноуправляемых злых духов; пришедшие платят за проход, но сами отвечают за свою безопасность.\n",
+      "links": [
+        {
+          "label": "Северном Цзюйлу",
+          "target": "northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00025",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00026",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст в романе\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00027",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00028",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 488 рассказчик объясняет назначение Долины Гуйюй и правило «вошёл — сам отвечай за жизнь». В главе 489 даётся её положение относительно святилища речного божества.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00029",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00030",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00031",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00032",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Долина становится местом испытаний для мечников и мастеров кулака. Не описывать её как обычное подземелье: это намеренно устроенная опасная зона.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00033",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00034",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00035",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.контекст-в-романе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст в романе",
+      "heading": "Контекст в романе",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00036",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00037",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00038",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Секта Пима](../factions/pima-sect.md)\n",
+      "links": [
+        {
+          "label": "Секта Пима",
+          "target": "../factions/pima-sect.md",
+          "target_entity_id": "fac.pima-sect",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00039",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Северный Цзюйлу](northern-juilu-continent.md)\n",
+      "links": [
+        {
+          "label": "Северный Цзюйлу",
+          "target": "northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00040",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Озеро Бамбуковых Свитков](bamboo-scroll-lake.md)\n",
+      "links": [
+        {
+          "label": "Озеро Бамбуковых Свитков",
+          "target": "bamboo-scroll-lake.md",
+          "target_entity_id": "loc.bamboo-scroll-lake",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ghost-devils-valley/content/00041",
+      "subject": "loc.ghost-devils-valley",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чистые мастера боевых искусств](../cultivation/martial-arts.md)\n",
+      "links": [
+        {
+          "label": "Чистые мастера боевых искусств",
+          "target": "../cultivation/martial-arts.md",
+          "target_entity_id": "cult.martial-arts",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

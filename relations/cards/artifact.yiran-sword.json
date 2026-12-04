@@ -1,0 +1,550 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.yiran-sword",
+  "source_path": "wiki/artifacts/yiran-sword.md",
+  "source_sha256": "3e191fd7824c848225179c7fc73c26641113936767ab5c2fb950711b675a690f",
+  "statements": [
+    {
+      "record_id": "artifact.yiran-sword/frontmatter/0001",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.yiran-sword",
+        "type": "artifact",
+        "zh": "屹然",
+        "zh_aliases": [],
+        "pinyin": "Yiran",
+        "palladius": "Несокрушимый",
+        "ru": "Несокрушимый",
+        "ru_aliases": [],
+        "first_chapter": 245,
+        "tags": [
+          "главы-245-247"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"artifact.yiran-sword\"\ntype: \"artifact\"\nzh: \"屹然\"\nzh_aliases: []\npinyin: \"Yiran\"\npalladius: \"Несокрушимый\"\nru: \"Несокрушимый\"\nru_aliases: []\nfirst_chapter: 245\ntags: [\"главы-245-247\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/yiran-sword.md",
+        "sha256": "3e191fd7824c848225179c7fc73c26641113936767ab5c2fb950711b675a690f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/id",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.yiran-sword",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.yiran-sword\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/type",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/zh",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "屹然",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"屹然\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/zh-aliases",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/pinyin",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yiran",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yiran\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/palladius",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Несокрушимый",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Несокрушимый\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/ru",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Несокрушимый",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Несокрушимый\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/ru-aliases",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/first-chapter",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 245,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 245",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/attribute/tags",
+      "subject": "artifact.yiran-sword",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-245-247"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-245-247\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00011",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00012",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.несокрушимый",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Несокрушимый (屹然)",
+      "heading": "Несокрушимый (屹然)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Несокрушимый (屹然)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00013",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.несокрушимый",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Несокрушимый (屹然)",
+      "heading": "Несокрушимый (屹然)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00014",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.несокрушимый",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Несокрушимый (屹然)",
+      "heading": "Несокрушимый (屹然)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00015",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.несокрушимый",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Несокрушимый (屹然)",
+      "heading": "Несокрушимый (屹然)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00016",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00017",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00018",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Несокрушимый** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00019",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00020",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00021",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00022",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Меч Сун Юйшао в ножнах из бамбука Горы Зелёного божества. По найденной им тайной записи, клинок выковал боевой бог другого материка. После гибели сына старик спрятал его в камне под водопадом и достал перед столкновением с войском Чу Хао. Мечевое искусство и сила клинка позволяют ему пробиться сквозь войско.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00023",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00024",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00025",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00026",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Сун Юйшао](../characters/song-yushao.md) · [Усадьба Мечевых Вод](../locations/sword-water-manor.md)\n",
+      "links": [
+        {
+          "label": "Сун Юйшао",
+          "target": "../characters/song-yushao.md",
+          "target_entity_id": "char.song-yushao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Усадьба Мечевых Вод",
+          "target": "../locations/sword-water-manor.md",
+          "target_entity_id": "loc.sword-water-manor",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00027",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.yiran-sword/content/00028",
+      "subject": "artifact.yiran-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Сун Юйшао нашёл клинок в водоёме, в камне со скрытым механизмом. Меч помог его владельцу обрести славу Святого меча Шушуя; после смерти Сун Гаофэна он долгие годы оставался в тайнике.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

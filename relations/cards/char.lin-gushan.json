@@ -1,0 +1,565 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.lin-gushan",
+  "source_path": "wiki/characters/lin-gushan.md",
+  "source_sha256": "18e364f510a122f6af89284e6e1d5b0a28e227db51d1065e71a3f3aa66cbca4b",
+  "statements": [
+    {
+      "record_id": "char.lin-gushan/frontmatter/0001",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.lin-gushan",
+        "type": "character",
+        "zh": "林孤山",
+        "zh_aliases": [],
+        "pinyin": "Lin Gushan",
+        "palladius": "Линь Гушань",
+        "ru": "Линь Гушань",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 247,
+        "tags": [
+          "главы-245-247"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.lin-gushan\"\ntype: \"character\"\nzh: \"林孤山\"\nzh_aliases: []\npinyin: \"Lin Gushan\"\npalladius: \"Линь Гушань\"\nru: \"Линь Гушань\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 247\ntags: [\"главы-245-247\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/lin-gushan.md",
+        "sha256": "18e364f510a122f6af89284e6e1d5b0a28e227db51d1065e71a3f3aa66cbca4b"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/id",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.lin-gushan",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.lin-gushan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/type",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/zh",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "林孤山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"林孤山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/zh-aliases",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/pinyin",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lin Gushan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lin Gushan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/palladius",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Линь Гушань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Линь Гушань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/ru",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Линь Гушань",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Линь Гушань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/ru-aliases",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/gender",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/first-chapter",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 247,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 247",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/attribute/tags",
+      "subject": "char.lin-gushan",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-245-247"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-245-247\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00012",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00013",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.линь-гушань",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Линь Гушань (林孤山)",
+      "heading": "Линь Гушань (林孤山)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Линь Гушань (林孤山)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00014",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.линь-гушань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Линь Гушань (林孤山)",
+      "heading": "Линь Гушань (林孤山)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00015",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.линь-гушань",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Линь Гушань (林孤山)",
+      "heading": "Линь Гушань (林孤山)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00016",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.линь-гушань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Линь Гушань (林孤山)",
+      "heading": "Линь Гушань (林孤山)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00017",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00018",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00019",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Линь Гушань** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00020",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00021",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00022",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00023",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Повелитель меча Гуюя, известный клинком «Зелёная жемчужина» и дурной воинской славой. Государственный наставник поручил ему убить Чэнь Пинъаня. После неудачи его сообщников Линь Гушань предлагает Су Лану объединиться с главой Башни Купленного ларца и напасть на юношу и Сун Юйшао. Су Лан притворяется союзником, но замышляет убить его.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00024",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00025",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00026",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00027",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[«Зелёная жемчужина»](../artifacts/green-pearl-sword.md) · [Мечевой бессмертный Зелёного Бамбука](green-bamboo-sword-immortal.md)\n",
+      "links": [
+        {
+          "label": "«Зелёная жемчужина»",
+          "target": "../artifacts/green-pearl-sword.md",
+          "target_entity_id": "artifact.green-pearl-sword",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мечевой бессмертный Зелёного Бамбука",
+          "target": "green-bamboo-sword-immortal.md",
+          "target_entity_id": "char.green-bamboo-sword-immortal",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00028",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lin-gushan/content/00029",
+      "subject": "char.lin-gushan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Встреча с Су Ланом происходит на дороге к областному городу. Линь Гушань не обещает победы и допускает гибель союзников; Су Лан направляет его первым помогать хозяину башни.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

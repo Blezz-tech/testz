@@ -1,0 +1,768 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.mount-yaoling",
+  "source_path": "wiki/factions/mount-yaoling.md",
+  "source_sha256": "ac814bca268aa41fbe1af36251026141152b59858e18bf12cc4a3a0b96514e78",
+  "statements": [
+    {
+      "record_id": "fac.mount-yaoling/frontmatter/0001",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.mount-yaoling",
+        "type": "faction",
+        "zh": "摇铃山",
+        "zh_aliases": [
+          "丰城楚家"
+        ],
+        "pinyin": "Yaoling Shan",
+        "palladius": "Яолин шань",
+        "ru": "Гора Яолин",
+        "ru_aliases": [
+          "Звонящая гора",
+          "род Чу из Фэнчэна"
+        ],
+        "first_chapter": 94,
+        "tags": [
+          "горная-сила",
+          "великая-ли",
+          "покупка-гор",
+          "род-чу"
+        ],
+        "subtype": "mountain-sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: fac.mount-yaoling\ntype: faction\nzh: 摇铃山\nzh_aliases: [\"丰城楚家\"]\npinyin: Yaoling Shan\npalladius: Яолин шань\nru: Гора Яолин\nru_aliases: [\"Звонящая гора\", \"род Чу из Фэнчэна\"]\nfirst_chapter: 94\ntags: [\"горная-сила\", \"великая-ли\", \"покупка-гор\", \"род-чу\"]\nsubtype: mountain-sect\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/mount-yaoling.md",
+        "sha256": "ac814bca268aa41fbe1af36251026141152b59858e18bf12cc4a3a0b96514e78"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/id",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.mount-yaoling",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.mount-yaoling\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/type",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/zh",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "摇铃山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"摇铃山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/zh-aliases",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "丰城楚家"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"丰城楚家\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/pinyin",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yaoling Shan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yaoling Shan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/palladius",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Яолин шань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Яолин шань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/ru",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Гора Яолин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Гора Яолин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/ru-aliases",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Звонящая гора",
+        "род Чу из Фэнчэна"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Звонящая гора\", \"род Чу из Фэнчэна\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/first-chapter",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 94,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 94",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/tags",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "горная-сила",
+        "великая-ли",
+        "покупка-гор",
+        "род-чу"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"горная-сила\", \"великая-ли\", \"покупка-гор\", \"род-чу\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/attribute/subtype",
+      "subject": "fac.mount-yaoling",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "mountain-sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"mountain-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00012",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00013",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.гора-яолин-и-род-чу-из-фэнчэна",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "heading": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00014",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.гора-яолин-и-род-чу-из-фэнчэна",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "heading": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00015",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.гора-яолин-и-род-чу-из-фэнчэна",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "heading": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00016",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.гора-яолин-и-род-чу-из-фэнчэна",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "heading": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00017",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.гора-яолин-и-род-чу-из-фэнчэна",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "heading": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 摇铃山 (*Yáolíng Shān*) · 丰城楚家 (*Fēngchéng Chǔ jiā*) |\n| **Тип** | Горная сила; богатый род-покупатель |\n| **Глава первого упоминания** | 94 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00018",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.гора-яолин-и-род-чу-из-фэнчэна",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "heading": "Гора Яолин и род Чу из Фэнчэна (摇铃山 / 丰城楚家)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00019",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00020",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`摇铃山`** — **гора Яолин** («Звонящая гора»); в разговоре допустимо «Звонящая».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00021",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`丰城楚家`** — **род Чу из Фэнчэна**; Фэнчэн — город в [Великой Ли](../factions/great-li-empire.md), не переводить как «Город Изобилия».\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00022",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Должности:** `副宗主` — **заместитель главы**; `供奉` — **служитель**, приглашённый родом на содержание боец.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00023",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00024",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00025",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00026",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Богатый род, что приехал в [городок](../locations/small-town.md) скупать горные вершины под «вскрытие гор». Патриарх рода занимает должность заместителя главы горы Яолин — потому за молодым господином стоят не только деньги, но и горная сила.\n",
+      "links": [
+        {
+          "label": "городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00027",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00028",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 94 молодой господин рода Чу пристаёт в лавке к [Жуань Сю](../characters/ruan-xiu.md), не зная, чья она дочь, и получает удар, вдавивший его в стену. Его телохранитель — воин пятой ступени — кричит в пустоту имя рода; великолиские соглядатаи не отзываются, и это самое важное в сцене: двор уже выбрал, кого не станет защищать.\n",
+      "links": [
+        {
+          "label": "Жуань Сю",
+          "target": "../characters/ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00029",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00030",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00031",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Род Чу — не путать с родом Чу из [Переулка Цветущего Абрикоса](../locations/apricot-blossom-alley.md) (там своя карточка `lady-chu`). Это разные семьи с одинаковой фамилией.\n",
+      "links": [
+        {
+          "label": "Переулка Цветущего Абрикоса",
+          "target": "../locations/apricot-blossom-alley.md",
+          "target_entity_id": "loc.apricot-blossom-alley",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00032",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00033",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00034",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Держава: [Великая Ли](../factions/great-li-empire.md)\n",
+      "links": [
+        {
+          "label": "Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00035",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Места: [Городок](../locations/small-town.md) · [Переулок Верхом на драконе](../locations/qilong-alley.md)\n",
+      "links": [
+        {
+          "label": "Городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Переулок Верхом на драконе",
+          "target": "../locations/qilong-alley.md",
+          "target_entity_id": "loc.qilong-alley",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.mount-yaoling/content/00036",
+      "subject": "fac.mount-yaoling",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Жуань Сю](../characters/ruan-xiu.md) · [Мастер Жуань](../characters/master-ruan.md) · [Госпожа Чу](../characters/lady-chu.md)\n",
+      "links": [
+        {
+          "label": "Жуань Сю",
+          "target": "../characters/ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Госпожа Чу",
+          "target": "../characters/lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

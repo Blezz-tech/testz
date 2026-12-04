@@ -1,0 +1,1005 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.chen-sanqiu",
+  "source_path": "wiki/characters/chen-sanqiu.md",
+  "source_sha256": "9b968d5efe48d12249d00650cef8f11bf11c104902e316716891dd2ade3e64b2",
+  "statements": [
+    {
+      "record_id": "char.chen-sanqiu/frontmatter/0001",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.chen-sanqiu",
+        "type": "character",
+        "zh": "陈三秋",
+        "zh_aliases": [
+          "三秋"
+        ],
+        "pinyin": "Chen Sanqiu",
+        "palladius": "Чэнь Саньцю",
+        "ru": "Чэнь Саньцю",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 575,
+        "tags": [
+          "великая-стена",
+          "молодой-гений",
+          "друг"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.chen-sanqiu\ntype: character\nzh: 陈三秋\nzh_aliases: [\"三秋\"]\npinyin: Chen Sanqiu\npalladius: Чэнь Саньцю\nru: Чэнь Саньцю\nru_aliases: []\ngender: male\nfirst_chapter: 575\ntags: [\"великая-стена\", \"молодой-гений\", \"друг\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/chen-sanqiu.md",
+        "sha256": "9b968d5efe48d12249d00650cef8f11bf11c104902e316716891dd2ade3e64b2"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/id",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.chen-sanqiu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.chen-sanqiu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/type",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/zh",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "陈三秋",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"陈三秋\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/zh-aliases",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "三秋"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"三秋\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/pinyin",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Chen Sanqiu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Chen Sanqiu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/palladius",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чэнь Саньцю",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чэнь Саньцю\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/ru",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чэнь Саньцю",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чэнь Саньцю\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/ru-aliases",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/gender",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/first-chapter",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 575,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 575",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/attribute/tags",
+      "subject": "char.chen-sanqiu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-стена",
+        "молодой-гений",
+        "друг"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-стена\", \"молодой-гений\", \"друг\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00012",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00013",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.чэнь-саньцю",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чэнь Саньцю (陈三秋)",
+      "heading": "Чэнь Саньцю (陈三秋)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чэнь Саньцю (陈三秋)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00014",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.чэнь-саньцю",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Саньцю (陈三秋)",
+      "heading": "Чэнь Саньцю (陈三秋)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00015",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.чэнь-саньцю",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чэнь Саньцю (陈三秋)",
+      "heading": "Чэнь Саньцю (陈三秋)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00016",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.чэнь-саньцю",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Саньцю (陈三秋)",
+      "heading": "Чэнь Саньцю (陈三秋)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00017",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.чэнь-саньцю",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Чэнь Саньцю (陈三秋)",
+      "heading": "Чэнь Саньцю (陈三秋)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 陈三秋 (*Chén Sānqiū*) |\n| **Пол** | Мужской |\n| **Статус** | Молодой господин рода Чэнь с улицы Тайсян на [Великой стене мечевой ци](../locations/sword-qi-great-wall.md) |\n| **Первое появление** | Глава 575 |\n",
+      "links": [
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00018",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.чэнь-саньцю",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Саньцю (陈三秋)",
+      "heading": "Чэнь Саньцю (陈三秋)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00019",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00020",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Чэнь Саньцю** — имя склоняется (*Чэнь Саньцю → Чэнь Саньцю*; в проекте **не склоняется**).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00021",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** добродушная, шутливая, с постоянной готовностью угостить и выручить.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00022",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00023",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00024",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00025",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Молодой господин рода Чэнь, входящий в тесный круг юных гениев Стены вместе с [Нин Яо](ning-yao.md), [Дэ Чжан](die-zhang.md), [Янь Чжо](yan-zhuo.md) и [Дун Хуафу](dong-huafu.md).\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дэ Чжан",
+          "target": "die-zhang.md",
+          "target_entity_id": "char.die-zhang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Янь Чжо",
+          "target": "yan-zhuo.md",
+          "target_entity_id": "char.yan-zhuo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дун Хуафу",
+          "target": "dong-huafu.md",
+          "target_entity_id": "char.dong-huafu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00026",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00027",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В детстве он боготворил легендарного мечника [А-Ляна](aliang.md), таскался за ним в надежде на бесплатное вино и нахватался дурных привычек, но так и не выучился настоящему мечу.\n",
+      "links": [
+        {
+          "label": "А-Ляна",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00028",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00029",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00030",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00031",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Добродушный, скорый на шутку, по-настоящему преданный друзьям — даже если ради этого нужно оплатить чужой счёт или тащить пьяного товарища домой.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00032",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00033",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Годами он безответно влюблён в старшую сестру [Дун Хуафу](dong-huafu.md) и не теряет надежды.\n",
+      "links": [
+        {
+          "label": "Дун Хуафу",
+          "target": "dong-huafu.md",
+          "target_entity_id": "char.dong-huafu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00034",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00035",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00036",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00037",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 575,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 575–600\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00038",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 575,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Знакомится с Чэнь Пинъанем на Стене; входит в его круг общения.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00039",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 575,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00040",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 600-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00041",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00042",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Участвует в поздних битвах за Стену.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00043",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00044",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00045",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 575–600",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00046",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00047",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Великая стена мечевой ци](../locations/sword-qi-great-wall.md)\n",
+      "links": [
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-sanqiu/content/00048",
+      "subject": "char.chen-sanqiu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Нин Яо](ning-yao.md) · [Дэ Чжан](die-zhang.md) · [Янь Чжо](yan-zhuo.md) · [Дун Хуафу](dong-huafu.md) · [А-Лян](aliang.md)\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дэ Чжан",
+          "target": "die-zhang.md",
+          "target_entity_id": "char.die-zhang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Янь Чжо",
+          "target": "yan-zhuo.md",
+          "target_entity_id": "char.yan-zhuo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дун Хуафу",
+          "target": "dong-huafu.md",
+          "target_entity_id": "char.dong-huafu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

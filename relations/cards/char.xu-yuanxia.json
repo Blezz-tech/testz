@@ -1,0 +1,1184 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.xu-yuanxia",
+  "source_path": "wiki/characters/xu-yuanxia.md",
+  "source_sha256": "ab3c5794c6a3535d77a0c3410c4483cf2748179da4648675b92118af1cf81bc3",
+  "statements": [
+    {
+      "record_id": "char.xu-yuanxia/frontmatter/0001",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.xu-yuanxia",
+        "type": "character",
+        "zh": "徐远霞",
+        "zh_aliases": [
+          "徐大侠"
+        ],
+        "pinyin": "Xu Yuanxia",
+        "palladius": "Сюй Юанься",
+        "ru": "Сюй Юанься",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 215,
+        "tags": [
+          "боевые-искусства",
+          "солдат",
+          "справедливость",
+          "прямота"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.xu-yuanxia\ntype: character\nzh: 徐远霞\nzh_aliases: [\"徐大侠\"]\npinyin: Xu Yuanxia\npalladius: Сюй Юанься\nru: Сюй Юанься\nru_aliases: []\ngender: male\nfirst_chapter: 215\ntags: [\"боевые-искусства\", \"солдат\", \"справедливость\", \"прямота\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/xu-yuanxia.md",
+        "sha256": "ab3c5794c6a3535d77a0c3410c4483cf2748179da4648675b92118af1cf81bc3"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/id",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.xu-yuanxia",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.xu-yuanxia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/type",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/zh",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "徐远霞",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"徐远霞\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/zh-aliases",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "徐大侠"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"徐大侠\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/pinyin",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Xu Yuanxia",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Xu Yuanxia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/palladius",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Сюй Юанься",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Сюй Юанься\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/ru",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Сюй Юанься",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Сюй Юанься\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/ru-aliases",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/gender",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/first-chapter",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 215,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 215",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/attribute/tags",
+      "subject": "char.xu-yuanxia",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "боевые-искусства",
+        "солдат",
+        "справедливость",
+        "прямота"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"боевые-искусства\", \"солдат\", \"справедливость\", \"прямота\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00012",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00013",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.сюй-юанься",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Сюй Юанься (徐远霞)",
+      "heading": "Сюй Юанься (徐远霞)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Сюй Юанься (徐远霞)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00014",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.сюй-юанься",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сюй Юанься (徐远霞)",
+      "heading": "Сюй Юанься (徐远霞)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00015",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.сюй-юанься",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сюй Юанься (徐远霞)",
+      "heading": "Сюй Юанься (徐远霞)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00016",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.сюй-юанься",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сюй Юанься (徐远霞)",
+      "heading": "Сюй Юанься (徐远霞)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00017",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.сюй-юанься",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Сюй Юанься (徐远霞)",
+      "heading": "Сюй Юанься (徐远霞)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 徐远霞 (*Xú Yuǎnxiá*) |\n| **Пол** | Мужской |\n| **Путь** | [Мастер боевых искусств](../cultivation/martial-arts.md) пятой ступени; в прошлом — солдат пограничной армии |\n| **Первое появление** | Глава 215 |\n",
+      "links": [
+        {
+          "label": "Мастер боевых искусств",
+          "target": "../cultivation/martial-arts.md",
+          "target_entity_id": "cult.martial-arts",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00018",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.сюй-юанься",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сюй Юанься (徐远霞)",
+      "heading": "Сюй Юанься (徐远霞)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00019",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00020",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Сюй Юанься** — имя склоняется (*Сюй Юанься, Сюй Юанься*; в проекте **не склоняется**).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00021",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00022",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00023",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00024",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Бывший солдат пограничной армии, участник множества сражений и мастер боевых искусств пятой ступени. При этом он выходец из высокообразованной семьи, считающейся в его уезде знатной.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00025",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00026",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он из тех, кто не боится говорить правду в лицо, — и потому его либо любят, либо терпеть не могут.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00027",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00028",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00029",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00030",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Смелый, прямой, с сильным чувством справедливости. Он не сдерживается и не подбирает слов, когда видит несправедливость.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00031",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00032",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00033",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00034",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 215–217",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 215–217\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00035",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 215–217",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Бородатый саблист приходит в усадьбу, услышав слухи о нечисти. Сначала представляется фамилией Чжао, затем называет своё имя Сюй Юанься и идёт в задний двор; Чжан Шань отправляется ему на помощь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00036",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 215–217",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00037",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 218,
+        "chapter_to": 330,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 218–330\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00038",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 218,
+        "chapter_to": 330,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Продолжает странствия; дальнейшие сведения о его пути относятся к последующим событиям.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00039",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 218,
+        "chapter_to": 330,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00040",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 331,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 330-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00041",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 331,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00042",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 331,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его судьба связана с армией и с делами южных держав.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00043",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 331,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00044",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 331,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00045",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 218–330",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00046",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00047",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь: [Чистые мастера боевых искусств](../cultivation/martial-arts.md)\n",
+      "links": [
+        {
+          "label": "Чистые мастера боевых искусств",
+          "target": "../cultivation/martial-arts.md",
+          "target_entity_id": "cult.martial-arts",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00048",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Яо Чжэнь](yao-zhen.md) · [Сун Чанцзин](song-changjing.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Яо Чжэнь",
+          "target": "yao-zhen.md",
+          "target_entity_id": "char.yao-zhen",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Чанцзин",
+          "target": "song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00049",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00050",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 225–226",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 225,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 225–226\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00051",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 225–226",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 225,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00052",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 225–226",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 225,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Объясняет Чэнь Пинъаню и Чжан Шаньфэну устройство разрядов артефактов. Рассказав, что трое его друзей погибли, везёт прах одного из них в царство Лазурного Луана. Обеспокоен признаками нечисти в префектуре Румян и идёт предупреждать правителя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00053",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 225–226",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 225,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00054",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.главы-233-235",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 233–235",
+      "heading": "Главы 233–235",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 233–235\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00055",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.главы-233-235",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 233–235",
+      "heading": "Главы 233–235",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00056",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.главы-233-235",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 233–235",
+      "heading": "Главы 233–235",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "В боях за префектуру Румян получает серьёзную рану и вместе с Чжан Шаньфэном помогает Чунмяо. Находит короткую саблю старшего ученика Ми, а заместитель генерала дарит ему лук и пять стрел с согласия самого генерала. После отъезда намерен идти в царство Лазурного Луана, чтобы доставить туда прах друга.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00057",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.главы-233-235",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 233–235",
+      "heading": "Главы 233–235",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00058",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.главы-248-249",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 248–249",
+      "heading": "Главы 248–249",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 249,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 248–249\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00059",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.главы-248-249",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 248–249",
+      "heading": "Главы 248–249",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 249,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xu-yuanxia/content/00060",
+      "subject": "char.xu-yuanxia",
+      "predicate": "wiki.content.главы-248-249",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 248–249",
+      "heading": "Главы 248–249",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 249,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Путешествует с Чэнь Пинъанем и Чжан Шаньфэном до пограничной переправы. Рассказывает о службе в пограничной армии, помогает друзьям торговаться и советует продать чашу пяти гор из-за возможного наступления Великой Ли. Отправляется в царство Лазурного Луана вместе с Чжан Шаньфэном.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

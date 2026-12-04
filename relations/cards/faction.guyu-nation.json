@@ -1,0 +1,537 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "faction.guyu-nation",
+  "source_path": "wiki/factions/guyu-nation.md",
+  "source_sha256": "5ed2ed5860bc308aec559b726c59b5cbfad6bd504a65105f54961df4db79a0a1",
+  "statements": [
+    {
+      "record_id": "faction.guyu-nation/frontmatter/0001",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "faction.guyu-nation",
+        "type": "faction",
+        "zh": "古榆国",
+        "zh_aliases": [],
+        "pinyin": "Guyu Guo",
+        "palladius": "Гуюй го",
+        "ru": "Государство Гуюй",
+        "ru_aliases": [
+          "Гуюй",
+          "Государство Древнего Вяза"
+        ],
+        "first_chapter": 214,
+        "tags": [
+          "держава",
+          "драгоценная-бутыль",
+          "род-чу"
+        ],
+        "subtype": "nation"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: faction.guyu-nation\ntype: faction\nzh: 古榆国\nzh_aliases: []\npinyin: Guyu Guo\npalladius: Гуюй го\nru: Государство Гуюй\nru_aliases: [\"Гуюй\", \"Государство Древнего Вяза\"]\nfirst_chapter: 214\ntags: [\"держава\", \"драгоценная-бутыль\", \"род-чу\"]\nsubtype: nation\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/guyu-nation.md",
+        "sha256": "5ed2ed5860bc308aec559b726c59b5cbfad6bd504a65105f54961df4db79a0a1"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/id",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "faction.guyu-nation",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"faction.guyu-nation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/type",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/zh",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "古榆国",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"古榆国\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/zh-aliases",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/pinyin",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Guyu Guo",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Guyu Guo\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/palladius",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Гуюй го",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Гуюй го\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/ru",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Государство Гуюй",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Государство Гуюй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/ru-aliases",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Гуюй",
+        "Государство Древнего Вяза"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Гуюй\", \"Государство Древнего Вяза\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/first-chapter",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 214,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 214",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/tags",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "держава",
+        "драгоценная-бутыль",
+        "род-чу"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"держава\", \"драгоценная-бутыль\", \"род-чу\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/attribute/subtype",
+      "subject": "faction.guyu-nation",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "nation",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"nation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00012",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00013",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.государство-гуюй",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Государство Гуюй (古榆国)",
+      "heading": "Государство Гуюй (古榆国)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Государство Гуюй (古榆国)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00014",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.государство-гуюй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Государство Гуюй (古榆国)",
+      "heading": "Государство Гуюй (古榆国)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00015",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.государство-гуюй",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Государство Гуюй (古榆国)",
+      "heading": "Государство Гуюй (古榆国)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Организации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Организации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00016",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.государство-гуюй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Государство Гуюй (古榆国)",
+      "heading": "Государство Гуюй (古榆国)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00017",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00018",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00019",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Государство Гуюй** — название не смешивать с фамилией правящего рода Чу. Его буквальное значение — «государство Древнего Вяза».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00020",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00021",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 214\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00022",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00023",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Небольшая держава под властью рода Чу соседствует на севере с Наньцзянем; на границе находится озёрная переправа корабля-куня. [Чэнь Пинъань](../characters/chen-pingan.md) и даос Чжан Шань проходят через Гуюй в Царство Цветных Одежд. По легенде богиня весны закляла вяз, запаздывавший со сменой листвы; с этим связывают выражение «вязовая чурка».\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00024",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00025",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.глава-217",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 217",
+      "heading": "Глава 217",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 217,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 217\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00026",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.глава-217",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 217",
+      "heading": "Глава 217",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 217,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.guyu-nation/content/00027",
+      "subject": "faction.guyu-nation",
+      "predicate": "wiki.content.глава-217",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 217",
+      "heading": "Глава 217",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 217,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Дух, представившийся книжником Чу, говорит о сложной связи с императорским родом Гуюя. Его доспешная пилюля происходит из земного разряда императорской сокровищницы. Не считать его кровным родственником правящего рода.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

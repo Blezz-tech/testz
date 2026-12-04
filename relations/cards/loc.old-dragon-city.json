@@ -1,0 +1,1021 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.old-dragon-city",
+  "source_path": "wiki/locations/old-dragon-city.md",
+  "source_sha256": "8ae4ea09f9f0989ceba526bea7e9c2018eed0761abe1a55a80046e75f2bb21d8",
+  "statements": [
+    {
+      "record_id": "loc.old-dragon-city/frontmatter/0001",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.old-dragon-city",
+        "type": "location",
+        "zh": "老龙城",
+        "zh_aliases": [],
+        "pinyin": "Lao Long Cheng",
+        "palladius": "Лао Лун чэн",
+        "ru": "Старый Драконий Город",
+        "ru_aliases": [
+          "Драконий город"
+        ],
+        "first_chapter": 9,
+        "tags": [
+          "город-государство",
+          "торговля",
+          "корабли",
+          "роды"
+        ],
+        "parent_location": "loc.eastern-treasured-vial-continent"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.old-dragon-city\ntype: location\nzh: 老龙城\nzh_aliases: []\npinyin: Lao Long Cheng\npalladius: Лао Лун чэн\nru: Старый Драконий Город\nru_aliases: [\"Драконий город\"]\nfirst_chapter: 9\ntags: [\"город-государство\", \"торговля\", \"корабли\", \"роды\"]\nparent_location: loc.eastern-treasured-vial-continent\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/old-dragon-city.md",
+        "sha256": "8ae4ea09f9f0989ceba526bea7e9c2018eed0761abe1a55a80046e75f2bb21d8"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/id",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.old-dragon-city",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.old-dragon-city\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/type",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/zh",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "老龙城",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"老龙城\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/zh-aliases",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/pinyin",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lao Long Cheng",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lao Long Cheng\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/palladius",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лао Лун чэн",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лао Лун чэн\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/ru",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Старый Драконий Город",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Старый Драконий Город\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/ru-aliases",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Драконий город"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Драконий город\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/first-chapter",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 9,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 9",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/tags",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "город-государство",
+        "торговля",
+        "корабли",
+        "роды"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"город-государство\", \"торговля\", \"корабли\", \"роды\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/attribute/parent-location",
+      "subject": "loc.old-dragon-city",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.eastern-treasured-vial-continent",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.eastern-treasured-vial-continent\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00012",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00013",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.старый-драконий-город",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Старый Драконий Город (老龙城)",
+      "heading": "Старый Драконий Город (老龙城)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Старый Драконий Город (老龙城)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00014",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.старый-драконий-город",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый Драконий Город (老龙城)",
+      "heading": "Старый Драконий Город (老龙城)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00015",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.старый-драконий-город",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Старый Драконий Город (老龙城)",
+      "heading": "Старый Драконий Город (老龙城)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00016",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.старый-драконий-город",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый Драконий Город (老龙城)",
+      "heading": "Старый Драконий Город (老龙城)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00017",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.старый-драконий-город",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Старый Драконий Город (老龙城)",
+      "heading": "Старый Драконий Город (老龙城)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 老龙城 (*Lǎo Lóng chéng*) |\n| **Тип** | Город-государство |\n| **Сила** | Роды Фу, Сунь, Фань; межконтинентальные корабли |\n| **Первое появление** | Глава 9 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00018",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.старый-драконий-город",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый Драконий Город (老龙城)",
+      "heading": "Старый Драконий Город (老龙城)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00019",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00020",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `老龙城` — **Старый Драконий Город**. Не «Древний Дракон-город»: это именно город, названный в честь старого дракона.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00021",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00022",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00023",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00024",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Богатый город-государство на юге [Восточного материка Драгоценного Сосуда](eastern-treasured-vial-continent.md), живущий морской торговлей и межконтинентальными кораблями. Здесь правит не империя, а **роды**: Фу, Сунь, Фань и другие.\n",
+      "links": [
+        {
+          "label": "Восточного материка Драгоценного Сосуда",
+          "target": "eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00025",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00026",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Именно оттуда приходят первые «покупатели» в [городок](small-town.md) — [Фу Наньхуа](../characters/fu-nanhua.md) и его люди.\n",
+      "links": [
+        {
+          "label": "городок",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Фу Наньхуа",
+          "target": "../characters/fu-nanhua.md",
+          "target_entity_id": "char.fu-nanhua",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00027",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00028",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.главные-роды",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главные роды",
+      "heading": "Главные роды",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Главные роды\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00029",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.главные-роды",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главные роды",
+      "heading": "Главные роды",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00030",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.главные-роды",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Главные роды",
+      "heading": "Главные роды",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Род | Чем известен |\n| :--- | :--- |\n| **Фу** | Могущественный и надменный; [Фу Наньхуа](../characters/fu-nanhua.md) — его наследник |\n| **Сунь** | Второй по силе; [Сунь Цзяшу](../characters/sun-jiashu.md) ссужает [Гору Лопо](luopo-mountain.md) триста монет Хлебных Дождей |\n| **Фань** | Корабль «Остров Османтуса», вино из османтуса; [Фань Эр](../characters/fan-er.md) и [Фань Цзюньмао](../characters/fan-junmao.md) |\n",
+      "links": [
+        {
+          "label": "Фу Наньхуа",
+          "target": "../characters/fu-nanhua.md",
+          "target_entity_id": "char.fu-nanhua",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сунь Цзяшу",
+          "target": "../characters/sun-jiashu.md",
+          "target_entity_id": "char.sun-jiashu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гору Лопо",
+          "target": "luopo-mountain.md",
+          "target_entity_id": "loc.luopo-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Фань Эр",
+          "target": "../characters/fan-er.md",
+          "target_entity_id": "char.fan-er",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Фань Цзюньмао",
+          "target": "../characters/fan-junmao.md",
+          "target_entity_id": "char.fan-junmao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00031",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.главные-роды",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главные роды",
+      "heading": "Главные роды",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00032",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.почему-род-сунь-выжил",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Почему род Сунь выжил",
+      "heading": "Почему род Сунь выжил",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Почему род Сунь выжил\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00033",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.почему-род-сунь-выжил",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему род Сунь выжил",
+      "heading": "Почему род Сунь выжил",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00034",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.почему-род-сунь-выжил",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Почему род Сунь выжил",
+      "heading": "Почему род Сунь выжил",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он единственный пережил все потрясения последних тысячелетий — потому что его кризисы всегда были связаны с [Великой стеной мечевой ци](sword-qi-great-wall.md), а не с внутренними дрязгами.\n",
+      "links": [
+        {
+          "label": "Великой стеной мечевой ци",
+          "target": "sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00035",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.почему-род-сунь-выжил",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему род Сунь выжил",
+      "heading": "Почему род Сунь выжил",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00036",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00037",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00038",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Названия родов (`苻`, `孙`, `范`) — **не путать**: `苻` Фу (не «Фу» из `傅`), `范` Фань. В русском они выглядят похоже, поэтому сверяйтесь с [указателем](../INDEX.md).\n",
+      "links": [
+        {
+          "label": "указателем",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00039",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00040",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00041",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Восточный материк Драгоценного Сосуда](eastern-treasured-vial-continent.md) · [Городок](small-town.md)\n",
+      "links": [
+        {
+          "label": "Восточный материк Драгоценного Сосуда",
+          "target": "eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Городок",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00042",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Кланы и великие роды](../factions/clans-compendium.md) · [Денежная система](../concepts/currency.md)\n",
+      "links": [
+        {
+          "label": "Кланы и великие роды",
+          "target": "../factions/clans-compendium.md",
+          "target_entity_id": "fac.clans-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Денежная система",
+          "target": "../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00043",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Фу Наньхуа](../characters/fu-nanhua.md) · [Сунь Цзяшу](../characters/sun-jiashu.md) · [Фань Эр](../characters/fan-er.md)\n",
+      "links": [
+        {
+          "label": "Фу Наньхуа",
+          "target": "../characters/fu-nanhua.md",
+          "target_entity_id": "char.fu-nanhua",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сунь Цзяшу",
+          "target": "../characters/sun-jiashu.md",
+          "target_entity_id": "char.sun-jiashu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Фань Эр",
+          "target": "../characters/fan-er.md",
+          "target_entity_id": "char.fan-er",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00044",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00045",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 251–253",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 251,
+        "chapter_to": 253,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 251–253\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00046",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 251–253",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 251,
+        "chapter_to": 253,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.old-dragon-city/content/00047",
+      "subject": "loc.old-dragon-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 251–253",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 251,
+        "chapter_to": 253,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чэнь Пинъань прибывает в город на корабле зала Янчжи. Город состоит из внешнего и внутреннего города и расположенного в центре города Фу; чужакам нужно платить при прохождении ворот. Глава рода — [Фу Ци](../characters/fu-qi.md). В родовом имении Суней Чэнь Пинъань достигает четвёртого воинского предела.\n",
+      "links": [
+        {
+          "label": "Фу Ци",
+          "target": "../characters/fu-qi.md",
+          "target_entity_id": "char.fu-qi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

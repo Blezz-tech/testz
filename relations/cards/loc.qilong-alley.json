@@ -1,0 +1,627 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.qilong-alley",
+  "source_path": "wiki/locations/qilong-alley.md",
+  "source_sha256": "13e0d1fa2df8971ff66553d11770d131c55ec3351aff3974c5dd51a0b0033e78",
+  "statements": [
+    {
+      "record_id": "loc.qilong-alley/frontmatter/0001",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.qilong-alley",
+        "type": "location",
+        "zh": "骑龙巷",
+        "zh_aliases": [],
+        "pinyin": "Qilong Xiang",
+        "palladius": "Цилунсян",
+        "ru": "Переулок Оседлавшего Дракона",
+        "ru_aliases": [],
+        "parent_location": "loc.lizhu-grotto-heaven",
+        "first_chapter": 1,
+        "tags": [
+          "переулок",
+          "кузница"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.qilong-alley\ntype: location\nzh: 骑龙巷\nzh_aliases: []\npinyin: Qilong Xiang\npalladius: Цилунсян\nru: Переулок Оседлавшего Дракона\nru_aliases: []\nparent_location: loc.lizhu-grotto-heaven\nfirst_chapter: 1\ntags: [\"переулок\", \"кузница\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/qilong-alley.md",
+        "sha256": "13e0d1fa2df8971ff66553d11770d131c55ec3351aff3974c5dd51a0b0033e78"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/id",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.qilong-alley",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.qilong-alley\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/type",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/zh",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "骑龙巷",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"骑龙巷\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/zh-aliases",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/pinyin",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qilong Xiang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qilong Xiang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/palladius",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цилунсян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цилунсян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/ru",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Переулок Оседлавшего Дракона",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Переулок Оседлавшего Дракона\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/ru-aliases",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/parent-location",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.lizhu-grotto-heaven",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.lizhu-grotto-heaven\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/first-chapter",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/attribute/tags",
+      "subject": "loc.qilong-alley",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "переулок",
+        "кузница"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"переулок\", \"кузница\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00012",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00013",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.переулок-оседлавшего-дракона",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Переулок Оседлавшего Дракона (骑龙巷)",
+      "heading": "Переулок Оседлавшего Дракона (骑龙巷)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Переулок Оседлавшего Дракона (骑龙巷)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00014",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.переулок-оседлавшего-дракона",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Переулок Оседлавшего Дракона (骑龙巷)",
+      "heading": "Переулок Оседлавшего Дракона (骑龙巷)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00015",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00016",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Принцип перевода:** смысловой — **Переулок Оседлавшего Дракона** (в тексте: *в Переулке Оседлавшего Дракона*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00017",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Образ:** контрастирует со скромным [Переулком Глиняных Кувшинов](niping-alley.md) своим громким названием, связанным с драконьей топографией [городка](lizhu-grotto-heaven.md).\n",
+      "links": [
+        {
+          "label": "Переулком Глиняных Кувшинов",
+          "target": "niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "городка",
+          "target": "lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00018",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00019",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.географическая-иерархия-и-связи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Географическая иерархия и связи",
+      "heading": "Географическая иерархия и связи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Географическая иерархия и связи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00020",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.географическая-иерархия-и-связи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Географическая иерархия и связи",
+      "heading": "Географическая иерархия и связи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Входит в состав:** [Городок / Грот-небеса Личжу](lizhu-grotto-heaven.md)\n",
+      "links": [
+        {
+          "label": "Городок / Грот-небеса Личжу",
+          "target": "lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00021",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.географическая-иерархия-и-связи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Географическая иерархия и связи",
+      "heading": "Географическая иерархия и связи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Ключевые обитатели:** [Кузнец Жуань](../characters/master-ruan.md).\n",
+      "links": [
+        {
+          "label": "Кузнец Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00022",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.географическая-иерархия-и-связи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Географическая иерархия и связи",
+      "heading": "Географическая иерархия и связи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00023",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00024",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 1\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00025",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Улица в нескольких кварталах от [Переулка Глиняных Кувшинов](niping-alley.md), куда прибыл чужеземный [кузнец Жуань](../characters/master-ruan.md) и объявил набор подмастерьев. Сюда безуспешно приходил наниматься [Чэнь Пинъань](../characters/chen-pingan.md).\n",
+      "links": [
+        {
+          "label": "Переулка Глиняных Кувшинов",
+          "target": "niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "кузнец Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00026",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00027",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 90,
+        "chapter_to": 94,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 90–94\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00028",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 90,
+        "chapter_to": 90,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 90: у кузницы под навесом стоят три новеньких бамбуковых кресла; [Жуань Сю](../characters/ruan-xiu.md) в сердцах уходит оттуда, оставив их.\n",
+      "links": [
+        {
+          "label": "Жуань Сю",
+          "target": "../characters/ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00029",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 94,
+        "chapter_to": 94,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 94: здесь стоят две старые лавки, записанные на имя [Чэнь Пинъаня](../characters/chen-pingan.md), — **лавка новогодних гостинцев** (`压岁铺子`, сласти и снедь) и **лавка «Травяной побег»** (`草头铺子`, учёные безделушки, старые цини, каллиграфия и живопись). За прилавком сидит Жуань Сю.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qilong-alley/content/00030",
+      "subject": "loc.qilong-alley",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 94,
+        "chapter_to": 94,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 94: у стены напротив лавки Жуань Сю вдавливает в камень молодого господина [рода Чу из Фэнчэна](../factions/mount-yaoling.md).\n",
+      "links": [
+        {
+          "label": "рода Чу из Фэнчэна",
+          "target": "../factions/mount-yaoling.md",
+          "target_entity_id": "fac.mount-yaoling",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

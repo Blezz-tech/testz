@@ -1,0 +1,811 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.wu-shuangjiang",
+  "source_path": "wiki/characters/wu-shuangjiang.md",
+  "source_sha256": "fe49216eae1ad0548c3b792e0c881b86a39bff279818f76c069d2b3cad012ca2",
+  "statements": [
+    {
+      "record_id": "char.wu-shuangjiang/frontmatter/0001",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.wu-shuangjiang",
+        "type": "character",
+        "zh": "吴霜降",
+        "zh_aliases": [],
+        "pinyin": "Wu Shuangjiang",
+        "palladius": "У Шуанцзян",
+        "ru": "У Шуанцзян",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 682,
+        "tags": [
+          "школа военных",
+          "даосский мир",
+          "имя-игра-слов"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.wu-shuangjiang\"\ntype: \"character\"\nzh: \"吴霜降\"\nzh_aliases: []\npinyin: \"Wu Shuangjiang\"\npalladius: \"У Шуанцзян\"\nru: \"У Шуанцзян\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 682\ntags: [\"школа военных\", \"даосский мир\", \"имя-игра-слов\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/wu-shuangjiang.md",
+        "sha256": "fe49216eae1ad0548c3b792e0c881b86a39bff279818f76c069d2b3cad012ca2"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/id",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.wu-shuangjiang",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.wu-shuangjiang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/type",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/zh",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "吴霜降",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"吴霜降\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/zh-aliases",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/pinyin",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Wu Shuangjiang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Wu Shuangjiang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/palladius",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "У Шуанцзян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"У Шуанцзян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/ru",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "У Шуанцзян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"У Шуанцзян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/ru-aliases",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/gender",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/first-chapter",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 682,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 682",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/attribute/tags",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "школа военных",
+        "даосский мир",
+        "имя-игра-слов"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"школа военных\", \"даосский мир\", \"имя-игра-слов\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00012",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00013",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.у-шуанцзян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "У Шуанцзян (吴霜降)",
+      "heading": "У Шуанцзян (吴霜降)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# У Шуанцзян (吴霜降)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00014",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.у-шуанцзян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "У Шуанцзян (吴霜降)",
+      "heading": "У Шуанцзян (吴霜降)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00015",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.у-шуанцзян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "У Шуанцзян (吴霜降)",
+      "heading": "У Шуанцзян (吴霜降)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00016",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.у-шуанцзян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "У Шуанцзян (吴霜降)",
+      "heading": "У Шуанцзян (吴霜降)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00017",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.у-шуанцзян",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "У Шуанцзян (吴霜降)",
+      "heading": "У Шуанцзян (吴霜降)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | `吴霜降` |\n| **Пиньинь / Палладий** | Wu Shuangjiang / У Шуанцзян |\n| **Пол** | Мужской |\n| **Первое упоминание в корпусе** | Глава 682 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00018",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.у-шуанцзян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "У Шуанцзян (吴霜降)",
+      "heading": "У Шуанцзян (吴霜降)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00019",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00020",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00021",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **У Шуанцзян**. Имя обыгрывается созвучием с `无双将` — «не имеющий равных полководец»; эту этимологию стоит передавать в пояснении, но не превращать в буквальное русское имя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00022",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00023",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00024",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00025",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Имя, данное беловолосому мальчику-духу в разговоре с Няньсинь. В тексте предполагается, что прежде У Шуанцзян был воином школы Военных; сама героиня объясняет выбор имени каламбуром «не имеющий равных полководец».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00026",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00027",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст и границы знания\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00028",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00029",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 682 Няньсинь называет его У Шуанцзяном и говорит, что при жизни он был связан со школой Военных, а не с даосами. Рассказчик оставляет его прежнюю судьбу не до конца определённой.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00030",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00031",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00032",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00033",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Не отождествлять автоматом с любым «беловолосым мальчиком»: это описание облика в сцене, а не универсальный перевод имени.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00034",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00035",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00036",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00037",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00038",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00039",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Школа Военных](../cultivation/militarians.md)\n",
+      "links": [
+        {
+          "label": "Школа Военных",
+          "target": "../cultivation/militarians.md",
+          "target_entity_id": "cult.militarians",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00040",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Лазурная Поднебесная](../locations/heavenly-world.md)\n",
+      "links": [
+        {
+          "label": "Лазурная Поднебесная",
+          "target": "../locations/heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wu-shuangjiang/content/00041",
+      "subject": "char.wu-shuangjiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Три учения](../cultivation/three-teachings.md)\n",
+      "links": [
+        {
+          "label": "Три учения",
+          "target": "../cultivation/three-teachings.md",
+          "target_entity_id": "cult.three-teachings",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

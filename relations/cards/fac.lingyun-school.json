@@ -1,0 +1,881 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.lingyun-school",
+  "source_path": "wiki/factions/lingyun-school.md",
+  "source_sha256": "2a27d2accd6747e7da357c31a318f419eb467e3d4444ad02205f130701004aee",
+  "statements": [
+    {
+      "record_id": "fac.lingyun-school/frontmatter/0001",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.lingyun-school",
+        "type": "faction",
+        "subtype": "sect",
+        "zh": "灵韵派",
+        "zh_aliases": [],
+        "pinyin": "Lingyun Pai",
+        "palladius": "Линъюнь пай",
+        "ru": "Школа Духовной Грации",
+        "ru_aliases": [],
+        "first_chapter": 139,
+        "tags": [
+          "секта",
+          "жёлтый-двор",
+          "север"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: fac.lingyun-school\ntype: faction\nsubtype: sect\nzh: 灵韵派\nzh_aliases: []\npinyin: Lingyun Pai\npalladius: Линъюнь пай\nru: Школа Духовной Грации\nru_aliases: []\nfirst_chapter: 139\ntags: [\"секта\", \"жёлтый-двор\", \"север\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/lingyun-school.md",
+        "sha256": "2a27d2accd6747e7da357c31a318f419eb467e3d4444ad02205f130701004aee"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/id",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.lingyun-school",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.lingyun-school\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/type",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/subtype",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/zh",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "灵韵派",
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"灵韵派\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/zh-aliases",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/pinyin",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lingyun Pai",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lingyun Pai\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/palladius",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Линъюнь пай",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Линъюнь пай\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/ru",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Школа Духовной Грации",
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Школа Духовной Грации\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/ru-aliases",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/first-chapter",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 139,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 139",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/attribute/tags",
+      "subject": "fac.lingyun-school",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "жёлтый-двор",
+        "север"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"жёлтый-двор\", \"север\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00012",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00013",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Сводный справочник сект и династий\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00014",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00015",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[[Реестр фракций]] ← [README](../README.md) · [INDEX](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "README",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "INDEX",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00016",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00017",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Школа Духовной Грации (灵韵派)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00018",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00019",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| | |\n| --- | --- |\n| Идентификатор | `fac.lingyun-school` |\n| Категория | faction, подтип `sect` |\n| Тип / форма | шпиль-культ, культ |\n| Происхождение | Жёлтый Двор |\n| Территория | три области на севере Жёлтого Двора |\n| Правящий состав | — |\n| Преследуемые | — |\n| Символ | — |\n| Родственники | — |\n| Культы | — |\n| Вассалы | — |\n| Титул | — |\n| Оружие / сила | практики-ученики всех возрастов |\n| Время основания | свыше двухсот лет назад (только имя и «долг» известны к главе 139) |\n| Актуальность | действует на момент главы 139 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00020",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00021",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00022",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00023",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 灵韵 → «духовная грация»;派 → **школа** (по правилу компендиума:派 = школа, 宗门 = секта). Полная передача — **Школа Духовной Грации**; коротко в тексте — «Школа» или «школа».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00024",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 不 переводить как «Линъюнь» без раскрытия: при первом появлении в главе 139 название переводится полностью.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00025",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 灵韵派修士 → «практик Школы» (ученик, практикующий — см. `docs/TRANSLATION_GLOSSARY.md`); старшее поколение — 派祖 → «прародитель школы», см. `wiki/factions/sects-compendium.md`.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00026",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00027",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00028",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00029",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Крупнейшая из десятка с лишним школ и сект на севере Жёлтого Двора (три области края). По местным мерам — «горная школа, у которой внизу могут стоптать любую дорогу»: и в горах, и в мирской части её практики пользуются большим весом. Известен «долг на благовониях веры» — свыше двухсот лет школа бережно поддерживает связь с водяным богом Реки Ханьши: ежегодные визиты с тяжёлыми дарами, никогда не просила у божества ничего в ответ, кроме одного раза, когда школу постигла беда (открытый вопрос).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00030",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00031",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 139: в усадьбе-столице округа упоминается «ученик третьего поколения» школы, тяжело раненый вольным практиком после драки в постоялом дворе «Осенний Тростник»; подозреваемый убийца укрыт школой, и её сторону управитель округа считает своей (см. `wiki/locations/hanshi-river.md`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00032",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00033",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00034",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00035",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- СPOILERS GATE: только факты, открытые на главу 139 включительно; последующие главы дописываются по мере перевода -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00036",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00037",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 139 — первое упоминание: практика школы ищет управитель округа в связи с расследованием убийства; сцена разговора управляющего (наставницы Лю) с управителем.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00038",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00039",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- /SPOILERS GATE -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00040",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00041",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00042",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00043",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [[Реестр фракций]] → [Восточный материк Драгоценного Сосуда](sects-compendium.md) — строка в сводной таблице.\n",
+      "links": [
+        {
+          "label": "Восточный материк Драгоценного Сосуда",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00044",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Жёлтый Двор](yellow-court-nation.md) — держава, на севере которой школа держит первенство.\n",
+      "links": [
+        {
+          "label": "Жёлтый Двор",
+          "target": "yellow-court-nation.md",
+          "target_entity_id": "fac.yellow-court-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.lingyun-school/content/00045",
+      "subject": "fac.lingyun-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Река Ханьши](../locations/hanshi-river.md) — водяной бог, в чьих «благовониях веры» школа держит долг.\n",
+      "links": [
+        {
+          "label": "Река Ханьши",
+          "target": "../locations/hanshi-river.md",
+          "target_entity_id": "loc.hanshi-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

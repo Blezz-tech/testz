@@ -1,0 +1,697 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.bai-jing",
+  "source_path": "wiki/characters/bai-jing.md",
+  "source_sha256": "a3de7f239398ad842a2940e825a9ad4c8a39f4b0902472819324414015cecfb6",
+  "statements": [
+    {
+      "record_id": "char.bai-jing/frontmatter/0001",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.bai-jing",
+        "type": "character",
+        "zh": "白鲸",
+        "zh_aliases": [],
+        "pinyin": "Bai Jing",
+        "palladius": "Бай Цзин",
+        "ru": "Бай Цзин",
+        "ru_aliases": [
+          "Белый кит",
+          "мечник в белом"
+        ],
+        "gender": "male",
+        "first_chapter": 120,
+        "tags": "[мечник, вольный-практик, река, смерть]",
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.bai-jing\ntype: character\nzh: 白鲸\nzh_aliases: []\npinyin: Bai Jing\npalladius: Бай Цзин\nru: Бай Цзин\nru_aliases: [\"Белый кит\", \"мечник в белом\"]\ngender: male\nfirst_chapter: 120\ntags: [мечник, вольный-практик, река, смерть]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/bai-jing.md",
+        "sha256": "a3de7f239398ad842a2940e825a9ad4c8a39f4b0902472819324414015cecfb6"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/id",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.bai-jing",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.bai-jing\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/type",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/zh",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "白鲸",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"白鲸\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/zh-aliases",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/pinyin",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Bai Jing",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Bai Jing\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/palladius",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Бай Цзин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Бай Цзин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/ru",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Бай Цзин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Бай Цзин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/ru-aliases",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Белый кит",
+        "мечник в белом"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Белый кит\", \"мечник в белом\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/gender",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/first-chapter",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 120,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 120",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/tags",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": "[мечник, вольный-практик, река, смерть]",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: \"[мечник, вольный-практик, река, смерть]\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/attribute/needs-endnote",
+      "subject": "char.bai-jing",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00013",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00014",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.бай-цзин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Бай Цзин (白鲸)",
+      "heading": "Бай Цзин (白鲸)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Бай Цзин (白鲸)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00015",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.бай-цзин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Бай Цзин (白鲸)",
+      "heading": "Бай Цзин (白鲸)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00016",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.бай-цзин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Бай Цзин (白鲸)",
+      "heading": "Бай Цзин (白鲸)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00017",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.бай-цзин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Бай Цзин (白鲸)",
+      "heading": "Бай Цзин (白鲸)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00018",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.бай-цзин",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Бай Цзин (白鲸)",
+      "heading": "Бай Цзин (白鲸)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 白鲸 (*Bái Jīng*) — «Белый кит» |\n| **Пол** | Мужской |\n| **Статус** | Известный в южных землях [Великой Ли](../factions/great-li-empire.md) вольный мечник; погиб в главе 119–120 |\n| **Оружие** | Меч **«Линсюй»** (`灵虚`) — духовный инструмент даосской линии талисманов |\n| **Первое появление** | Глава 120 |\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00019",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.бай-цзин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Бай Цзин (白鲸)",
+      "heading": "Бай Цзин (白鲸)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00020",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00021",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Бай Цзин**; прозвище **Белый кит** (`白鲸`) — не «белуга»: речь о ките, звере огромной силы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00022",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** невозмутимая, с холодной насмешкой; он не спорит, а бьёт.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00023",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** его меч — **遗物**, оставшийся после того, как прежний владелец «освободился через оружие» (`兵解`); это объясняет, откуда у бродяги грозный духовный инструмент.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00024",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00025",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00026",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мечник-одиночка с белым халатом и мечом «Линсюй». Славу добыл сам: не пошёл ни в присутствия, ни в пограничное войско, а бродил по мирам боевых искусств, пока его имя не запомнили в великолиском мире, щедром на мастеров. В главе 119–120 он, как наёмный клинок, выходит против [Чэнь Пинъаня](chen-pingan.md) на судне на реке Вышитого Цветка — и его сбрасывает в воду иньский бог.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00027",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00028",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00029",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00030",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Главы 119–120",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 119,
+        "chapter_to": 120,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 119–120\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00031",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 119–120",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 119,
+        "chapter_to": 120,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Нанимается бить мальчишку в соломенных сандалиях; гибнет и уходит под воду.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00032",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 119–120",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 119,
+        "chapter_to": 120,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- После его гибели меч остаётся на судне и становится предметом чужих расчётов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00033",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Главы 119–120",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 119,
+        "chapter_to": 120,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00034",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-jing/content/00035",
+      "subject": "char.bai-jing",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Река Вышитого Цветка](../locations/chundan-river.md) · Связанные: [Чэнь Пинъань](chen-pingan.md) · [Иньский бог](yin-god.md)\n",
+      "links": [
+        {
+          "label": "Река Вышитого Цветка",
+          "target": "../locations/chundan-river.md",
+          "target_entity_id": "loc.chundan-river",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Иньский бог",
+          "target": "yin-god.md",
+          "target_entity_id": "char.yin-god",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

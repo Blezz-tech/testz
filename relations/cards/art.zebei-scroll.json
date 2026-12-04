@@ -1,0 +1,748 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "art.zebei-scroll",
+  "source_path": "wiki/artifacts/zebei-scroll.md",
+  "source_sha256": "b5bc01037e9cebbde5cc1a0db38f94a28fa572fd4f6a9af85797a077c6d65513",
+  "statements": [
+    {
+      "record_id": "art.zebei-scroll/frontmatter/0001",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "art.zebei-scroll",
+        "type": "artifact",
+        "zh": "泽被精怪图",
+        "zh_aliases": [
+          "《泽被精怪图》"
+        ],
+        "pinyin": "Zebei jingguai tu",
+        "palladius": "Цзэбэй цзингуай ту",
+        "ru": "«Свиток, осеняющий благостью духов и чудищ»",
+        "ru_aliases": [
+          "«Свиток, осеняющий благостью»",
+          "свиток духов и чудищ"
+        ],
+        "first_chapter": 133,
+        "tags": [
+          "артефакт",
+          "свиток",
+          "духи",
+          "странствия",
+          "дар"
+        ],
+        "subtype": "scroll"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: art.zebei-scroll\ntype: artifact\nzh: 泽被精怪图\nzh_aliases: [\"《泽被精怪图》\"]\npinyin: Zebei jingguai tu\npalladius: Цзэбэй цзингуай ту\nru: «Свиток, осеняющий благостью духов и чудищ»\nru_aliases: [\"«Свиток, осеняющий благостью»\", \"свиток духов и чудищ\"]\nfirst_chapter: 133\ntags: [\"артефакт\", \"свиток\", \"духи\", \"странствия\", \"дар\"]\nsubtype: scroll\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/zebei-scroll.md",
+        "sha256": "b5bc01037e9cebbde5cc1a0db38f94a28fa572fd4f6a9af85797a077c6d65513"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/id",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "art.zebei-scroll",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"art.zebei-scroll\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/type",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/zh",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "泽被精怪图",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"泽被精怪图\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/zh-aliases",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "《泽被精怪图》"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"《泽被精怪图》\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/pinyin",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zebei jingguai tu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zebei jingguai tu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/palladius",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цзэбэй цзингуай ту",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цзэбэй цзингуай ту\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/ru",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "«Свиток, осеняющий благостью духов и чудищ»",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"«Свиток, осеняющий благостью духов и чудищ»\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/ru-aliases",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "«Свиток, осеняющий благостью»",
+        "свиток духов и чудищ"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"«Свиток, осеняющий благостью»\", \"свиток духов и чудищ\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/first-chapter",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 133,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 133",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/tags",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "артефакт",
+        "свиток",
+        "духи",
+        "странствия",
+        "дар"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"артефакт\", \"свиток\", \"духи\", \"странствия\", \"дар\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/attribute/subtype",
+      "subject": "art.zebei-scroll",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "scroll",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"scroll\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00012",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00013",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.свиток-осеняющий-благостью-духов-и-чудищ",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "heading": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# «Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00014",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.свиток-осеняющий-благостью-духов-и-чудищ",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "heading": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00015",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.свиток-осеняющий-благостью-духов-и-чудищ",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "heading": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Артефакты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Артефакты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00016",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.свиток-осеняющий-благостью-духов-и-чудищ",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "heading": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00017",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.свиток-осеняющий-благостью-духов-и-чудищ",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "heading": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 《泽被精怪图》 (*Zébèi jīngguài tú*) |\n| **Тип** | Свиток-справочник по духам и чудищам, с собственными духами-семенами |\n| **Кому принадлежит** | Список [Цуй Дуншаня](../characters/cui-dongshan.md); в главе 133 предлагается в дар |\n| **Первое появление** | Глава 133 |\n",
+      "links": [
+        {
+          "label": "Цуй Дуншаня",
+          "target": "../characters/cui-dongshan.md",
+          "target_entity_id": "char.cui-dongshan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00018",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.свиток-осеняющий-благостью-духов-и-чудищ",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "heading": "«Свиток, осеняющий благостью духов и чудищ» (《泽被精怪图》)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00019",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00020",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **«Свиток, осеняющий благостью духов и чудищ»**; в тексте можно короче — *«Свиток духов и чудищ»*.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00021",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Название в кавычках-ёлочках и с `《》` в китайском варианте** — как все книги в проекте.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00022",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Сноска:** при первом появлении — да, с пояснением, что в свитке «сами собой зарождаются» духи-семена.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00023",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00024",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00025",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Свиток, который держат при себе чуть ли не все подвижники средних пяти пределов, отправляясь странствовать. В нём описаны духи и чудища, и по нему удобно сверять, с чем тебя свела дорога.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00026",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00027",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Список [Цуй Дуншаня](../characters/cui-dongshan.md) — особенный: в нём «сам собой зародился не один, а пять-шесть духов-семян» (`精魅`). Это и делает его редкостью, и это же он предлагает [Чэнь Пинъаню](../characters/chen-pingan.md) в дары за учение.\n",
+      "links": [
+        {
+          "label": "Цуй Дуншаня",
+          "target": "../characters/cui-dongshan.md",
+          "target_entity_id": "char.cui-dongshan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00028",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00029",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00030",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00031",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 133",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 133,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 133\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00032",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 133",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 133,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Первый из даров, которыми Цуй Дуншань соблазняет Чэнь Пинъаня; тот не берёт.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00033",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 133",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 133,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Позже, узнав, что отказ не отменится, Цуй Дуншань урезает весь набор даров вдвое.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00034",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 133",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 133,
+        "chapter_to": 133,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00035",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.zebei-scroll/content/00036",
+      "subject": "art.zebei-scroll",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Цуй Дуншань](../characters/cui-dongshan.md) · [Чэнь Пинъань](../characters/chen-pingan.md) · [Дудка «рыб и насекомых»](yuchong-flute.md)\n",
+      "links": [
+        {
+          "label": "Цуй Дуншань",
+          "target": "../characters/cui-dongshan.md",
+          "target_entity_id": "char.cui-dongshan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дудка «рыб и насекомых»",
+          "target": "yuchong-flute.md",
+          "target_entity_id": "art.yuchong-flute",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

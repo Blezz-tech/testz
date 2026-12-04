@@ -1,0 +1,524 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.cui-ci",
+  "source_path": "wiki/characters/cui-ci.md",
+  "source_sha256": "d0205da4342a3c1c8892da1b47f377d371c74f3bafb1e6a629ceca094a3eede5",
+  "statements": [
+    {
+      "record_id": "char.cui-ci/frontmatter/0001",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.cui-ci",
+        "type": "character",
+        "zh": "崔赐",
+        "zh_aliases": [],
+        "pinyin": "Cui Ci",
+        "palladius": "Цуй Цы",
+        "ru": "Цуй Цы",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 189,
+        "tags": [
+          "ученик",
+          "городок",
+          "род-юань"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.cui-ci\ntype: character\nzh: 崔赐\nzh_aliases: []\npinyin: Cui Ci\npalladius: Цуй Цы\nru: Цуй Цы\nru_aliases: []\ngender: male\nfirst_chapter: 189\ntags: [\"ученик\", \"городок\", \"род-юань\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/cui-ci.md",
+        "sha256": "d0205da4342a3c1c8892da1b47f377d371c74f3bafb1e6a629ceca094a3eede5"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/id",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.cui-ci",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.cui-ci\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/type",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/zh",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "崔赐",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"崔赐\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/zh-aliases",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/pinyin",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Cui Ci",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Cui Ci\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/palladius",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цуй Цы",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цуй Цы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/ru",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цуй Цы",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цуй Цы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/ru-aliases",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/gender",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/first-chapter",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 189,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 189",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/attribute/tags",
+      "subject": "char.cui-ci",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "ученик",
+        "городок",
+        "род-юань"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"ученик\", \"городок\", \"род-юань\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00012",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00013",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.цуй-цы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цуй Цы (崔赐)",
+      "heading": "Цуй Цы (崔赐)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цуй Цы (崔赐)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00014",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.цуй-цы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цуй Цы (崔赐)",
+      "heading": "Цуй Цы (崔赐)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00015",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.цуй-цы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цуй Цы (崔赐)",
+      "heading": "Цуй Цы (崔赐)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00016",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.цуй-цы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цуй Цы (崔赐)",
+      "heading": "Цуй Цы (崔赐)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00017",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.цуй-цы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Цуй Цы (崔赐)",
+      "heading": "Цуй Цы (崔赐)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Имя** | 崔赐 (*Cuī Cì*) — Цуй Цы |\n| **Пол** | Мужской |\n| **Первое появление под этим именем** | Глава 189 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00018",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.цуй-цы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цуй Цы (崔赐)",
+      "heading": "Цуй Цы (崔赐)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00019",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00020",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00021",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Цуй Цы**; имя выбрано самим подростком. Не предполагать родство с другими персонажами фамилии Цуй без подтверждения в тексте.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00022",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Живёт в родовом доме Юань, но к роду Юань не принадлежит.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00023",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00024",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.глава-189",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 189",
+      "heading": "Глава 189",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 189,
+        "chapter_to": 189,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 189\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00025",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.глава-189",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 189",
+      "heading": "Глава 189",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 189,
+        "chapter_to": 189,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.cui-ci/content/00026",
+      "subject": "char.cui-ci",
+      "predicate": "wiki.content.глава-189",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 189",
+      "heading": "Глава 189",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 189,
+        "chapter_to": 189,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Очень красивый и любопытный подросток добился того, чтобы [Ли Сишэн](li-xisheng.md) стал его учителем. Вместе с ним идёт к [горе Лопо](../locations/luopo-mountain.md), задавая вопросы о трёх учениях и [девяти башнях-оплотах](../locations/nine-bastion-towers.md).\n",
+      "links": [
+        {
+          "label": "Ли Сишэн",
+          "target": "li-xisheng.md",
+          "target_entity_id": "char.li-xisheng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "горе Лопо",
+          "target": "../locations/luopo-mountain.md",
+          "target_entity_id": "loc.luopo-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "девяти башнях-оплотах",
+          "target": "../locations/nine-bastion-towers.md",
+          "target_entity_id": "loc.nine-bastion-towers",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

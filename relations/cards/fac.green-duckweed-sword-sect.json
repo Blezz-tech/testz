@@ -1,0 +1,850 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.green-duckweed-sword-sect",
+  "source_path": "wiki/factions/green-duckweed-sword-sect.md",
+  "source_sha256": "52b6e57b47bbdd08e636cc0c694f77a1dcd6d9d617464909cced2fb935f0458d",
+  "statements": [
+    {
+      "record_id": "fac.green-duckweed-sword-sect/frontmatter/0001",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.green-duckweed-sword-sect",
+        "type": "faction",
+        "zh": "青萍剑宗",
+        "zh_aliases": [],
+        "pinyin": "Qingping Jianzong",
+        "palladius": "Цинпин цзяньцзун",
+        "ru": "Секта Меча Зелёной Ряски",
+        "ru_aliases": [
+          "Секта Меча Цинпин"
+        ],
+        "first_chapter": 893,
+        "tags": [
+          "секта",
+          "меч",
+          "Тунговый-Лист",
+          "поздняя-арка"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.green-duckweed-sword-sect\"\ntype: \"faction\"\nzh: \"青萍剑宗\"\nzh_aliases: []\npinyin: \"Qingping Jianzong\"\npalladius: \"Цинпин цзяньцзун\"\nru: \"Секта Меча Зелёной Ряски\"\nru_aliases: [\"Секта Меча Цинпин\"]\nfirst_chapter: 893\ntags: [\"секта\", \"меч\", \"Тунговый-Лист\", \"поздняя-арка\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/green-duckweed-sword-sect.md",
+        "sha256": "52b6e57b47bbdd08e636cc0c694f77a1dcd6d9d617464909cced2fb935f0458d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/id",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.green-duckweed-sword-sect",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.green-duckweed-sword-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/type",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/zh",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "青萍剑宗",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"青萍剑宗\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/zh-aliases",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/pinyin",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qingping Jianzong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qingping Jianzong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/palladius",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цинпин цзяньцзун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цинпин цзяньцзун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/ru",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Секта Меча Зелёной Ряски",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Секта Меча Зелёной Ряски\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/ru-aliases",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Секта Меча Цинпин"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Секта Меча Цинпин\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/first-chapter",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 893,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 893",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/tags",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "меч",
+        "Тунговый-Лист",
+        "поздняя-арка"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"меч\", \"Тунговый-Лист\", \"поздняя-арка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/attribute/subtype",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00012",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00013",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.секта-меча-зеленой-ряски",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "heading": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Секта Меча Зелёной Ряски (青萍剑宗)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00014",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.секта-меча-зеленой-ряски",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "heading": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00015",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.секта-меча-зеленой-ряски",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "heading": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00016",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.секта-меча-зеленой-ряски",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "heading": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00017",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.секта-меча-зеленой-ряски",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "heading": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `青萍剑宗` (*Qingping Jianzong*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 893 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00018",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.секта-меча-зеленой-ряски",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "heading": "Секта Меча Зелёной Ряски (青萍剑宗)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00019",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00020",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00021",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- `青萍` буквально означает зелёную ряску; закреплённый перевод — **Секта Меча Зелёной Ряски**. Не путать с прозвищем отдельного человека.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00022",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00023",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00024",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00025",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Новая мечная секта, о создании которой рассказывают в поздней части романа. В тексте для неё выбирают место на горе Сяньду на [материке Тунгового Листа](../locations/parasol-leaf-continent.md).\n",
+      "links": [
+        {
+          "label": "материке Тунгового Листа",
+          "target": "../locations/parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00026",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00027",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00028",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00029",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Название появляется в заголовке главы 893; в главе 895 Цуй Дуншань называет место основания и объявляет выбранное имя секты.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00030",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00031",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00032",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00033",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Это поздний проект героев; не упоминать его в переводе до соответствующих глав. Положение и состав секты раскрываются дальше.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00034",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00035",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00036",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00037",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00038",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00039",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Материк Тунгового Листа](../locations/parasol-leaf-continent.md)\n",
+      "links": [
+        {
+          "label": "Материк Тунгового Листа",
+          "target": "../locations/parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00040",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Цуй Дуншань](../characters/cui-dongshan.md)\n",
+      "links": [
+        {
+          "label": "Цуй Дуншань",
+          "target": "../characters/cui-dongshan.md",
+          "target_entity_id": "char.cui-dongshan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00041",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чэнь Пинъань](../characters/chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.green-duckweed-sword-sect/content/00042",
+      "subject": "fac.green-duckweed-sword-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

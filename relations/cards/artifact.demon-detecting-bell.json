@@ -1,0 +1,528 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.demon-detecting-bell",
+  "source_path": "wiki/artifacts/demon-detecting-bell.md",
+  "source_sha256": "31255c2a0a2c126146bfb2ab0d38b8d928e4cd81b565f1043dfce7e16fcd0cf0",
+  "statements": [
+    {
+      "record_id": "artifact.demon-detecting-bell/frontmatter/0001",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.demon-detecting-bell",
+        "type": "artifact",
+        "zh": "听妖铃",
+        "zh_aliases": [],
+        "pinyin": "Tingyao Ling",
+        "palladius": "Тинъяо лин",
+        "ru": "Колокольчик, чующий чудовищ",
+        "ru_aliases": [
+          "колокольчик, чующий чудовищ"
+        ],
+        "first_chapter": 214,
+        "tags": [
+          "колокольчик",
+          "даосизм",
+          "чудовища"
+        ],
+        "subtype": "tool"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: artifact.demon-detecting-bell\ntype: artifact\nzh: 听妖铃\nzh_aliases: []\npinyin: Tingyao Ling\npalladius: Тинъяо лин\nru: Колокольчик, чующий чудовищ\nru_aliases: [\"колокольчик, чующий чудовищ\"]\nfirst_chapter: 214\ntags: [\"колокольчик\", \"даосизм\", \"чудовища\"]\nsubtype: tool\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/demon-detecting-bell.md",
+        "sha256": "31255c2a0a2c126146bfb2ab0d38b8d928e4cd81b565f1043dfce7e16fcd0cf0"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/id",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.demon-detecting-bell",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.demon-detecting-bell\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/type",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/zh",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "听妖铃",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"听妖铃\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/zh-aliases",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/pinyin",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Tingyao Ling",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Tingyao Ling\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/palladius",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Тинъяо лин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Тинъяо лин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/ru",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Колокольчик, чующий чудовищ",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Колокольчик, чующий чудовищ\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/ru-aliases",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "колокольчик, чующий чудовищ"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"колокольчик, чующий чудовищ\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/first-chapter",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 214,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 214",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/tags",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "колокольчик",
+        "даосизм",
+        "чудовища"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"колокольчик\", \"даосизм\", \"чудовища\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/attribute/subtype",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "tool",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"tool\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00012",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00013",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.колокольчик-чующий-чудовищ",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Колокольчик, чующий чудовищ (听妖铃)",
+      "heading": "Колокольчик, чующий чудовищ (听妖铃)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Колокольчик, чующий чудовищ (听妖铃)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00014",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.колокольчик-чующий-чудовищ",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Колокольчик, чующий чудовищ (听妖铃)",
+      "heading": "Колокольчик, чующий чудовищ (听妖铃)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00015",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.колокольчик-чующий-чудовищ",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Колокольчик, чующий чудовищ (听妖铃)",
+      "heading": "Колокольчик, чующий чудовищ (听妖铃)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Артефакты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Артефакты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00016",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.колокольчик-чующий-чудовищ",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Колокольчик, чующий чудовищ (听妖铃)",
+      "heading": "Колокольчик, чующий чудовищ (听妖铃)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00017",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00018",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00019",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Передавать описательно: **колокольчик, чующий чудовищ**. Не делать из него оружие, автоматически уничтожающее нечисть.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00020",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00021",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 214\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00022",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00023",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чжан Шань привязывает свой медный колокольчик к персиковому мечу перед горным переходом. По его словам, такие вещи широко распространены у даосов. Его собственный дешёвый колокольчик после наполнения ци несколько шичэней обнаруживает чудовищ не более чем на один предел выше владельца; существо пятого предела для даоса третьего предела недоступно.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00024",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00025",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.глава-215",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 215",
+      "heading": "Глава 215",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 215,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 215\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00026",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.глава-215",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 215",
+      "heading": "Глава 215",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 215,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.demon-detecting-bell/content/00027",
+      "subject": "artifact.demon-detecting-bell",
+      "predicate": "wiki.content.глава-215",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 215",
+      "heading": "Глава 215",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 215,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чжан Шань по просьбе Чэнь Пинъаня вешает меч с колокольчиком у окна усадьбы. Во время неожиданного стука колокольчик остаётся безмолвным.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

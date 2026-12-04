@@ -1,0 +1,459 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.rouge-white-ghost",
+  "source_path": "wiki/characters/rouge-white-ghost.md",
+  "source_sha256": "bbdfe401388ad0e2d2b3216fd707eb0001926ae17ecb9fbb419b1aef383b5607",
+  "statements": [
+    {
+      "record_id": "char.rouge-white-ghost/frontmatter/0001",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.rouge-white-ghost",
+        "type": "character",
+        "zh": "枯骨艳鬼",
+        "zh_aliases": [],
+        "pinyin": "Kuguyan Gui",
+        "palladius": "Костяная красавица-призрак",
+        "ru": "Костяная красавица-призрак",
+        "ru_aliases": [
+          "женщина в белом"
+        ],
+        "gender": "female",
+        "first_chapter": 222,
+        "tags": [
+          "призрак",
+          "префектура-румян",
+          "талисманы"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.rouge-white-ghost\ntype: character\nzh: 枯骨艳鬼\nzh_aliases: []\npinyin: Kuguyan Gui\npalladius: Костяная красавица-призрак\nru: Костяная красавица-призрак\nru_aliases: [\"женщина в белом\"]\ngender: female\nfirst_chapter: 222\ntags: [\"призрак\", \"префектура-румян\", \"талисманы\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/rouge-white-ghost.md",
+        "sha256": "bbdfe401388ad0e2d2b3216fd707eb0001926ae17ecb9fbb419b1aef383b5607"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/id",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.rouge-white-ghost",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.rouge-white-ghost\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/type",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/zh",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "枯骨艳鬼",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"枯骨艳鬼\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/zh-aliases",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/pinyin",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Kuguyan Gui",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Kuguyan Gui\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/palladius",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Костяная красавица-призрак",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Костяная красавица-призрак\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/ru",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Костяная красавица-призрак",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Костяная красавица-призрак\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/ru-aliases",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "женщина в белом"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"женщина в белом\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/gender",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/first-chapter",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 222,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 222",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/attribute/tags",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "призрак",
+        "префектура-румян",
+        "талисманы"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"призрак\", \"префектура-румян\", \"талисманы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00012",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00013",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.костяная-красавица-призрак",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Костяная красавица-призрак (枯骨艳鬼)",
+      "heading": "Костяная красавица-призрак (枯骨艳鬼)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Костяная красавица-призрак (枯骨艳鬼)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00014",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.костяная-красавица-призрак",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Костяная красавица-призрак (枯骨艳鬼)",
+      "heading": "Костяная красавица-призрак (枯骨艳鬼)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00015",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.костяная-красавица-призрак",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Костяная красавица-призрак (枯骨艳鬼)",
+      "heading": "Костяная красавица-призрак (枯骨艳鬼)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00016",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.костяная-красавица-призрак",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Костяная красавица-призрак (枯骨艳鬼)",
+      "heading": "Костяная красавица-призрак (枯骨艳鬼)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00017",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00018",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00019",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 227 — **женщина в белом**; личное имя не названо. Её связь с представлением [старого бессмертного](huang-immortal-rouge.md) раскрывается лишь в главе 228.\n",
+      "links": [
+        {
+          "label": "старого бессмертного",
+          "target": "huang-immortal-rouge.md",
+          "target_entity_id": "char.huang-immortal-rouge",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00020",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00021",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.главы-222-228",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 222–228",
+      "heading": "Главы 222–228",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 228,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 222–228\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00022",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.главы-222-228",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 222–228",
+      "heading": "Главы 222–228",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 228,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-white-ghost/content/00023",
+      "subject": "char.rouge-white-ghost",
+      "predicate": "wiki.content.главы-222-228",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 222–228",
+      "heading": "Главы 222–228",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 228,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На празднике появляется как первая женщина из жёлтого талисмана. Позже управляет мертвецами у храма городского бога и сражается с Чэнь Пинъанем алым мечом и браслетом «Ледяной рис». Его летящие мечи Чуи и Шиу и кулачные удары уничтожают её; после смерти остаётся жёлтый талисман.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

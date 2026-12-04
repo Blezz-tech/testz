@@ -1,0 +1,1001 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.ding-ying",
+  "source_path": "wiki/characters/ding-ying.md",
+  "source_sha256": "73a35b6f963a3ca6f3721fb542a210803195f8cec9e69abf534d38ddb5f7c572",
+  "statements": [
+    {
+      "record_id": "char.ding-ying/frontmatter/0001",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.ding-ying",
+        "type": "character",
+        "zh": "丁婴",
+        "zh_aliases": [
+          "丁老魔"
+        ],
+        "pinyin": "Ding Ying",
+        "palladius": "Дин Ин",
+        "ru": "Дин Ин",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 310,
+        "tags": [
+          "благословенная-земля",
+          "демоническая-секта",
+          "антагонист",
+          "тиран"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.ding-ying\ntype: character\nzh: 丁婴\nzh_aliases: [\"丁老魔\"]\npinyin: Ding Ying\npalladius: Дин Ин\nru: Дин Ин\nru_aliases: []\ngender: male\nfirst_chapter: 310\ntags: [\"благословенная-земля\", \"демоническая-секта\", \"антагонист\", \"тиран\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/ding-ying.md",
+        "sha256": "73a35b6f963a3ca6f3721fb542a210803195f8cec9e69abf534d38ddb5f7c572"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/id",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.ding-ying",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.ding-ying\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/type",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/zh",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "丁婴",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"丁婴\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/zh-aliases",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "丁老魔"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"丁老魔\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/pinyin",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Ding Ying",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Ding Ying\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/palladius",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Дин Ин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Дин Ин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/ru",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Дин Ин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Дин Ин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/ru-aliases",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/gender",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/first-chapter",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 310,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 310",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/attribute/tags",
+      "subject": "char.ding-ying",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "благословенная-земля",
+        "демоническая-секта",
+        "антагонист",
+        "тиран"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"благословенная-земля\", \"демоническая-секта\", \"антагонист\", \"тиран\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00012",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00013",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.дин-ин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Дин Ин (丁婴)",
+      "heading": "Дин Ин (丁婴)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Дин Ин (丁婴)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00014",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.дин-ин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дин Ин (丁婴)",
+      "heading": "Дин Ин (丁婴)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00015",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.дин-ин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Дин Ин (丁婴)",
+      "heading": "Дин Ин (丁婴)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00016",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.дин-ин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дин Ин (丁婴)",
+      "heading": "Дин Ин (丁婴)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00017",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.дин-ин",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Дин Ин (丁婴)",
+      "heading": "Дин Ин (丁婴)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 丁婴 (*Dīng Yīng*) |\n| **Пол** | Мужской |\n| **Статус** | Главарь демонической секты [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md) |\n| **Первое появление** | Глава 310 |\n",
+      "links": [
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00018",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.дин-ин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дин Ин (丁婴)",
+      "heading": "Дин Ин (丁婴)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00019",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00020",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Дин Ин** — имя склоняется (*Дин Ина, Дин Ину*); прозвище **старый демон Дин** (`丁老魔`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00021",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** повелительная, жестокая, с внезапными приступами показного добродушия.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00022",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00023",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00024",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00025",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Тиран [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md): главарь демонической секты, держащий в страхе полмира. Именно по его приказу убили семью [Цао Цинлана](cao-qinglang.md) — из-за ошибочного предположения, что в теле мальчика спрятана душа бессмертного.\n",
+      "links": [
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цао Цинлана",
+          "target": "cao-qinglang.md",
+          "target_entity_id": "char.cao-qinglang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00026",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00027",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он — тот тип злодея, для которого жестокость не страсть, а инструмент управления.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00028",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00029",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00030",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00031",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Жестокий, расчётливый, тщеславный. Он наслаждается собственной властью и не считает жизни других чем-либо значимым.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00032",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00033",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "При этом он не безумен: каждое его злодейство имеет цель — устрашение, ресурс или устранение угрозы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00034",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00035",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00036",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00037",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 310,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 310–360\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00038",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 310,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Утверждает свою власть над благословенной землёй; его люди убивают семью Цао Цинлана.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00039",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 310,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00040",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 360-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00041",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00042",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его правление рушится под ударом Чэнь Пинъаня и местных сил; развязка связана с Цао Цинланом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00043",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Он был «первым человеком» благословенной земли, пока его не сменил [Чжу Лянь](zhu-lian.md) — «безумец боевых искусств».\n",
+      "links": [
+        {
+          "label": "Чжу Лянь",
+          "target": "zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00044",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00045",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00046",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 310–360",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00047",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00048",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Благословенная земля Цветка Лотоса](../locations/lotus-root-blessed-land.md)\n",
+      "links": [
+        {
+          "label": "Благословенная земля Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ding-ying/content/00049",
+      "subject": "char.ding-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чжу Лянь](zhu-lian.md) · [Цао Цинлан](cao-qinglang.md) · [Чэнь Пинъань](chen-pingan.md) · [Вэй Сянь](wei-xian.md)\n",
+      "links": [
+        {
+          "label": "Чжу Лянь",
+          "target": "zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цао Цинлан",
+          "target": "cao-qinglang.md",
+          "target_entity_id": "char.cao-qinglang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Сянь",
+          "target": "wei-xian.md",
+          "target_entity_id": "char.wei-xian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,1147 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.old-man-yao",
+  "source_path": "wiki/characters/old-man-yao.md",
+  "source_sha256": "0430d2cd87911ab449067f6aa078a56945834d902b5a10d6bca634e3df6f3de2",
+  "statements": [
+    {
+      "record_id": "char.old-man-yao/frontmatter/0001",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.old-man-yao",
+        "type": "character",
+        "zh": "姚老头",
+        "zh_aliases": [
+          "老姚",
+          "姚师傅"
+        ],
+        "pinyin": "Yao Laotou",
+        "palladius": "Яо лаотоу",
+        "ru": "Старик Яо",
+        "ru_aliases": [
+          "мастер Яо",
+          "старый Яо"
+        ],
+        "gender": "male",
+        "first_chapter": 1,
+        "tags": [
+          "гончар",
+          "наставник",
+          "казённые-печи"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.old-man-yao\ntype: character\nzh: 姚老头\nzh_aliases: [\"老姚\", \"姚师傅\"]\npinyin: Yao Laotou\npalladius: Яо лаотоу\nru: Старик Яо\nru_aliases: [\"мастер Яо\", \"старый Яо\"]\ngender: male\nfirst_chapter: 1\ntags: [\"гончар\", \"наставник\", \"казённые-печи\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/old-man-yao.md",
+        "sha256": "0430d2cd87911ab449067f6aa078a56945834d902b5a10d6bca634e3df6f3de2"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/id",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.old-man-yao",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.old-man-yao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/type",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/zh",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "姚老头",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"姚老头\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/zh-aliases",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "老姚",
+        "姚师傅"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"老姚\", \"姚师傅\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/pinyin",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yao Laotou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yao Laotou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/palladius",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Яо лаотоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Яо лаотоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/ru",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Старик Яо",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Старик Яо\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/ru-aliases",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "мастер Яо",
+        "старый Яо"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"мастер Яо\", \"старый Яо\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/gender",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/first-chapter",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/attribute/tags",
+      "subject": "char.old-man-yao",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "гончар",
+        "наставник",
+        "казённые-печи"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"гончар\", \"наставник\", \"казённые-печи\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00012",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00013",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.старик-яо",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Старик Яо (姚老头)",
+      "heading": "Старик Яо (姚老头)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Старик Яо (姚老头)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00014",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.старик-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старик Яо (姚老头)",
+      "heading": "Старик Яо (姚老头)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00015",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.старик-яо",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Старик Яо (姚老头)",
+      "heading": "Старик Яо (姚老头)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00016",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.старик-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старик Яо (姚老头)",
+      "heading": "Старик Яо (姚老头)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00017",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.старик-яо",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Старик Яо (姚老头)",
+      "heading": "Старик Яо (姚老头)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 姚老头 (*Yáo lǎotóu*) |\n| **Пол** | Мужской |\n| **Ремесло** | Главный мастер [казённых гончарных печей](../concepts/imperial-kilns.md) |\n| **Первое появление** | Глава 1 |\n",
+      "links": [
+        {
+          "label": "казённых гончарных печей",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00018",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.старик-яо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старик Яо (姚老头)",
+      "heading": "Старик Яо (姚老头)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00019",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00020",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** в авторской речи — **старик Яо** (`姚老头`) или **старый Яо** (`老姚`), в уважительном обращении подмастерьев — **мастер Яо**. Фамилия *Яо* в русском языке **не склоняется**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00021",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Характер:** угрюмый, желчный, невероятно упрямый перфекционист старой закалки.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00022",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** короткая, ворчливая, часто состоящая из одного слова или бранного восклицания; когда он всё-таки говорит развёрнуто, речь звучит как приговор.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00023",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00024",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00025",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00026",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Главный мастер [казённых печей](../concepts/imperial-kilns.md) в [городке](../locations/small-town.md): старик с обожжёнными руками, который знает про фарфор больше, чем иные секты — про мечи. Он взял в подмастерья двух сирот — [Лю Сяньяна](liu-xianyang.md) и [Чэнь Пинъаня](chen-pingan.md) — и так и не сказал ни одному из них доброго слова.\n",
+      "links": [
+        {
+          "label": "казённых печей",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "городке",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Сяньяна",
+          "target": "liu-xianyang.md",
+          "target_entity_id": "char.liu-xianyang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00027",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00028",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Когда печи закрыли, он умер лицом к остывшему горну — от горя, а не от болезни.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00029",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00030",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00031",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00032",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Грубый до грубости, скупой на похвалу и щедрый на брань. Его «полуученик» — худшее из оскорблений и одновременно высшая форма признания: он так и не назвал Чэнь Пинъаня полным учеником, но оставил ему свои инструменты.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00033",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00034",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он единственный в городке, кто знал о [натальном фарфоре](../concepts/natal-porcelain.md) чуть больше остальных, — и унёс это знание в могилу.\n",
+      "links": [
+        {
+          "label": "натальном фарфоре",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00035",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00036",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00037",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00038",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 1\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00039",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Умирает после закрытия печей; его смерть оставляет обоих подмастерьев без работы и без защиты.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00040",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00041",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 4\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00042",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В воспоминании Лю Сяньяна видно, как старик Яо, несмотря на суровость, тревожится за ученика: после слишком сильного удара он всю ночь мучается раскаянием и через Чэнь Пинъаня передаёт Лю мазь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00043",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00044",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 2,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 1-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00045",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 2,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00046",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 2,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Выясняется, что он знал о судьбе рода [Чэнь](chen-pingan.md) больше, чем говорил, и что его ворчание было формой защиты.\n",
+      "links": [
+        {
+          "label": "Чэнь",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00047",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 2,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00048",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 2,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00049",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00050",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 134\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00051",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Его заветы цитирует [Се Линъюэ](xie-lingyue.md) в ночном разговоре на склоне [горы Хэншань](../locations/hengshan-mountain.md) — рядом с «Восемнадцатью остановками» и цитатой из «Великого обряда» (`《大礼》`).\n",
+      "links": [
+        {
+          "label": "Се Линъюэ",
+          "target": "xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "горы Хэншань",
+          "target": "../locations/hengshan-mountain.md",
+          "target_entity_id": "loc.hengshan-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00052",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00053",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00054",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Ремесло: [Казённые гончарные печи](../concepts/imperial-kilns.md) · [Натальный фарфор](../concepts/natal-porcelain.md)\n",
+      "links": [
+        {
+          "label": "Казённые гончарные печи",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Натальный фарфор",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yao/content/00055",
+      "subject": "char.old-man-yao",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Ученики: [Чэнь Пинъань](chen-pingan.md) · [Лю Сяньян](liu-xianyang.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Сяньян",
+          "target": "liu-xianyang.md",
+          "target_entity_id": "char.liu-xianyang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,951 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.bai-lianshuang",
+  "source_path": "wiki/characters/bai-lianshuang.md",
+  "source_sha256": "b6b2d45d889120707998b81f786f5f71acede832fa01fea8e851572b0c2f42f6",
+  "statements": [
+    {
+      "record_id": "char.bai-lianshuang/frontmatter/0001",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.bai-lianshuang",
+        "type": "character",
+        "zh": "白炼霜",
+        "zh_aliases": [
+          "白婆婆",
+          "白姥姥"
+        ],
+        "pinyin": "Bai Lianshuang",
+        "palladius": "Бай Ляньшуан",
+        "ru": "Бай Ляньшуан",
+        "ru_aliases": [],
+        "gender": "female",
+        "first_chapter": 576,
+        "tags": [
+          "великая-стена",
+          "опекун",
+          "старуха",
+          "меч"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.bai-lianshuang\ntype: character\nzh: 白炼霜\nzh_aliases: [\"白婆婆\", \"白姥姥\"]\npinyin: Bai Lianshuang\npalladius: Бай Ляньшуан\nru: Бай Ляньшуан\nru_aliases: []\ngender: female\nfirst_chapter: 576\ntags: [\"великая-стена\", \"опекун\", \"старуха\", \"меч\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/bai-lianshuang.md",
+        "sha256": "b6b2d45d889120707998b81f786f5f71acede832fa01fea8e851572b0c2f42f6"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/id",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.bai-lianshuang",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.bai-lianshuang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/type",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/zh",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "白炼霜",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"白炼霜\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/zh-aliases",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "白婆婆",
+        "白姥姥"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"白婆婆\", \"白姥姥\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/pinyin",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Bai Lianshuang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Bai Lianshuang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/palladius",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Бай Ляньшуан",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Бай Ляньшуан\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/ru",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Бай Ляньшуан",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Бай Ляньшуан\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/ru-aliases",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/gender",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/first-chapter",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 576,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 576",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/attribute/tags",
+      "subject": "char.bai-lianshuang",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-стена",
+        "опекун",
+        "старуха",
+        "меч"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-стена\", \"опекун\", \"старуха\", \"меч\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00012",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00013",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.бай-ляньшуан",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Бай Ляньшуан (白炼霜)",
+      "heading": "Бай Ляньшуан (白炼霜)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Бай Ляньшуан (白炼霜)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00014",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.бай-ляньшуан",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Бай Ляньшуан (白炼霜)",
+      "heading": "Бай Ляньшуан (白炼霜)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00015",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.бай-ляньшуан",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Бай Ляньшуан (白炼霜)",
+      "heading": "Бай Ляньшуан (白炼霜)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00016",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.бай-ляньшуан",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Бай Ляньшуан (白炼霜)",
+      "heading": "Бай Ляньшуан (白炼霜)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00017",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.бай-ляньшуан",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Бай Ляньшуан (白炼霜)",
+      "heading": "Бай Ляньшуан (白炼霜)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 白炼霜 (*Bái Liànshuāng*) |\n| **Пол** | Женский |\n| **Статус** | Старейшина [Великой стены мечевой ци](../locations/sword-qi-great-wall.md), опекунша [Нин Яо](ning-yao.md) |\n| **Первое появление** | Глава 576 |\n",
+      "links": [
+        {
+          "label": "Великой стены мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00018",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.бай-ляньшуан",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Бай Ляньшуан (白炼霜)",
+      "heading": "Бай Ляньшуан (白炼霜)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00019",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00020",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Бай Ляньшуан** — имя не склоняется (*у Бай Ляньшуан*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00021",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** язвительная, насмешливая, с грубой простотой старой женщины, которая уже ничего не боится. Она способна нежно заботиться и в той же фразе обругать последними словами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00022",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00023",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00024",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00025",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Старая женщина, появляющаяся словно из ниоткуда, чтобы открыть дверь, подать связку ключей и выдать новому жильцу список домов, которые ему позволено открывать. Вместе с [Налань Есином](nalan-yexing.md) она — одна из двух опекунш [Нин Яо](ning-yao.md) после гибели её родителей и ухода [А-Ляна](aliang.md).\n",
+      "links": [
+        {
+          "label": "Налань Есином",
+          "target": "nalan-yexing.md",
+          "target_entity_id": "char.nalan-yexing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Ляна",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00026",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00027",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Её насмешки над старым Налaнем — постоянный комический фон поздних глав: она может в одной фразе назвать его «отработанным мечником» и тут же деловито распорядиться его бытом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00028",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00029",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00030",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00031",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Резкая, прямая, без сантиментов. Она не щадит никого — но именно под её насмешками прячется настоящая забота о двух сломленных стариках и одной девочке, оставшейся без родителей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00032",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00033",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00034",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00035",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 576,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 576–600\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00036",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 576,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Встречает Чэнь Пинъаня на Стене, помогает ему обустроиться рядом с домом Нин Яо.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00037",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 576,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00038",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 600-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00039",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00040",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Участвует в решающих событиях на Стене как старейшина рода.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00041",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00042",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00043",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 576–600",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00044",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00045",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Великая стена мечевой ци](../locations/sword-qi-great-wall.md)\n",
+      "links": [
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.bai-lianshuang/content/00046",
+      "subject": "char.bai-lianshuang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Нин Яо](ning-yao.md) · [Налань Есин](nalan-yexing.md) · [Чэнь Пинъань](chen-pingan.md) · [А-Лян](aliang.md)\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Налань Есин",
+          "target": "nalan-yexing.md",
+          "target_entity_id": "char.nalan-yexing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.dong-hu",
+  "source_path": "wiki/characters/dong-hu.md",
+  "source_sha256": "090bba0eb7b77354c43f4d00eef35b59ca9562bfc135256e4b4887010db846af",
+  "statements": [
+    {
+      "record_id": "char.dong-hu/frontmatter/0001",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.dong-hu",
+        "type": "character",
+        "zh": "董湖",
+        "zh_aliases": [
+          "董侍郎",
+          "礼部右侍郎"
+        ],
+        "pinyin": "Dǒng Hú",
+        "palladius": "Дун Ху",
+        "ru": "Дун Ху",
+        "ru_aliases": [
+          "заместитель министра Дун",
+          "господин Дун"
+        ],
+        "gender": "male",
+        "first_chapter": 83,
+        "tags": [
+          "大骊",
+          "礼部",
+          "侍郎",
+          "чиновник"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.dong-hu\ntype: character\nzh: 董湖\nzh_aliases: [\"董侍郎\", \"礼部右侍郎\"]\npinyin: Dǒng Hú\npalladius: Дун Ху\nru: Дун Ху\nru_aliases: [\"заместитель министра Дун\", \"господин Дун\"]\ngender: male\nfirst_chapter: 83\ntags: [\"大骊\", \"礼部\", \"侍郎\", \"чиновник\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/dong-hu.md",
+        "sha256": "090bba0eb7b77354c43f4d00eef35b59ca9562bfc135256e4b4887010db846af"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/id",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.dong-hu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.dong-hu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/type",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/zh",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "董湖",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"董湖\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/zh-aliases",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "董侍郎",
+        "礼部右侍郎"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"董侍郎\", \"礼部右侍郎\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/pinyin",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Dǒng Hú",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Dǒng Hú\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/palladius",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Дун Ху",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Дун Ху\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/ru",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Дун Ху",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Дун Ху\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/ru-aliases",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "заместитель министра Дун",
+        "господин Дун"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"заместитель министра Дун\", \"господин Дун\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/gender",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/first-chapter",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 83,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 83",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/attribute/tags",
+      "subject": "char.dong-hu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "大骊",
+        "礼部",
+        "侍郎",
+        "чиновник"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"大骊\", \"礼部\", \"侍郎\", \"чиновник\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00012",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00013",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.дун-ху",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Дун Ху (董湖)",
+      "heading": "Дун Ху (董湖)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Дун Ху (董湖)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00014",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.дун-ху",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дун Ху (董湖)",
+      "heading": "Дун Ху (董湖)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00015",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.дун-ху",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Дун Ху (董湖)",
+      "heading": "Дун Ху (董湖)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00016",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.дун-ху",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дун Ху (董湖)",
+      "heading": "Дун Ху (董湖)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00017",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.дун-ху",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Дун Ху (董湖)",
+      "heading": "Дун Ху (董湖)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 董湖 (*Dǒng Hú*) |\n| **Пол** | Мужской |\n| **Статус** | Правый заместитель министра (`礼部右侍郎`) [Министерства обрядов](../factions/imperial-court.md) державы [Великая Ли](../factions/great-li-empire.md) |\n| **Первое появление** | Глава 83 |\n",
+      "links": [
+        {
+          "label": "Министерства обрядов",
+          "target": "../factions/imperial-court.md",
+          "target_entity_id": "faction.imperial-court",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00018",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.дун-ху",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дун Ху (董湖)",
+      "heading": "Дун Ху (董湖)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00019",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00020",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Дун Ху** — фамилия *Дун* и имя *Ху* не склоняются (*с Дун Ху, к Дун Ху*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00021",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Титулы:** `侍郎` — **заместитель министра**; `右侍郎` — **правый** заместитель, то есть один из двух первых заместителей главы ведомства. В разговоре — «заместитель министра Дун», «старый заместитель министра».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00022",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** цветистая казённая вежливость «образцового наречия» (`雅言`), с присказками и прибаутками; в разговоре с деревенским юношей невольно переходит на снисходительное добродушие. Про себя считает мгновенно — как старый лис, полжизни карабкавшийся по одной чиновной лестнице.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00023",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00024",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00025",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00026",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Один из трёх первых лиц Министерства обрядов — того единственного ведомства великолиского двора, что могло тягаться с Военным министерством. Носит чин «третьего класса с понижением» (`从三品`). Приезжает в [городок](../locations/small-town.md) за «своим по праву»: за шестнадцатью знаками на четырёх таблицах [арки о двенадцати опорах](../locations/twelve-legged-archway.md), которые ещё прежний надзиратель за печами [Сун Юйчжан](song-yuzhang.md) обещал доставить в столицу.\n",
+      "links": [
+        {
+          "label": "городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "арки о двенадцати опорах",
+          "target": "../locations/twelve-legged-archway.md",
+          "target_entity_id": "loc.twelve-legged-archway",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Юйчжан",
+          "target": "song-yuzhang.md",
+          "target_entity_id": "char.song-yuzhang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00027",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00028",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00029",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00030",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Осторожен до трусости там, где пахнет силой: едва поняв, что чуть было не послал дочь [святого Школы Военных](master-ruan.md) с поручением, мгновенно отказывается от затеи. Зато на своём поле непреклонен — вывозит оттиски со всех шестнадцати знаков и не успокаивается, пока не изводит на них всю привезённую бумагу ветра и грома.\n",
+      "links": [
+        {
+          "label": "святого Школы Военных",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00031",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00032",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00033",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00034",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 83",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 83,
+        "chapter_to": 83,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 83\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00035",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 83",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 83,
+        "chapter_to": 83,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Кричит с лестницы под таблицами на надзирателя за печами; потом, уже у колодца, знакомится с Чэнь Пинъанем: «Пришёл не по службе, просто вздумалось поглядеть, каков собой хозяин пяти вершин».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00036",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 83",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 83,
+        "chapter_to": 83,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Натыкается на языковой барьер — юноша не понимает «великолиского изящного казённого наречия» — и, не желая злить святого, ищет заступничества у [Жуань Сю](ruan-xiu.md). Слышит от неё ответ Чэнь Пинъаня на образцовом наречии и удаляется, рассказав ей о достопримечательностях столицы.\n",
+      "links": [
+        {
+          "label": "Жуань Сю",
+          "target": "ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00037",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 83",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 83,
+        "chapter_to": 83,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00038",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00039",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Ведомство: [Министерство обрядов](../factions/imperial-court.md) · [Держава Великая Ли](../factions/great-li-empire.md)\n",
+      "links": [
+        {
+          "label": "Министерство обрядов",
+          "target": "../factions/imperial-court.md",
+          "target_entity_id": "faction.imperial-court",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Держава Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00040",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место действия: [Арка о двенадцати опорах](../locations/twelve-legged-archway.md) · [Городок](../locations/small-town.md)\n",
+      "links": [
+        {
+          "label": "Арка о двенадцати опорах",
+          "target": "../locations/twelve-legged-archway.md",
+          "target_entity_id": "loc.twelve-legged-archway",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.dong-hu/content/00041",
+      "subject": "char.dong-hu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Сун Юйчжан](song-yuzhang.md) · [У Юань](wu-yuan.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Сун Юйчжан",
+          "target": "song-yuzhang.md",
+          "target_entity_id": "char.song-yuzhang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "У Юань",
+          "target": "wu-yuan.md",
+          "target_entity_id": "char.wu-yuan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

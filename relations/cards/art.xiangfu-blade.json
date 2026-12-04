@@ -1,0 +1,912 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "art.xiangfu-blade",
+  "source_path": "wiki/artifacts/xiangfu-blade.md",
+  "source_sha256": "5772c03e6752888ed0b5c744018cde567ce0f109fddd53b3d719275951f6aef1",
+  "statements": [
+    {
+      "record_id": "art.xiangfu-blade/frontmatter/0001",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "art.xiangfu-blade",
+        "type": "artifact",
+        "zh": "祥符",
+        "zh_aliases": [
+          "狭刀",
+          "白色刀鞘"
+        ],
+        "pinyin": "Xiangfu",
+        "palladius": "Сянфу",
+        "ru": "Тесак «Благой знак»",
+        "ru_aliases": [
+          "«Благой знак»",
+          "Сянфу",
+          "узкий тесак"
+        ],
+        "first_chapter": 104,
+        "tags": [
+          "тесак",
+          "меч",
+          "сокровище",
+          "ли-баопин",
+          "бамбуковый-ларец"
+        ],
+        "subtype": "sword"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: art.xiangfu-blade\ntype: artifact\nzh: 祥符\nzh_aliases: [\"狭刀\", \"白色刀鞘\"]\npinyin: Xiangfu\npalladius: Сянфу\nru: Тесак «Благой знак»\nru_aliases: [\"«Благой знак»\", \"Сянфу\", \"узкий тесак\"]\nfirst_chapter: 104\ntags: [\"тесак\", \"меч\", \"сокровище\", \"ли-баопин\", \"бамбуковый-ларец\"]\nsubtype: sword\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/xiangfu-blade.md",
+        "sha256": "5772c03e6752888ed0b5c744018cde567ce0f109fddd53b3d719275951f6aef1"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/id",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "art.xiangfu-blade",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"art.xiangfu-blade\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/type",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/zh",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "祥符",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"祥符\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/zh-aliases",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "狭刀",
+        "白色刀鞘"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"狭刀\", \"白色刀鞘\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/pinyin",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Xiangfu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Xiangfu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/palladius",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Сянфу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Сянфу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/ru",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Тесак «Благой знак»",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Тесак «Благой знак»\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/ru-aliases",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "«Благой знак»",
+        "Сянфу",
+        "узкий тесак"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"«Благой знак»\", \"Сянфу\", \"узкий тесак\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/first-chapter",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 104,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 104",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/tags",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "тесак",
+        "меч",
+        "сокровище",
+        "ли-баопин",
+        "бамбуковый-ларец"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"тесак\", \"меч\", \"сокровище\", \"ли-баопин\", \"бамбуковый-ларец\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/attribute/subtype",
+      "subject": "art.xiangfu-blade",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sword",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sword\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00012",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00013",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.тесак-благой-знак",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Тесак «Благой знак» (祥符)",
+      "heading": "Тесак «Благой знак» (祥符)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Тесак «Благой знак» (祥符)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00014",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.тесак-благой-знак",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Тесак «Благой знак» (祥符)",
+      "heading": "Тесак «Благой знак» (祥符)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00015",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.тесак-благой-знак",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Тесак «Благой знак» (祥符)",
+      "heading": "Тесак «Благой знак» (祥符)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Артефакты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Артефакты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00016",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.тесак-благой-знак",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Тесак «Благой знак» (祥符)",
+      "heading": "Тесак «Благой знак» (祥符)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00017",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.тесак-благой-знак",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Тесак «Благой знак» (祥符)",
+      "heading": "Тесак «Благой знак» (祥符)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 祥符 (*Xiángfú*) — «благоприятный знак» |\n| **Тип** | Узкий тесак в белых ножнах |\n| **Владелец** | [Ли Баопинг](../characters/li-baoping.md) |\n| **Первое появление** | Глава 104 |\n",
+      "links": [
+        {
+          "label": "Ли Баопинг",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00018",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.тесак-благой-знак",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Тесак «Благой знак» (祥符)",
+      "heading": "Тесак «Благой знак» (祥符)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00019",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00020",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`祥符`** — имя собственное, **«Благой знак»**; в тексте с кавычками, при первом упоминании можно добавить `祥符`.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00021",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`狭刀`** → **узкий тесак**: не «меч» (`剑`) и не «сабля» (`刀` — общий род).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00022",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`白虹`** → **белая радуга**: образ мечного дыхания, а не погодное явление.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00023",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00024",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00025",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00026",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Изящный узкий тесак, что лежал в белых ножнах в ларце «горизонтальная сокровищница». Красотой изгиба он поражает всех: даже спрятанный, «как знатная девица в вышитом тереме», он притягивает взгляд. На клинке нет надписи, зато идут природные узоры, будто даосский бессмертный вырезал благодатные тучки и талисманы. Щёлкнешь по клинку — он отвечает высоким, протяжным звоном, а не мутным гулом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00027",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00028",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "По словам [А-Ляна](../characters/aliang.md), это «из последних» — то есть один из низших в ряду себе подобных; но и такой в ларце занимает самое большое место.\n",
+      "links": [
+        {
+          "label": "А-Ляна",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00029",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00030",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## В сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00031",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 104:** [Ли Хуай](../characters/li-huai.md) уговаривает взять тесак, [Линь Шоуи](../characters/lin-shouyi.md) отказывается, и тесак достаётся [Ли Баопинг](../characters/li-baoping.md) — девочке, которой, по словам А-Ляна, он подходит: «найдёшь горлянку для взращивания меча — и повесишь по обе стороны пояса».\n",
+      "links": [
+        {
+          "label": "Ли Хуай",
+          "target": "../characters/li-huai.md",
+          "target_entity_id": "char.li-huai",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Линь Шоуи",
+          "target": "../characters/lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баопинг",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00032",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 104:** Ли Баопинг ходит мрачнее тучи, но заворачивает тесак в тряпку, как велел малый дядюшка.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00033",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00034",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 106:** А-Лян, собираясь в [Городок Красных Свечей](../locations/red-candle-town.md), просит у [Ли Баопинг](../characters/li-baoping.md) «тот узкий тесак на время» — и получает «Благой знак».\n",
+      "links": [
+        {
+          "label": "Городок Красных Свечей",
+          "target": "../locations/red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баопинг",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00035",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 112:** А-Лян снимает шляпу, и тесак в его руке «поёт» по-настоящему: без подавления мощи он наконец может развернуться.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00036",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 113:** тесак разрубает золотую нить защиты столицы и указывает на [Столицу Белого Нефрита](../locations/white-jade-capital.md); зелёные бамбуковые ножны остаются у А-Ляна.\n",
+      "links": [
+        {
+          "label": "Столицу Белого Нефрита",
+          "target": "../locations/white-jade-capital.md",
+          "target_entity_id": "loc.white-jade-capital",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00037",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 114:** А-Лян оставляет тесак [Сун Чанцзину](../characters/song-changjing.md), чтобы [Великая Ли](../factions/great-li-empire.md) вернула его [Ли Баопинг](../characters/li-baoping.md), «и обходилась с ней поласковее». В руке вассального князя тесак полон мечного дыхания, «как ширь и глубина рек и морей».\n",
+      "links": [
+        {
+          "label": "Сун Чанцзину",
+          "target": "../characters/song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баопинг",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00038",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00039",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00040",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Понятия: [Мечник и культиватор меча](../cultivation/sword-cultivator.md) · [Горлянка для взращивания меча](sword-nurturing-gourd.md)\n",
+      "links": [
+        {
+          "label": "Мечник и культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Горлянка для взращивания меча",
+          "target": "sword-nurturing-gourd.md",
+          "target_entity_id": "art.sword-nurturing-gourd",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.xiangfu-blade/content/00041",
+      "subject": "art.xiangfu-blade",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Ли Баопинг](../characters/li-baoping.md) · [А-Лян](../characters/aliang.md) · [Вэй Бо](../characters/wei-bo.md)\n",
+      "links": [
+        {
+          "label": "Ли Баопинг",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

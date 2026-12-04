@@ -1,0 +1,1301 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.chen-dui",
+  "source_path": "wiki/characters/chen-dui.md",
+  "source_sha256": "554448f106a0bc7e526d024b247284493b245b2060404c9ba95b75c329ba9a86",
+  "statements": [
+    {
+      "record_id": "char.chen-dui/frontmatter/0001",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.chen-dui",
+        "type": "character",
+        "zh": "陈对",
+        "zh_aliases": [],
+        "pinyin": "Chen Dui",
+        "palladius": "Чэнь Дуй",
+        "ru": "Чэнь Дуй",
+        "ru_aliases": [
+          "девушка из рода Чэнь"
+        ],
+        "gender": "female",
+        "first_chapter": 50,
+        "tags": [
+          "род-чэнь",
+          "уезд-драконьего-родника",
+          "чужачка",
+          "гордость"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.chen-dui\ntype: character\nzh: 陈对\nzh_aliases: []\npinyin: Chen Dui\npalladius: Чэнь Дуй\nru: Чэнь Дуй\nru_aliases: [\"девушка из рода Чэнь\"]\ngender: female\nfirst_chapter: 50\ntags: [\"род-чэнь\", \"уезд-драконьего-родника\", \"чужачка\", \"гордость\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/chen-dui.md",
+        "sha256": "554448f106a0bc7e526d024b247284493b245b2060404c9ba95b75c329ba9a86"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/id",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.chen-dui",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.chen-dui\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/type",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/zh",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "陈对",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"陈对\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/zh-aliases",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/pinyin",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Chen Dui",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Chen Dui\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/palladius",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чэнь Дуй",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чэнь Дуй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/ru",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чэнь Дуй",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чэнь Дуй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/ru-aliases",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "девушка из рода Чэнь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"девушка из рода Чэнь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/gender",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/first-chapter",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 50,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 50",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/attribute/tags",
+      "subject": "char.chen-dui",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "род-чэнь",
+        "уезд-драконьего-родника",
+        "чужачка",
+        "гордость"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"род-чэнь\", \"уезд-драконьего-родника\", \"чужачка\", \"гордость\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00012",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00013",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.чэнь-дуй",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чэнь Дуй (陈对)",
+      "heading": "Чэнь Дуй (陈对)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чэнь Дуй (陈对)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00014",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.чэнь-дуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Дуй (陈对)",
+      "heading": "Чэнь Дуй (陈对)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00015",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.чэнь-дуй",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чэнь Дуй (陈对)",
+      "heading": "Чэнь Дуй (陈对)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00016",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.чэнь-дуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Дуй (陈对)",
+      "heading": "Чэнь Дуй (陈对)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00017",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.чэнь-дуй",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Чэнь Дуй (陈对)",
+      "heading": "Чэнь Дуй (陈对)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 陈对 (*Chén Duì*) |\n| **Пол** | Женский |\n| **Происхождение** | Род Чэнь [уезда Драконьего Родника](../locations/dragon-spring-prefecture.md) |\n| **Первое появление** | Глава 50 |\n",
+      "links": [
+        {
+          "label": "уезда Драконьего Родника",
+          "target": "../locations/dragon-spring-prefecture.md",
+          "target_entity_id": "loc.dragon-spring-prefecture",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00018",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.чэнь-дуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Дуй (陈对)",
+      "heading": "Чэнь Дуй (陈对)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00019",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00020",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Чэнь Дуй** — имя не склоняется (*с Чэнь Дуй, к Чэнь Дуй*). Иероглиф 对 значит «отвечать», «быть парой».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00021",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** сухая, холодная, с вызовом; говорит короткими фразами, не унижается и не просит.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00022",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к [Сун Чанцзину](song-changjing.md) — «князь»; к [Сун Цзисиню](song-jixin.md) — без обращения, с презрением.\n",
+      "links": [
+        {
+          "label": "Сун Чанцзину",
+          "target": "song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисиню",
+          "target": "song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00023",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00024",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00025",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00026",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Чэнь Дуй → собеседнику | Собеседник → Чэнь Дуй | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Сун Чанцзин](song-changjing.md) | на «вы» (*«князь», с вызовом*) | на «ты» (*как с девчонкой*) | Едва не убита им в управе |\n| [Чэнь Сунфэн](chen-songfeng.md) | на «ты» (*сухо*) | на «ты» (*с тревогой*) | Родственник, что зовёт её обратно |\n| [Сун Цзисинь](song-jixin.md) | на «ты» (*ледяно*) | на «ты» (*насмешливо*) | Тот её дразнит и этим спасает |\n| [Чэнь Пинъань](chen-pingan.md) | на «вы» (*впервые*) | на «вы» (*почтительно*) | Юноша, что встал между ней и князем |\n",
+      "links": [
+        {
+          "label": "Сун Чанцзин",
+          "target": "song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Сунфэн",
+          "target": "chen-songfeng.md",
+          "target_entity_id": "char.chen-songfeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Цзисинь",
+          "target": "song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00027",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00028",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00029",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00030",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Высокая, холодная, сухощавая женщина лет двадцати пяти-двадцати шести из рода Чэнь [уезда Драконьего Родника](../locations/dragon-spring-prefecture.md) — того же рода, что и [Чэнь Сунфэн](chen-songfeng.md), но, по её собственным словам, не с Восточного материка Драгоценного Сосуда. Пришла в [городок](../locations/small-town.md) за листьями старой софоры и держится в нём как гостья, что не желает кланяться местным порядкам.\n",
+      "links": [
+        {
+          "label": "уезда Драконьего Родника",
+          "target": "../locations/dragon-spring-prefecture.md",
+          "target_entity_id": "loc.dragon-spring-prefecture",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Сунфэн",
+          "target": "chen-songfeng.md",
+          "target_entity_id": "char.chen-songfeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00031",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00032",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Она не носит оружия и не боится ни [Сун Чанцзина](song-changjing.md), ни его славы: когда князь спрашивает, смеет ли он её убить, она отвечает вопросом — не боится ли Великая Ли потерять из-за этого державу.\n",
+      "links": [
+        {
+          "label": "Сун Чанцзина",
+          "target": "song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00033",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00034",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00035",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00036",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Горда до безрассудства. Даже вдавленная в стену, с кровью из семи отверстий, она не просит пощады и не опускает глаз — и после унижения не бежит, а благодарит за «науку», которую запомнит на всю жизнь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00037",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00038",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00039",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00040",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 50",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 50\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00041",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 50",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Вместе с [Чэнь Сунфэном](chen-songfeng.md) находит [Лю Бацяо](liu-baqiao.md) и возвращается с ним в управу надзирателя.\n",
+      "links": [
+        {
+          "label": "Чэнь Сунфэном",
+          "target": "chen-songfeng.md",
+          "target_entity_id": "char.chen-songfeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Бацяо",
+          "target": "liu-baqiao.md",
+          "target_entity_id": "char.liu-baqiao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00042",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 50",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- [Сун Цзисинь](song-jixin.md) разглядывает её и получает в ответ: «Смерти ищешь?»\n",
+      "links": [
+        {
+          "label": "Сун Цзисинь",
+          "target": "song-jixin.md",
+          "target_entity_id": "char.song-jixin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00043",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 50",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- На её угрозу [Сун Чанцзин](song-changjing.md) вминает её в стену одним движением; отпускает после слов племянника.\n",
+      "links": [
+        {
+          "label": "Сун Чанцзин",
+          "target": "song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00044",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 50",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Выбравшись из стены, говорит в спину князю: «За сегодняшнюю науку Чэнь Дуй запомнит на всю жизнь».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00045",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 50",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00046",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 57",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 57,
+        "chapter_to": 57,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 57\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00047",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 57",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 57,
+        "chapter_to": 57,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В управе надзора читает старые книги рода Чэнь, отчитывает [Чэнь Сунфэна](chen-songfeng.md) за мягкотелость и расспрашивает управляющего Сюэ о судьбе здешних Чэней.\n",
+      "links": [
+        {
+          "label": "Чэнь Сунфэна",
+          "target": "chen-songfeng.md",
+          "target_entity_id": "char.chen-songfeng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00048",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 57",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 57,
+        "chapter_to": 57,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00049",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 60–64\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00050",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 64,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 64: приезжает в городок поклониться могилам предков, которых здесь уже никто не помнит; через [Жуань Сю](ruan-xiu.md) просит Чэнь Пинъаня провести её к ним; соглашается на два мешка монет золотой эссенции при удаче и ни на мешок при неудаче; забирает с собой [Лю Сяньяна](liu-xianyang.md).\n",
+      "links": [
+        {
+          "label": "Жуань Сю",
+          "target": "ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Сяньяна",
+          "target": "liu-xianyang.md",
+          "target_entity_id": "char.liu-xianyang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00051",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00052",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 65–69\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00053",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 65,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 65: держится мягче, чем прежде; объясняет, почему не приняла возвращённую броню: Город Чистого Ветра не знал, что род Лю — сторожа могил Инъиньского рода Чэнь; впервые называет свой род Инъиньским.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00054",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 67,
+        "chapter_to": 67,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 67: у подножия закрытой указом горы уверена, что могилы здесь; чертит на земле знаки и стирает их; под деревом кай совершает обряд, плачет и говорит: «Инъиньский род Чэнь благодарит первопредка за защиту».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00055",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00056",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00057",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Городок](../locations/small-town.md) · [Уезд Драконьего Родника](../locations/dragon-spring-prefecture.md)\n",
+      "links": [
+        {
+          "label": "Городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Уезд Драконьего Родника",
+          "target": "../locations/dragon-spring-prefecture.md",
+          "target_entity_id": "loc.dragon-spring-prefecture",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00058",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Реликвии: [Листья благодати предков](../concepts/ancestral-shade-leaves.md) · [Старая софора](../locations/old-locust-tree.md)\n",
+      "links": [
+        {
+          "label": "Листья благодати предков",
+          "target": "../concepts/ancestral-shade-leaves.md",
+          "target_entity_id": "concept.ancestral-shade-leaves",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Старая софора",
+          "target": "../locations/old-locust-tree.md",
+          "target_entity_id": "loc.old-locust-tree",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-dui/content/00059",
+      "subject": "char.chen-dui",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Сунфэн](chen-songfeng.md) · [Сун Чанцзин](song-changjing.md) · [Цуй Минхуан](cui-minghuang.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Сунфэн",
+          "target": "chen-songfeng.md",
+          "target_entity_id": "char.chen-songfeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Сун Чанцзин",
+          "target": "song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Минхуан",
+          "target": "cui-minghuang.md",
+          "target_entity_id": "char.cui-minghuang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

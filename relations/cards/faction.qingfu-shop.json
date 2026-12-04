@@ -1,0 +1,512 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "faction.qingfu-shop",
+  "source_path": "wiki/factions/qingfu-shop.md",
+  "source_sha256": "2a37754c47d1ae19cd718a7b3cff6b9a1c7053dc8337b2c1118705a3271b7637",
+  "statements": [
+    {
+      "record_id": "faction.qingfu-shop/frontmatter/0001",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "faction.qingfu-shop",
+        "type": "faction",
+        "zh": "青蚨坊",
+        "zh_aliases": [],
+        "pinyin": "Qingfu Fang",
+        "palladius": "Цинфуфан",
+        "ru": "Цинфуфан",
+        "ru_aliases": [],
+        "first_chapter": 249,
+        "tags": [
+          "главы-248-250"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"faction.qingfu-shop\"\ntype: \"faction\"\nzh: \"青蚨坊\"\nzh_aliases: []\npinyin: \"Qingfu Fang\"\npalladius: \"Цинфуфан\"\nru: \"Цинфуфан\"\nru_aliases: []\nfirst_chapter: 249\ntags: [\"главы-248-250\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/qingfu-shop.md",
+        "sha256": "2a37754c47d1ae19cd718a7b3cff6b9a1c7053dc8337b2c1118705a3271b7637"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/id",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "faction.qingfu-shop",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"faction.qingfu-shop\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/type",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/zh",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "青蚨坊",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"青蚨坊\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/zh-aliases",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/pinyin",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qingfu Fang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qingfu Fang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/palladius",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цинфуфан",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цинфуфан\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/ru",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цинфуфан",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цинфуфан\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/ru-aliases",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/first-chapter",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 249,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 249",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/attribute/tags",
+      "subject": "faction.qingfu-shop",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-248-250"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-248-250\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00011",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00012",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.цинфуфан",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цинфуфан (青蚨坊)",
+      "heading": "Цинфуфан (青蚨坊)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цинфуфан (青蚨坊)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00013",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.цинфуфан",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цинфуфан (青蚨坊)",
+      "heading": "Цинфуфан (青蚨坊)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00014",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.цинфуфан",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цинфуфан (青蚨坊)",
+      "heading": "Цинфуфан (青蚨坊)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00015",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.цинфуфан",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цинфуфан (青蚨坊)",
+      "heading": "Цинфуфан (青蚨坊)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00016",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00017",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00018",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Цинфуфан** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00019",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00020",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00021",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00022",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Большая пятиэтажная торговая лавка на переправе между Шушуем и Сунси, существующая пятьсот лет. На первом этаже оценивают важные предметы, на втором — духовные орудия, на третьем — магические сокровища; на четвёртом продают мечи. Оценщик Хун Янбо покупает у друзей бамбуковые палочки, а Чэнь Пинъань приобретает для Чжан Шаньфэна меч «Чжэньу». Внутренние правила предусматривают проверку частных приобретений оценщика вторым хозяином.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00023",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00024",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00025",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.qingfu-shop/content/00026",
+      "subject": "faction.qingfu-shop",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Хун Янбо](../characters/hong-yangbo.md) · [Цуйин](../characters/cuiying-qingfu.md)\n",
+      "links": [
+        {
+          "label": "Хун Янбо",
+          "target": "../characters/hong-yangbo.md",
+          "target_entity_id": "char.hong-yangbo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуйин",
+          "target": "../characters/cuiying-qingfu.md",
+          "target_entity_id": "char.cuiying-qingfu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

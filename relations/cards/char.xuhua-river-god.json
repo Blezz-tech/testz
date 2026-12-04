@@ -1,0 +1,814 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.xuhua-river-god",
+  "source_path": "wiki/characters/xuhua-river-god.md",
+  "source_sha256": "a4beb6cd8b543d49067bb9ce089d56b855ae82f98e9280b61f7756cafb5f7590",
+  "statements": [
+    {
+      "record_id": "char.xuhua-river-god/frontmatter/0001",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.xuhua-river-god",
+        "type": "character",
+        "zh": "绣花江水神",
+        "zh_aliases": [
+          "江水正神",
+          "江神"
+        ],
+        "pinyin": "Xiuhua jiang shen",
+        "palladius": "Сюхуа цзян шэнь",
+        "ru": "Водяной бог Вышитого Цветка",
+        "ru_aliases": [
+          "бог реки Вышитого Цветка",
+          "водяной бог"
+        ],
+        "gender": "male",
+        "first_chapter": 126,
+        "tags": [
+          "божество",
+          "река",
+          "великая-ли",
+          "служба"
+        ],
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.xuhua-river-god\ntype: character\nzh: 绣花江水神\nzh_aliases: [\"江水正神\", \"江神\"]\npinyin: Xiuhua jiang shen\npalladius: Сюхуа цзян шэнь\nru: Водяной бог Вышитого Цветка\nru_aliases: [\"бог реки Вышитого Цветка\", \"водяной бог\"]\ngender: male\nfirst_chapter: 126\ntags: [\"божество\", \"река\", \"великая-ли\", \"служба\"]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/xuhua-river-god.md",
+        "sha256": "a4beb6cd8b543d49067bb9ce089d56b855ae82f98e9280b61f7756cafb5f7590"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/id",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.xuhua-river-god",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.xuhua-river-god\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/type",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/zh",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "绣花江水神",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"绣花江水神\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/zh-aliases",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "江水正神",
+        "江神"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"江水正神\", \"江神\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/pinyin",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Xiuhua jiang shen",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Xiuhua jiang shen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/palladius",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Сюхуа цзян шэнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Сюхуа цзян шэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/ru",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Водяной бог Вышитого Цветка",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Водяной бог Вышитого Цветка\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/ru-aliases",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "бог реки Вышитого Цветка",
+        "водяной бог"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"бог реки Вышитого Цветка\", \"водяной бог\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/gender",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/first-chapter",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 126,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 126",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/tags",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "божество",
+        "река",
+        "великая-ли",
+        "служба"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"божество\", \"река\", \"великая-ли\", \"служба\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/attribute/needs-endnote",
+      "subject": "char.xuhua-river-god",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00013",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00014",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.водяной-бог-вышитого-цветка",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "heading": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Водяной бог Вышитого Цветка (绣花江水神)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00015",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.водяной-бог-вышитого-цветка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "heading": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00016",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.водяной-бог-вышитого-цветка",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "heading": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00017",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.водяной-бог-вышитого-цветка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "heading": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00018",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.водяной-бог-вышитого-цветка",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "heading": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 绣花江水神 — «водяной бог реки Вышитого Цветка»; имени в романе не называют |\n| **Пол** | Мужской |\n| **Положение** | Истинный бог реки в державе [Великой Ли](../factions/great-li-empire.md), доверенный служитель двора |\n| **Вид** | Военачальник в доспехах, на руке обвилась зелёная змея |\n| **Первое появление** | Глава 126 |\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00019",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.водяной-бог-вышитого-цветка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "heading": "Водяной бог Вышитого Цветка (绣花江水神)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00020",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00021",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **водяной бог Вышитого Цветка**, короче — **водяной бог**. Не «речной хозяйкой»: `河婆` — это другое, женское божество.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00022",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** грубоватая, прямая, по-солдатски; он сам зовёт себя «грубым воякой» и знает, что госпожа Чу его презирает.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00023",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** `正神` — «истинный бог»: божество, утверждённое державой в Реестре гор и вод, с узаконенным местом и жертвами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00024",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00025",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00026",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Бог реки, что течёт мимо уезда Ваньпин; в главах 126–129 он вместе с ланчжуном Ханем приходит к усадьбе госпожи Чу и сдерживает иньского бога, готового подсечь горные корни. Зелёная змея на его руке шипит и выпускает белый туман — так он и говорит, не повышая голоса.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00027",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00028",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00029",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Служака, знающий придворный расклад лучше, чем отрезанная от мира призрачная невеста. Умеет молчать, когда надо молчать, и говорит правду, когда ему разрешают: именно он рассказывает госпоже Чу, что её возлюбленный не был неверен, а был затравлен в Академии Созерцания озера и что рядом с ним появилась женщина с её лицом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00030",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00031",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00032",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Хронология по главам",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00033",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам",
+      "heading": "Главы 126–129",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 126,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 126–129\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00034",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 126–129",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 126,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Уговаривает госпожу Чу не доводить дело до ссоры с двором.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00035",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 126–129",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 126,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Обещает мечнику-моисту служить «в огне и воде».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00036",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам",
+      "heading": "Главы 126–129",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 126,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Открывает госпоже Чу правду о гибели её книжника и уходит, не дожидаясь ответа.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00037",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.хронология-по-главам",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам",
+      "heading": "Главы 126–129",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 126,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00038",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00039",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Места: [Река Вышитого Цветка](../locations/chundan-river.md) · Механика: [Боги гор и вод](../concepts/mountain-and-river-gods.md)\n",
+      "links": [
+        {
+          "label": "Река Вышитого Цветка",
+          "target": "../locations/chundan-river.md",
+          "target_entity_id": "loc.chundan-river",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Боги гор и вод",
+          "target": "../concepts/mountain-and-river-gods.md",
+          "target_entity_id": "concept.mountain-and-river-gods",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.xuhua-river-god/content/00040",
+      "subject": "char.xuhua-river-god",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Госпожа Чу](lady-chu.md) · [Ланчжун Хань](han-langzhong.md) · [Мечник-моист](mohist-gatekeeper.md)\n",
+      "links": [
+        {
+          "label": "Госпожа Чу",
+          "target": "lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ланчжун Хань",
+          "target": "han-langzhong.md",
+          "target_entity_id": "char.han-langzhong",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мечник-моист",
+          "target": "mohist-gatekeeper.md",
+          "target_entity_id": "char.mohist-gatekeeper",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

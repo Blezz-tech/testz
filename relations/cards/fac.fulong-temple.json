@@ -1,0 +1,958 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.fulong-temple",
+  "source_path": "wiki/factions/fulong-temple.md",
+  "source_sha256": "c1a72dcea55208a5b69c8936c97fe8a87d5a1e18e1a27ecb3a565cd86f13080f",
+  "statements": [
+    {
+      "record_id": "fac.fulong-temple/frontmatter/0001",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.fulong-temple",
+        "type": "faction",
+        "subtype": "sect",
+        "zh": "伏龙观",
+        "zh_aliases": [],
+        "pinyin": "Fulong Guan",
+        "palladius": "Фулун гуань",
+        "ru": "Храм Усмиряющего Дракона",
+        "ru_aliases": [
+          "Фулун"
+        ],
+        "first_chapter": 142,
+        "tags": [
+          "секта",
+          "даосизм",
+          "жёлтый-двор",
+          "меченосцы"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: fac.fulong-temple\ntype: faction\nsubtype: sect\nzh: 伏龙观\nzh_aliases: []\npinyin: Fulong Guan\npalladius: Фулун гуань\nru: Храм Усмиряющего Дракона\nru_aliases: [\"Фулун\"]\nfirst_chapter: 142\ntags: [\"секта\", \"даосизм\", \"жёлтый-двор\", \"меченосцы\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/fulong-temple.md",
+        "sha256": "c1a72dcea55208a5b69c8936c97fe8a87d5a1e18e1a27ecb3a565cd86f13080f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/id",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.fulong-temple",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.fulong-temple\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/type",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/subtype",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/zh",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "伏龙观",
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"伏龙观\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/zh-aliases",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/pinyin",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fulong Guan",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fulong Guan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/palladius",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фулун гуань",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фулун гуань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/ru",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Храм Усмиряющего Дракона",
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Храм Усмиряющего Дракона\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/ru-aliases",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Фулун"
+      ],
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Фулун\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/first-chapter",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 142,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 142",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/attribute/tags",
+      "subject": "fac.fulong-temple",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "даосизм",
+        "жёлтый-двор",
+        "меченосцы"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"даосизм\", \"жёлтый-двор\", \"меченосцы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00012",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00013",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Сводный справочник сект и династий\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00014",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00015",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[[Реестр фракций]] ← [README](../README.md) · [INDEX](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "README",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "INDEX",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00016",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00017",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Храм Усмиряющего Дракона (伏龙观)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00018",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00019",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| | |\n| --- | --- |\n| Идентификатор | `fac.fulong-temple` |\n| Категория | faction, подтип `sect` |\n| Тип / форма | даосский храм |\n| Происхождение | Жёлтый Двор |\n| Территория | — |\n| Правящий состав | наставник-настоятель (掌门真人) |\n| Преследуемые | — |\n| Символ | — |\n| Родственники | — |\n| Культы | — |\n| Вассалы | — |\n| Титул | — |\n| Оружие / сила | меченосцы; алхимия школы Даньдин (внешние пилюли) |\n| Время основания | не установлено |\n| Актуальность | действует на момент главы 144 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00020",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.сводный-справочник-сект-и-династий",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сводный справочник сект и династий",
+      "heading": "Сводный справочник сект и династий",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00021",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00022",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00023",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 伏龙观 → **Храм Усмиряющего Дракона**; 观 = «храм», 宫 = «дворец» — смена суффикса и есть сюжетный вопрос (升宫 = «получить право называться Дворцом»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00024",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 不 переводить как «Обсерватория» (观 ≠ созерцание в этом имени).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00025",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 掌门真人 → «настоятель»; 闭关弟子 → «ученик на затворе» / «затворник-ученик».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00026",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 丹鼎派外丹一脉 → «ветвь внешних пилюль алхимической школы Даньдин» (устоявшееся: школа Даньдин, внешние пилюли).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00027",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00028",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00029",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00030",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Даосский храм [Жёлтого Двора](yellow-court-nation.md) алхимической школы Даньдин (ветвь внешних пилюль): собирают природные сокровища, ставят печи, пьют пилюли. Известен меченосцем-затворником — одним из двух молодых меченосцев на пиру во дворце Великой Воды (гл. 142): его самосозданный меч («меч судьбы») ещё слаб, зато у храма — тушечница «Старый цзяо» (老蛟砚), одна из десяти знаменитых тушечниц материка (карточки артефакта пока нет).\n",
+      "links": [
+        {
+          "label": "Жёлтого Двора",
+          "target": "yellow-court-nation.md",
+          "target_entity_id": "fac.yellow-court-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00031",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00032",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Главная мечта храма — **перевести суффикс с 观 на 宫**: добиться у великодворового двора права именоваться «Дворцом». Посольство идёт через [водяного бога Реки Ханьши](../locations/hanshi-river.md) и людей при дворе; в гл. 144 наставник державы Великой Ли обещает устроить дело — «снизу доверху, от окружного правления до самого дворца».\n",
+      "links": [
+        {
+          "label": "водяного бога Реки Ханьши",
+          "target": "../locations/hanshi-river.md",
+          "target_entity_id": "loc.hanshi-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00033",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00034",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00035",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00036",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- СPOILERS GATE: только факты, открытые на главу 144 включительно -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00037",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00038",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 142 — молодой меченосец-затворник храма среди гостей дворца Великой Воды.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00039",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 143 — молчит при разгроме.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00040",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 144 — наставник державы обещает храму переход в «Дворцы»; меченосец получает лучшие условия для ран.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00041",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00042",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- /SPOILERS GATE -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00043",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология",
+      "heading": "Хронология",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00044",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00045",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00046",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Реестр фракций](sects-compendium.md) → строка в таблице Восточного материка Драгоценного Сосуда.\n",
+      "links": [
+        {
+          "label": "Реестр фракций",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00047",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Река Ханьши](../locations/hanshi-river.md) — посредник в храмовом деле.\n",
+      "links": [
+        {
+          "label": "Река Ханьши",
+          "target": "../locations/hanshi-river.md",
+          "target_entity_id": "loc.hanshi-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.fulong-temple/content/00048",
+      "subject": "fac.fulong-temple",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Двор Пурпурного Солнца](ziyang-manor.md) — соседка по северу Жёлтого Двора (в гл. 158 храм упоминается рядом с ней; в переводе пачки 145+).\n",
+      "links": [
+        {
+          "label": "Двор Пурпурного Солнца",
+          "target": "ziyang-manor.md",
+          "target_entity_id": "fac.ziyang-manor",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

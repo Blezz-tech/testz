@@ -1,0 +1,815 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.golden-gate-school",
+  "source_path": "wiki/factions/golden-gate-school.md",
+  "source_sha256": "ac6118bb94c64179672bb52a22a90697be9d5224fd992d9a32397299bdb2fd6e",
+  "statements": [
+    {
+      "record_id": "fac.golden-gate-school/frontmatter/0001",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.golden-gate-school",
+        "type": "faction",
+        "zh": "金阙派",
+        "zh_aliases": [],
+        "pinyin": "Jinque Pai",
+        "palladius": "Цзюэцзюэ пай",
+        "ru": "Школа Золотых Врат",
+        "ru_aliases": [
+          "Школа Цзиньцюэ"
+        ],
+        "first_chapter": 1016,
+        "tags": [
+          "школа",
+          "горные-силы",
+          "поздняя-арка"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.golden-gate-school\"\ntype: \"faction\"\nzh: \"金阙派\"\nzh_aliases: []\npinyin: \"Jinque Pai\"\npalladius: \"Цзюэцзюэ пай\"\nru: \"Школа Золотых Врат\"\nru_aliases: [\"Школа Цзиньцюэ\"]\nfirst_chapter: 1016\ntags: [\"школа\", \"горные-силы\", \"поздняя-арка\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/golden-gate-school.md",
+        "sha256": "ac6118bb94c64179672bb52a22a90697be9d5224fd992d9a32397299bdb2fd6e"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/id",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.golden-gate-school",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.golden-gate-school\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/type",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/zh",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "金阙派",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"金阙派\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/zh-aliases",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/pinyin",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Jinque Pai",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Jinque Pai\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/palladius",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цзюэцзюэ пай",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цзюэцзюэ пай\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/ru",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Школа Золотых Врат",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Школа Золотых Врат\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/ru-aliases",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Школа Цзиньцюэ"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Школа Цзиньцюэ\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/first-chapter",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1016,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1016",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/tags",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "школа",
+        "горные-силы",
+        "поздняя-арка"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"школа\", \"горные-силы\", \"поздняя-арка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/attribute/subtype",
+      "subject": "fac.golden-gate-school",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00012",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00013",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.школа-золотых-врат",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Школа Золотых Врат (金阙派)",
+      "heading": "Школа Золотых Врат (金阙派)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Школа Золотых Врат (金阙派)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00014",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.школа-золотых-врат",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Золотых Врат (金阙派)",
+      "heading": "Школа Золотых Врат (金阙派)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00015",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.школа-золотых-врат",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Школа Золотых Врат (金阙派)",
+      "heading": "Школа Золотых Врат (金阙派)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00016",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.школа-золотых-врат",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Золотых Врат (金阙派)",
+      "heading": "Школа Золотых Врат (金阙派)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00017",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.школа-золотых-врат",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Школа Золотых Врат (金阙派)",
+      "heading": "Школа Золотых Врат (金阙派)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `金阙派` (*Jinque Pai*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 1016 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00018",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.школа-золотых-врат",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Золотых Врат (金阙派)",
+      "heading": "Школа Золотых Врат (金阙派)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00019",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00020",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00021",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Школа Золотых Врат**; `金阙` — поэтическое обозначение золотых небесных врат/дворцового порога. Сохранять `派` как «школа».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00022",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00023",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00024",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00025",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Горная школа, чьи ученики упоминаются в поздних главах вместе с представителями местных родов и иных горных домов. В одном эпизоде назван её ученик Цзинь Лу из пика Чуйцин.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00026",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00027",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00028",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00029",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Первое точное упоминание — глава 1016. В следующей главе приводится сцена, где её ученик участвует в споре о том, где гостям дозволено проходить.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00030",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00031",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00032",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00033",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Корпус не даёт в этом месте подробной истории школы; не приписывать ей территорию или главу, пока это не подтверждено дальнейшими главами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00034",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00035",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00036",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00037",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00038",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00039",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Восточный материк Драгоценного Сосуда](../locations/eastern-treasured-vial-continent.md)\n",
+      "links": [
+        {
+          "label": "Восточный материк Драгоценного Сосуда",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00040",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Путь культиваторов ци](../cultivation/qi-refinement.md)\n",
+      "links": [
+        {
+          "label": "Путь культиваторов ци",
+          "target": "../cultivation/qi-refinement.md",
+          "target_entity_id": "cult.qi-refinement",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.golden-gate-school/content/00041",
+      "subject": "fac.golden-gate-school",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Сводка великих сект](sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Сводка великих сект",
+          "target": "sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

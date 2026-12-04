@@ -1,0 +1,638 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.qingtan-blessed-land",
+  "source_path": "wiki/locations/qingtan-blessed-land.md",
+  "source_sha256": "70c24a922df339021fc6e10784655eef2127c9faba9bb59fb2ad82df18be8661",
+  "statements": [
+    {
+      "record_id": "loc.qingtan-blessed-land/frontmatter/0001",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.qingtan-blessed-land",
+        "type": "location",
+        "zh": "清潭福地",
+        "zh_aliases": [],
+        "pinyin": "Qingtan Fudi",
+        "palladius": "Цинтань фуди",
+        "ru": "Блаженная земля Чистого Омута",
+        "ru_aliases": [],
+        "first_chapter": 176,
+        "tags": [
+          "блаженная земля",
+          "даосизм",
+          "южный ручей"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.qingtan-blessed-land\ntype: location\nzh: 清潭福地\nzh_aliases: []\npinyin: Qingtan Fudi\npalladius: Цинтань фуди\nru: Блаженная земля Чистого Омута\nru_aliases: []\nfirst_chapter: 176\ntags: [\"блаженная земля\", \"даосизм\", \"южный ручей\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/qingtan-blessed-land.md",
+        "sha256": "70c24a922df339021fc6e10784655eef2127c9faba9bb59fb2ad82df18be8661"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/id",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.qingtan-blessed-land",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.qingtan-blessed-land\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/type",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/zh",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "清潭福地",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"清潭福地\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/zh-aliases",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/pinyin",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qingtan Fudi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qingtan Fudi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/palladius",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цинтань фуди",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цинтань фуди\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/ru",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Блаженная земля Чистого Омута",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Блаженная земля Чистого Омута\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/ru-aliases",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/first-chapter",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 176,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 176",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/attribute/tags",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "блаженная земля",
+        "даосизм",
+        "южный ручей"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"блаженная земля\", \"даосизм\", \"южный ручей\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00011",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00012",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.блаженная-земля-чистого-омута",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Блаженная земля Чистого Омута (清潭福地)",
+      "heading": "Блаженная земля Чистого Омута (清潭福地)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Блаженная земля Чистого Омута (清潭福地)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00013",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.блаженная-земля-чистого-омута",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Блаженная земля Чистого Омута (清潭福地)",
+      "heading": "Блаженная земля Чистого Омута (清潭福地)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00014",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.блаженная-земля-чистого-омута",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Блаженная земля Чистого Омута (清潭福地)",
+      "heading": "Блаженная земля Чистого Омута (清潭福地)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Локации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00015",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.блаженная-земля-чистого-омута",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Блаженная земля Чистого Омута (清潭福地)",
+      "heading": "Блаженная земля Чистого Омута (清潭福地)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00016",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00017",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00018",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Блаженная земля Чистого Омута** — название места; не путать с другими омутами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00019",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00020",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00021",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00022",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Одна из семидесяти двух блаженных земель, находящаяся в исключительном владении [Секты Божественного Эдикта](../factions/divine-edict-sect.md) у границы [царства Южного Ручья](../factions/southern-stream-nation.md). Упоминается в главе 176.\n",
+      "links": [
+        {
+          "label": "Секты Божественного Эдикта",
+          "target": "../factions/divine-edict-sect.md",
+          "target_entity_id": "fac.divine-edict-sect",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "царства Южного Ручья",
+          "target": "../factions/southern-stream-nation.md",
+          "target_entity_id": "fac.southern-stream-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00023",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.что-известно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно",
+      "heading": "Что известно",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00024",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст главы 176\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00025",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00026",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Секта находится в числе трёх главных даосских сект материка Драгоценного Сосуда. Её глава [Ци Чжэнь](../characters/qi-zhen.md) недавно преодолел предел, после чего в Южном Ручье устроили большое празднество. Глава описывает землю как принадлежащую секте, не уточняя расположения каждой её части относительно горных строений.\n",
+      "links": [
+        {
+          "label": "Ци Чжэнь",
+          "target": "../characters/qi-zhen.md",
+          "target_entity_id": "char.qi-zhen",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00027",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.контекст-главы-176",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст главы 176",
+      "heading": "Контекст главы 176",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00028",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00029",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00030",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Ци Чжэнь](../characters/qi-zhen.md)\n",
+      "links": [
+        {
+          "label": "Ци Чжэнь",
+          "target": "../characters/qi-zhen.md",
+          "target_entity_id": "char.qi-zhen",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.qingtan-blessed-land/content/00031",
+      "subject": "loc.qingtan-blessed-land",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Царство Южного Ручья](../factions/southern-stream-nation.md)\n",
+      "links": [
+        {
+          "label": "Царство Южного Ручья",
+          "target": "../factions/southern-stream-nation.md",
+          "target_entity_id": "fac.southern-stream-nation",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

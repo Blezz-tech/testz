@@ -1,0 +1,479 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "faction.huangliang-pavilion",
+  "source_path": "wiki/factions/huangliang-pavilion.md",
+  "source_sha256": "9cffd8370bd2a0aa8411b5bc3b5de121928d78f0e34be014e293570c992d8545",
+  "statements": [
+    {
+      "record_id": "faction.huangliang-pavilion/frontmatter/0001",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "faction.huangliang-pavilion",
+        "type": "faction",
+        "zh": "黄粱阁",
+        "zh_aliases": [],
+        "pinyin": "Huangliang Ge",
+        "palladius": "Хуанлян гэ",
+        "ru": "Павильон Жёлтого проса",
+        "ru_aliases": [],
+        "first_chapter": 207,
+        "tags": [
+          "цзюйлу",
+          "искусства",
+          "музыка"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: faction.huangliang-pavilion\ntype: faction\nzh: 黄粱阁\nzh_aliases: []\npinyin: Huangliang Ge\npalladius: Хуанлян гэ\nru: Павильон Жёлтого проса\nru_aliases: []\nfirst_chapter: 207\ntags: [\"цзюйлу\", \"искусства\", \"музыка\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/huangliang-pavilion.md",
+        "sha256": "9cffd8370bd2a0aa8411b5bc3b5de121928d78f0e34be014e293570c992d8545"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/id",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "faction.huangliang-pavilion",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"faction.huangliang-pavilion\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/type",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/zh",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "黄粱阁",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"黄粱阁\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/zh-aliases",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/pinyin",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Huangliang Ge",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Huangliang Ge\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/palladius",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Хуанлян гэ",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Хуанлян гэ\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/ru",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Павильон Жёлтого проса",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Павильон Жёлтого проса\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/ru-aliases",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/first-chapter",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 207,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 207",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/attribute/tags",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "цзюйлу",
+        "искусства",
+        "музыка"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"цзюйлу\", \"искусства\", \"музыка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00011",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00012",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.павильон-желтого-проса",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Павильон Жёлтого проса (黄粱阁)",
+      "heading": "Павильон Жёлтого проса (黄粱阁)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Павильон Жёлтого проса (黄粱阁)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00013",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.павильон-желтого-проса",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Павильон Жёлтого проса (黄粱阁)",
+      "heading": "Павильон Жёлтого проса (黄粱阁)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00014",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.павильон-желтого-проса",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Павильон Жёлтого проса (黄粱阁)",
+      "heading": "Павильон Жёлтого проса (黄粱阁)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00015",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.павильон-желтого-проса",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Павильон Жёлтого проса (黄粱阁)",
+      "heading": "Павильон Жёлтого проса (黄粱阁)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00016",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00017",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00018",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Павильон Жёлтого проса** — школа континента Цзюйлу, дружески связанная с [Горой Дацзяо](dajiao-mountain.md).\n",
+      "links": [
+        {
+          "label": "Горой Дацзяо",
+          "target": "dajiao-mountain.md",
+          "target_entity_id": "faction.dajiao-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00019",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00020",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.глава-207",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 207",
+      "heading": "Глава 207",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 207,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 207\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00021",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.глава-207",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 207",
+      "heading": "Глава 207",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 207,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00022",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.глава-207",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 207",
+      "heading": "Глава 207",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 207,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "В школе совершенствуются преимущественно женщины; они занимаются музыкой, го, каллиграфией, живописью и чаем. Приглашённая на [корабль-кунь](../artifacts/kun-ship.md) музыкантша умеет буквально «омыть слух»: её игра очищает ушные точки от скверны.\n",
+      "links": [
+        {
+          "label": "корабль-кунь",
+          "target": "../artifacts/kun-ship.md",
+          "target_entity_id": "artifact.kun-ship",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00023",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.глава-207",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 207",
+      "heading": "Глава 207",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 207,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.huangliang-pavilion/content/00024",
+      "subject": "faction.huangliang-pavilion",
+      "predicate": "wiki.content.глава-207",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 207",
+      "heading": "Глава 207",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 207,
+        "chapter_to": 207,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Мастерицам, достигшим совершенства в одном из искусств, дают описательные прозвища: «Ясный взор», «Чистое сердце», «Омывающая слух». Служанки Чуньшуй и Цюши хотели бы послушать исполнение, но их гость отказывается покинуть покои из осторожности.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

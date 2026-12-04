@@ -1,0 +1,511 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.rouge-city-god-seal",
+  "source_path": "wiki/artifacts/rouge-city-god-seal.md",
+  "source_sha256": "852ad171cce351a4fb8d9468e9fe0dd32d47220b21ad728eb7c5ddfa98160d0d",
+  "statements": [
+    {
+      "record_id": "artifact.rouge-city-god-seal/frontmatter/0001",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.rouge-city-god-seal",
+        "type": "artifact",
+        "zh": "彩衣国胭脂郡城隍显佑伯印",
+        "zh_aliases": [
+          "城隍显佑伯印"
+        ],
+        "pinyin": "Caiyi Guo Yanzhi Jun Chenghuang Xianyou Bo Yin",
+        "palladius": "Печать благодетельного графа",
+        "ru": "Печать благодетельного графа — городского бога префектуры Румян",
+        "ru_aliases": [
+          "печать городского бога префектуры Румян"
+        ],
+        "first_chapter": 227,
+        "tags": [
+          "печать",
+          "городской-бог",
+          "небесный-наставник"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: artifact.rouge-city-god-seal\ntype: artifact\nzh: 彩衣国胭脂郡城隍显佑伯印\nzh_aliases: [\"城隍显佑伯印\"]\npinyin: Caiyi Guo Yanzhi Jun Chenghuang Xianyou Bo Yin\npalladius: Печать благодетельного графа\nru: Печать благодетельного графа — городского бога префектуры Румян\nru_aliases: [\"печать городского бога префектуры Румян\"]\nfirst_chapter: 227\ntags: [\"печать\", \"городской-бог\", \"небесный-наставник\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/rouge-city-god-seal.md",
+        "sha256": "852ad171cce351a4fb8d9468e9fe0dd32d47220b21ad728eb7c5ddfa98160d0d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/id",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.rouge-city-god-seal",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.rouge-city-god-seal\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/type",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/zh",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "彩衣国胭脂郡城隍显佑伯印",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"彩衣国胭脂郡城隍显佑伯印\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/zh-aliases",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "城隍显佑伯印"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"城隍显佑伯印\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/pinyin",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Caiyi Guo Yanzhi Jun Chenghuang Xianyou Bo Yin",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Caiyi Guo Yanzhi Jun Chenghuang Xianyou Bo Yin\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/palladius",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Печать благодетельного графа",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Печать благодетельного графа\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/ru",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Печать благодетельного графа — городского бога префектуры Румян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Печать благодетельного графа — городского бога префектуры Румян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/ru-aliases",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "печать городского бога префектуры Румян"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"печать городского бога префектуры Румян\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/first-chapter",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 227,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 227",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/attribute/tags",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "печать",
+        "городской-бог",
+        "небесный-наставник"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"печать\", \"городской-бог\", \"небесный-наставник\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00011",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00012",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.печать-благодетельного-графа-городского-бога-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Печать благодетельного графа — городского бога префектуры Румян",
+      "heading": "Печать благодетельного графа — городского бога префектуры Румян",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Печать благодетельного графа — городского бога префектуры Румян\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00013",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.печать-благодетельного-графа-городского-бога-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Печать благодетельного графа — городского бога префектуры Румян",
+      "heading": "Печать благодетельного графа — городского бога префектуры Румян",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00014",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.печать-благодетельного-графа-городского-бога-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Печать благодетельного графа — городского бога префектуры Румян",
+      "heading": "Печать благодетельного графа — городского бога префектуры Румян",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00015",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.печать-благодетельного-графа-городского-бога-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Печать благодетельного графа — городского бога префектуры Румян",
+      "heading": "Печать благодетельного графа — городского бога префектуры Румян",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00016",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00017",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00018",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Полное имя: **«Печать благодетельного графа — городского бога префектуры Румян Царства Цветных Одежд»**. Не путать её с внешней железной чиновничьей печатью, скрывавшей деревянную коробочку.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00019",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00020",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.главы-227-232",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 227–232",
+      "heading": "Главы 227–232",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 227,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 227–232\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00021",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.главы-227-232",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 227–232",
+      "heading": "Главы 227–232",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 227,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00022",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.главы-227-232",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 227–232",
+      "heading": "Главы 227–232",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 227,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Согласно преданию, печать пожаловал Небесный наставник Горы Дракона и Тигра. В главе 232 Шэнь Вэнь объясняет, что её можно применять с искусством пяти громов, недоступным ему как местному божеству; печать защищала префектуру и сдерживала злую ци кладбища. Заговорщики ищут её местонахождение.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00023",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.главы-227-232",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 227–232",
+      "heading": "Главы 227–232",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 227,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00024",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.главы-233-234",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 233–234",
+      "heading": "Главы 233–234",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 234,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 233–234\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00025",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.главы-233-234",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 233–234",
+      "heading": "Главы 233–234",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 234,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.rouge-city-god-seal/content/00026",
+      "subject": "artifact.rouge-city-god-seal",
+      "predicate": "wiki.content.главы-233-234",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 233–234",
+      "heading": "Главы 233–234",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 234,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Шэнь Вэнь отдаёт коробочку с печатью Чэнь Пинъаню. На башне человек в розовом халате утверждает, что печать была установлена как талисман, и связывает ослабление её действия со своим освобождением; это его объяснение, а не подтверждённая другими версия.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

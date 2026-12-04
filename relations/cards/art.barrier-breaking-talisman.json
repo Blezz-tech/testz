@@ -1,0 +1,877 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "art.barrier-breaking-talisman",
+  "source_path": "wiki/artifacts/barrier-breaking-talisman.md",
+  "source_sha256": "d47a51ec800ecae776116d0abe7e34a90cfb56c9276a30c593c43fef32501cc0",
+  "statements": [
+    {
+      "record_id": "art.barrier-breaking-talisman/frontmatter/0001",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "art.barrier-breaking-talisman",
+        "type": "artifact",
+        "zh": "破障符",
+        "zh_aliases": [
+          "山水符",
+          "五岳破障符"
+        ],
+        "pinyin": "Pozhang fu",
+        "palladius": "Почжан фу",
+        "ru": "Талисман прорыва преград",
+        "ru_aliases": [
+          "талисман прорыва преград",
+          "горный талисман",
+          "山水符"
+        ],
+        "owner": "char.lin-shouyi",
+        "first_chapter": 119,
+        "tags": "[талисман, горы-и-воды, дорога, ловушка]",
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: art.barrier-breaking-talisman\ntype: artifact\nzh: 破障符\nzh_aliases: [\"山水符\", \"五岳破障符\"]\npinyin: Pozhang fu\npalladius: Почжан фу\nru: Талисман прорыва преград\nru_aliases: [\"талисман прорыва преград\", \"горный талисман\", \"山水符\"]\nowner: char.lin-shouyi\nfirst_chapter: 119\ntags: [талисман, горы-и-воды, дорога, ловушка]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/barrier-breaking-talisman.md",
+        "sha256": "d47a51ec800ecae776116d0abe7e34a90cfb56c9276a30c593c43fef32501cc0"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/id",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "art.barrier-breaking-talisman",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"art.barrier-breaking-talisman\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/type",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/zh",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "破障符",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"破障符\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/zh-aliases",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "山水符",
+        "五岳破障符"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"山水符\", \"五岳破障符\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/pinyin",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Pozhang fu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Pozhang fu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/palladius",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Почжан фу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Почжан фу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/ru",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Талисман прорыва преград",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Талисман прорыва преград\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/ru-aliases",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "талисман прорыва преград",
+        "горный талисман",
+        "山水符"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"талисман прорыва преград\", \"горный талисман\", \"山水符\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/owner",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.owner",
+      "kind": "entity_attribute",
+      "field": "owner",
+      "value": "char.lin-shouyi",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "owner: \"char.lin-shouyi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/first-chapter",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 119,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 119",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/tags",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": "[талисман, горы-и-воды, дорога, ловушка]",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: \"[талисман, горы-и-воды, дорога, ловушка]\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/attribute/needs-endnote",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00013",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00014",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.талисман-прорыва-преград",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Талисман прорыва преград (破障符)",
+      "heading": "Талисман прорыва преград (破障符)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Талисман прорыва преград (破障符)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00015",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.талисман-прорыва-преград",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Талисман прорыва преград (破障符)",
+      "heading": "Талисман прорыва преград (破障符)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00016",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.талисман-прорыва-преград",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Талисман прорыва преград (破障符)",
+      "heading": "Талисман прорыва преград (破障符)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Артефакты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Артефакты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00017",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.талисман-прорыва-преград",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Талисман прорыва преград (破障符)",
+      "heading": "Талисман прорыва преград (破障符)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00018",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.талисман-прорыва-преград",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Талисман прорыва преград (破障符)",
+      "heading": "Талисман прорыва преград (破障符)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 破障符 (*pòzhàng fú*), также **五岳破障符** — «прорыв преград пяти вершин» |\n| **Разряд** | Один из **талисманов гор и вод** (`山水符`) |\n| **Владелец** | [Линь Шоуи](../characters/lin-shouyi.md) — из стопки талисманов, что род Ли из городка хранил на дне сундука |\n| **Первое появление** | Глава 122 (назван), в деле — глава 124 |\n",
+      "links": [
+        {
+          "label": "Линь Шоуи",
+          "target": "../characters/lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00019",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.талисман-прорыва-преград",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Талисман прорыва преград (破障符)",
+      "heading": "Талисман прорыва преград (破障符)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00020",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00021",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`破障符` → талисман прорыва преград** (в тексте можно короче: «талисман прорыва»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00022",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`山水符` → талисманы гор и вод**; их сотни видов, и они — первая необходимость практика ци в дальнем странствии.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00023",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`鬼打墙` → «чёртова стена»** (см. [одноимённую карточку](../idioms/ghost-wall.md)): то, от чего этот талисман спасает в первую очередь.\n",
+      "links": [
+        {
+          "label": "одноимённую карточку",
+          "target": "../idioms/ghost-wall.md",
+          "target_entity_id": "idiom.ghost-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00024",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00025",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.что-делает",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что делает",
+      "heading": "Что делает",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что делает\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00026",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.что-делает",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что делает",
+      "heading": "Что делает",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Жёлтая бумажная полоска, которую держат двумя пальцами и читают над ней заклинание. Затем талисман вспархивает, висит на высоте человеческого роста и **идёт впереди, как пьяница, что ищет дорогу**: там, где он останавливается, в пространстве открывается проход. Идущий следом исчезает с тропы и оказывается в другом месте — например, в глухом лесу, которого с этой дороги не видно.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00027",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.что-делает",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что делает",
+      "heading": "Что делает",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00028",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.что-делает",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что делает",
+      "heading": "Что делает",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Талисман не всесилен: он **гаснет**, если его держат чары сильнее, — в главе 124, когда отряд уже прошёл, полоску будто кто-то дёрнул за край, духовная сила из неё вытекла, и она упала на землю.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00029",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.что-делает",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что делает",
+      "heading": "Что делает",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00030",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.зачем-нужен",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Зачем нужен",
+      "heading": "Зачем нужен",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Зачем нужен\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00031",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.зачем-нужен",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Зачем нужен",
+      "heading": "Зачем нужен",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "По объяснению [иньского бога](../characters/yin-god.md), «чёртова стена» — не сказка: так выглядит тайно расставленное собратом-практиком горное охранное построение или пакость горного духа-оборотня. В местах вроде древних полей битв и заброшенных кладбищ без нескольких талисманов — прорыва преград, «светильника чистого ян» (`阳气挑灯符`) и «умиротворения сердца трёх чистых» (`三清静心符`) — идти значит самому лезть в сети.\n",
+      "links": [
+        {
+          "label": "иньского бога",
+          "target": "../characters/yin-god.md",
+          "target_entity_id": "char.yin-god",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00032",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.зачем-нужен",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Зачем нужен",
+      "heading": "Зачем нужен",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00033",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Где встречается\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00034",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00035",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Глава | Контекст |\n| :--- | :--- |\n| 122 | Назван среди трёх талисманов Линь Шоуи: «Прорыв преград пяти вершин», горный талисман дыхания. |\n| 124 | Единственный выход: Линь Шоуи пробивает «дорогу Жёлтых источников» госпожи Чу и уводит отряд с заколдованной тропы. |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00036",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.где-встречается",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Где встречается",
+      "heading": "Где встречается",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00037",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.глава-216",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 216",
+      "heading": "Глава 216",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 216,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 216\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00038",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.глава-216",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 216",
+      "heading": "Глава 216",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 216,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00039",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.глава-216",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 216",
+      "heading": "Глава 216",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 216,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чэнь Пинъань вспоминает, как Линь Шоуи применил талисман прорыва преград против призрачной ловушки. Он также приготовил «Светильник чистого ян», чтобы находить путь сквозь подобные преграды.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00040",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.глава-216",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 216",
+      "heading": "Глава 216",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 216,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00041",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00042",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Механика: [Боги гор и вод](../concepts/mountain-and-river-gods.md) · [Путь культиваторов ци](../cultivation/qi-refinement.md)\n",
+      "links": [
+        {
+          "label": "Боги гор и вод",
+          "target": "../concepts/mountain-and-river-gods.md",
+          "target_entity_id": "concept.mountain-and-river-gods",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Путь культиваторов ци",
+          "target": "../cultivation/qi-refinement.md",
+          "target_entity_id": "cult.qi-refinement",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.barrier-breaking-talisman/content/00043",
+      "subject": "art.barrier-breaking-talisman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Госпожа Чу](../characters/lady-chu.md) · [Тесак «Благой знак»](xiangfu-blade.md)\n",
+      "links": [
+        {
+          "label": "Госпожа Чу",
+          "target": "../characters/lady-chu.md",
+          "target_entity_id": "char.lady-chu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Тесак «Благой знак»",
+          "target": "xiangfu-blade.md",
+          "target_entity_id": "art.xiangfu-blade",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

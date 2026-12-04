@@ -1,0 +1,799 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.heavenly-world",
+  "source_path": "wiki/locations/heavenly-world.md",
+  "source_sha256": "fa828d3d5ab6cf06cb021492455ade712986b0c355d77f7f01e6244697a55446",
+  "statements": [
+    {
+      "record_id": "loc.heavenly-world/frontmatter/0001",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.heavenly-world",
+        "type": "location",
+        "zh": "青冥天下",
+        "zh_aliases": [
+          "青冥"
+        ],
+        "pinyin": "Qingming Tianxia",
+        "palladius": "Цинмин тянься",
+        "ru": "Лазурная Поднебесная",
+        "ru_aliases": [
+          "Лазурный мир"
+        ],
+        "first_chapter": 108,
+        "tags": [
+          "мир",
+          "даосизм",
+          "столица-белого-нефрита"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.heavenly-world\ntype: location\nzh: 青冥天下\nzh_aliases: [\"青冥\"]\npinyin: Qingming Tianxia\npalladius: Цинмин тянься\nru: Лазурная Поднебесная\nru_aliases: [\"Лазурный мир\"]\nfirst_chapter: 108\ntags: [\"мир\", \"даосизм\", \"столица-белого-нефрита\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/heavenly-world.md",
+        "sha256": "fa828d3d5ab6cf06cb021492455ade712986b0c355d77f7f01e6244697a55446"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/id",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.heavenly-world",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.heavenly-world\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/type",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/zh",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "青冥天下",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"青冥天下\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/zh-aliases",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "青冥"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"青冥\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/pinyin",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qingming Tianxia",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qingming Tianxia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/palladius",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цинмин тянься",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цинмин тянься\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/ru",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Лазурная Поднебесная",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Лазурная Поднебесная\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/ru-aliases",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Лазурный мир"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Лазурный мир\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/first-chapter",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 108,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 108",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/attribute/tags",
+      "subject": "loc.heavenly-world",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "мир",
+        "даосизм",
+        "столица-белого-нефрита"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"мир\", \"даосизм\", \"столица-белого-нефрита\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00011",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00012",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.лазурная-поднебесная",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Лазурная Поднебесная (青冥天下)",
+      "heading": "Лазурная Поднебесная (青冥天下)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Лазурная Поднебесная (青冥天下)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00013",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.лазурная-поднебесная",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лазурная Поднебесная (青冥天下)",
+      "heading": "Лазурная Поднебесная (青冥天下)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00014",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.лазурная-поднебесная",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Лазурная Поднебесная (青冥天下)",
+      "heading": "Лазурная Поднебесная (青冥天下)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00015",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.лазурная-поднебесная",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лазурная Поднебесная (青冥天下)",
+      "heading": "Лазурная Поднебесная (青冥天下)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00016",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.лазурная-поднебесная",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Лазурная Поднебесная (青冥天下)",
+      "heading": "Лазурная Поднебесная (青冥天下)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 青冥天下 (*Qīngmíng tiānxià*) |\n| **Тип** | Мир даосской ветви |\n| **Столица** | [Столица Белого Нефрита](white-jade-capital.md) |\n",
+      "links": [
+        {
+          "label": "Столица Белого Нефрита",
+          "target": "white-jade-capital.md",
+          "target_entity_id": "loc.white-jade-capital",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00017",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.лазурная-поднебесная",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лазурная Поднебесная (青冥天下)",
+      "heading": "Лазурная Поднебесная (青冥天下)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00018",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00019",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `青冥天下` — **Лазурная Поднебесная**. `青冥` — «лазурная даль/бездна неба», а не «синий туман».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00020",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Столица:** `白玉京` — **Столица Белого Нефрита** (не «Белая Нефритовая Столица»).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00021",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00022",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00023",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00024",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мир [даосской ветви](../cultivation/daoism.md) трёх учений. Здесь правят не императоры, а Владыки Учения, и главная его твердыня — **[Столица Белого Нефрита](white-jade-capital.md)`白玉京`**: город-башня, которую даосские мудрецы не расширяют вширь, а **надстраивают вверх**, слой за слоем.\n",
+      "links": [
+        {
+          "label": "даосской ветви",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Столица Белого Нефрита",
+          "target": "white-jade-capital.md",
+          "target_entity_id": "loc.white-jade-capital",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00025",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00026",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Именно оттуда приходит [Лу Чэнь](../characters/lu-chen.md) — третий ученик Патриарха Дао.\n",
+      "links": [
+        {
+          "label": "Лу Чэнь",
+          "target": "../characters/lu-chen.md",
+          "target_entity_id": "char.lu-chen",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00027",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00028",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.чем-отличается-от-необъятного-света",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чем отличается от Необъятного Света",
+      "heading": "Чем отличается от Необъятного Света",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Чем отличается от Необъятного Света\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00029",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.чем-отличается-от-необъятного-света",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чем отличается от Необъятного Света",
+      "heading": "Чем отличается от Необъятного Света",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00030",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.чем-отличается-от-необъятного-света",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Чем отличается от Необъятного Света",
+      "heading": "Чем отличается от Необъятного Света",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| | [Поднебесная Необъятного Света](majestic-world.md) | Лазурная Поднебесная |\n| :--- | :--- | :--- |\n| Власть | Империи и академии | Владыки Учения |\n| Цель | Порядок, экзамены, законы | Восхождение, «высота» Дао |\n| Время | Линейное, историческое | Почти отсутствует |\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00031",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.чем-отличается-от-необъятного-света",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чем отличается от Необъятного Света",
+      "heading": "Чем отличается от Необъятного Света",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00032",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00033",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00034",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Даосские термины в этом мире **не объяснять в тексте** — они должны быть уже объяснены в вики. В репликах даосов допустим более высокий регистр, чем у конфуцианцев: они говорят притчами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00035",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00036",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00037",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Даосизм и Столица Белого Нефрита](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм и Столица Белого Нефрита",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.heavenly-world/content/00038",
+      "subject": "loc.heavenly-world",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Столица Белого Нефрита](white-jade-capital.md) · [Поднебесная Необъятного Света](majestic-world.md) · [Небеса за пределами Небес](heavens-beyond.md)\n",
+      "links": [
+        {
+          "label": "Столица Белого Нефрита",
+          "target": "white-jade-capital.md",
+          "target_entity_id": "loc.white-jade-capital",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Небеса за пределами Небес",
+          "target": "heavens-beyond.md",
+          "target_entity_id": "loc.heavens-beyond",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

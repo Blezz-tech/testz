@@ -1,0 +1,843 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.middle-earth-continent",
+  "source_path": "wiki/locations/middle-earth-continent.md",
+  "source_sha256": "0dab3501bdae28f4a94814f9484bb5620140ba2ddaab57d5da440c81b82a3e92",
+  "statements": [
+    {
+      "record_id": "loc.middle-earth-continent/frontmatter/0001",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.middle-earth-continent",
+        "type": "location",
+        "zh": "中土神洲",
+        "zh_aliases": [
+          "中土"
+        ],
+        "pinyin": "Zhongtu Shenzhou",
+        "palladius": "Чжунту шэньчжоу",
+        "ru": "Срединный Божественный материк",
+        "ru_aliases": [
+          "Срединный материк",
+          "Срединная земля"
+        ],
+        "first_chapter": 127,
+        "tags": [
+          "материк",
+          "центр",
+          "конфуцианство",
+          "империи"
+        ],
+        "parent_location": "loc.majestic-world"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.middle-earth-continent\ntype: location\nzh: 中土神洲\nzh_aliases: [\"中土\"]\npinyin: Zhongtu Shenzhou\npalladius: Чжунту шэньчжоу\nru: Срединный Божественный материк\nru_aliases: [\"Срединный материк\", \"Срединная земля\"]\nfirst_chapter: 127\ntags: [\"материк\", \"центр\", \"конфуцианство\", \"империи\"]\nparent_location: loc.majestic-world\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/middle-earth-continent.md",
+        "sha256": "0dab3501bdae28f4a94814f9484bb5620140ba2ddaab57d5da440c81b82a3e92"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/id",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.middle-earth-continent",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.middle-earth-continent\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/type",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/zh",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "中土神洲",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"中土神洲\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/zh-aliases",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "中土"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"中土\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/pinyin",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhongtu Shenzhou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhongtu Shenzhou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/palladius",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжунту шэньчжоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжунту шэньчжоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/ru",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Срединный Божественный материк",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Срединный Божественный материк\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/ru-aliases",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Срединный материк",
+        "Срединная земля"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Срединный материк\", \"Срединная земля\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/first-chapter",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 127,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 127",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/tags",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "материк",
+        "центр",
+        "конфуцианство",
+        "империи"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"материк\", \"центр\", \"конфуцианство\", \"империи\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/attribute/parent-location",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.majestic-world",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.majestic-world\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00012",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00013",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.срединный-божественный-материк",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Срединный Божественный материк (中土神洲)",
+      "heading": "Срединный Божественный материк (中土神洲)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Срединный Божественный материк (中土神洲)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00014",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.срединный-божественный-материк",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Срединный Божественный материк (中土神洲)",
+      "heading": "Срединный Божественный материк (中土神洲)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00015",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.срединный-божественный-материк",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Срединный Божественный материк (中土神洲)",
+      "heading": "Срединный Божественный материк (中土神洲)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00016",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.срединный-божественный-материк",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Срединный Божественный материк (中土神洲)",
+      "heading": "Срединный Божественный материк (中土神洲)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00017",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.срединный-божественный-материк",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Срединный Божественный материк (中土神洲)",
+      "heading": "Срединный Божественный материк (中土神洲)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 中土神洲 (*Zhōngtǔ shénzhōu*) |\n| **Тип** | Материк |\n| **Роль** | Политический и культурный центр Необъятного Света |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00018",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.срединный-божественный-материк",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Срединный Божественный материк (中土神洲)",
+      "heading": "Срединный Божественный материк (中土神洲)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00019",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00020",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `中土神洲` — **Срединный Божественный материк**; кратко — **Срединный материк**. `神洲` — «божественный материк», не «земля богов».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00021",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Не путать** с `中土` как «Срединным государством» (Китаем) — здесь это географическое название.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00022",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00023",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00024",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00025",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Самый влиятельный материк [Поднебесная Необъятного Света](majestic-world.md) — его называют «светящейся жемчужиной» мира. Здесь стоят несколько великих империй, здесь находятся главные конфуцианские академии и здесь решается, каким будет порядок всего мира.\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00026",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00027",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Для героя, выросшего в крошечном грот-небесах на задворках [Восточного материка Драгоценного Сосуда](eastern-treasured-vial-continent.md), Срединный материк — это «настоящий мир», куда его не пускают.\n",
+      "links": [
+        {
+          "label": "Восточного материка Драгоценного Сосуда",
+          "target": "eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00028",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00029",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.кто-там",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто там",
+      "heading": "Кто там",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто там\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00030",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.кто-там",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто там",
+      "heading": "Кто там",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00031",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.кто-там",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Кто там",
+      "heading": "Кто там",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Имперские дворы**, для которых войны на окраинах — шахматная партия.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00032",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.кто-там",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Кто там",
+      "heading": "Кто там",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Конфуцианские академии** — не только [Академия Горного Обрыва](../factions/mountain-cliff-academy.md), но целая сеть из семидесяти двух.\n",
+      "links": [
+        {
+          "label": "Академия Горного Обрыва",
+          "target": "../factions/mountain-cliff-academy.md",
+          "target_entity_id": "fac.mountain-cliff-academy",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00033",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.кто-там",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Кто там",
+      "heading": "Кто там",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Святой Словесности** и его ученики — линия, вокруг которой держится вся конфуцианская ветвь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00034",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.кто-там",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто там",
+      "heading": "Кто там",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00035",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00036",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00037",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Речь уроженцев Срединного материка должна звучать **чуть более «столично»**: правильные обороты, книжные цитаты, вежливые формулы. Не делать её вычурной — но и не смешивать с грубоватой речью окраин.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00038",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00039",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00040",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Поднебесная Необъятного Света](majestic-world.md) · [Восточный материк Драгоценного Сосуда](eastern-treasured-vial-continent.md)\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Восточный материк Драгоценного Сосуда",
+          "target": "eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.middle-earth-continent/content/00041",
+      "subject": "loc.middle-earth-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Конфуцианство и Храм Культуры](../cultivation/confucianism.md) · [Святой Словесности](../characters/scholarly-sage.md)\n",
+      "links": [
+        {
+          "label": "Конфуцианство и Храм Культуры",
+          "target": "../cultivation/confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Святой Словесности",
+          "target": "../characters/scholarly-sage.md",
+          "target_entity_id": "char.scholarly-sage",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

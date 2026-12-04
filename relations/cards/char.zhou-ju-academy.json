@@ -1,0 +1,611 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.zhou-ju-academy",
+  "source_path": "wiki/characters/zhou-ju-academy.md",
+  "source_sha256": "07f52a37fbcc92b74ddd6d08d0055eea8462dbe5e9937b282e3a88cac2164bef",
+  "statements": [
+    {
+      "record_id": "char.zhou-ju-academy/frontmatter/0001",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.zhou-ju-academy",
+        "type": "character",
+        "zh": "周矩",
+        "zh_aliases": [
+          "周巨然"
+        ],
+        "pinyin": "Zhou Ju",
+        "palladius": "Чжоу Цзюй",
+        "ru": "Чжоу Цзюй",
+        "ru_aliases": [
+          "Чжоу Цзюйжань"
+        ],
+        "gender": "male",
+        "first_chapter": 247,
+        "tags": [
+          "главы-245-247"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.zhou-ju-academy\"\ntype: \"character\"\nzh: \"周矩\"\nzh_aliases: [\"周巨然\"]\npinyin: \"Zhou Ju\"\npalladius: \"Чжоу Цзюй\"\nru: \"Чжоу Цзюй\"\nru_aliases: [\"Чжоу Цзюйжань\"]\ngender: \"male\"\nfirst_chapter: 247\ntags: [\"главы-245-247\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/zhou-ju-academy.md",
+        "sha256": "07f52a37fbcc92b74ddd6d08d0055eea8462dbe5e9937b282e3a88cac2164bef"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/id",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.zhou-ju-academy",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.zhou-ju-academy\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/type",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/zh",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "周矩",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"周矩\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/zh-aliases",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "周巨然"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"周巨然\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/pinyin",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhou Ju",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhou Ju\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/palladius",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжоу Цзюй",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжоу Цзюй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/ru",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чжоу Цзюй",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чжоу Цзюй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/ru-aliases",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Чжоу Цзюйжань"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Чжоу Цзюйжань\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/gender",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/first-chapter",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 247,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 247",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/attribute/tags",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-245-247"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-245-247\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00012",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00013",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.чжоу-цзюй",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чжоу Цзюй (周矩)",
+      "heading": "Чжоу Цзюй (周矩)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чжоу Цзюй (周矩)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00014",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.чжоу-цзюй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжоу Цзюй (周矩)",
+      "heading": "Чжоу Цзюй (周矩)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00015",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.чжоу-цзюй",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чжоу Цзюй (周矩)",
+      "heading": "Чжоу Цзюй (周矩)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00016",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.чжоу-цзюй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжоу Цзюй (周矩)",
+      "heading": "Чжоу Цзюй (周矩)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00017",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00018",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00019",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Чжоу Цзюй** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00020",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00021",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00022",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00023",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Молодой мудрец Академии Созерцания Озера, один из личных учеников её святого. В двадцать лет получил звание благородного мужа; по словам жены Сун Фэншаня, он вспыльчив и также известен как Чжоу Цзюйжань. В усадьбе он ищет Хань Юаньшаня, чтобы доставить в академию, а после вызова снимает нефритовую подвеску и убивает демонического главу Доу Яна. На выходе он пристально смотрит на Чэнь Пинъаня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00024",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00025",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00026",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00027",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Академия Созерцания Озера](../factions/lake-view-academy.md) · [Доу Ян](dou-yang.md)\n",
+      "links": [
+        {
+          "label": "Академия Созерцания Озера",
+          "target": "../factions/lake-view-academy.md",
+          "target_entity_id": "fac.lake-view-academy",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Доу Ян",
+          "target": "dou-yang.md",
+          "target_entity_id": "char.dou-yang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00028",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00029",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.глава-248",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 248",
+      "heading": "Глава 248",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 248,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 248\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00030",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.глава-248",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 248",
+      "heading": "Глава 248",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 248,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.zhou-ju-academy/content/00031",
+      "subject": "char.zhou-ju-academy",
+      "predicate": "wiki.content.глава-248",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 248",
+      "heading": "Глава 248",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 248,
+        "chapter_to": 248,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Его учитель, святой Академии Созерцания Озера, велит ему вернуться и передаёт дело Хань Юаньшаня другим. Чжоу Цзюй обладает даром видеть внутренний облик практиков: в Чэнь Пинъане он видит книжный дух и множество крошечных фигур, отражающих привычки и мысли юноши. Учитель предостерегает его не раскрывать увиденного.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

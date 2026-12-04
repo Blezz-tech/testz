@@ -1,0 +1,961 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.scholar-liu",
+  "source_path": "wiki/characters/scholar-liu.md",
+  "source_sha256": "569c6785e3add12e9a41010782b50763034e5bb0f091ed8f57d035030db44b01",
+  "statements": [
+    {
+      "record_id": "char.scholar-liu/frontmatter/0001",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.scholar-liu",
+        "type": "character",
+        "zh": "刘臻",
+        "zh_aliases": [
+          "刘兄",
+          "刘姓书生"
+        ],
+        "pinyin": "Liu Zhen",
+        "palladius": "Лю Чжэнь",
+        "ru": "Лю Чжэнь",
+        "ru_aliases": [
+          "книжник Лю",
+          "брат Лю"
+        ],
+        "gender": "male",
+        "first_chapter": 214,
+        "tags": [
+          "книжник",
+          "путешествие",
+          "царство-цветных-одежд"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.scholar-liu\ntype: character\nzh: 刘臻\nzh_aliases: [\"刘兄\", \"刘姓书生\"]\npinyin: Liu Zhen\npalladius: Лю Чжэнь\nru: Лю Чжэнь\nru_aliases: [\"книжник Лю\", \"брат Лю\"]\ngender: male\nfirst_chapter: 214\ntags: [\"книжник\", \"путешествие\", \"царство-цветных-одежд\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/scholar-liu.md",
+        "sha256": "569c6785e3add12e9a41010782b50763034e5bb0f091ed8f57d035030db44b01"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/id",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.scholar-liu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.scholar-liu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/type",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/zh",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "刘臻",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"刘臻\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/zh-aliases",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "刘兄",
+        "刘姓书生"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"刘兄\", \"刘姓书生\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/pinyin",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Liu Zhen",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Liu Zhen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/palladius",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лю Чжэнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лю Чжэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/ru",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Лю Чжэнь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Лю Чжэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/ru-aliases",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "книжник Лю",
+        "брат Лю"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"книжник Лю\", \"брат Лю\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/gender",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/first-chapter",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 214,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 214",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/attribute/tags",
+      "subject": "char.scholar-liu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "книжник",
+        "путешествие",
+        "царство-цветных-одежд"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"книжник\", \"путешествие\", \"царство-цветных-одежд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00012",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00013",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.лю-чжэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Лю Чжэнь (刘臻)",
+      "heading": "Лю Чжэнь (刘臻)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Лю Чжэнь (刘臻)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00014",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.лю-чжэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лю Чжэнь (刘臻)",
+      "heading": "Лю Чжэнь (刘臻)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00015",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.лю-чжэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Лю Чжэнь (刘臻)",
+      "heading": "Лю Чжэнь (刘臻)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00016",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.лю-чжэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лю Чжэнь (刘臻)",
+      "heading": "Лю Чжэнь (刘臻)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00017",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00018",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00019",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Лю Чжэнь**; в главе 214 известна только фамилия, а полное имя он произносит в главе 215. До этого — **книжник Лю** или **брат Лю**. Не путать с Лю Бацяо и Лю Сяньяном.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00020",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00021",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 214\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00022",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00023",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Путешествует с [книжником Чу](scholar-chu.md) в Царстве Цветных Одежд. Говорит Чэнь Пинъаню, что они собирались ночевать на склоне, но были застигнуты ливнем и ищут усадьбу. У двух молодых книжников книжные короба, факел и зонт; один укрывает зонтом ослабевшего даоса.\n",
+      "links": [
+        {
+          "label": "книжником Чу",
+          "target": "scholar-chu.md",
+          "target_entity_id": "char.scholar-chu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00024",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00025",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На пороге усадьбы внезапное появление старухи пугает путников. Дальнейшие сведения о спутниках раскрываются позднее и не относятся к этой встрече.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00026",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-214",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 214",
+      "heading": "Глава 214",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 214,
+        "chapter_to": 214,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00027",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-215",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 215",
+      "heading": "Глава 215",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 215,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 215\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00028",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-215",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 215",
+      "heading": "Глава 215",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 215,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00029",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-215",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 215",
+      "heading": "Глава 215",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 215,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Убоявшись старухи, Лю читает в комнате книги мудрецов, а потом идёт со спутником выпить. Захмелев, он разбивает чашку для петушиного боя и называет себя Лю Чжэнем; Чу уводит его обратно.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00030",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-215",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 215",
+      "heading": "Глава 215",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 215,
+        "chapter_to": 215,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00031",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-220-расхождение-имени",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 220: расхождение имени",
+      "heading": "Глава 220: расхождение имени",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 220,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 220: расхождение имени\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00032",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-220-расхождение-имени",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 220: расхождение имени",
+      "heading": "Глава 220: расхождение имени",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": 220,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00033",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-220-расхождение-имени",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 220: расхождение имени",
+      "heading": "Глава 220: расхождение имени",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": 220,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Книжник назван **Лю Гаохуа** (`刘高华`), тогда как в главе 215 тот же спутник Чу назван Лю Чжэнем (`刘臻`). Объяснения расхождения в этих главах нет: сохранять форму конкретного оригинала, не заменяя её молча. Он сын правителя префектуры Румян; помогает Чэнь Пинъаню достать официальную карту.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00034",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-220-расхождение-имени",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 220: расхождение имени",
+      "heading": "Глава 220: расхождение имени",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 220,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00035",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-221-223",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 221–223",
+      "heading": "Главы 221–223",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 221,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 221–223\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00036",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-221-223",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 221–223",
+      "heading": "Главы 221–223",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 221,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00037",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-221-223",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 221–223",
+      "heading": "Главы 221–223",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 221,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "В оригинале глав 221 и 223 он последовательно назван Лю Гаохуа. В заключительной сцене главы 222 дважды стоит Сюй Гаохуа (`徐高华`), однако тот же участник вновь назван Лю Гаохуа в этой и следующей главах; в переводе сохранена форма Лю. Он представляет троих путешественников отцу и вместе с ними смотрит представление бумажных красавиц.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00038",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-221-223",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 221–223",
+      "heading": "Главы 221–223",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 221,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00039",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 224–226\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00040",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00041",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На празднике наблюдает за партией в го. Вопреки собственному неодобрению помогает старшей сестре встречаться с книжником Лю и обещает поддержать её. Услышав о крови на статуе в храме городского бога, предупреждает друзей и сообщает о грядущих ограничениях на въезд и выезд.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00042",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00043",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 230–231\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00044",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00045",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Советник Сун пытается вывезти Лю Гаохуа и старшую сестру из города. Юноша не желает бросать родителей и младшую сестру, но уступает. За воротами их встречает Лю Чичэн, убеждающий вернуться.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00046",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.главы-230-231",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 230–231",
+      "heading": "Главы 230–231",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 231,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00047",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 235\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00048",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.scholar-liu/content/00049",
+      "subject": "char.scholar-liu",
+      "predicate": "wiki.content.глава-235",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 235",
+      "heading": "Глава 235",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 235,
+        "chapter_to": 235,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Пережив бедствие, Лю Гаохуа начинает настойчиво спрашивать отца об учении и управлении. Он провожает друзей и узнаёт, что отец не столь дурного мнения о нём, как ему казалось.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

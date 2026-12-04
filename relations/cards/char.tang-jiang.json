@@ -1,0 +1,1183 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.tang-jiang",
+  "source_path": "wiki/characters/tang-jiang.md",
+  "source_sha256": "578527ef9e758291ec1d7a6eee12096983c20cedcf7936b159aa851d675adead",
+  "statements": [
+    {
+      "record_id": "char.tang-jiang/frontmatter/0001",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.tang-jiang",
+        "type": "character",
+        "zh": "唐疆",
+        "zh_aliases": [
+          "黄老道人",
+          "文豪"
+        ],
+        "pinyin": "Tang Jiang",
+        "palladius": "Тан Цзян",
+        "ru": "Тан Цзян",
+        "ru_aliases": [
+          "старец-даос Хуан",
+          "великолипкий литератор"
+        ],
+        "gender": "male",
+        "first_chapter": 141,
+        "needs_endnote": false,
+        "tags": [
+          "разведчик",
+          "литератор",
+          "жёлтый-двор",
+          "великая-ли"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.tang-jiang\ntype: character\nzh: 唐疆\nzh_aliases: [\"黄老道人\", \"文豪\"]\npinyin: Tang Jiang\npalladius: Тан Цзян\nru: Тан Цзян\nru_aliases: [\"старец-даос Хуан\", \"великолипкий литератор\"]\ngender: male\nfirst_chapter: 141\nneeds_endnote: false\ntags: [\"разведчик\", \"литератор\", \"жёлтый-двор\", \"великая-ли\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/tang-jiang.md",
+        "sha256": "578527ef9e758291ec1d7a6eee12096983c20cedcf7936b159aa851d675adead"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/id",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.tang-jiang",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.tang-jiang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/type",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/zh",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "唐疆",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"唐疆\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/zh-aliases",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "黄老道人",
+        "文豪"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"黄老道人\", \"文豪\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/pinyin",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Tang Jiang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Tang Jiang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/palladius",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Тан Цзян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Тан Цзян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/ru",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Тан Цзян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Тан Цзян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/ru-aliases",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "старец-даос Хуан",
+        "великолипкий литератор"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"старец-даос Хуан\", \"великолипкий литератор\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/gender",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/first-chapter",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 141,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 141",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/needs-endnote",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": false,
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: false",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/attribute/tags",
+      "subject": "char.tang-jiang",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "разведчик",
+        "литератор",
+        "жёлтый-двор",
+        "великая-ли"
+      ],
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"разведчик\", \"литератор\", \"жёлтый-двор\", \"великая-ли\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00013",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00014",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Персонажи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00015",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00016",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[[Индекс персонажей]] ← [README](../README.md) · [INDEX](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "README",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "INDEX",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00017",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00018",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Тан Цзян (唐疆)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00019",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00020",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| | |\n| --- | --- |\n| Идентификатор | `char.tang-jiang` |\n| Категория | character |\n| Имя | 唐疆 → Тан Цзян |\n| Род | — |\n| Пол | мужской |\n| Облик | средних лет, «книжный, с тихим и безмятежным осанком»; после разоблачения — без всякой подобострастности |\n| Возраст | прожил в Жёлтом Дворе «не один десяток лет» |\n| Родители | — |\n| Родня | сын (при дворе Жёлтого Двора), внук (стал практиком) |\n| Дети | сын, внук |\n| Место жительства | двор в горах области Хэ (Жёлтый Двор) |\n| Место смерти | — |\n| Первое появление | гл. 141 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00021",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.персонажи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Персонажи",
+      "heading": "Персонажи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00022",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00023",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00024",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 唐疆 → **Тан Цзян**; 黄老道人 → **старец-даос Хуан** (псевдоним, не фамилия).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00025",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 绿竹亭丙等死士 → **смертник третьего разряда Беседки Зелёного Бамбука**; 绿竹亭 → Беседка Зелёного Бамбука (устоявшееся, гл. 131).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00026",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- 文豪 → «литератор» / «великолипкий литератор»; 言官 → «цензор» (шестьдесят... шестого разряда).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00027",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- В обращении к наставнику державы — «эта милость» / «государственный наставник»; сам про себя — по имени.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00028",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00029",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00030",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00031",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Знаменитый литератор севера [Жёлтого Двора](../factions/yellow-court-nation.md) и одновременно — агент-смертник [Беседки Зелёного Бамбука](../factions/green-bamboo-pavilion.md) Великой Ли, «третьего разряда» в тайных ведомостях. Подсадная личность с глубоким прикрытием: когда-то — бедный бакалавр, сорвавшийся в реку; при поддержке [водяного бога Реки Ханьши](../locations/hanshi-river.md) служил цензором шестого разряда, затем «ушёл в отставку», построил двор в горах области Хэ и за двадцать с лишним лет стал «духовным главой» литературного круга севера — писал панегирики богу (больше двадцати стихов о Реке Ханьши), созывал поэтические собрания на реке. Сын поднялся при дворе, внук стал практиком — глубоко копать никто не решается.\n",
+      "links": [
+        {
+          "label": "Жёлтого Двора",
+          "target": "../factions/yellow-court-nation.md",
+          "target_entity_id": "fac.yellow-court-nation",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Беседки Зелёного Бамбука",
+          "target": "../factions/green-bamboo-pavilion.md",
+          "target_entity_id": "fac.green-bamboo-pavilion",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "водяного бога Реки Ханьши",
+          "target": "../locations/hanshi-river.md",
+          "target_entity_id": "loc.hanshi-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00032",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00033",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "После приезда [наставника державы Великой Ли](cui-chan.md) сохраняет спокойствие и достоинство: ест, пока другие в ужасе; получает приказ оставаться под прикрытием и забрать со стола «золотонефритовый нектар»; в финале гл. 144 — патриотическая речь, что Великая Ли ему ничего не должна.\n",
+      "links": [
+        {
+          "label": "наставника державы Великой Ли",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00034",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00035",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр ты/вы\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00036",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00037",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- СPOILERS GATE: только факты, открытые на главу 144 включительно -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00038",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00039",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Наставник державы Великой Ли (Цуй Чань)** — хозяин, разгадавший легенду; Тан Цзян — его подчинённый по службе.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00040",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Водяной бог Реки Ханьши** — «покровитель» по легенде; на деле — объект наблюдения.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00041",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Советник Суй Бинь** — собеседник на пирах; раскрытие Тан Цзяна присутствует при всех.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00042",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00043",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- /SPOILERS GATE -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00044",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Отношения и регистр ты/вы",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00045",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "### Хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00046",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00047",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- СPOILERS GATE: не позднее главы 144 -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00048",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00049",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 141 — безымянный «литератор, в чести у двора и у народа» на пиру во дворце Великой Воды.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00050",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 142–143 — молчит среди гостей; в гл. 143 наставник державы называет его имя и разоблачает как агента Беседки Зелёного Бамбука.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00051",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Гл. 144 — открыт как Тан Цзян; получает приказ не выдавать себя и унести «нектар»; уходит с пира.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00052",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00053",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "<!-- /SPOILERS GATE -->\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00054",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр ты/вы",
+      "heading": "Хронология",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00055",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00056",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00057",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Беседка Зелёного Бамбука](../factions/green-bamboo-pavilion.md) — настоящая служба.\n",
+      "links": [
+        {
+          "label": "Беседка Зелёного Бамбука",
+          "target": "../factions/green-bamboo-pavilion.md",
+          "target_entity_id": "fac.green-bamboo-pavilion",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00058",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Наставник державы (Цуй Чань)](cui-chan.md) — его разоблачитель и начальник по факту.\n",
+      "links": [
+        {
+          "label": "Наставник державы (Цуй Чань)",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.tang-jiang/content/00059",
+      "subject": "char.tang-jiang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Река Ханьши](../locations/hanshi-river.md) — предмет легенды и служебного прикрытия.\n",
+      "links": [
+        {
+          "label": "Река Ханьши",
+          "target": "../locations/hanshi-river.md",
+          "target_entity_id": "loc.hanshi-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

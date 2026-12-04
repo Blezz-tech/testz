@@ -1,0 +1,478 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "faction.green-prayers-sect",
+  "source_path": "wiki/factions/green-prayers-sect.md",
+  "source_sha256": "84158a5f39e3a074bb3795fc632aa848f20aa53f88f00d5353ac2a88afce24a1",
+  "statements": [
+    {
+      "record_id": "faction.green-prayers-sect/frontmatter/0001",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "faction.green-prayers-sect",
+        "type": "faction",
+        "zh": "青词宗",
+        "zh_aliases": [],
+        "pinyin": "Qingci Zong",
+        "palladius": "Цинцы цзун",
+        "ru": "Секта Зелёных Молитв",
+        "ru_aliases": [],
+        "first_chapter": 211,
+        "tags": [
+          "даосизм",
+          "цзюйлу",
+          "гора-дракона-и-тигра"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: faction.green-prayers-sect\ntype: faction\nzh: 青词宗\nzh_aliases: []\npinyin: Qingci Zong\npalladius: Цинцы цзун\nru: Секта Зелёных Молитв\nru_aliases: []\nfirst_chapter: 211\ntags: [\"даосизм\", \"цзюйлу\", \"гора-дракона-и-тигра\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/green-prayers-sect.md",
+        "sha256": "84158a5f39e3a074bb3795fc632aa848f20aa53f88f00d5353ac2a88afce24a1"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/id",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "faction.green-prayers-sect",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"faction.green-prayers-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/type",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/zh",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "青词宗",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"青词宗\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/zh-aliases",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/pinyin",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qingci Zong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qingci Zong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/palladius",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цинцы цзун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цинцы цзун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/ru",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Секта Зелёных Молитв",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Секта Зелёных Молитв\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/ru-aliases",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/first-chapter",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 211,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 211",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/attribute/tags",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даосизм",
+        "цзюйлу",
+        "гора-дракона-и-тигра"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даосизм\", \"цзюйлу\", \"гора-дракона-и-тигра\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00011",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00012",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.секта-зеленых-молитв",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Секта Зелёных Молитв (青词宗)",
+      "heading": "Секта Зелёных Молитв (青词宗)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Секта Зелёных Молитв (青词宗)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00013",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.секта-зеленых-молитв",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Зелёных Молитв (青词宗)",
+      "heading": "Секта Зелёных Молитв (青词宗)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00014",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.секта-зеленых-молитв",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Секта Зелёных Молитв (青词宗)",
+      "heading": "Секта Зелёных Молитв (青词宗)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Организации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Организации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00015",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.секта-зеленых-молитв",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Зелёных Молитв (青词宗)",
+      "heading": "Секта Зелёных Молитв (青词宗)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00016",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00017",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00018",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Секта Зелёных Молитв** — название даосской секты; не смешивать с Сектой Осенних Вод.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00019",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00020",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 211\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00021",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00022",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Молодой даос, представившийся как Чжан Шань, называет её дочерней сектой [Горы Дракона и Тигра](../locations/dragon-tiger-mountain.md) на Цзюйлу. Он заявляет, что происходит из боковой ветви рода Чжан, но пока не внесён в даосские списки секты.\n",
+      "links": [
+        {
+          "label": "Горы Дракона и Тигра",
+          "target": "../locations/dragon-tiger-mountain.md",
+          "target_entity_id": "loc.dragon-tiger-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00023",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.green-prayers-sect/content/00024",
+      "subject": "faction.green-prayers-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Слова даоса — его собственное представление о происхождении и положении. В этой главе секта названа лишь в связи с ним; дополнительных сведений о её устройстве текст не даёт.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

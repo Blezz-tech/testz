@@ -1,0 +1,524 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "idiom.suisui-pingan",
+  "source_path": "wiki/idioms/suisui-pingan.md",
+  "source_sha256": "65f5667c09538fa10f2a6ecc4bde76c5b324aa09bdda942454f5b2e2085d16b6",
+  "statements": [
+    {
+      "record_id": "idiom.suisui-pingan/frontmatter/0001",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "idiom.suisui-pingan",
+        "type": "idiom",
+        "zh": "岁岁平安",
+        "zh_aliases": [
+          "碎碎平安",
+          "平平安安"
+        ],
+        "pinyin": "Suisui ping'an",
+        "ru": "Из года в год — мир да покой / Осколки — к миру и покою",
+        "subtype": "pun",
+        "needs_endnote": true,
+        "first_chapter": 1,
+        "tags": [
+          "каламбур",
+          "имя-героя",
+          "фарфор",
+          "сквозной-мотив"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: idiom.suisui-pingan\ntype: idiom\nzh: 岁岁平安\nzh_aliases: [\"碎碎平安\", \"平平安安\"]\npinyin: Suisui ping'an\nru: Из года в год — мир да покой / Осколки — к миру и покою\nsubtype: pun\nneeds_endnote: true\nfirst_chapter: 1\ntags: [\"каламбур\", \"имя-героя\", \"фарфор\", \"сквозной-мотив\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/idioms/suisui-pingan.md",
+        "sha256": "65f5667c09538fa10f2a6ecc4bde76c5b324aa09bdda942454f5b2e2085d16b6"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/id",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "idiom.suisui-pingan",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"idiom.suisui-pingan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/type",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "idiom",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"idiom\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/zh",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "岁岁平安",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"岁岁平安\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/zh-aliases",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "碎碎平安",
+        "平平安安"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"碎碎平安\", \"平平安安\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/pinyin",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Suisui ping'an",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Suisui ping'an\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/ru",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Из года в год — мир да покой / Осколки — к миру и покою",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Из года в год — мир да покой / Осколки — к миру и покою\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/subtype",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "pun",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"pun\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/needs-endnote",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/first-chapter",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/attribute/tags",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "каламбур",
+        "имя-героя",
+        "фарфор",
+        "сквозной-мотив"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"каламбур\", \"имя-героя\", \"фарфор\", \"сквозной-мотив\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00011",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00012",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.осколки-к-миру-и-покою",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "heading": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# «Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00013",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.осколки-к-миру-и-покою",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "heading": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00014",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.осколки-к-миру-и-покою",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "heading": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00015",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.осколки-к-миру-и-покою",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "heading": "«Осколки — к миру и покою» (`碎碎平安` / `岁岁平安`)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00016",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.классификация-и-переводческое-решение",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Классификация и переводческое решение",
+      "heading": "Классификация и переводческое решение",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Классификация и переводческое решение\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00017",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.классификация-и-переводческое-решение",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Классификация и переводческое решение",
+      "heading": "Классификация и переводческое решение",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Тип:** ключевой фонетический каламбур романа, связывающий имя [Чэнь Пинъаня](../characters/chen-pingan.md), разбитый [натальный фарфор](../concepts/natal-porcelain.md) и новогоднее благопожелание.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "натальный фарфор",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00018",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.классификация-и-переводческое-решение",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Классификация и переводческое решение",
+      "heading": "Классификация и переводческое решение",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Механика игры слов:** в китайском языке `碎` (*суй* — «разбиваться вдребезги») звучит абсолютно одинаково с `岁` (*суй* — «год жизни, лета»). Поэтому в народе, когда нечаянно бьётся фарфоровая чашка, тут же приговаривают обережную фразу: `碎碎平安` (*«разбилось вдребезги — зато из года в год будет мир и покой [Пинъань]!»*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00019",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.классификация-и-переводческое-решение",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Классификация и переводческое решение",
+      "heading": "Классификация и переводческое решение",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Как переводить в тексте:** обыгрывать двойное звучание прямо в переводе (*«Черепки — к счастью, осколки — к миру да покою, недаром же тебя зовут Пинъань»*) и при первом появлении давать краткую сноску.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00020",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.классификация-и-переводческое-решение",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Классификация и переводческое решение",
+      "heading": "Классификация и переводческое решение",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00021",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.готовый-текст-сноски",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Готовый текст сноски",
+      "heading": "Готовый текст сноски",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Готовый текст сноски\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00022",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.готовый-текст-сноски",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Готовый текст сноски",
+      "heading": "Готовый текст сноски",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> **«Осколки — к миру и покою» (碎碎平安 / 岁岁平安)** — традиционная китайская обережная присказка при разбитой посуде, основанная на омонимии слов *суй* (`碎` — «разбиваться на черепки») и *суй* (`岁` — «год»): разбитый фарфор отводит беду, суля «мир и благополучие (*пинъань*) из года в год», что напрямую обыгрывает имя Чэнь Пинъаня и его разбитый в детстве натальный фарфор.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00023",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.готовый-текст-сноски",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Готовый текст сноски",
+      "heading": "Готовый текст сноски",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00024",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.suisui-pingan/content/00025",
+      "subject": "idiom.suisui-pingan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные статьи: [Чэнь Пинъань](../characters/chen-pingan.md) · [Натальный фарфор](../concepts/natal-porcelain.md) · [Чэнь Му](../characters/chen-mu.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Натальный фарфор",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Му",
+          "target": "../characters/chen-mu.md",
+          "target_entity_id": "char.chen-mu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

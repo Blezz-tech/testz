@@ -1,0 +1,679 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.lotus-world",
+  "source_path": "wiki/locations/lotus-world.md",
+  "source_sha256": "028e4a1be52dea07928ccb8f2f2d6d3891c2322e1137533c8639595d506d339e",
+  "statements": [
+    {
+      "record_id": "loc.lotus-world/frontmatter/0001",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.lotus-world",
+        "type": "location",
+        "zh": "莲花天下",
+        "zh_aliases": [],
+        "pinyin": "Lianhua Tianxia",
+        "palladius": "Ляньхуа тянься",
+        "ru": "Лотосовая Поднебесная",
+        "ru_aliases": [
+          "Лотосовый мир"
+        ],
+        "first_chapter": 430,
+        "tags": [
+          "мир",
+          "буддизм"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.lotus-world\ntype: location\nzh: 莲花天下\nzh_aliases: []\npinyin: Lianhua Tianxia\npalladius: Ляньхуа тянься\nru: Лотосовая Поднебесная\nru_aliases: [\"Лотосовый мир\"]\nfirst_chapter: 430\ntags: [\"мир\", \"буддизм\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/lotus-world.md",
+        "sha256": "028e4a1be52dea07928ccb8f2f2d6d3891c2322e1137533c8639595d506d339e"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/id",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.lotus-world",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.lotus-world\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/type",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/zh",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "莲花天下",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"莲花天下\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/zh-aliases",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/pinyin",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lianhua Tianxia",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lianhua Tianxia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/palladius",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ляньхуа тянься",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ляньхуа тянься\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/ru",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Лотосовая Поднебесная",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Лотосовая Поднебесная\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/ru-aliases",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Лотосовый мир"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Лотосовый мир\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/first-chapter",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 430,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 430",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/attribute/tags",
+      "subject": "loc.lotus-world",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "мир",
+        "буддизм"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"мир\", \"буддизм\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00011",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00012",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.лотосовая-поднебесная",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Лотосовая Поднебесная (莲花天下)",
+      "heading": "Лотосовая Поднебесная (莲花天下)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Лотосовая Поднебесная (莲花天下)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00013",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.лотосовая-поднебесная",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лотосовая Поднебесная (莲花天下)",
+      "heading": "Лотосовая Поднебесная (莲花天下)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00014",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.лотосовая-поднебесная",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Лотосовая Поднебесная (莲花天下)",
+      "heading": "Лотосовая Поднебесная (莲花天下)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00015",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.лотосовая-поднебесная",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лотосовая Поднебесная (莲花天下)",
+      "heading": "Лотосовая Поднебесная (莲花天下)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00016",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.лотосовая-поднебесная",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Лотосовая Поднебесная (莲花天下)",
+      "heading": "Лотосовая Поднебесная (莲花天下)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 莲花天下 (*Liánhuā tiānxià*) |\n| **Тип** | Мир буддийской ветви |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00017",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.лотосовая-поднебесная",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лотосовая Поднебесная (莲花天下)",
+      "heading": "Лотосовая Поднебесная (莲花天下)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00018",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00019",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `莲花天下` — **Лотосовая Поднебесная**. Не путать с [Благословенной землёй Цветка Лотоса](lotus-root-blessed-land.md) (`藕花福地`) — это разные места!\n",
+      "links": [
+        {
+          "label": "Благословенной землёй Цветка Лотоса",
+          "target": "lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00020",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00021",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00022",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00023",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мир [буддийской ветви](../cultivation/buddhism.md) трёх учений — тот, где буддизм не угас, как в Необъятном Свете, а сохранил силу.\n",
+      "links": [
+        {
+          "label": "буддийской ветви",
+          "target": "../cultivation/buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00024",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00025",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> **⚠️ Ловушка.** В русском легко спутать **Лотосовую Поднебесную** (`莲花天下`, мир) и **[Благословенную землю Цветка Лотоса](lotus-root-blessed-land.md)** (`藕花福地`, локация внутри Необъятного Света). Оба названия содержат «лотос», но это разные уровни мироздания. В переводе держать их **разными словами**: «Лотосовая» против «Цветка Лотоса».\n",
+      "links": [
+        {
+          "label": "Благословенную землю Цветка Лотоса",
+          "target": "lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00026",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00027",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00028",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00029",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Буддийская терминология — санскрит в русской транслитерации (нирвана, карма, бодхисаттва), а не китайские кальки там, где в русском уже есть устоявшееся слово. Исключения — там, где автор намеренно играет с китайским термином.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00030",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00031",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00032",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Буддизм](../cultivation/buddhism.md) · [Благословенная земля Цветка Лотоса](lotus-root-blessed-land.md)\n",
+      "links": [
+        {
+          "label": "Буддизм",
+          "target": "../cultivation/buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Благословенная земля Цветка Лотоса",
+          "target": "lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.lotus-world/content/00033",
+      "subject": "loc.lotus-world",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Поднебесная Необъятного Света](majestic-world.md)\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

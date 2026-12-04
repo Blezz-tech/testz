@@ -1,0 +1,868 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "idiom.one-sword-credo",
+  "source_path": "wiki/idioms/one-sword-credo.md",
+  "source_sha256": "cac20c5041657e34f4f7cef2797eafd59190934ff49a89205fa3e0749417a017",
+  "statements": [
+    {
+      "record_id": "idiom.one-sword-credo/frontmatter/0001",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "idiom.one-sword-credo",
+        "type": "idiom",
+        "zh": "唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天",
+        "zh_aliases": [
+          "我陈平安，唯有一剑",
+          "搬山倒海"
+        ],
+        "pinyin": "Wéi yǒu yī jiàn, kě bān shān, dǎo hǎi, jiàng yāo, zhèn mó, chì shén, zhāi xīng, duàn jiāng, cuī chéng, kāi tiān",
+        "ru": "У меня, Чэнь Пинъаня, есть лишь один меч",
+        "subtype": "credo",
+        "needs_endnote": false,
+        "first_chapter": 0,
+        "tags": [
+          "кредо",
+          "меч",
+          "ритм",
+          "аннотация"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: idiom.one-sword-credo\ntype: idiom\nzh: 唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天\nzh_aliases: [\"我陈平安，唯有一剑\", \"搬山倒海\"]\npinyin: Wéi yǒu yī jiàn, kě bān shān, dǎo hǎi, jiàng yāo, zhèn mó, chì shén, zhāi xīng, duàn jiāng, cuī chéng, kāi tiān\nru: У меня, Чэнь Пинъаня, есть лишь один меч\nsubtype: credo\nneeds_endnote: false\nfirst_chapter: 0\ntags: [\"кредо\", \"меч\", \"ритм\", \"аннотация\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/idioms/one-sword-credo.md",
+        "sha256": "cac20c5041657e34f4f7cef2797eafd59190934ff49a89205fa3e0749417a017"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/id",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "idiom.one-sword-credo",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"idiom.one-sword-credo\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/type",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "idiom",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"idiom\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/zh",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/zh-aliases",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "我陈平安，唯有一剑",
+        "搬山倒海"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"我陈平安，唯有一剑\", \"搬山倒海\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/pinyin",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Wéi yǒu yī jiàn, kě bān shān, dǎo hǎi, jiàng yāo, zhèn mó, chì shén, zhāi xīng, duàn jiāng, cuī chéng, kāi tiān",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Wéi yǒu yī jiàn, kě bān shān, dǎo hǎi, jiàng yāo, zhèn mó, chì shén, zhāi xīng, duàn jiāng, cuī chéng, kāi tiān\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/ru",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "У меня, Чэнь Пинъаня, есть лишь один меч",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"У меня, Чэнь Пинъаня, есть лишь один меч\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/subtype",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "credo",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"credo\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/needs-endnote",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": false,
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: false",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/first-chapter",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 0,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 0",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/attribute/tags",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "кредо",
+        "меч",
+        "ритм",
+        "аннотация"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"кредо\", \"меч\", \"ритм\", \"аннотация\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00011",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00012",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.у-меня-чэнь-пинъаня-есть-лишь-один-меч-девятизвенное-кредо",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "heading": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# «У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00013",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.у-меня-чэнь-пинъаня-есть-лишь-один-меч-девятизвенное-кредо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "heading": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00014",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.у-меня-чэнь-пинъаня-есть-лишь-один-меч-девятизвенное-кредо",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "heading": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00015",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.у-меня-чэнь-пинъаня-есть-лишь-один-меч-девятизвенное-кредо",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "heading": "«У меня, Чэнь Пинъаня, есть лишь один меч» — девятизвенное кредо (唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00016",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Эталонный перевод (неизменяемый рефрен всего проекта)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00017",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Знаменитая открывающая формула романа из отдельного файла-аннотации (`0000_synopsis.md`; авторское предисловие `0000.md` её не содержит), к отдельным звеньям которой автор неоднократно отсылает в названиях приёмов, сцен и томов. Поэтому `first_chapter: 0` указывает на вводный источник, а не на главу сюжета. Впервые внутри повествования формула звучит в главе 84: высокая женщина просит Чэнь Пинъаня повторить её, причём там `断江` стоит перед `倒海` (`搬山，断江，倒海…`), а в аннотации — после `摘星` (`搬山，倒海…摘星，断江…`). В цитате сохраняйте порядок именно того источника, который воспроизводится; ниже приведён эталон аннотации:\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00018",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00019",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> **Оригинал:** `大千世界，无奇不有。我陈平安，唯有一剑，可搬山，倒海，降妖，镇魔，敕神，摘星，断江，摧城，开天！————我叫陈平安，平平安安的平安，我是一名剑客。`\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00020",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": ">\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00021",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> **Канонический перевод:**\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00022",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> *«Велик тысячекратный мир, и нет числа его чудесам. У меня, Чэнь Пинъаня, есть лишь один меч — но им я сдвину горы, опрокину моря, усмирю нечисть, подавлю демонов, повелю божествам, сорву звёзды, рассеку реки, сокрушу твердыни и разверзну небеса!*\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00023",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> *— Меня зовут Чэнь Пинъань — „Пинъань“, как в пожелании мира да покоя, и я — [мечник](../cultivation/sword-cultivator.md)».*\n",
+      "links": [
+        {
+          "label": "мечник",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00024",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.эталонный-перевод-неизменяемый-рефрен-всего-проекта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "heading": "Эталонный перевод (неизменяемый рефрен всего проекта)",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00025",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.стилистическое-правило",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Стилистическое правило",
+      "heading": "Стилистическое правило",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Стилистическое правило\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00026",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.стилистическое-правило",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Стилистическое правило",
+      "heading": "Стилистическое правило",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Девять двусложных глагольно-объектных ударов (`搬山 — 倒海 — 降妖 — 镇魔 — 敕神 — 摘星 — 断江 — 摧城 — 开天`) в русском тексте всегда передаются чеканным рядом переходных глаголов совершенного вида, без размывающих причастий и вводных слов. Обратите внимание: `搬山` (*двигать горы*) напрямую перекликается с прозвищем первого могучего врага героя — [Обезьяны, Двигающей Горы (`搬山猿`)](../characters/mountain-moving-ape.md), а `断江` (*рассекать реки*) — с титулом [Лю Чжимао](../characters/liu-zhimao.md).\n",
+      "links": [
+        {
+          "label": "Обезьяны, Двигающей Горы (`搬山猿`)",
+          "target": "../characters/mountain-moving-ape.md",
+          "target_entity_id": "char.mountain-moving-ape",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лю Чжимао",
+          "target": "../characters/liu-zhimao.md",
+          "target_entity_id": "char.liu-zhimao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00027",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.стилистическое-правило",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Стилистическое правило",
+      "heading": "Стилистическое правило",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00028",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.как-формула-звучит-в-главе-84",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Как формула звучит в Главе 84",
+      "heading": "Как формула звучит в Главе 84",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Как формула звучит в Главе 84\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00029",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.как-формула-звучит-в-главе-84",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Как формула звучит в Главе 84",
+      "heading": "Как формула звучит в Главе 84",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00030",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.как-формула-звучит-в-главе-84",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Как формула звучит в Главе 84",
+      "heading": "Как формула звучит в Главе 84",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Там её произносит [Дух меча](../characters/sword-spirit.md) — и просит юношу повторить. В этой сцене перед клятвой стоит `天道崩塌` («Небесный путь рушится»), а `断江` идёт перед `倒海`, поэтому в главе порядок звеньев восстановлен по источнику:\n",
+      "links": [
+        {
+          "label": "Дух меча",
+          "target": "../characters/sword-spirit.md",
+          "target_entity_id": "char.sword-spirit",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00031",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.как-формула-звучит-в-главе-84",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Как формула звучит в Главе 84",
+      "heading": "Как формула звучит в Главе 84",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00032",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.как-формула-звучит-в-главе-84",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Как формула звучит в Главе 84",
+      "heading": "Как формула звучит в Главе 84",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> «Небесный путь рушится — и у меня, Чэнь Пинъаня, есть лишь один меч: им я сдвину горы, рассеку реки, опрокину моря, усмирю нечисть, подавлю демонов, повелю божествам, сорву звёзды, сокрушу твердыни и разверзну небеса!»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00033",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.как-формула-звучит-в-главе-84",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Как формула звучит в Главе 84",
+      "heading": "Как формула звучит в Главе 84",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00034",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.возглас-меч-приди",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Возглас «Меч, приди!» (`剑来`)",
+      "heading": "Возглас «Меч, приди!» (`剑来`)",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Возглас «Меч, приди!» (`剑来`)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00035",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.возглас-меч-приди",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Возглас «Меч, приди!» (`剑来`)",
+      "heading": "Возглас «Меч, приди!» (`剑来`)",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00036",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.возглас-меч-приди",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Возглас «Меч, приди!» (`剑来`)",
+      "heading": "Возглас «Меч, приди!» (`剑来`)",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Название романа — тоже возглас: `剑来` (*jiàn lái*), «Меч, приди!». Так мечник зовёт свой меч, и так звучит финальная строка главы 109, где [Чэнь Пинъань](../characters/chen-pingan.md) впервые обращается к струйке мечного дыхания в своём дворце дыхания — а до него [Чжу Лу](../characters/zhu-lu.md) и [Чжу Хэ](../characters/zhu-he.md) уже не могут двинуться с места.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Хэ",
+          "target": "../characters/zhu-he.md",
+          "target_entity_id": "char.zhu-he",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00037",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.возглас-меч-приди",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Возглас «Меч, приди!» (`剑来`)",
+      "heading": "Возглас «Меч, приди!» (`剑来`)",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00038",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.возглас-меч-приди",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Возглас «Меч, приди!» (`剑来`)",
+      "heading": "Возглас «Меч, приди!» (`剑来`)",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Правило:** в переводе — всегда **«Меч, приди!»**, с восклицательным знаком и без пояснений в самом тексте; как название книги — *«Грядущий меч»* (`《剑来》`, см. [карточку романа](../media/novel.md)).\n",
+      "links": [
+        {
+          "label": "карточку романа",
+          "target": "../media/novel.md",
+          "target_entity_id": "media.novel",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00039",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.возглас-меч-приди",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Возглас «Меч, приди!» (`剑来`)",
+      "heading": "Возглас «Меч, приди!» (`剑来`)",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00040",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "idiom.one-sword-credo/content/00041",
+      "subject": "idiom.one-sword-credo",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Носитель кредо: [Чэнь Пинъань](../characters/chen-pingan.md) · [Дух меча](../characters/sword-spirit.md) · [Мечник и Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дух меча",
+          "target": "../characters/sword-spirit.md",
+          "target_entity_id": "char.sword-spirit",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

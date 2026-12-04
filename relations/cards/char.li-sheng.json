@@ -1,0 +1,819 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.li-sheng",
+  "source_path": "wiki/characters/li-sheng.md",
+  "source_sha256": "f5800ee369491dae7fea2a6bdc568f3d4ff69a6de9199a7857de4aeaf17e6dab",
+  "statements": [
+    {
+      "record_id": "char.li-sheng/frontmatter/0001",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.li-sheng",
+        "type": "character",
+        "zh": "礼圣",
+        "zh_aliases": [
+          "礼圣老爷"
+        ],
+        "pinyin": "Li Sheng",
+        "palladius": "Ли Шэн",
+        "ru": "Святой Ритуала",
+        "ru_aliases": [
+          "Ли Шэн"
+        ],
+        "gender": "male",
+        "first_chapter": 147,
+        "tags": [
+          "конфуцианство",
+          "святые",
+          "ритуал"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.li-sheng\"\ntype: \"character\"\nzh: \"礼圣\"\nzh_aliases: [\"礼圣老爷\"]\npinyin: \"Li Sheng\"\npalladius: \"Ли Шэн\"\nru: \"Святой Ритуала\"\nru_aliases: [\"Ли Шэн\"]\ngender: \"male\"\nfirst_chapter: 147\ntags: [\"конфуцианство\", \"святые\", \"ритуал\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/li-sheng.md",
+        "sha256": "f5800ee369491dae7fea2a6bdc568f3d4ff69a6de9199a7857de4aeaf17e6dab"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/id",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.li-sheng",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.li-sheng\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/type",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/zh",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "礼圣",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"礼圣\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/zh-aliases",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "礼圣老爷"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"礼圣老爷\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/pinyin",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Li Sheng",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Li Sheng\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/palladius",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ли Шэн",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ли Шэн\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/ru",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Святой Ритуала",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Святой Ритуала\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/ru-aliases",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Ли Шэн"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Ли Шэн\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/gender",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/first-chapter",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 147,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 147",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/attribute/tags",
+      "subject": "char.li-sheng",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "конфуцианство",
+        "святые",
+        "ритуал"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"конфуцианство\", \"святые\", \"ритуал\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00012",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00013",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.святой-ритуала",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Святой Ритуала (礼圣)",
+      "heading": "Святой Ритуала (礼圣)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Святой Ритуала (礼圣)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00014",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.святой-ритуала",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Святой Ритуала (礼圣)",
+      "heading": "Святой Ритуала (礼圣)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00015",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.святой-ритуала",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Святой Ритуала (礼圣)",
+      "heading": "Святой Ритуала (礼圣)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00016",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.святой-ритуала",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Святой Ритуала (礼圣)",
+      "heading": "Святой Ритуала (礼圣)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00017",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.святой-ритуала",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Святой Ритуала (礼圣)",
+      "heading": "Святой Ритуала (礼圣)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | `礼圣` |\n| **Пиньинь / Палладий** | Li Sheng / Ли Шэн |\n| **Пол** | Мужской |\n| **Первое упоминание в корпусе** | Глава 147 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00018",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.святой-ритуала",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Святой Ритуала (礼圣)",
+      "heading": "Святой Ритуала (礼圣)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00019",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00020",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00021",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- В авторском повествовании использовать **Святой Ритуала**; при необходимости дать чтение **Ли Шэн** в скобках. Это отдельный из трёх конфуцианских святых, не путать с Высшим Святым и Вторым Святым.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00022",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00023",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00024",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00025",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Один из трёх величайших конфуцианских святых. В главе 147 его ставят рядом с Высшим Святым и Вторым Святым как отдельную фигуру; в поздних главах он председательствует на важном совете сильнейших мастеров.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00026",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00027",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст и границы знания\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00028",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00029",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Первое точное упоминание `礼圣` — глава 147. В более поздних сценах к нему обращаются как к Святому Ритуала; в переводе важно удержать различие между тремя титулами.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00030",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00031",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00032",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00033",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "В главе 849 Святой Ритуала ведёт тайное совещание представителей высших ступеней. Содержание и последствия этой встречи не переносить в ранние главы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00034",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00035",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00036",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00037",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00038",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00039",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Высший Святой — Первый Учитель](zhisheng-xianshi.md)\n",
+      "links": [
+        {
+          "label": "Высший Святой — Первый Учитель",
+          "target": "zhisheng-xianshi.md",
+          "target_entity_id": "char.zhisheng-xianshi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00040",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Конфуцианство](../cultivation/confucianism.md)\n",
+      "links": [
+        {
+          "label": "Конфуцианство",
+          "target": "../cultivation/confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.li-sheng/content/00041",
+      "subject": "char.li-sheng",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Святой Словесности](scholarly-sage.md)\n",
+      "links": [
+        {
+          "label": "Святой Словесности",
+          "target": "scholarly-sage.md",
+          "target_entity_id": "char.scholarly-sage",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.daoist-child-gatekeeper",
+  "source_path": "wiki/characters/daoist-child-gatekeeper.md",
+  "source_sha256": "4be606dd7f26cc986ad694d890a0d22bc09671b9c571d58c86c5b87bacde7e51",
+  "statements": [
+    {
+      "record_id": "char.daoist-child-gatekeeper/frontmatter/0001",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.daoist-child-gatekeeper",
+        "type": "character",
+        "zh": "倒悬山看门小道童",
+        "zh_aliases": [],
+        "pinyin": "Daoxuanshan kanmen xiao daotong",
+        "palladius": "маленький даос — привратник Перевёрнутой Горы",
+        "ru": "Маленький даос — привратник Перевёрнутой Горы",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 270,
+        "tags": [
+          "перевёрнутая-гора",
+          "даосизм",
+          "главы-272-274"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.daoist-child-gatekeeper\"\ntype: \"character\"\nzh: \"倒悬山看门小道童\"\nzh_aliases: []\npinyin: \"Daoxuanshan kanmen xiao daotong\"\npalladius: \"маленький даос — привратник Перевёрнутой Горы\"\nru: \"Маленький даос — привратник Перевёрнутой Горы\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 270\ntags: [\"перевёрнутая-гора\", \"даосизм\", \"главы-272-274\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/daoist-child-gatekeeper.md",
+        "sha256": "4be606dd7f26cc986ad694d890a0d22bc09671b9c571d58c86c5b87bacde7e51"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/id",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.daoist-child-gatekeeper",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.daoist-child-gatekeeper\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/type",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/zh",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "倒悬山看门小道童",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"倒悬山看门小道童\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/zh-aliases",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/pinyin",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Daoxuanshan kanmen xiao daotong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Daoxuanshan kanmen xiao daotong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/palladius",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "маленький даос — привратник Перевёрнутой Горы",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"маленький даос — привратник Перевёрнутой Горы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/ru",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Маленький даос — привратник Перевёрнутой Горы",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Маленький даос — привратник Перевёрнутой Горы\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/ru-aliases",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/gender",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/first-chapter",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 270,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 270",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/attribute/tags",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "перевёрнутая-гора",
+        "даосизм",
+        "главы-272-274"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"перевёрнутая-гора\", \"даосизм\", \"главы-272-274\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00012",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00013",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.маленький-даос-привратник-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Маленький даос — привратник Перевёрнутой Горы",
+      "heading": "Маленький даос — привратник Перевёрнутой Горы",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Маленький даос — привратник Перевёрнутой Горы\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00014",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.маленький-даос-привратник-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Маленький даос — привратник Перевёрнутой Горы",
+      "heading": "Маленький даос — привратник Перевёрнутой Горы",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00015",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.маленький-даос-привратник-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Маленький даос — привратник Перевёрнутой Горы",
+      "heading": "Маленький даос — привратник Перевёрнутой Горы",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00016",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.маленький-даос-привратник-перевернутой-горы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Маленький даос — привратник Перевёрнутой Горы",
+      "heading": "Маленький даос — привратник Перевёрнутой Горы",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00017",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00018",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00019",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Личное имя в главах 270–274 не названо. Мальчик в короне с рыбьим хвостом — второй по положению на горе и младший брат по школе великого небесного владыки. Не смешивать их друг с другом и с общим наставником — вторым учеником предка Дао.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00020",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00021",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00022",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00023",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он сидит с книгой на циновке у зеркальных врат, ведущих к Великой стене. В главе 270 он ранит молодого мечника рода Лу в Башне Благовоний. Близок с Лу Чэнем, хотя принадлежит к другой линии. После спора со старшим братом о строительстве причала отстранился от управления горой. У врат препирается с бессмертным меча; разрушив его талисманы, тот не позволяет ему следить за Нин Яо и Чэнь Пинъанем.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00024",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00025",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00026",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.daoist-child-gatekeeper/content/00027",
+      "subject": "char.daoist-child-gatekeeper",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Великий небесный владыка](daos-dao-second-disciple.md) · [Лу Чэнь](lu-chen.md) · [Мечник у врат](sword-gatekeeper-daoxuan.md) · [Молодой мечник рода Лу](lu-swordsman-crossdresser.md)\n",
+      "links": [
+        {
+          "label": "Великий небесный владыка",
+          "target": "daos-dao-second-disciple.md",
+          "target_entity_id": "char.dao-second-disciple",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лу Чэнь",
+          "target": "lu-chen.md",
+          "target_entity_id": "char.lu-chen",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мечник у врат",
+          "target": "sword-gatekeeper-daoxuan.md",
+          "target_entity_id": "char.sword-gatekeeper-daoxuan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Молодой мечник рода Лу",
+          "target": "lu-swordsman-crossdresser.md",
+          "target_entity_id": "char.lu-swordsman-crossdresser",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

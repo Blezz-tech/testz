@@ -1,0 +1,416 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "character.cai-jingshen",
+  "source_path": "wiki/characters/cai-jingshen.md",
+  "source_sha256": "43d891be737feebb1933aaef98524fcafcfb2bd2ba2f62dc520d6b8c51cd3b99",
+  "statements": [
+    {
+      "record_id": "character.cai-jingshen/frontmatter/0001",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "character.cai-jingshen",
+        "type": "character",
+        "zh": "蔡京神",
+        "zh_aliases": [
+          "蔡京神"
+        ],
+        "pinyin": "Cai Jingshen",
+        "palladius": "Цай Цзиншэнь",
+        "ru": "Цай Цзиншэнь",
+        "ru_aliases": [
+          "Цай Цзиншэнь"
+        ],
+        "first_chapter": 167,
+        "tags": [
+          "Великая Суй",
+          "практики ци",
+          "злодей"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: character.cai-jingshen\ntype: character\nzh: 蔡京神\nzh_aliases: [\"蔡京神\"]\npinyin: Cai Jingshen\npalladius: Цай Цзиншэнь\nru: Цай Цзиншэнь\nru_aliases: [\"Цай Цзиншэнь\"]\nfirst_chapter: 167\ntags: [\"Великая Суй\", \"практики ци\", \"злодей\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/cai-jingshen.md",
+        "sha256": "43d891be737feebb1933aaef98524fcafcfb2bd2ba2f62dc520d6b8c51cd3b99"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/id",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "character.cai-jingshen",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"character.cai-jingshen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/type",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/zh",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "蔡京神",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"蔡京神\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/zh-aliases",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "蔡京神"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"蔡京神\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/pinyin",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Cai Jingshen",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Cai Jingshen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/palladius",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цай Цзиншэнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цай Цзиншэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/ru",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цай Цзиншэнь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цай Цзиншэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/ru-aliases",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Цай Цзиншэнь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Цай Цзиншэнь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/first-chapter",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 167,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 167",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/attribute/tags",
+      "subject": "character.cai-jingshen",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "Великая Суй",
+        "практики ци",
+        "злодей"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"Великая Суй\", \"практики ци\", \"злодей\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00011",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00012",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.цай-цзиншэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цай Цзиншэнь (`蔡京神`)",
+      "heading": "Цай Цзиншэнь (`蔡京神`)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цай Цзиншэнь (`蔡京神`)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00013",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.цай-цзиншэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цай Цзиншэнь (`蔡京神`)",
+      "heading": "Цай Цзиншэнь (`蔡京神`)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00014",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.цай-цзиншэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цай Цзиншэнь (`蔡京神`)",
+      "heading": "Цай Цзиншэнь (`蔡京神`)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00015",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.цай-цзиншэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цай Цзиншэнь (`蔡京神`)",
+      "heading": "Цай Цзиншэнь (`蔡京神`)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00016",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.цай-цзиншэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цай Цзиншэнь (`蔡京神`)",
+      "heading": "Цай Цзиншэнь (`蔡京神`)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Прославленный по Великой Суй **практик ци десятого предела**; грузный старик из знатного столичного рода. Владыка Яньло для подопечных Цуй Чаня: пришёл «управлять» безумцем, когда Цуй Дуншань ругательствами вызвал его из усадьбы близ горы Дунхуа.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00017",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.цай-цзиншэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цай Цзиншэнь (`蔡京神`)",
+      "heading": "Цай Цзиншэнь (`蔡京神`)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00018",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00019",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 167** — ночная дуэль с Цуй Чанем на вершине Дунхуа: молниеносные копья против летящего меча «Золотая осень» и сокровищ; по городу прозвали «прародителем рода Цай».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00020",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Главы 168–169** — Ли Эр обещает «прибрать» его по дороге обратно из дворца.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "character.cai-jingshen/content/00021",
+      "subject": "character.cai-jingshen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 170** — развитие противостояния.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

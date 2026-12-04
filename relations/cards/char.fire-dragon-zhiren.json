@@ -1,0 +1,822 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.fire-dragon-zhiren",
+  "source_path": "wiki/characters/fire-dragon-zhiren.md",
+  "source_sha256": "e7c672975fde6195d30d9ddf38184b2811c3ab24906478b918d4690c6bedf802",
+  "statements": [
+    {
+      "record_id": "char.fire-dragon-zhiren/frontmatter/0001",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.fire-dragon-zhiren",
+        "type": "character",
+        "zh": "火龙真人",
+        "zh_aliases": [],
+        "pinyin": "Huo Long Zhenren",
+        "palladius": "Чжэньжэнь Огненный Дракон",
+        "ru": "Истинный человек Огненный Дракон",
+        "ru_aliases": [
+          "Чжэньжэнь Огненный Дракон"
+        ],
+        "gender": "male",
+        "first_chapter": 219,
+        "tags": [
+          "даосизм",
+          "凌霄派",
+          "наставник"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.fire-dragon-zhiren\"\ntype: \"character\"\nzh: \"火龙真人\"\nzh_aliases: []\npinyin: \"Huo Long Zhenren\"\npalladius: \"Чжэньжэнь Огненный Дракон\"\nru: \"Истинный человек Огненный Дракон\"\nru_aliases: [\"Чжэньжэнь Огненный Дракон\"]\ngender: \"male\"\nfirst_chapter: 219\ntags: [\"даосизм\", \"凌霄派\", \"наставник\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/fire-dragon-zhiren.md",
+        "sha256": "e7c672975fde6195d30d9ddf38184b2811c3ab24906478b918d4690c6bedf802"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/id",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.fire-dragon-zhiren",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.fire-dragon-zhiren\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/type",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/zh",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "火龙真人",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"火龙真人\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/zh-aliases",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/pinyin",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Huo Long Zhenren",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Huo Long Zhenren\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/palladius",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжэньжэнь Огненный Дракон",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжэньжэнь Огненный Дракон\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/ru",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Истинный человек Огненный Дракон",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Истинный человек Огненный Дракон\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/ru-aliases",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Чжэньжэнь Огненный Дракон"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Чжэньжэнь Огненный Дракон\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/gender",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/first-chapter",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 219,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 219",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/attribute/tags",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даосизм",
+        "凌霄派",
+        "наставник"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даосизм\", \"凌霄派\", \"наставник\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00012",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00013",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.истинный-человек-огненный-дракон",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Истинный человек Огненный Дракон (火龙真人)",
+      "heading": "Истинный человек Огненный Дракон (火龙真人)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Истинный человек Огненный Дракон (火龙真人)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00014",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.истинный-человек-огненный-дракон",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Истинный человек Огненный Дракон (火龙真人)",
+      "heading": "Истинный человек Огненный Дракон (火龙真人)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00015",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.истинный-человек-огненный-дракон",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Истинный человек Огненный Дракон (火龙真人)",
+      "heading": "Истинный человек Огненный Дракон (火龙真人)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00016",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.истинный-человек-огненный-дракон",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Истинный человек Огненный Дракон (火龙真人)",
+      "heading": "Истинный человек Огненный Дракон (火龙真人)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00017",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.истинный-человек-огненный-дракон",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Истинный человек Огненный Дракон (火龙真人)",
+      "heading": "Истинный человек Огненный Дракон (火龙真人)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | `火龙真人` |\n| **Пиньинь / Палладий** | Huo Long Zhenren / Чжэньжэнь Огненный Дракон |\n| **Пол** | Мужской |\n| **Первое упоминание в корпусе** | Глава 219 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00018",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.истинный-человек-огненный-дракон",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Истинный человек Огненный Дракон (火龙真人)",
+      "heading": "Истинный человек Огненный Дракон (火龙真人)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00019",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00020",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00021",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- `真人` — даосский почётный титул, а не фамилия. Каноническая форма — **Истинный человек Огненный Дракон**; в плотных репликах допустимо **Наставник Огненный Дракон**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00022",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00023",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00024",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00025",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Даосский наставник [Чжан Шаньфэна](zhang-shanfeng.md), связанный с сектой Линсяо (`凌霄派`). Впервые имя звучит в споре, где молодой даос объясняет своё происхождение и право называться учеником Огненного Дракона.\n",
+      "links": [
+        {
+          "label": "Чжан Шаньфэна",
+          "target": "zhang-shanfeng.md",
+          "target_entity_id": "char.zhang-shanfeng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00026",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00027",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст и границы знания\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00028",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00029",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 219 Чжан Шаньфэн прямо говорит, что учился у Истинного человека Огненного Дракона. Позднее он вспоминает наставника с очевидной привязанностью, даже когда ругает его.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00030",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00031",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00032",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00033",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Само имя не следует переводить как «огненный дракон» в тех местах, где речь идёт о конкретном учителе; сохраняйте титульную форму.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00034",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00035",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00036",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.контекст-и-границы-знания",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст и границы знания",
+      "heading": "Контекст и границы знания",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00037",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00038",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00039",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чжан Шаньфэн](zhang-shanfeng.md)\n",
+      "links": [
+        {
+          "label": "Чжан Шаньфэн",
+          "target": "zhang-shanfeng.md",
+          "target_entity_id": "char.zhang-shanfeng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00040",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Даосизм](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fire-dragon-zhiren/content/00041",
+      "subject": "char.fire-dragon-zhiren",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Сводка великих сект](../factions/sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Сводка великих сект",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

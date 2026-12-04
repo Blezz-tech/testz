@@ -1,0 +1,499 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.green-pearl-sword",
+  "source_path": "wiki/artifacts/green-pearl-sword.md",
+  "source_sha256": "eaec089109368822edb571275ec175d0a559a7e3c9801991ed80de7b3775740b",
+  "statements": [
+    {
+      "record_id": "artifact.green-pearl-sword/frontmatter/0001",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.green-pearl-sword",
+        "type": "artifact",
+        "zh": "绿珠",
+        "zh_aliases": [],
+        "pinyin": "Lüzhu",
+        "palladius": "Люйчжу",
+        "ru": "Зелёная жемчужина",
+        "ru_aliases": [],
+        "first_chapter": 238,
+        "tags": [
+          "главы-236-238"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"artifact.green-pearl-sword\"\ntype: \"artifact\"\nzh: \"绿珠\"\nzh_aliases: []\npinyin: \"Lüzhu\"\npalladius: \"Люйчжу\"\nru: \"Зелёная жемчужина\"\nru_aliases: []\nfirst_chapter: 238\ntags: [\"главы-236-238\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/green-pearl-sword.md",
+        "sha256": "eaec089109368822edb571275ec175d0a559a7e3c9801991ed80de7b3775740b"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/id",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.green-pearl-sword",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.green-pearl-sword\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/type",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/zh",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "绿珠",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"绿珠\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/zh-aliases",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/pinyin",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lüzhu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lüzhu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/palladius",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Люйчжу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Люйчжу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/ru",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Зелёная жемчужина",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Зелёная жемчужина\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/ru-aliases",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/first-chapter",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 238,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 238",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/attribute/tags",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-236-238"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-236-238\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00011",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00012",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.зеленая-жемчужина",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Зелёная жемчужина (绿珠)",
+      "heading": "Зелёная жемчужина (绿珠)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Зелёная жемчужина (绿珠)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00013",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.зеленая-жемчужина",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Зелёная жемчужина (绿珠)",
+      "heading": "Зелёная жемчужина (绿珠)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00014",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.зеленая-жемчужина",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Зелёная жемчужина (绿珠)",
+      "heading": "Зелёная жемчужина (绿珠)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00015",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.зеленая-жемчужина",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Зелёная жемчужина (绿珠)",
+      "heading": "Зелёная жемчужина (绿珠)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00016",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00017",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00018",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Зелёная жемчужина** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00019",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00020",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00021",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00022",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Меч Повелителя меча из Царства Гуюй, странствующего в одиночку мастера с большой убийственной силой и дурной воинской славой.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00023",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00024",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Его хозяина называют Повелителем меча; Сюй Юанься относит его к четырём сильнейшим мечникам соседних стран. Ходят слухи о близости мастера к государю Гуюя. Не путать название клинка с именами людей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00025",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.green-pearl-sword/content/00026",
+      "subject": "artifact.green-pearl-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В повествовании клинок назван по имени, но его внешний вид пока не описан.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

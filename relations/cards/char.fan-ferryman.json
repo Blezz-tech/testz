@@ -1,0 +1,621 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.fan-ferryman",
+  "source_path": "wiki/characters/fan-ferryman.md",
+  "source_sha256": "021ef3625562920b4e2ccd1e12c9aa3f074fe3a22d5d17ff14bf6d97e4d374ba",
+  "statements": [
+    {
+      "record_id": "char.fan-ferryman/frontmatter/0001",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.fan-ferryman",
+        "type": "character",
+        "zh": "舟子老汉",
+        "zh_aliases": [
+          "老舟子"
+        ],
+        "pinyin": "Lao zhouzi",
+        "palladius": "Старый лодочник",
+        "ru": "Старый лодочник Фань",
+        "ru_aliases": [
+          "лодочник острова Османтуса"
+        ],
+        "gender": "male",
+        "first_chapter": 263,
+        "tags": [
+          "род-фань",
+          "остров-османтуса",
+          "главы-263-265"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.fan-ferryman\"\ntype: \"character\"\nzh: \"舟子老汉\"\nzh_aliases: [\"老舟子\"]\npinyin: \"Lao zhouzi\"\npalladius: \"Старый лодочник\"\nru: \"Старый лодочник Фань\"\nru_aliases: [\"лодочник острова Османтуса\"]\ngender: \"male\"\nfirst_chapter: 263\ntags: [\"род-фань\", \"остров-османтуса\", \"главы-263-265\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/fan-ferryman.md",
+        "sha256": "021ef3625562920b4e2ccd1e12c9aa3f074fe3a22d5d17ff14bf6d97e4d374ba"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/id",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.fan-ferryman",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.fan-ferryman\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/type",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/zh",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "舟子老汉",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"舟子老汉\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/zh-aliases",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "老舟子"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"老舟子\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/pinyin",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lao zhouzi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lao zhouzi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/palladius",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Старый лодочник",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Старый лодочник\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/ru",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Старый лодочник Фань",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Старый лодочник Фань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/ru-aliases",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "лодочник острова Османтуса"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"лодочник острова Османтуса\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/gender",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/first-chapter",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 263,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 263",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/attribute/tags",
+      "subject": "char.fan-ferryman",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "род-фань",
+        "остров-османтуса",
+        "главы-263-265"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"род-фань\", \"остров-османтуса\", \"главы-263-265\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00012",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00013",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.старый-лодочник-фань",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Старый лодочник Фань (舟子老汉)",
+      "heading": "Старый лодочник Фань (舟子老汉)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Старый лодочник Фань (舟子老汉)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00014",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.старый-лодочник-фань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый лодочник Фань (舟子老汉)",
+      "heading": "Старый лодочник Фань (舟子老汉)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00015",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.старый-лодочник-фань",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Старый лодочник Фань (舟子老汉)",
+      "heading": "Старый лодочник Фань (舟子老汉)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00016",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.старый-лодочник-фань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старый лодочник Фань (舟子老汉)",
+      "heading": "Старый лодочник Фань (舟子老汉)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00017",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00018",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00019",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Старый лодочник Фань** — описательное обозначение; не приписывать ему личного имени до раскрытия в тексте.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00020",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00021",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00022",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00023",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он перевозит Чэнь Пинъаня и Цзиньсу по Рву, рассказывает о подношениях цзяолунам и шесте для отпугивания драконов. После поимки детёныша выясняется, что лодочник — постоянный хранитель острова предела Золотого ядра. В главе 264 гадающая пассажирка заключает, что он ранее был на пределе Зарождающейся души и утратил его. В главе 265 старик защищает Чэня, применяет огненные и громовые чары и теряет родное копьё в схватке с золотым цзяо.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00024",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00025",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00026",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00027",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Ров цзяолунов](../locations/jiaolong-trench.md) · [Тётушка Гуй](gui-osmanthus.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Ров цзяолунов",
+          "target": "../locations/jiaolong-trench.md",
+          "target_entity_id": "loc.jiaolong-trench",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Тётушка Гуй",
+          "target": "gui-osmanthus.md",
+          "target_entity_id": "char.gui-osmanthus",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00028",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00029",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 266–268",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 266,
+        "chapter_to": 268,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 266–268\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00030",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 266–268",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 266,
+        "chapter_to": 268,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.fan-ferryman/content/00031",
+      "subject": "char.fan-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 266–268",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 266,
+        "chapter_to": 268,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Старый лодочник возвращает Чэнь Пинъаня на остров и обсуждает с ним человеческие мотивы и трудность сохранять надежду. Во время ночной беседы он рассказывает, что остров — истинное тело госпожи Гуй. В главе 268 приходит его наставник, лодочник Лу Чэня; выясняется детское прозвище старика — Маленькая бадейка. По просьбе ученика наставник передаёт ему найденные золотые страницы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,1930 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.liu-xianyang",
+  "source_path": "wiki/characters/liu-xianyang.md",
+  "source_sha256": "c6059719a390bf801a4564f60ff821e6f9d24f30df3d78e3acb7928a695958b8",
+  "statements": [
+    {
+      "record_id": "char.liu-xianyang/frontmatter/0001",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.liu-xianyang",
+        "type": "character",
+        "zh": "刘羡阳",
+        "zh_aliases": [
+          "羡阳"
+        ],
+        "pinyin": "Liu Xianyang",
+        "palladius": "Лю Сяньян",
+        "ru": "Лю Сяньян",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 1,
+        "tags": [
+          "гончар",
+          "друг",
+          "меч",
+          "названый-брат"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.liu-xianyang\ntype: character\nzh: 刘羡阳\nzh_aliases: [\"羡阳\"]\npinyin: Liu Xianyang\npalladius: Лю Сяньян\nru: Лю Сяньян\nru_aliases: []\ngender: male\nfirst_chapter: 1\ntags: [\"гончар\", \"друг\", \"меч\", \"названый-брат\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/liu-xianyang.md",
+        "sha256": "c6059719a390bf801a4564f60ff821e6f9d24f30df3d78e3acb7928a695958b8"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/id",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.liu-xianyang",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.liu-xianyang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/type",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/zh",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "刘羡阳",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"刘羡阳\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/zh-aliases",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "羡阳"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"羡阳\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/pinyin",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Liu Xianyang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Liu Xianyang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/palladius",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лю Сяньян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лю Сяньян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/ru",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Лю Сяньян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Лю Сяньян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/ru-aliases",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/gender",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/first-chapter",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/attribute/tags",
+      "subject": "char.liu-xianyang",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "гончар",
+        "друг",
+        "меч",
+        "названый-брат"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"гончар\", \"друг\", \"меч\", \"названый-брат\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00012",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00013",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.лю-сяньян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Лю Сяньян (刘羡阳)",
+      "heading": "Лю Сяньян (刘羡阳)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Лю Сяньян (刘羡阳)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00014",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.лю-сяньян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лю Сяньян (刘羡阳)",
+      "heading": "Лю Сяньян (刘羡阳)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00015",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.лю-сяньян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Лю Сяньян (刘羡阳)",
+      "heading": "Лю Сяньян (刘羡阳)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00016",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.лю-сяньян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лю Сяньян (刘羡阳)",
+      "heading": "Лю Сяньян (刘羡阳)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00017",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.лю-сяньян",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Лю Сяньян (刘羡阳)",
+      "heading": "Лю Сяньян (刘羡阳)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 刘羡阳 (*Liú Xiànyáng*) |\n| **Пол** | Мужской |\n| **Ремесло** | Старший подмастерье [казённых печей](../concepts/imperial-kilns.md) → [культиватор меча](../cultivation/sword-cultivator.md) |\n| **Первое появление** | Глава 1 |\n",
+      "links": [
+        {
+          "label": "казённых печей",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00018",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.лю-сяньян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лю Сяньян (刘羡阳)",
+      "heading": "Лю Сяньян (刘羡阳)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00019",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00020",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Лю Сяньян** — фамилия *Лю* неизменяема, имя *Сяньян* склоняется по твёрдому мужскому типу (*Лю Сяньяна, Лю Сяньяну, с Лю Сяньяном*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00021",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** громкая, весёлая, с постоянными подначками; он единственный, кто может безнаказанно подтрунивать над [Чэнь Пинъанем](chen-pingan.md).\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъанем",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00022",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к Чэнь Пинъаню — *«Пинъань»*, *«братец»*; к [старику Яо](old-man-yao.md) — *«мастер»* с лёгкой фамильярностью.\n",
+      "links": [
+        {
+          "label": "старику Яо",
+          "target": "old-man-yao.md",
+          "target_entity_id": "char.old-man-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00023",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00024",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00025",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00026",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Лю Сяньян → собеседнику | Собеседник → Лю Сяньян | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*шумно, весело*) | на «ты» (*как с младшим братом*) | Названые братья; в детстве Чэнь вмешался, когда Лю избивали, а позже Лю привёл его к старику Яо |\n| [Старик Яо](old-man-yao.md) | на «вы» (*мастер*) | на «ты» (*с ворчанием, но с любовью*) | Любимый ученик, подававший надежды |\n| [Чжигуй](zhigui.md) | на «ты» | на «ты» | Соседка, к которой он относится с добродушным интересом |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Старик Яо",
+          "target": "old-man-yao.md",
+          "target_entity_id": "char.old-man-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжигуй",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00027",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00028",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00029",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00030",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Старший подмастерье [старика Яо](old-man-yao.md), лучший гончар городка и лучший друг [Чэнь Пинъаня](chen-pingan.md). В его семье из поколения в поколение передаётся мечевое писание — и именно из-за него на него охотятся секты.\n",
+      "links": [
+        {
+          "label": "старика Яо",
+          "target": "old-man-yao.md",
+          "target_entity_id": "char.old-man-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00031",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00032",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "После нападения [Обезьяны, Двигающей Горы](mountain-moving-ape.md) он оказывается на грани смерти; Чэнь Пинъань вытаскивает его с того света ценой собственных шансов.\n",
+      "links": [
+        {
+          "label": "Обезьяны, Двигающей Горы",
+          "target": "mountain-moving-ape.md",
+          "target_entity_id": "char.mountain-moving-ape",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00033",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00034",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00035",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00036",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Дерзкий, разговорчивый, почти неуязвимый для чужого мнения. В детстве он не смущался ни сиротства, ни бедности, и Чэнь Пинъань завидовал этой бесстрашности больше, чем его таланту.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00037",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00038",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "При этом он умеет быть до неприличия преданным: за друга он готов лезть в драку, в которую не имеет ни малейшего шанса выиграть.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00039",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00040",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00041",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00042",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 1\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00043",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Работает у печей; подшучивает над Чэнь Пинъанем и делится с ним едой.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00044",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 1",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 1,
+        "chapter_to": 1,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00045",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 4\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00046",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В детстве молодые люди из рода Лу жестоко избили его; Чэнь Пинъань поднял тревогу и тем спас ему жизнь. Позже Лю сам привёл Чэнь Пинъаня к старику Яо, когда мальчик едва переживал зиму; Яо оставил его при драконьей печи у [Ручья Сокровищ](../locations/baoxi-stream.md), но настоящим учеником не признал.\n",
+      "links": [
+        {
+          "label": "Ручья Сокровищ",
+          "target": "../locations/baoxi-stream.md",
+          "target_entity_id": "loc.baoxi-stream",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00047",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- После закрытия печей Лю через несколько дней нашёл работу у кузнеца из [Переулка Оседлавшего Дракона](../locations/qilong-alley.md); к этому времени он занят стройкой к югу от городка и рекомендует Чэнь Пинъаня на работу.\n",
+      "links": [
+        {
+          "label": "Переулка Оседлавшего Дракона",
+          "target": "../locations/qilong-alley.md",
+          "target_entity_id": "loc.qilong-alley",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00048",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Проходя мимо [Старой софоры](../locations/old-locust-tree.md), замечает там сказителя и рассказывает о нём Чэнь Пинъаню.\n",
+      "links": [
+        {
+          "label": "Старой софоры",
+          "target": "../locations/old-locust-tree.md",
+          "target_entity_id": "loc.old-locust-tree",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00049",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Рассказывает о семейном доспехе, который, по его словам, передаётся из поколения в поколение; в городке ходят иные слухи о его предках.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00050",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 4",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 4,
+        "chapter_to": 4,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00051",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 26–28",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 26,
+        "chapter_to": 28,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 26–28\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00052",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 26–28",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 26,
+        "chapter_to": 26,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 26: пытается переманить Нин Яо к себе, хвастается родовым доспехом и проговаривается, что рассорился с дочерью кузнеца.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00053",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 26–28",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 28,
+        "chapter_to": 28,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 28: при Чэнь Пинъане чистит тот самый доспех с пятью следами когтей; жалуется, что его теснят с продажей, и что дорогу ватагам указывал Лу Чжэнчунь с [Проспекта Фортуны](../locations/fortune-street.md).\n",
+      "links": [
+        {
+          "label": "Проспекта Фортуны",
+          "target": "../locations/fortune-street.md",
+          "target_entity_id": "loc.fortune-street",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00054",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 26–28",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 26,
+        "chapter_to": 28,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00055",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 33–34",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 33,
+        "chapter_to": 34,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 33–34\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00056",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 33–34",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": 33,
+        "chapter_to": 33,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 33: прогуливает кузницу; [Сун Чанцзин](song-changjing.md) предлагает ему пойти в войско и называет имя воина Лю Линьси на перевале Даньян.\n",
+      "links": [
+        {
+          "label": "Сун Чанцзин",
+          "target": "song-changjing.md",
+          "target_entity_id": "char.song-changjing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00057",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 33–34",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": 34,
+        "chapter_to": 34,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 34: отказывается продать родовой доспех; Лу Чжэнчунь встаёт перед ним на колени и бьёт поклоны, и Лю Сяньян, поддавшись жалости, соглашается «поторговаться».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00058",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 33–34",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": 33,
+        "chapter_to": 34,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00059",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 33–34",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": 36,
+        "chapter_to": 36,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 36: назван «учеником, открывающим гору» у [мастера Жуаня](master-ruan.md); днём колодец, ночью ковка.\n",
+      "links": [
+        {
+          "label": "мастера Жуаня",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00060",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 33–34",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": 33,
+        "chapter_to": 34,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00061",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–55",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 55,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 43–55\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00062",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–55",
+      "order": 62,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 55,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Получает смертельный удар от [Обезьяны, Двигающей Горы](mountain-moving-ape.md), защищая семейное мечевое писание.\n",
+      "links": [
+        {
+          "label": "Обезьяны, Двигающей Горы",
+          "target": "mountain-moving-ape.md",
+          "target_entity_id": "char.mountain-moving-ape",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00063",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–55",
+      "order": 63,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 55,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00064",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 64,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 60–64\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00065",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 65,
+      "chapter_scope": {
+        "chapter_from": 63,
+        "chapter_to": 63,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 63: приходит в себя; по словам хозяина лавки рода Ян, «владыка загробного мира отпустил его с миром».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00066",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 66,
+      "chapter_scope": {
+        "chapter_from": 64,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 64: молчалив и вял, но рана в груди затягивается быстрее, чем ладонь Чэнь Пинъаня; уедет с [Чэнь Дуй](chen-dui.md) в место, что больше [Восточного материка](../locations/eastern-treasured-vial-continent.md); шутит, что смерть уже прошёл, и вспоминает присказки старика Яо.\n",
+      "links": [
+        {
+          "label": "Чэнь Дуй",
+          "target": "chen-dui.md",
+          "target_entity_id": "char.chen-dui",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Восточного материка",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00067",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 67,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00068",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 68,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 65–69\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00069",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 69,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 65,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 65: спит в лавке у ручья; его дыхание сгущается в белого цзяо длиной в три цуня — «сон вместо горна, одним дыханием меч бессмертного»; [Жуань Цюн](master-ruan.md) понимает, что путь выбран крайний: «сломать, чтобы построить заново».\n",
+      "links": [
+        {
+          "label": "Жуань Цюн",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00070",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 70,
+      "chapter_scope": {
+        "chapter_from": 67,
+        "chapter_to": 67,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 67: уезжает с [Чэнь Дуй](chen-dui.md) ещё до рассвета, не дождавшись Чэнь Пинъаня.\n",
+      "links": [
+        {
+          "label": "Чэнь Дуй",
+          "target": "chen-dui.md",
+          "target_entity_id": "char.chen-dui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00071",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 71,
+      "chapter_scope": {
+        "chapter_from": 65,
+        "chapter_to": 69,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00072",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 72,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 56,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 55-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00073",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 73,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 56,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00074",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 74,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 56,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Выживает и уходит учиться на [Северный материк Цзюйлу](../locations/northern-juilu-continent.md) и на [Великую стену мечевой ци](../locations/sword-qi-great-wall.md).\n",
+      "links": [
+        {
+          "label": "Северный материк Цзюйлу",
+          "target": "../locations/northern-juilu-continent.md",
+          "target_entity_id": "loc.northern-juilu-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великую стену мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00075",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 75,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 56,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Становится [культиватором меча](../cultivation/sword-cultivator.md) и одним из немногих, кому Чэнь Пинъань доверяет безоговорочно.\n",
+      "links": [
+        {
+          "label": "культиватором меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00076",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 76,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 56,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00077",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 77,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 56,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00078",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 78,
+      "chapter_scope": {
+        "chapter_from": 42,
+        "chapter_to": 42,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 42: продаёт родовую броню в шишках госпоже из Города Чистого Ветра за двадцать пять монет, чтобы выиграть время до ученичества у [мастера Жуаня](master-ruan.md).\n",
+      "links": [
+        {
+          "label": "мастера Жуаня",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00079",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 79,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 43,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 43: его убивает одним ударом в грудь старая обезьяна с Горы Истинного Солнца; умирая, признаётся Чэнь Пинъаню, что боится смерти.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00080",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 80,
+      "chapter_scope": {
+        "chapter_from": 45,
+        "chapter_to": 45,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 45: умирает на руках Чэнь Пинъаня: лист софоры, отданный чужим, не спасает, и он признаётся, что боится смерти.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00081",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 81,
+      "chapter_scope": {
+        "chapter_from": 58,
+        "chapter_to": 58,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 58: выживает после удара обезьяны, но тело его изранено, и прежней свободы движений не будет.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00082",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 65–69",
+      "order": 82,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00083",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 83,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00084",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 84,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Ремесло: [Казённые гончарные печи](../concepts/imperial-kilns.md)\n",
+      "links": [
+        {
+          "label": "Казённые гончарные печи",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00085",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 85,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь: [Мечник и Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00086",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 86,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Старик Яо](old-man-yao.md) · [Обезьяна, Двигающая Горы](mountain-moving-ape.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Старик Яо",
+          "target": "old-man-yao.md",
+          "target_entity_id": "char.old-man-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Обезьяна, Двигающая Горы",
+          "target": "mountain-moving-ape.md",
+          "target_entity_id": "char.mountain-moving-ape",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00087",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 87,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00088",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 206",
+      "heading": "Глава 206",
+      "order": 88,
+      "chapter_scope": {
+        "chapter_from": 206,
+        "chapter_to": 206,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 206\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00089",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 206",
+      "heading": "Глава 206",
+      "order": 89,
+      "chapter_scope": {
+        "chapter_from": 206,
+        "chapter_to": 206,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.liu-xianyang/content/00090",
+      "subject": "char.liu-xianyang",
+      "predicate": "wiki.content.глава-206",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 206",
+      "heading": "Глава 206",
+      "order": 90,
+      "chapter_scope": {
+        "chapter_from": 206,
+        "chapter_to": 206,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Учится у Инъиньских Чэней на Посо и упражняется в каноне меча. Он тоскует по Чэнь Пинъаню и встречает у реки [Чэнь Чуньаня](chen-chunan.md), не узнавая в нём старого конфуцианца рода.\n",
+      "links": [
+        {
+          "label": "Чэнь Чуньаня",
+          "target": "chen-chunan.md",
+          "target_entity_id": "char.chen-chunan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

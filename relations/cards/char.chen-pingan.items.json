@@ -1,0 +1,562 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.chen-pingan.items",
+  "source_path": "wiki/characters/chen-pingan/items.md",
+  "source_sha256": "889247b4b46330f856fe4fe92103cfd4457fecb6fe5f7d63c0576b5a98cede4d",
+  "statements": [
+    {
+      "record_id": "char.chen-pingan.items/frontmatter/0001",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.chen-pingan.items",
+        "type": "character",
+        "zh": "陈平安",
+        "ru": "Чэнь Пинъань",
+        "first_chapter": 1,
+        "parent": "char.chen-pingan"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.chen-pingan.items\ntype: character\nzh: 陈平安\nru: Чэнь Пинъань\nfirst_chapter: 1\nparent: char.chen-pingan\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/chen-pingan/items.md",
+        "sha256": "889247b4b46330f856fe4fe92103cfd4457fecb6fe5f7d63c0576b5a98cede4d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/attribute/id",
+      "subject": "char.chen-pingan.items",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.chen-pingan.items",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.chen-pingan.items\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/attribute/type",
+      "subject": "char.chen-pingan.items",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/attribute/zh",
+      "subject": "char.chen-pingan.items",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "陈平安",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"陈平安\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/attribute/ru",
+      "subject": "char.chen-pingan.items",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чэнь Пинъань",
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чэнь Пинъань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/attribute/first-chapter",
+      "subject": "char.chen-pingan.items",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/attribute/parent",
+      "subject": "char.chen-pingan.items",
+      "predicate": "entity.attribute.parent",
+      "kind": "entity_attribute",
+      "field": "parent",
+      "value": "char.chen-pingan",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent: \"char.chen-pingan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00007",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 7,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00008",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.чэнь-пинъань-артефакты-и-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "heading": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "order": 8,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чэнь Пинъань — артефакты и вещи (陈平安)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00009",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.чэнь-пинъань-артефакты-и-вещи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "heading": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "order": 9,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00010",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.чэнь-пинъань-артефакты-и-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "heading": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "order": 10,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> [← Чэнь Пинъань](../chen-pingan.md) · [Портал Вики](../../README.md) · [Указатель](../../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Чэнь Пинъань",
+          "target": "../chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Указатель",
+          "target": "../../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00011",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.чэнь-пинъань-артефакты-и-вещи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "heading": "Чэнь Пинъань — артефакты и вещи (陈平安)",
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00012",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.мечи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Мечи",
+      "heading": "Мечи",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Мечи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00013",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.мечи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечи",
+      "heading": "Мечи",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00014",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.мечи",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Мечи",
+      "heading": "Мечи",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Оригинал | Передача | Кто выковал / откуда | Первое появление |\n| :--- | :--- | :--- | :--- |\n| 笼中雀 | «Птаха в Клетке» | [Кузнец Жуань](../master-ruan.md) | Глава 273 |\n| 井中月 | «Луна в Колодце» | [Кузнец Жуань](../master-ruan.md) | Глава 664 |\n| 天真 | «Небесная Истина» | [Кузнец Жуань](../master-ruan.md) — для [Нин Яо](../ning-yao.md) | позже |\n",
+      "links": [
+        {
+          "label": "Кузнец Жуань",
+          "target": "../master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Кузнец Жуань",
+          "target": "../master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Кузнец Жуань",
+          "target": "../master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "../ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00015",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.мечи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечи",
+      "heading": "Мечи",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00016",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хозяйственные и памятные вещи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00017",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00018",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Бамбуковый ящик** (`竹箱`) — тот самый ящик, с которым он уходит из городка; символ всей его ранней жизни. Держать название простым: «бамбуковый ящик», не «ларец».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00019",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Посох для гор** (`行山杖`) — дорожный посох; при первом появлении можно дать сноску, что это не оружие, а именно походная вещь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00020",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Фляга для выращивания мечей** (`养剑葫`) — маленькая тыква-горлянка, в которой «растят» мечи. В переводе важна именно функция: не «тыква», а «фляга для мечей» при первом упоминании.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00021",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Синяя нефритовая шпилька** — подарок [Ци Цзинчуня](../qi-jingchun.md), связанный с печатями; см. карточку [Зелёная нефритовая шпилька и печати](../../artifacts/jade-hairpin-and-seals.md).\n",
+      "links": [
+        {
+          "label": "Ци Цзинчуня",
+          "target": "../qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Зелёная нефритовая шпилька и печати",
+          "target": "../../artifacts/jade-hairpin-and-seals.md",
+          "target_entity_id": "art.jade-hairpin-and-seals",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00022",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Монеты** — он постоянно считает деньги; см. [Денежная система](../../concepts/currency.md). В переводе нельзя «округлять» суммы: количество монет — часть характеристики.\n",
+      "links": [
+        {
+          "label": "Денежная система",
+          "target": "../../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00023",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.хозяйственные-и-памятные-вещи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хозяйственные и памятные вещи",
+      "heading": "Хозяйственные и памятные вещи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00024",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.оружие-которого-у-него-нет",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Оружие, которого у него нет",
+      "heading": "Оружие, которого у него нет",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Оружие, которого у него нет\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00025",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.оружие-которого-у-него-нет",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Оружие, которого у него нет",
+      "heading": "Оружие, которого у него нет",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-pingan.items/content/00026",
+      "subject": "char.chen-pingan.items",
+      "predicate": "wiki.content.оружие-которого-у-него-нет",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Оружие, которого у него нет",
+      "heading": "Оружие, которого у него нет",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Важная деталь для переводчика: у Чэнь Пинъаня нет «одного легендарного клинка», который решает всё. Его сила — в наборе простых, надёжных вещей, и это надо сохранять в тексте, не добавляя героического пафоса.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

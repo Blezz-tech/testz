@@ -1,0 +1,777 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.fushui-bay",
+  "source_path": "wiki/locations/fushui-bay.md",
+  "source_sha256": "6e979c06cd09a2a97ead70442a0aa3d813e87b1e31f0a222137e228afacd1d56",
+  "statements": [
+    {
+      "record_id": "loc.fushui-bay/frontmatter/0001",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.fushui-bay",
+        "type": "location",
+        "zh": "敷水湾",
+        "zh_aliases": [
+          "月牙状河湾"
+        ],
+        "pinyin": "Fushui Wan",
+        "palladius": "Фушуй вань",
+        "ru": "Заводь Фушуй",
+        "ru_aliases": [
+          "залив Фушуй",
+          "лунная заводь"
+        ],
+        "first_chapter": 105,
+        "tags": [
+          "река",
+          "лодки",
+          "красные-свечи",
+          "подлые-дворы"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.fushui-bay\ntype: location\nzh: 敷水湾\nzh_aliases: [\"月牙状河湾\"]\npinyin: Fushui Wan\npalladius: Фушуй вань\nru: Заводь Фушуй\nru_aliases: [\"залив Фушуй\", \"лунная заводь\"]\nfirst_chapter: 105\ntags: [\"река\", \"лодки\", \"красные-свечи\", \"подлые-дворы\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/fushui-bay.md",
+        "sha256": "6e979c06cd09a2a97ead70442a0aa3d813e87b1e31f0a222137e228afacd1d56"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/id",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.fushui-bay",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.fushui-bay\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/type",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/zh",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "敷水湾",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"敷水湾\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/zh-aliases",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "月牙状河湾"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"月牙状河湾\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/pinyin",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fushui Wan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fushui Wan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/palladius",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фушуй вань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фушуй вань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/ru",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Заводь Фушуй",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Заводь Фушуй\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/ru-aliases",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "залив Фушуй",
+        "лунная заводь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"залив Фушуй\", \"лунная заводь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/first-chapter",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 105,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 105",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/attribute/tags",
+      "subject": "loc.fushui-bay",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "река",
+        "лодки",
+        "красные-свечи",
+        "подлые-дворы"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"река\", \"лодки\", \"красные-свечи\", \"подлые-дворы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00011",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00012",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.заводь-фушуй",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Заводь Фушуй (敷水湾)",
+      "heading": "Заводь Фушуй (敷水湾)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Заводь Фушуй (敷水湾)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00013",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.заводь-фушуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Заводь Фушуй (敷水湾)",
+      "heading": "Заводь Фушуй (敷水湾)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00014",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.заводь-фушуй",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Заводь Фушуй (敷水湾)",
+      "heading": "Заводь Фушуй (敷水湾)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Локации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00015",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.заводь-фушуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Заводь Фушуй (敷水湾)",
+      "heading": "Заводь Фушуй (敷水湾)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00016",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.заводь-фушуй",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Заводь Фушуй (敷水湾)",
+      "heading": "Заводь Фушуй (敷水湾)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 敷水湾 (*Fūshuǐ Wān*) |\n| **Тип** | Залив в форме месяца у [Городка Красных Свечей](red-candle-town.md) |\n| **Кто живёт** | Лодочные девы пяти родов, «подлые дворы» Великой Ли |\n| **Первое появление** | Глава 105 |\n",
+      "links": [
+        {
+          "label": "Городка Красных Свечей",
+          "target": "red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00017",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.заводь-фушуй",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Заводь Фушуй (敷水湾)",
+      "heading": "Заводь Фушуй (敷水湾)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00018",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00019",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`敷水湾`** → **заводь Фушуй**; `湾` — заводь, залив, не «бухта».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00020",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`画舫`** → **лодка** (украшенная, прогулочная); в главах уже принято «цветочные лодки» — здесь допустимо **лодка**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00021",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`船家女`** → **речная дева**, **лодочная дева**; не «лодочница».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00022",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00023",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00024",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00025",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Месяцем изогнутый залив, где стоят около сотни украшенных лодок — с пурпурным или зелёным бамбуком по бортам, беседкой для любования видом и спальней. Каждый вечер они выходят и идут по реке в городок, делая круг.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00026",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00027",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Лодочные девы — из «подлых дворов»: по преданию, потомки павшей державы Божественных вод, которым указом государя Великой Ли навеки запрещено сходить на берег. Им не помочь ни серебром, ни чином: их учёт ведёт само Управление музыки и танцев, и даже уездный начальник не переведёт их в доброе сословие. А городская молва добавляет: здешний дух земли Горы Шашечной Доски тайком прикрывал их предков на бегстве — за что и был понижен.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00028",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00029",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## В сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00030",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 105:** смотритель [Чэн Шэн](../characters/cheng-sheng.md) пересказывает предания заводи.\n",
+      "links": [
+        {
+          "label": "Чэн Шэн",
+          "target": "../characters/cheng-sheng.md",
+          "target_entity_id": "char.cheng-sheng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00031",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 107:** [А-Лян](../characters/aliang.md) и [Линь Шоуи](../characters/lin-shouyi.md) стоят на берегу, и А-Лян предлагает золотой слиток за лодчонку — но женщина на носу зовёт на борт одного юношу.\n",
+      "links": [
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Линь Шоуи",
+          "target": "../characters/lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00032",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00033",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00034",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Места: [Городок Красных Свечей](red-candle-town.md) · [Река Чундань](chundan-river.md)\n",
+      "links": [
+        {
+          "label": "Городок Красных Свечей",
+          "target": "red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Река Чундань",
+          "target": "chundan-river.md",
+          "target_entity_id": "loc.chundan-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00035",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Понятия: [«Подлые дворы»](../concepts/mean-households.md)\n",
+      "links": [
+        {
+          "label": "«Подлые дворы»",
+          "target": "../concepts/mean-households.md",
+          "target_entity_id": "concept.mean-households",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.fushui-bay/content/00036",
+      "subject": "loc.fushui-bay",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [А-Лян](../characters/aliang.md) · [Линь Шоуи](../characters/lin-shouyi.md) · [Вэй Бо](../characters/wei-bo.md)\n",
+      "links": [
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Линь Шоуи",
+          "target": "../characters/lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

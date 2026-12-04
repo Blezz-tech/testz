@@ -1,0 +1,2046 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.mountains-near-town",
+  "source_path": "wiki/locations/mountains-near-town.md",
+  "source_sha256": "9e54311f59fa5d1d4ab038af365908f8828f9346b36fb8aa0dd4faf87a521eab",
+  "statements": [
+    {
+      "record_id": "loc.mountains-near-town/frontmatter/0001",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.mountains-near-town",
+        "type": "location",
+        "zh": "小镇附近的山",
+        "zh_aliases": [
+          "群山",
+          "棋墩山",
+          "云遮山",
+          "龙头山",
+          "神仙坟"
+        ],
+        "pinyin": "Xiaozhen fujin de shan",
+        "palladius": "Сяочжэнь фуцзинь дэ шань",
+        "ru": "Горы близ городка",
+        "ru_aliases": [
+          "горы вокруг городка"
+        ],
+        "first_chapter": 43,
+        "tags": [
+          "горы",
+          "божества",
+          "печати",
+          "покупка-гор"
+        ],
+        "parent_location": "loc.dragon-spring-prefecture"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.mountains-near-town\ntype: location\nzh: 小镇附近的山\nzh_aliases: [\"群山\", \"棋墩山\", \"云遮山\", \"龙头山\", \"神仙坟\"]\npinyin: Xiaozhen fujin de shan\npalladius: Сяочжэнь фуцзинь дэ шань\nru: Горы близ городка\nru_aliases: [\"горы вокруг городка\"]\nfirst_chapter: 43\ntags: [\"горы\", \"божества\", \"печати\", \"покупка-гор\"]\nparent_location: loc.dragon-spring-prefecture\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/mountains-near-town.md",
+        "sha256": "9e54311f59fa5d1d4ab038af365908f8828f9346b36fb8aa0dd4faf87a521eab"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/id",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.mountains-near-town",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.mountains-near-town\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/type",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/zh",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "小镇附近的山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"小镇附近的山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/zh-aliases",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "群山",
+        "棋墩山",
+        "云遮山",
+        "龙头山",
+        "神仙坟"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"群山\", \"棋墩山\", \"云遮山\", \"龙头山\", \"神仙坟\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/pinyin",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Xiaozhen fujin de shan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Xiaozhen fujin de shan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/palladius",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Сяочжэнь фуцзинь дэ шань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Сяочжэнь фуцзинь дэ шань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/ru",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Горы близ городка",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Горы близ городка\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/ru-aliases",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "горы вокруг городка"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"горы вокруг городка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/first-chapter",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 43,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 43",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/tags",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "горы",
+        "божества",
+        "печати",
+        "покупка-гор"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"горы\", \"божества\", \"печати\", \"покупка-гор\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/attribute/parent-location",
+      "subject": "loc.mountains-near-town",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.dragon-spring-prefecture",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.dragon-spring-prefecture\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00012",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00013",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.горы-близ-городка",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Горы близ городка (小镇附近的山)",
+      "heading": "Горы близ городка (小镇附近的山)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Горы близ городка (小镇附近的山)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00014",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.горы-близ-городка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горы близ городка (小镇附近的山)",
+      "heading": "Горы близ городка (小镇附近的山)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00015",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.горы-близ-городка",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Горы близ городка (小镇附近的山)",
+      "heading": "Горы близ городка (小镇附近的山)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00016",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.горы-близ-городка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горы близ городка (小镇附近的山)",
+      "heading": "Горы близ городка (小镇附近的山)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00017",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.горы-близ-городка",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Горы близ городка (小镇附近的山)",
+      "heading": "Горы близ городка (小镇附近的山)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 群山 (*qúnshān*) — «горы» |\n| **Тип** | Горная область |\n| **Судьба** | После падения грот-небес 61 вершину выставили на продажу за монеты золотой эссенции |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00018",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.горы-близ-городка",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горы близ городка (小镇附近的山)",
+      "heading": "Горы близ городка (小镇附近的山)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00019",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00020",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** описательно — **горы близ городка**. Конкретные вершины — по отдельности: `棋墩山` **Гора Шашечной Доски**, `云遮山` **Гора Завесы Облаков**, `龙头山` **Гора Драконьей Головы**, `神仙坟` **Могилы Бессмертных**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00021",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Не путать** `云遮山` (Гора Завесы Облаков) с `云霞山` (Гора Облачной Зари) — это **разные** горы, и в романе они обе важны.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00022",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00023",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00024",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00025",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Горы, окружающие [городок](small-town.md), — и после падения [Грот-небес Личжу](lizhu-grotto-heaven.md) они оказываются выставлены на продажу: шестьдесят одна вершина, кроме Горы Завесы Облаков, за **монеты золотой эссенции**. Самая дешёвая стоила одну монету, самые дорогие, вроде Горы Божественной Изящности и Горы Благовоний, — по 25–30.\n",
+      "links": [
+        {
+          "label": "городок",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Грот-небес Личжу",
+          "target": "lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00026",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00027",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Чэнь Пинъань](../characters/chen-pingan.md) купил пять — и с этого началась [Гора Лопо](luopo-mountain.md).\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гора Лопо",
+          "target": "luopo-mountain.md",
+          "target_entity_id": "loc.luopo-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00028",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00029",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.главные-вершины",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главные вершины",
+      "heading": "Главные вершины",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Главные вершины\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00030",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.главные-вершины",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главные вершины",
+      "heading": "Главные вершины",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00031",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.главные-вершины",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Главные вершины",
+      "heading": "Главные вершины",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Оригинал | Передача | Что там |\n| :--- | :--- | :--- |\n| 龙头山 | Гора Драконьей Головы | Скрыта формацией: из городка её видно только с вершины Горы Завесы Облаков; дойти до неё считается судьбоносной удачей |\n| 云遮山 | Гора Завесы Облаков | Самая высокая; под ней, по преданию, зарыта Печать Небесного Наставника, подавляющая драконью ци |\n| 棋墩山 | Гора Шашечной Доски | Здесь живёт [Вэй Бо](../characters/wei-bo.md), северный горный бог |\n| 神仙坟 | Могилы Бессмертных | Древние захоронения, связанные с культом богов |\n",
+      "links": [
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00032",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.главные-вершины",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главные вершины",
+      "heading": "Главные вершины",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00033",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.вершины-выставленные-на-продажу-главы-75-78",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Вершины, выставленные на продажу (главы 75–78)",
+      "heading": "Вершины, выставленные на продажу (главы 75–78)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Вершины, выставленные на продажу (главы 75–78)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00034",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.вершины-выставленные-на-продажу-главы-75-78",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Вершины, выставленные на продажу (главы 75–78)",
+      "heading": "Вершины, выставленные на продажу (главы 75–78)",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00035",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.вершины-выставленные-на-продажу-главы-75-78",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Вершины, выставленные на продажу (главы 75–78)",
+      "heading": "Вершины, выставленные на продажу (главы 75–78)",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "После падения грот-небес двор Великой Ли снял запрет с шестидесяти одной горы, кроме [Пиюня](piyun-mountain.md), и распродаёт их дружественным силам. Цены — в золотых медных монетах (`金精铜钱`), см. [денежную систему](../concepts/currency.md).\n",
+      "links": [
+        {
+          "label": "Пиюня",
+          "target": "piyun-mountain.md",
+          "target_entity_id": "loc.piyun-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "денежную систему",
+          "target": "../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00036",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.вершины-выставленные-на-продажу-главы-75-78",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Вершины, выставленные на продажу (главы 75–78)",
+      "heading": "Вершины, выставленные на продажу (главы 75–78)",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00037",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.вершины-выставленные-на-продажу-главы-75-78",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Вершины, выставленные на продажу (главы 75–78)",
+      "heading": "Вершины, выставленные на продажу (главы 75–78)",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Оригинал | Передача | Цена | Примечание |\n| :--- | :--- | :--- | :--- |\n| 真珠山 | Жемчужная гора | 1 монета «встречи весны» | «Холмик», а не гора: тесно, как в раковине улитки, зато целая гора за монету |\n| 玄李山 · 大雁山 · 莲灯峰 | Гора Сюаньли · Гора Больших Гусей · пик Лотового фонаря | 10–15 | Средние вершины |\n| 枯泉山脉 · 香火山 · 神秀山 | хребет Иссохшего источника · Гора Благовонного огня · Гора Божественной красоты | 25–30 | Первоклассные горы края; за них и торгуется [мастер Жуань](../characters/master-ruan.md) |\n| 仙草山 · 宝箓山 · 彩云峰 | Гора Бессмертных трав · Гора Драгоценного реестра · пик Цветных облаков | ≈ 45 за три | Выбор [Чэнь Пинъаня](../characters/chen-pingan.md) подле Горы Божественной красоты |\n| 挑灯山 · 横槊峰 | Тяодэншань · пик Хэнша | — | Две опоры рядом с Горой Божественной красоты |\n| 鳌头峰 | пик Головы Ао | — | «Первая среди окрестных вершин», стоит один на десятки ли |\n| 地真山 · 远幕峰 | Дичжэньшань · Юаньмуфэн | дёшево | Близко к городку, но основа выбрана до дна — «вышитые подушки» |\n| 甲六山 / 龙脊山 | Гора Драконьего Хребта | не продаётся | Здесь большой [помост для рубки драконов](longji-mountain.md); делят [мастер Жуань](../characters/master-ruan.md), Храм Ветра и Снега и гора Чжэньу |\n",
+      "links": [
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "помост для рубки драконов",
+          "target": "longji-mountain.md",
+          "target_entity_id": "loc.longji-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00038",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.вершины-выставленные-на-продажу-главы-75-78",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Вершины, выставленные на продажу (главы 75–78)",
+      "heading": "Вершины, выставленные на продажу (главы 75–78)",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00039",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00040",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00041",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 80,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 43–80\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00042",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 80,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- На горе Шашечной Доски [Чэнь Пинъань](../characters/chen-pingan.md) впервые встречает [Вэй Бо](../characters/wei-bo.md) — трусливого мелкого божка.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00043",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 43,
+        "chapter_to": 80,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00044",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 82-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00045",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00046",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Империя выставляет горы на продажу; Чэнь Пинъань покупает пять вершин.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00047",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Двор назначает официальных горных богов для Горы Завесы Облаков, Горы Благовоний и Горы Лопо.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00048",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00049",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00050",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 43–80",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00051",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 75,
+        "chapter_to": 79,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 75–79\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00052",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 75,
+        "chapter_to": 75,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 75: [мастер Жуань](../characters/master-ruan.md) объясняет цены на вершины и правило: больше пяти гор [Чэнь Пинъаню](../characters/chen-pingan.md) не уберечь.\n",
+      "links": [
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00053",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 77,
+        "chapter_to": 77,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 77: [Чэнь Пинъань](../characters/chen-pingan.md) уходит в горы с двумя картами; на Фарфоровой горе, где свален битый фарфор, [мастер Жуань](../characters/master-ruan.md) и [старик Ян](../characters/old-man-yang.md) сходятся с юношей с родинкой.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "старик Ян",
+          "target": "../characters/old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00054",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 78,
+        "chapter_to": 78,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 78: с пика Головы Ао он видит водопады и птичьи обрывы; у Горы Божественной красоты выбирает три вершины — Гору Бессмертных трав, Гору Драгоценного реестра и пик Цветных облаков, — прикидывает Жемчужную гору за одну монету и пятую, большую гору.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00055",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 75,
+        "chapter_to": 79,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00056",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": 80,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 80–84\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00057",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": 80,
+        "chapter_to": 80,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 80: сделка закрыта по пяти вершинам — Лопо, Гора Драгоценного реестра, Гора Бессмертных трав, пик Цветных облаков и Жемчужная гора; срок — триста лет, наследники вписываются через уездную управу, тайный архив хранит финансовый приказ, а продать вершину можно только с согласия трёх сил. [Мастер Жуань](../characters/master-ruan.md) признаёт, что ради будущей защитной формации отдал бы за Гору Драгоценного реестра даже [пик Хэнша](../locations/mountains-near-town.md).\n",
+      "links": [
+        {
+          "label": "Мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "пик Хэнша",
+          "target": "../locations/mountains-near-town.md",
+          "target_entity_id": "loc.mountains-near-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00058",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": 83,
+        "chapter_to": 83,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 83: к тридцати вершинам двор прикладывает тридцать «призов» — старые волшебные вещи, выкупленные у горожан и добавленные государем от себя; какие именно вершины с призом, покупателям не сообщают. Геоманты [Приказа небесных наблюдений](../factions/imperial-court.md) с двумя молодыми обезьянами-городвигами ещё описывают рельеф и фэншуй.\n",
+      "links": [
+        {
+          "label": "Приказа небесных наблюдений",
+          "target": "../factions/imperial-court.md",
+          "target_entity_id": "faction.imperial-court",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00059",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": 84,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 84: четыре из пяти вершин Чэнь Пинъань отписывает [Лю Сяньяну](../characters/liu-xianyang.md), [Гу Цаню](../characters/gu-can.md), [Нин Яо](../characters/ning-yao.md) и [Жуань Сю](../characters/ruan-xiu.md), оставляя себе одну Жемчужную гору.\n",
+      "links": [
+        {
+          "label": "Лю Сяньяну",
+          "target": "../characters/liu-xianyang.md",
+          "target_entity_id": "char.liu-xianyang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гу Цаню",
+          "target": "../characters/gu-can.md",
+          "target_entity_id": "char.gu-can",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "../characters/ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Жуань Сю",
+          "target": "../characters/ruan-xiu.md",
+          "target_entity_id": "char.ruan-xiu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00060",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 80–84",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": 80,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00061",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": 85,
+        "chapter_to": 89,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 85–89\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00062",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 62,
+      "chapter_scope": {
+        "chapter_from": 86,
+        "chapter_to": 86,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 86: [Чэнь Пинъань](../characters/chen-pingan.md) и [Ли Баопин](../characters/li-baoping.md) идут на юг вдоль **Ручья Драконьего уса** (`龙须溪`): после поворота на юг он на карте толстеет и зовётся уже **рекой Железного талисмана** (`铁符河`).\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Баопин",
+          "target": "../characters/li-baoping.md",
+          "target_entity_id": "char.li-baoping",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00063",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 63,
+      "chapter_scope": {
+        "chapter_from": 88,
+        "chapter_to": 88,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 88: вдоль реки Железного талисмана на юг скоро показывается великолиский почтовый тракт, который строят дни и ночи.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00064",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 64,
+      "chapter_scope": {
+        "chapter_from": 88,
+        "chapter_to": 88,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 88: [А-Лян](../characters/aliang.md) говорит, что заведует не делом на Горе Драконьего Хребта, — «есть другие».\n",
+      "links": [
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00065",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 65,
+      "chapter_scope": {
+        "chapter_from": 85,
+        "chapter_to": 89,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00066",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 66,
+      "chapter_scope": {
+        "chapter_from": 90,
+        "chapter_to": 94,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 90–94\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00067",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 67,
+      "chapter_scope": {
+        "chapter_from": 93,
+        "chapter_to": 93,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 93: **река Железного талисмана** (`铁符河`) — та же вода, что берёт начало из Ручья Драконьего уса; здесь её русло обрывается каменным обрывом, и вниз падает гулкий водопад. На обрыве [Чэнь Пинъань](../characters/chen-pingan.md) упражняет кулак, а [А-Лян](../characters/aliang.md) поджидает «небожителей» с реки.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00068",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 68,
+      "chapter_scope": {
+        "chapter_from": 94,
+        "chapter_to": 94,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 94: проданные горные вершины осматривает заезжая знать вместе с господином Цин У из Палаты астрономических наблюдений.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00069",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 90–94",
+      "order": 69,
+      "chapter_scope": {
+        "chapter_from": 90,
+        "chapter_to": 94,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00070",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 95–99",
+      "order": 70,
+      "chapter_scope": {
+        "chapter_from": 95,
+        "chapter_to": 99,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 95–99\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00071",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 95–99",
+      "order": 71,
+      "chapter_scope": {
+        "chapter_from": 95,
+        "chapter_to": 95,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 95: четверо практиков Храма Ветра и Снега пешком идут осматривать [гору Драконьего Хребта](longji-mountain.md).\n",
+      "links": [
+        {
+          "label": "гору Драконьего Хребта",
+          "target": "longji-mountain.md",
+          "target_entity_id": "loc.longji-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00072",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 95–99",
+      "order": 72,
+      "chapter_scope": {
+        "chapter_from": 96,
+        "chapter_to": 96,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 96: **Ручей Драконьего уса** (`龙须溪`) впадает в реку Железного талисмана; на водопаде их слияния держит границу [речная хозяйка](../characters/river-hag.md).\n",
+      "links": [
+        {
+          "label": "речная хозяйка",
+          "target": "../characters/river-hag.md",
+          "target_entity_id": "char.river-hag",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00073",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 95–99",
+      "order": 73,
+      "chapter_scope": {
+        "chapter_from": 97,
+        "chapter_to": 99,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Главы 97–99: на плоской, как ток, вершине **Горы Шашечной Доски** ночует отряд; там водятся чёрная змея и белая питонша, а под вершиной прячется [дух земли](../characters/wei-bo.md).\n",
+      "links": [
+        {
+          "label": "дух земли",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00074",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 95–99",
+      "order": 74,
+      "chapter_scope": {
+        "chapter_from": 95,
+        "chapter_to": 99,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00075",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 100–104",
+      "order": 75,
+      "chapter_scope": {
+        "chapter_from": 100,
+        "chapter_to": 104,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 100–104\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00076",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 100–104",
+      "order": 76,
+      "chapter_scope": {
+        "chapter_from": 102,
+        "chapter_to": 102,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 102: [Вэй Бо](../characters/wei-bo.md) признаётся, что роща — отпрыски «бамбука Отваги» из [грот-небес Бамбукового моря](bamboo-sea-grotto-heaven.md), а его зелёный посох сделан из их предка.\n",
+      "links": [
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "грот-небес Бамбукового моря",
+          "target": "bamboo-sea-grotto-heaven.md",
+          "target_entity_id": "loc.bamboo-sea-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00077",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 100–104",
+      "order": 77,
+      "chapter_scope": {
+        "chapter_from": 102,
+        "chapter_to": 103,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 102–103: половина рощи срезана одним ударом [А-Ляна](../characters/aliang.md) в наказание за торг; из оставшихся стволов обещана бамбуковая башня на горе Лопо.\n",
+      "links": [
+        {
+          "label": "А-Ляна",
+          "target": "../characters/aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00078",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 100–104",
+      "order": 78,
+      "chapter_scope": {
+        "chapter_from": 104,
+        "chapter_to": 104,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 104: у границы горы отряд пересаживается с трёх алых горных черепах и уходит по тракту к [Городку Красных Свечей](red-candle-town.md).\n",
+      "links": [
+        {
+          "label": "Городку Красных Свечей",
+          "target": "red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00079",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 100–104",
+      "order": 79,
+      "chapter_scope": {
+        "chapter_from": 100,
+        "chapter_to": 104,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00080",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 80,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00081",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 81,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Городок](small-town.md) · [Гора Лопо](luopo-mountain.md) · [Грот-небеса Личжу](lizhu-grotto-heaven.md)\n",
+      "links": [
+        {
+          "label": "Городок",
+          "target": "small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гора Лопо",
+          "target": "luopo-mountain.md",
+          "target_entity_id": "loc.luopo-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Грот-небеса Личжу",
+          "target": "lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00082",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 82,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Судьбоносная удача](../concepts/qiyun.md) · [Денежная система](../concepts/currency.md) · [Печати гор и мостов](../concepts/mountain-seals-and-bridges.md)\n",
+      "links": [
+        {
+          "label": "Судьбоносная удача",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Денежная система",
+          "target": "../concepts/currency.md",
+          "target_entity_id": "concept.currency",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Печати гор и мостов",
+          "target": "../concepts/mountain-seals-and-bridges.md",
+          "target_entity_id": "concept.mountain-seals",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00083",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 83,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00084",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 188: западные вершины",
+      "order": 84,
+      "chapter_scope": {
+        "chapter_from": 188,
+        "chapter_to": 188,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 188: западные вершины\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00085",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 188: западные вершины",
+      "order": 85,
+      "chapter_scope": {
+        "chapter_from": 188,
+        "chapter_to": 188,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00086",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 188: западные вершины",
+      "order": 86,
+      "chapter_scope": {
+        "chapter_from": 188,
+        "chapter_to": 188,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Возле Лопо расположены гора Прыгающей Рыбы (`跳鱼山`), Подножие Взлёта (`扶摇麓`) и пик Небесной Столицы (`天都峰`).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00087",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 188: западные вершины",
+      "order": 87,
+      "chapter_scope": {
+        "chapter_from": 188,
+        "chapter_to": 188,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- На Горе Парасольных Деревьев (`梧桐山`) строится переправа через облачное море. На Горе Бычьих Рогов (`牛角山`) открывает отделение [Лавка дорожного узла](../factions/travel-bundle-shop.md).\n",
+      "links": [
+        {
+          "label": "Лавка дорожного узла",
+          "target": "../factions/travel-bundle-shop.md",
+          "target_entity_id": "faction.travel-bundle-shop",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00088",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 188: западные вершины",
+      "order": 88,
+      "chapter_scope": {
+        "chapter_from": 188,
+        "chapter_to": 188,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00089",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 205",
+      "order": 89,
+      "chapter_scope": {
+        "chapter_from": 205,
+        "chapter_to": 205,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 205\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00090",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 205",
+      "order": 90,
+      "chapter_scope": {
+        "chapter_from": 205,
+        "chapter_to": 205,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mountains-near-town/content/00091",
+      "subject": "loc.mountains-near-town",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 205",
+      "order": 91,
+      "chapter_scope": {
+        "chapter_from": 205,
+        "chapter_to": 205,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На Горе Парасольных Деревьев открывается переправа с помостом из белого нефрита. К ней прибывает [корабль-кунь](../artifacts/kun-ship.md), на котором Чэнь Пинъань отправляется на юг; до строительства переправы на севере Драгоценной Бутыли подобных причалов не было.\n",
+      "links": [
+        {
+          "label": "корабль-кунь",
+          "target": "../artifacts/kun-ship.md",
+          "target_entity_id": "artifact.kun-ship",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,1728 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.old-man-yang",
+  "source_path": "wiki/characters/old-man-yang.md",
+  "source_sha256": "06d27ce4a462c8f8ee989302183a336b607e42251affdb021363ad8fccd4560d",
+  "statements": [
+    {
+      "record_id": "char.old-man-yang/frontmatter/0001",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.old-man-yang",
+        "type": "character",
+        "zh": "杨老头",
+        "zh_aliases": [
+          "杨掌柜",
+          "药铺杨老头"
+        ],
+        "pinyin": "Yang Laotou",
+        "palladius": "Ян лаотоу",
+        "ru": "Старик Ян",
+        "ru_aliases": [
+          "старик Ян",
+          "хозяин аптеки Ян"
+        ],
+        "gender": "male",
+        "first_chapter": 50,
+        "tags": [
+          "личжу",
+          "аптека",
+          "древний",
+          "натальный-фарфор"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.old-man-yang\ntype: character\nzh: 杨老头\nzh_aliases: [\"杨掌柜\", \"药铺杨老头\"]\npinyin: Yang Laotou\npalladius: Ян лаотоу\nru: Старик Ян\nru_aliases: [\"старик Ян\", \"хозяин аптеки Ян\"]\ngender: male\nfirst_chapter: 50\ntags: [\"личжу\", \"аптека\", \"древний\", \"натальный-фарфор\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/old-man-yang.md",
+        "sha256": "06d27ce4a462c8f8ee989302183a336b607e42251affdb021363ad8fccd4560d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/id",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.old-man-yang",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.old-man-yang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/type",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/zh",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "杨老头",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"杨老头\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/zh-aliases",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "杨掌柜",
+        "药铺杨老头"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"杨掌柜\", \"药铺杨老头\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/pinyin",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yang Laotou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yang Laotou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/palladius",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ян лаотоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ян лаотоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/ru",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Старик Ян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Старик Ян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/ru-aliases",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "старик Ян",
+        "хозяин аптеки Ян"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"старик Ян\", \"хозяин аптеки Ян\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/gender",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/first-chapter",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 50,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 50",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/attribute/tags",
+      "subject": "char.old-man-yang",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "личжу",
+        "аптека",
+        "древний",
+        "натальный-фарфор"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"личжу\", \"аптека\", \"древний\", \"натальный-фарфор\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00012",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00013",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.старик-ян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Старик Ян (杨老头)",
+      "heading": "Старик Ян (杨老头)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Старик Ян (杨老头)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00014",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.старик-ян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старик Ян (杨老头)",
+      "heading": "Старик Ян (杨老头)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00015",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.старик-ян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Старик Ян (杨老头)",
+      "heading": "Старик Ян (杨老头)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00016",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.старик-ян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старик Ян (杨老头)",
+      "heading": "Старик Ян (杨老头)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00017",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.старик-ян",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Старик Ян (杨老头)",
+      "heading": "Старик Ян (杨老头)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 杨老头 (*Yáng lǎotóu*) |\n| **Пол** | Мужской |\n| **Статус** | Хозяин аптеки Янов в [городке](../locations/small-town.md); существо, сидящее «в этой клетке десять тысяч лет» |\n| **Первое появление** | Глава 50 |\n",
+      "links": [
+        {
+          "label": "городке",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00018",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.старик-ян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Старик Ян (杨老头)",
+      "heading": "Старик Ян (杨老头)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00019",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00020",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **старик Ян** (`杨老头`) или **хозяин Ян** (`杨掌柜`) — фамилия *Ян* не склоняется.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00021",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** резкая, язвительная, с презрением к собеседнику; он ругает даже собственных учеников и не старается быть вежливым.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00022",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — *«малой»*, *«парень»*; к [Чжэн Дафэну](zheng-dafeng.md) — *«урод»*, *«болтун»*.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжэн Дафэну",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00023",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00024",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00025",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00026",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Старик Ян → собеседнику | Собеседник → Старик Ян | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*резко, с интересом*) | на «вы» (*«старик Ян», с опаской*) | Мальчик, которого он тайно проверяет |\n| [Чжэн Дафэн](zheng-dafeng.md) | на «ты» (*грубо*) | на «вы» (*«мастер»*) | Ученик, которого он третирует |\n| [Ли Эр](li-er.md) | на «ты» | на «вы» (*«мастер»*) | Второй ученик, самый способный |\n| [Чжигуй](zhigui.md) | на «ты» (*как с пленницей*) | на «вы» (*с ненавистью*) | Дракон, которого он держал в колодце |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжэн Дафэн",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Эр",
+          "target": "li-er.md",
+          "target_entity_id": "char.li-er",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжигуй",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00027",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00028",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00029",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00030",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Хозяин аптеки Янов в [городке](../locations/small-town.md) — сухой старик, которого все считают просто скупым и ворчливым лекарем. В действительности он — древнее существо, сидящее «в этой клетке десять тысяч лет» и однажды потратившее девять тысяч лет на задачу, которую ему в итоге объяснила философия [Цуй Чаня](cui-chan.md).\n",
+      "links": [
+        {
+          "label": "городке",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чаня",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00031",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00032",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Именно он владеет тайной [натального фарфора](../concepts/natal-porcelain.md) и держит в колодце Железного замка [истинного дракона](zhigui.md).\n",
+      "links": [
+        {
+          "label": "натального фарфора",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "истинного дракона",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00033",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00034",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00035",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00036",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Надменный, остроязычный, открыто презирающий почти всех. Он высмеивает даже собственных учеников: говорит [Чжэн Дафэну](zheng-dafeng.md), что тот не преуспел, потому что уродлив.\n",
+      "links": [
+        {
+          "label": "Чжэн Дафэну",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00037",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00038",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "При этом его долгосрочные замыслы не сводятся к злодейству: он готовит будущее, в котором устройство мира `气运` перестанет быть людоедским, — но методами, от которых стынет кровь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00039",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00040",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00041",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00042",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–82",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 50–82\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00043",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–82",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Управляет аптекой; ведёт дела с [Ли Эр](li-er.md) и [Чжэн Дафэном](zheng-dafeng.md); наблюдает за Чэнь Пинъанем.\n",
+      "links": [
+        {
+          "label": "Ли Эр",
+          "target": "li-er.md",
+          "target_entity_id": "char.li-er",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжэн Дафэном",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00044",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–82",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00045",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–59",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 59,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 50–59\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00046",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–59",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 50,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 50: в лавке рода Ян говорит Чэнь Пинъаню, что тому «ничего не надо делать»; даёт ему лекарство для раны на спине.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00047",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–59",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 52,
+        "chapter_to": 52,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 52: дремлет у масляной лампы во дворе лавки; когда мир «качается», просыпается и стучит трубкой по столу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00048",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–59",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 59,
+        "chapter_to": 59,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 59: ругает Чэнь Пинъаня за то, что тот не бережёт жизнь, и двумя тычками трубки усыпляет его на лавке.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00049",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 50–59",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 50,
+        "chapter_to": 59,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00050",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 60–64\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00051",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 61,
+        "chapter_to": 61,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 61: у лавки слушает болтовню [Чжэн Дафэна](zheng-dafeng.md), отвечая ему колкостями.\n",
+      "links": [
+        {
+          "label": "Чжэн Дафэна",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00052",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 62,
+        "chapter_to": 62,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 62: назначает цену — мешочек денег подношения за лечение Чэнь Пинъаня и [Нин Яо](ning-yao.md) разом; наедине обещает душе [Ма Ланьхуа](ma-lanhua.md) нетленное тело речной хозяйки и говорит: «Дерево упало — обезьяны разбежались».\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ма Ланьхуа",
+          "target": "ma-lanhua.md",
+          "target_entity_id": "char.ma-lanhua",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00053",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 63,
+        "chapter_to": 63,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 63: объясняет речной хозяйке свои правила («нам всё равно, что вы думаете, — мы смотрим, что вы делаете»), порядок кумирен, золотых изваяний и уездных хроник и то, что [грот-небеса Личжу](../locations/lizhu-grotto-heaven.md) понизят до благодатной земли без порога; признаёт [Ма Кусюаня](ma-kuxuan.md) отмеченным небесной судьбой; отправляет [Чжэн Дафэна](zheng-dafeng.md) с [Фу Наньхуа](fu-nanhua.md) в [Старый Драконий город](../locations/old-dragon-city.md) («умри, но не выдай своих корней»); рассуждает о трёх учениках и велит [Ли Эру](li-er.md) уходить с материка; на вопрос «а ты?» отвечает: «Ждать смерти».\n",
+      "links": [
+        {
+          "label": "грот-небеса Личжу",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ма Кусюаня",
+          "target": "ma-kuxuan.md",
+          "target_entity_id": "char.ma-kuxuan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжэн Дафэна",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Фу Наньхуа",
+          "target": "fu-nanhua.md",
+          "target_entity_id": "char.fu-nanhua",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Старый Драконий город",
+          "target": "../locations/old-dragon-city.md",
+          "target_entity_id": "loc.old-dragon-city",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Эру",
+          "target": "li-er.md",
+          "target_entity_id": "char.li-er",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00054",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00055",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 200-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00056",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00057",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Раскрывается его роль в создании натального фарфора и в судьбе грот-небес.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00058",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его отношения с Чжигуй — один из главных узлов позднего сюжета.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00059",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00060",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00061",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00062",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 62,
+      "chapter_scope": {
+        "chapter_from": 75,
+        "chapter_to": 79,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 75–79\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00063",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 63,
+      "chapter_scope": {
+        "chapter_from": 77,
+        "chapter_to": 77,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 77: пьёт вино с [мастером Жуанем](master-ruan.md) у горы битого фарфора; на Фарфоровой горе сходится с юношей с родинкой, который зовёт его «Цин… Большим господином», но не решается произнести пропущенный знак; говорит, что бояться стоит обоим: «фарфор бьётся о нефрит».\n",
+      "links": [
+        {
+          "label": "мастером Жуанем",
+          "target": "master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00064",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 75–79",
+      "order": 64,
+      "chapter_scope": {
+        "chapter_from": 75,
+        "chapter_to": 79,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00065",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 81",
+      "order": 65,
+      "chapter_scope": {
+        "chapter_from": 81,
+        "chapter_to": 81,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 81\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00066",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 81",
+      "order": 66,
+      "chapter_scope": {
+        "chapter_from": 81,
+        "chapter_to": 81,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Сидит на скамье во дворе Чэнь Пинъаня и выпускает дым; бранит юношу за вздохи: «едва скопил немного изначального дыхания — и то выпускаешь наружу». Жалуется, что из-за ухода [Нин Яо](ning-yao.md) не заработал мешок монет «встречи весны», и объясняет, что такое [Гора Даосюань](../locations/daoxuan-mountain.md): перекрёсток двух мест и печать горы первого разряда, запертая «перевёрнутым небом и землёй».\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гора Даосюань",
+          "target": "../locations/daoxuan-mountain.md",
+          "target_entity_id": "loc.daoxuan-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00067",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 81",
+      "order": 67,
+      "chapter_scope": {
+        "chapter_from": 81,
+        "chapter_to": 81,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Услышав про покупку [Лопо](../locations/luopo-mountain.md), сперва подозревает чужой намёк, а узнав про птичий помёт на карте и про «старика Яо», отвечает: «сойдёт за объяснение, пожалуй». Говорит, что, кроме [Пиюня](../locations/piyun-mountain.md) и Горы Благовонного огня, Лопо — самая «жевательная» из вершин, а геоманты двора этого пока не видят: юноша взял сказочную выгоду.\n",
+      "links": [
+        {
+          "label": "Лопо",
+          "target": "../locations/luopo-mountain.md",
+          "target_entity_id": "loc.luopo-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пиюня",
+          "target": "../locations/piyun-mountain.md",
+          "target_entity_id": "loc.piyun-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00068",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 81",
+      "order": 68,
+      "chapter_scope": {
+        "chapter_from": 81,
+        "chapter_to": 81,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- На «шибо» в устах [Цуй Чаня](cui-chan.md) не отвечает, но про себя подтверждает: государственный наставник. Велит беречь четыре печати [Ци Цзинчуня](qi-jingchun.md), особенно «покой», и держаться тихо: «даже поджав хвост, не ошибёшься».\n",
+      "links": [
+        {
+          "label": "Цуй Чаня",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Цзинчуня",
+          "target": "qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00069",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 81",
+      "order": 69,
+      "chapter_scope": {
+        "chapter_from": 81,
+        "chapter_to": 81,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00070",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 70,
+      "chapter_scope": {
+        "chapter_from": 85,
+        "chapter_to": 89,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 85–89\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00071",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 71,
+      "chapter_scope": {
+        "chapter_from": 85,
+        "chapter_to": 85,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 85: забирает придорожный храм в ладонь; на каменном мосту говорит сам с собой, что даже [Ма Кусюань](ma-kuxuan.md) не годится в «единомышленники» железному мечу, и вспоминает: «когда уходит удача, и герою не воля».\n",
+      "links": [
+        {
+          "label": "Ма Кусюань",
+          "target": "ma-kuxuan.md",
+          "target_entity_id": "char.ma-kuxuan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00072",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 72,
+      "chapter_scope": {
+        "chapter_from": 86,
+        "chapter_to": 86,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 86: приходит к раненому [Цуй Чаню](cui-chan.md) и торгуется с ним; на вопрос, кто может им помыкать, отвечает так, что Цуй Чань умолкает.\n",
+      "links": [
+        {
+          "label": "Цуй Чаню",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00073",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 73,
+      "chapter_scope": {
+        "chapter_from": 86,
+        "chapter_to": 86,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 86: «Раз не вышло стать единомышленниками — можем заключить честную сделку», и Цуй Чань соглашается, не спросив условий.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00074",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 85–89",
+      "order": 74,
+      "chapter_scope": {
+        "chapter_from": 85,
+        "chapter_to": 89,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00075",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 75,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00076",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 76,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Механика: [Натальный фарфор](../concepts/natal-porcelain.md) · [Судьбоносная удача](../concepts/qiyun.md)\n",
+      "links": [
+        {
+          "label": "Натальный фарфор",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Судьбоносная удача",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.old-man-yang/content/00077",
+      "subject": "char.old-man-yang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 77,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Чжэн Дафэн](zheng-dafeng.md) · [Ли Эр](li-er.md) · [Чжигуй](zhigui.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжэн Дафэн",
+          "target": "zheng-dafeng.md",
+          "target_entity_id": "char.zheng-dafeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Эр",
+          "target": "li-er.md",
+          "target_entity_id": "char.li-er",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжигуй",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

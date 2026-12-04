@@ -1,0 +1,1233 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "art.jade-hairpin-and-seals",
+  "source_path": "wiki/artifacts/jade-hairpin-and-seals.md",
+  "source_sha256": "232b15b2004a11289b381c4a42456f0f7b23ef82c83f65142b50bfff9b075103",
+  "statements": [
+    {
+      "record_id": "art.jade-hairpin-and-seals/frontmatter/0001",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "art.jade-hairpin-and-seals",
+        "type": "artifact",
+        "zh": "碧玉簪",
+        "zh_aliases": [
+          "簪子",
+          "印章"
+        ],
+        "pinyin": "Biyu Zan",
+        "palladius": "Биюй цзань",
+        "ru": "Зелёная нефритовая шпилька и печати",
+        "ru_aliases": [
+          "шпилька Ци Цзинчуня",
+          "весенняя печать"
+        ],
+        "first_chapter": 24,
+        "tags": [
+          "артефакт",
+          "печати",
+          "ци-цзинчунь",
+          "наследие"
+        ],
+        "subtype": "seal"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: art.jade-hairpin-and-seals\ntype: artifact\nzh: 碧玉簪\nzh_aliases: [\"簪子\", \"印章\"]\npinyin: Biyu Zan\npalladius: Биюй цзань\nru: Зелёная нефритовая шпилька и печати\nru_aliases: [\"шпилька Ци Цзинчуня\", \"весенняя печать\"]\nfirst_chapter: 24\ntags: [\"артефакт\", \"печати\", \"ци-цзинчунь\", \"наследие\"]\nsubtype: seal\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/jade-hairpin-and-seals.md",
+        "sha256": "232b15b2004a11289b381c4a42456f0f7b23ef82c83f65142b50bfff9b075103"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/id",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "art.jade-hairpin-and-seals",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"art.jade-hairpin-and-seals\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/type",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/zh",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "碧玉簪",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"碧玉簪\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/zh-aliases",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "簪子",
+        "印章"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"簪子\", \"印章\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/pinyin",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Biyu Zan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Biyu Zan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/palladius",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Биюй цзань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Биюй цзань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/ru",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Зелёная нефритовая шпилька и печати",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Зелёная нефритовая шпилька и печати\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/ru-aliases",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "шпилька Ци Цзинчуня",
+        "весенняя печать"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"шпилька Ци Цзинчуня\", \"весенняя печать\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/first-chapter",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 24,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 24",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/tags",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "артефакт",
+        "печати",
+        "ци-цзинчунь",
+        "наследие"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"артефакт\", \"печати\", \"ци-цзинчунь\", \"наследие\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/attribute/subtype",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "seal",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"seal\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00012",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00013",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.зеленая-нефритовая-шпилька-и-печати",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "heading": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Зелёная нефритовая шпилька и печати (碧玉簪)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00014",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.зеленая-нефритовая-шпилька-и-печати",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "heading": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00015",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.зеленая-нефритовая-шпилька-и-печати",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "heading": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00016",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.зеленая-нефритовая-шпилька-и-печати",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "heading": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00017",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.зеленая-нефритовая-шпилька-и-печати",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "heading": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 碧玉簪 (*bìyù zān*), 印章 (*yìnzhāng*) |\n| **Тип** | Личные вещи и знаки наследия |\n| **Владелец** | [Ци Цзинчунь](../characters/qi-jingchun.md) → [Чэнь Пинъань](../characters/chen-pingan.md); печати → ученикам |\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунь",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00018",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.зеленая-нефритовая-шпилька-и-печати",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "heading": "Зелёная нефритовая шпилька и печати (碧玉簪)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00019",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00020",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `碧玉簪` — **зелёная нефритовая шпилька**; в тексте часто просто «шпилька». Не «заколка»: это именно мужская/учёная шпилька для волос, знак конфуцианского достоинства.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00021",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Печати:** `印章` — **печать**; `春字印` — **весенняя печать** (на ней иероглиф `春`, «весна»). `齐` в печати — родовой знак [Ци Цзинчуня](../characters/qi-jingchun.md), и его давали ученикам.\n",
+      "links": [
+        {
+          "label": "Ци Цзинчуня",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00022",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00023",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00024",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00025",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Две категории вещей, связанных с [Ци Цзинчунем](../characters/qi-jingchun.md):\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунем",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00026",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00027",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "1. **Зелёная нефритовая шпилька** — его личная вещь, которую он отдаёт [Чэнь Пинъаню](../characters/chen-pingan.md). В романе она становится знаком: человек со шпилькой — человек, которому Ци Цзинчунь доверял.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00028",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "2. **Печати** с иероглифом `齐` — их он перед смертью даёт пятерым ученикам как знак прямого ученичества. Одну из них — **весеннюю** (`春`) — получает [Чжао Яо](../characters/zhao-yao.md).\n",
+      "links": [
+        {
+          "label": "Чжао Яо",
+          "target": "../characters/zhao-yao.md",
+          "target_entity_id": "char.zhao-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00029",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00030",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.откуда-шпилька-у-ци-цзинчуня-глава-24",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Откуда шпилька у Ци Цзинчуня (глава 24)",
+      "heading": "Откуда шпилька у Ци Цзинчуня (глава 24)",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Откуда шпилька у Ци Цзинчуня (глава 24)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00031",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.откуда-шпилька-у-ци-цзинчуня-глава-24",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Откуда шпилька у Ци Цзинчуня (глава 24)",
+      "heading": "Откуда шпилька у Ци Цзинчуня (глава 24)",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Шпильку передал ему собственный наставник, когда покидал горы, — «как надежду и как завет». Сам Ци Цзинчунь тоже был мальчишкой из бедного переулка и называет годы учения в [Академии Горного Обрыва](../factions/mountain-cliff-academy.md) самыми счастливыми в жизни. Отдавая шпильку Чэнь Пинъаню, он говорит, что иначе последняя вещь учителя сгинет вместе с ним, а мальчик, сам того не зная, развязал ему давний узел.\n",
+      "links": [
+        {
+          "label": "Академии Горного Обрыва",
+          "target": "../factions/mountain-cliff-academy.md",
+          "target_entity_id": "fac.mountain-cliff-academy",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00032",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.откуда-шпилька-у-ци-цзинчуня-глава-24",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Откуда шпилька у Ци Цзинчуня (глава 24)",
+      "heading": "Откуда шпилька у Ци Цзинчуня (глава 24)",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00033",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.почему-это-важно",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Почему это важно",
+      "heading": "Почему это важно",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Почему это важно\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00034",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.почему-это-важно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно",
+      "heading": "Почему это важно",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00035",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.почему-это-важно",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Почему это важно",
+      "heading": "Почему это важно",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Шпилька — предмет, который носят на виду. Когда [Чжу Лу](../characters/zhu-lu.md) называет Чэнь Пинъаня «обезьяной, недостойной его нефритовой шпильки», она оскорбляет не вещь, а **право** её носить.\n",
+      "links": [
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00036",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.почему-это-важно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно",
+      "heading": "Почему это важно",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00037",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.почему-это-важно",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Почему это важно",
+      "heading": "Почему это важно",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Печать же — не украшение, а **мандат**: с ней человек наследует линию учителя, и за неё убивают.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00038",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.почему-это-важно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Почему это важно",
+      "heading": "Почему это важно",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00039",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.четыре-печати-чэнь-пинъаня-главы-80-84",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "heading": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Четыре печати Чэнь Пинъаня (главы 80–84)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00040",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.четыре-печати-чэнь-пинъаня-главы-80-84",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "heading": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00041",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.четыре-печати-чэнь-пинъаня-главы-80-84",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "heading": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "У самого Чэнь Пинъаня — **четыре** печати, подаренные [Ци Цзинчунем](../characters/qi-jingchun.md) в два приёма. Одна из них — с иероглифом `静` («покой»); полная надпись из четырёх знаков — **`静心得意`**, «покой сердца — в постижении». [Старик Ян](../characters/old-man-yang.md) дважды предупреждает беречь именно её. Кроме печатей, Ци Цзинчунь как-то обмолвился: если попадётся интересная карта гор и рек, её можно «припечатать» парой его печатей с горами и реками — и после падения [грот-небес](../locations/lizhu-grotto-heaven.md) это перестаёт быть шуткой: в тысяче ли гор и рек действительно сидят их духи.\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунем",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Старик Ян",
+          "target": "../characters/old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "грот-небес",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00042",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.четыре-печати-чэнь-пинъаня-главы-80-84",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "heading": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00043",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.четыре-печати-чэнь-пинъаня-главы-80-84",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "heading": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 84 [Цуй Чань](../characters/cui-chan.md) прямо называет печать «покой» последним из трёх «семян», которые остались у него на доске: [Ма Чжань](../characters/ma-zhan.md) уже мёртв, [Чжао Яо](../characters/zhao-yao.md) уже лишился печати «весна».\n",
+      "links": [
+        {
+          "label": "Цуй Чань",
+          "target": "../characters/cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ма Чжань",
+          "target": "../characters/ma-zhan.md",
+          "target_entity_id": "char.ma-zhan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжао Яо",
+          "target": "../characters/zhao-yao.md",
+          "target_entity_id": "char.zhao-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00044",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.четыре-печати-чэнь-пинъаня-главы-80-84",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "heading": "Четыре печати Чэнь Пинъаня (главы 80–84)",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00045",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00046",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00047",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- `簪` — **шпилька**, не «заколка» и не «булавка».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00048",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- `印` — **печать** (оттиск, знак власти), не «штамп».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00049",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- В сцене передачи печати **не смягчайте торжественность**: это юридический и духовный акт.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00050",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00051",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00052",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Печати гор и мостов](../concepts/mountain-seals-and-bridges.md) · [Конфуцианство и Храм Культуры](../cultivation/confucianism.md)\n",
+      "links": [
+        {
+          "label": "Печати гор и мостов",
+          "target": "../concepts/mountain-seals-and-bridges.md",
+          "target_entity_id": "concept.mountain-seals",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Конфуцианство и Храм Культуры",
+          "target": "../cultivation/confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00053",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Ци Цзинчунь](../characters/qi-jingchun.md) · [Чэнь Пинъань](../characters/chen-pingan.md) · [Чжао Яо](../characters/zhao-yao.md) · [Чжу Лу](../characters/zhu-lu.md)\n",
+      "links": [
+        {
+          "label": "Ци Цзинчунь",
+          "target": "../characters/qi-jingchun.md",
+          "target_entity_id": "char.qi-jingchun",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжао Яо",
+          "target": "../characters/zhao-yao.md",
+          "target_entity_id": "char.zhao-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00054",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00055",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.глава-220",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 220",
+      "heading": "Глава 220",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 220,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 220\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00056",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.глава-220",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 220",
+      "heading": "Глава 220",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": 220,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.jade-hairpin-and-seals/content/00057",
+      "subject": "art.jade-hairpin-and-seals",
+      "predicate": "wiki.content.глава-220",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 220",
+      "heading": "Глава 220",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": 220,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чэнь Пинъань прикладывает парные печати гор и вод к официальной карте префектуры Румян в надежде помочь хозяевам старой усадьбы. На сотни ли вокруг скверна отступает, а храм горного бога Циня рушится.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

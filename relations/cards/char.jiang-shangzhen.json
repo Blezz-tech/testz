@@ -1,0 +1,1156 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.jiang-shangzhen",
+  "source_path": "wiki/characters/jiang-shangzhen.md",
+  "source_sha256": "e57bd6d8bc494ad1f68e866bac567f80035887490db89ec0ff42344012d7a650",
+  "statements": [
+    {
+      "record_id": "char.jiang-shangzhen/frontmatter/0001",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.jiang-shangzhen",
+        "type": "character",
+        "zh": "姜尚真",
+        "zh_aliases": [
+          "姜氏家主",
+          "周肥"
+        ],
+        "pinyin": "Jiang Shangzhen",
+        "palladius": "Цзян Шанчжэнь",
+        "ru": "Цзян Шанчжэнь",
+        "ru_aliases": [
+          "толстяк Чжоу"
+        ],
+        "gender": "male",
+        "first_chapter": 359,
+        "tags": [
+          "юйгуй",
+          "толстяк",
+          "купец",
+          "бесстыдство"
+        ],
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.jiang-shangzhen\ntype: character\nzh: 姜尚真\nzh_aliases: [\"姜氏家主\", \"周肥\"]\npinyin: Jiang Shangzhen\npalladius: Цзян Шанчжэнь\nru: Цзян Шанчжэнь\nru_aliases: [\"толстяк Чжоу\"]\ngender: male\nfirst_chapter: 359\ntags: [\"юйгуй\", \"толстяк\", \"купец\", \"бесстыдство\"]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/jiang-shangzhen.md",
+        "sha256": "e57bd6d8bc494ad1f68e866bac567f80035887490db89ec0ff42344012d7a650"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/id",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.jiang-shangzhen",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.jiang-shangzhen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/type",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/zh",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "姜尚真",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"姜尚真\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/zh-aliases",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "姜氏家主",
+        "周肥"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"姜氏家主\", \"周肥\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/pinyin",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Jiang Shangzhen",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Jiang Shangzhen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/palladius",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цзян Шанчжэнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цзян Шанчжэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/ru",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цзян Шанчжэнь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цзян Шанчжэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/ru-aliases",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "толстяк Чжоу"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"толстяк Чжоу\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/gender",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/first-chapter",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 359,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 359",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/tags",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "юйгуй",
+        "толстяк",
+        "купец",
+        "бесстыдство"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"юйгуй\", \"толстяк\", \"купец\", \"бесстыдство\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/attribute/needs-endnote",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00013",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00014",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.цзян-шанчжэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цзян Шанчжэнь (姜尚真)",
+      "heading": "Цзян Шанчжэнь (姜尚真)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цзян Шанчжэнь (姜尚真)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00015",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.цзян-шанчжэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цзян Шанчжэнь (姜尚真)",
+      "heading": "Цзян Шанчжэнь (姜尚真)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00016",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.цзян-шанчжэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цзян Шанчжэнь (姜尚真)",
+      "heading": "Цзян Шанчжэнь (姜尚真)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00017",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.цзян-шанчжэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цзян Шанчжэнь (姜尚真)",
+      "heading": "Цзян Шанчжэнь (姜尚真)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00018",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.цзян-шанчжэнь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Цзян Шанчжэнь (姜尚真)",
+      "heading": "Цзян Шанчжэнь (姜尚真)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 姜尚真 (*Jiāng Shàngzhēn*); в [Благословенной земле](../locations/lotus-root-blessed-land.md) — 周肥 (*Zhōu Féi*), «толстяк Чжоу» |\n| **Пол** | Мужской |\n| **Статус** | Глава рода Цзян и [Секты Юйгуй](../factions/sects-compendium.md) (`玉圭宗`), хозяин благословенной земли Юньку |\n| **Первое появление** | Глава 359 |\n",
+      "links": [
+        {
+          "label": "Благословенной земле",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Секты Юйгуй",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00019",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.цзян-шанчжэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цзян Шанчжэнь (姜尚真)",
+      "heading": "Цзян Шанчжэнь (姜尚真)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00020",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00021",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача имени:** **Цзян Шанчжэнь**. В благословенной земле — **толстяк Чжоу** (`周肥`), и это надо сохранять: смена имени — приём, а не опечатка.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00022",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** в Главе 360 прямо объясняется, что «толстяк Чжоу» из благословенной земли и глава Цзян Шанчжэнь — один и тот же человек, «вернувшийся к себе». При первом раскрытии нужна сноска.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00023",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** наглая, весёлая, бесстыжая — та самая «свинья, которой всё равно, что её ошпарят кипятком» (`死猪不怕开水烫`). Он способен на дерзость и на лесть в одной фразе.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00024",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00025",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00026",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00027",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Цзян Шанчжэнь → собеседнику | Собеседник → Цзян Шанчжэнь | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*запанибрата*) | на «вы» (*с настороженной усмешкой*) | «Молодой человек», которого он сразу записал в перспективные |\n| [Ду Мао](du-mao.md) | на «вы» (*подобострастно и насмешливо одновременно*) | на «ты» (*как на мусор*) | Старый патриарх-соперник |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ду Мао",
+          "target": "du-mao.md",
+          "target_entity_id": "char.du-mao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00028",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00029",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00030",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00031",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Глава рода Цзян и [Секты Юйгуй](../factions/sects-compendium.md) — и одновременно тот самый «толстяк Чжоу» из [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md), который «вернулся к себе» и стал хозяином целой благословенной земли.\n",
+      "links": [
+        {
+          "label": "Секты Юйгуй",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00032",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00033",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В [мире культиваторов](../cultivation/realms-overview.md) [материка Тунгового Листа](../locations/parasol-leaf-continent.md) он пользуется репутацией человека «непробиваемой наглости»: с ним невозможно поссориться, потому что он не считает нужным обижаться.\n",
+      "links": [
+        {
+          "label": "мире культиваторов",
+          "target": "../cultivation/realms-overview.md",
+          "target_entity_id": "cult.realms-overview",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "материка Тунгового Листа",
+          "target": "../locations/parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00034",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00035",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00036",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00037",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Бесстыжий до обаяния, весёлый, неистощимо наглый. Он может позволить себе говорить дерзости старым патриархам и тут же назвать себя их «младшим».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00038",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00039",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "За этой весёлостью — очень точный расчёт и умение вкладываться в людей. Именно он одним из первых разглядел в Чэнь Пинъане фигуру будущего.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00040",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00041",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00042",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00043",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 359,
+        "chapter_to": 400,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 359–400\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00044",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 359,
+        "chapter_to": 400,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Встречается с Чэнь Пинъанем; раскрывается как хозяин благословенной земли.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00045",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 359,
+        "chapter_to": 400,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00046",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 401,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 400-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00047",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 401,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00048",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 401,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Становится одним из главных союзников Горы Лопо на юге и посредником в делах с [Сектой Зонтика](../factions/sects-compendium.md).\n",
+      "links": [
+        {
+          "label": "Сектой Зонтика",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00049",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 401,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00050",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 401,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00051",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 359–400",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00052",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00053",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Секта: [Секта Юйгуй](../factions/sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Секта Юйгуй",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00054",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Благословенная земля Цветка Лотоса](../locations/lotus-root-blessed-land.md)\n",
+      "links": [
+        {
+          "label": "Благословенная земля Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.jiang-shangzhen/content/00055",
+      "subject": "char.jiang-shangzhen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Ду Мао](du-mao.md) · [Чжу Лянь](zhu-lian.md) · [Вэй Сянь](wei-xian.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ду Мао",
+          "target": "du-mao.md",
+          "target_entity_id": "char.du-mao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Лянь",
+          "target": "zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Сянь",
+          "target": "wei-xian.md",
+          "target_entity_id": "char.wei-xian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

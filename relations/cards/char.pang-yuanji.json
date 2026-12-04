@@ -1,0 +1,978 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.pang-yuanji",
+  "source_path": "wiki/characters/pang-yuanji.md",
+  "source_sha256": "ebec2100a47db0a517080cf3627d65864028bcfdce2b5d6cd172f61b328db36c",
+  "statements": [
+    {
+      "record_id": "char.pang-yuanji/frontmatter/0001",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.pang-yuanji",
+        "type": "character",
+        "zh": "庞元济",
+        "zh_aliases": [],
+        "pinyin": "Pang Yuanji",
+        "palladius": "Пан Юаньцзи",
+        "ru": "Пан Юаньцзи",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 578,
+        "tags": [
+          "великая-стена",
+          "скрытый-чиновник",
+          "меч",
+          "гений"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.pang-yuanji\ntype: character\nzh: 庞元济\nzh_aliases: []\npinyin: Pang Yuanji\npalladius: Пан Юаньцзи\nru: Пан Юаньцзи\nru_aliases: []\ngender: male\nfirst_chapter: 578\ntags: [\"великая-стена\", \"скрытый-чиновник\", \"меч\", \"гений\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/pang-yuanji.md",
+        "sha256": "ebec2100a47db0a517080cf3627d65864028bcfdce2b5d6cd172f61b328db36c"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/id",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.pang-yuanji",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.pang-yuanji\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/type",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/zh",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "庞元济",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"庞元济\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/zh-aliases",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/pinyin",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Pang Yuanji",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Pang Yuanji\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/palladius",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Пан Юаньцзи",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Пан Юаньцзи\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/ru",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Пан Юаньцзи",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Пан Юаньцзи\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/ru-aliases",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/gender",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/first-chapter",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 578,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 578",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/attribute/tags",
+      "subject": "char.pang-yuanji",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "великая-стена",
+        "скрытый-чиновник",
+        "меч",
+        "гений"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"великая-стена\", \"скрытый-чиновник\", \"меч\", \"гений\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00012",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00013",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.пан-юаньцзи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Пан Юаньцзи (庞元济)",
+      "heading": "Пан Юаньцзи (庞元济)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Пан Юаньцзи (庞元济)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00014",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.пан-юаньцзи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Пан Юаньцзи (庞元济)",
+      "heading": "Пан Юаньцзи (庞元济)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00015",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.пан-юаньцзи",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Пан Юаньцзи (庞元济)",
+      "heading": "Пан Юаньцзи (庞元济)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00016",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.пан-юаньцзи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Пан Юаньцзи (庞元济)",
+      "heading": "Пан Юаньцзи (庞元济)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00017",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.пан-юаньцзи",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Пан Юаньцзи (庞元济)",
+      "heading": "Пан Юаньцзи (庞元济)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 庞元济 (*Páng Yuánjì*) |\n| **Пол** | Мужской |\n| **Статус** | Один из трёх сильнейших молодых мечников [Великой стены мечевой ци](../locations/sword-qi-great-wall.md); наследник титула Скрытого Чиновника |\n| **Первое появление** | Глава 578 |\n",
+      "links": [
+        {
+          "label": "Великой стены мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00018",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.пан-юаньцзи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Пан Юаньцзи (庞元济)",
+      "heading": "Пан Юаньцзи (庞元济)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00019",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00020",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Пан Юаньцзи** — имя склоняется (*Пан Юаньцзи, Пан Юаньцзи*; в проекте **не склоняется**).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00021",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Титул:** `隐官` — **Скрытый Чиновник**, глава «скрытой канцелярии» Стены. Титул не переводить буквально по слогам.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00022",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00023",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00024",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00025",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Один из трёх выдающихся молодых мечевых талантов [Великой стены мечевой ци](../locations/sword-qi-great-wall.md) — вместе с [Ци Шоу](qi-shou.md) и Гао Ехоу, и, по общему мнению, сильнейший из троих. В грядущем веке ему прочат титул **Скрытого Чиновника** от его наставницы.\n",
+      "links": [
+        {
+          "label": "Великой стены мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ци Шоу",
+          "target": "qi-shou.md",
+          "target_entity_id": "char.qi-shou",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00026",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00027",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он родился в семье среднего достатка и с рождения подавал признаки необычайного таланта; тренируется у «непредсказуемой» Владычицы Скрытого Чиновника, из-за чего формально считается лишь наполовину её учеником.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00028",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00029",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00030",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00031",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Собранный, уверенный в себе, с глубоко укоренённым презрением к благополучной [Поднебесной Необъятного Света](../locations/majestic-world.md). Его неприязнь не перерастает в ненависть только благодаря восхищению такими фигурами, как [А-Лян](aliang.md) и [Цзо Ю](zuo-you.md).\n",
+      "links": [
+        {
+          "label": "Поднебесной Необъятного Света",
+          "target": "../locations/majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цзо Ю",
+          "target": "zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00032",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00033",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00034",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00035",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 578,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 578–600\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00036",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 578,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Появляется на Стене; его отношение к Чэнь Пинъаню — от недоверия к признанию.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00037",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 578,
+        "chapter_to": 600,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00038",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 600-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00039",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00040",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Участвует в решающих битвах; его линия связана с наследием Скрытого Чиновника.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00041",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00042",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 601,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00043",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 578–600",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00044",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00045",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Великая стена мечевой ци](../locations/sword-qi-great-wall.md)\n",
+      "links": [
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00046",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь: [Мечник и Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.pang-yuanji/content/00047",
+      "subject": "char.pang-yuanji",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Нин Яо](ning-yao.md) · [А-Лян](aliang.md) · [Цзо Ю](zuo-you.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цзо Ю",
+          "target": "zuo-you.md",
+          "target_entity_id": "char.zuo-you",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.mirage-city",
+  "source_path": "wiki/locations/mirage-city.md",
+  "source_sha256": "261087b9fa0b6ea78876c49a0f05c2045851e4ef492eaf044bbc99626896075e",
+  "statements": [
+    {
+      "record_id": "loc.mirage-city/frontmatter/0001",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.mirage-city",
+        "type": "location",
+        "zh": "蜃景城",
+        "zh_aliases": [],
+        "pinyin": "Shenjing Cheng",
+        "palladius": "Шэнь цзин чэн",
+        "ru": "Город Миражей",
+        "ru_aliases": [
+          "Шэньцзинчэн"
+        ],
+        "first_chapter": 336,
+        "tags": [
+          "город",
+          "столица",
+          "великая-цюань"
+        ],
+        "parent_location": "loc.parasol-leaf-continent"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.mirage-city\ntype: location\nzh: 蜃景城\nzh_aliases: []\npinyin: Shenjing Cheng\npalladius: Шэнь цзин чэн\nru: Город Миражей\nru_aliases: [\"Шэньцзинчэн\"]\nfirst_chapter: 336\ntags: [\"город\", \"столица\", \"великая-цюань\"]\nparent_location: loc.parasol-leaf-continent\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/mirage-city.md",
+        "sha256": "261087b9fa0b6ea78876c49a0f05c2045851e4ef492eaf044bbc99626896075e"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/id",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.mirage-city",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.mirage-city\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/type",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/zh",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "蜃景城",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"蜃景城\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/zh-aliases",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/pinyin",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Shenjing Cheng",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Shenjing Cheng\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/palladius",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Шэнь цзин чэн",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Шэнь цзин чэн\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/ru",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Город Миражей",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Город Миражей\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/ru-aliases",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Шэньцзинчэн"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Шэньцзинчэн\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/first-chapter",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 336,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 336",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/tags",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "город",
+        "столица",
+        "великая-цюань"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"город\", \"столица\", \"великая-цюань\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/attribute/parent-location",
+      "subject": "loc.mirage-city",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.parasol-leaf-continent",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.parasol-leaf-continent\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00012",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00013",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.город-миражей",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Город Миражей (蜃景城)",
+      "heading": "Город Миражей (蜃景城)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Город Миражей (蜃景城)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00014",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.город-миражей",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Город Миражей (蜃景城)",
+      "heading": "Город Миражей (蜃景城)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00015",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.город-миражей",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Город Миражей (蜃景城)",
+      "heading": "Город Миражей (蜃景城)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00016",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.город-миражей",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Город Миражей (蜃景城)",
+      "heading": "Город Миражей (蜃景城)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00017",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.город-миражей",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Город Миражей (蜃景城)",
+      "heading": "Город Миражей (蜃景城)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 蜃景城 (*Shènjǐng chéng*) |\n| **Тип** | Столица [Великой Цюань](../factions/great-quan-empire.md) |\n| **Роль** | Политический и культурный центр; место, где решается судьба державы |\n",
+      "links": [
+        {
+          "label": "Великой Цюань",
+          "target": "../factions/great-quan-empire.md",
+          "target_entity_id": "fac.great-quan-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00018",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.город-миражей",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Город Миражей (蜃景城)",
+      "heading": "Город Миражей (蜃景城)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00019",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00020",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `蜃景城` — **Город Миражей**. `蜃景` — «мираж» (букв. «видение морского чудовища шэнь»); смысл важнее транскрипции.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00021",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00022",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00023",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00024",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Столица [Великой Цюань](../factions/great-quan-empire.md) — богатая, многолюдная, полная интриг. Здесь пересекаются чиновники, культиваторы, купцы и шпионы, и здесь решается судьба державы.\n",
+      "links": [
+        {
+          "label": "Великой Цюань",
+          "target": "../factions/great-quan-empire.md",
+          "target_entity_id": "fac.great-quan-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00025",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00026",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Название — «Город Миражей» — не украшение: город действительно умеет казаться не тем, чем является.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00027",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00028",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00029",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00030",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В сценах в столице **важна иерархия обращения**: титулы, чины, формулы. Ошибка в обращении здесь — сюжетное событие, а не мелочь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00031",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00032",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00033",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Великая Цюань](../factions/great-quan-empire.md) · [Материк Тунгового Листа](parasol-leaf-continent.md)\n",
+      "links": [
+        {
+          "label": "Великая Цюань",
+          "target": "../factions/great-quan-empire.md",
+          "target_entity_id": "fac.great-quan-empire",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Материк Тунгового Листа",
+          "target": "parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.mirage-city/content/00034",
+      "subject": "loc.mirage-city",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Императорский двор](../factions/imperial-court.md)\n",
+      "links": [
+        {
+          "label": "Императорский двор",
+          "target": "../factions/imperial-court.md",
+          "target_entity_id": "faction.imperial-court",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

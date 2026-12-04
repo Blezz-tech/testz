@@ -1,0 +1,784 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.longji-mountain",
+  "source_path": "wiki/locations/longji-mountain.md",
+  "source_sha256": "2b46c9516b95b23b32083aa0cc78bb562f47340ac0d77a50299a4d4af3473d7b",
+  "statements": [
+    {
+      "record_id": "loc.longji-mountain/frontmatter/0001",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.longji-mountain",
+        "type": "location",
+        "zh": "龙脊山",
+        "zh_aliases": [
+          "甲六山",
+          "斩龙台"
+        ],
+        "pinyin": "Longji Shan",
+        "palladius": "Лунцзи шань",
+        "ru": "Гора Драконьего Хребта",
+        "ru_aliases": [
+          "Драконий хребет"
+        ],
+        "first_chapter": 75,
+        "tags": [
+          "гора",
+          "уезд-драконьего-родника",
+          "помост-для-рубки-драконов",
+          "оселок",
+          "ветер-и-снег"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.longji-mountain\ntype: location\nzh: 龙脊山\nzh_aliases: [\"甲六山\", \"斩龙台\"]\npinyin: Longji Shan\npalladius: Лунцзи шань\nru: Гора Драконьего Хребта\nru_aliases: [\"Драконий хребет\"]\nfirst_chapter: 75\ntags: [\"гора\", \"уезд-драконьего-родника\", \"помост-для-рубки-драконов\", \"оселок\", \"ветер-и-снег\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/longji-mountain.md",
+        "sha256": "2b46c9516b95b23b32083aa0cc78bb562f47340ac0d77a50299a4d4af3473d7b"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/id",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.longji-mountain",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.longji-mountain\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/type",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/zh",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "龙脊山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"龙脊山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/zh-aliases",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "甲六山",
+        "斩龙台"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"甲六山\", \"斩龙台\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/pinyin",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Longji Shan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Longji Shan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/palladius",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лунцзи шань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лунцзи шань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/ru",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Гора Драконьего Хребта",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Гора Драконьего Хребта\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/ru-aliases",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Драконий хребет"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Драконий хребет\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/first-chapter",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 75,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 75",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/attribute/tags",
+      "subject": "loc.longji-mountain",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "гора",
+        "уезд-драконьего-родника",
+        "помост-для-рубки-драконов",
+        "оселок",
+        "ветер-и-снег"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"гора\", \"уезд-драконьего-родника\", \"помост-для-рубки-драконов\", \"оселок\", \"ветер-и-снег\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00011",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00012",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.гора-драконьего-хребта",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Гора Драконьего Хребта (龙脊山)",
+      "heading": "Гора Драконьего Хребта (龙脊山)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Гора Драконьего Хребта (龙脊山)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00013",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.гора-драконьего-хребта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Драконьего Хребта (龙脊山)",
+      "heading": "Гора Драконьего Хребта (龙脊山)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00014",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.гора-драконьего-хребта",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Гора Драконьего Хребта (龙脊山)",
+      "heading": "Гора Драконьего Хребта (龙脊山)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Локации",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00015",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.гора-драконьего-хребта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Драконьего Хребта (龙脊山)",
+      "heading": "Гора Драконьего Хребта (龙脊山)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00016",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.гора-драконьего-хребта",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Гора Драконьего Хребта (龙脊山)",
+      "heading": "Гора Драконьего Хребта (龙脊山)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 龙脊山 (*Lóngjǐ Shān*), иначе 甲六山 |\n| **Тип** | Горная вершина уезда Драконьего Родника |\n| **Статус** | Не продаётся: делят [мастер Жуань](../characters/master-ruan.md), [Храм Ветра и Снега](../factions/wind-snow-temple.md) и гора Чжэньу |\n| **Первое упоминание** | Глава 75 |\n",
+      "links": [
+        {
+          "label": "мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Храм Ветра и Снега",
+          "target": "../factions/wind-snow-temple.md",
+          "target_entity_id": "fac.wind-snow-temple",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00017",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.гора-драконьего-хребта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Драконьего Хребта (龙脊山)",
+      "heading": "Гора Драконьего Хребта (龙脊山)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00018",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00019",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`龙脊山`** → **Гора Драконьего Хребта**; `甲六山` — её старое имя, в тексте не переводить.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00020",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`斩龙台`** → **помост для рубки драконов**: легендарный оселок, на котором точат натальные мечи. Не «платформа казни драконов».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00021",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`磨剑石`** → **точильный камень** (оселок).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00022",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00023",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00024",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00025",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Гора в юго-западной части уезда Драконьего Родника, где родится **помост для рубки драконов** — самый большой точильный камень Восточного материка Драгоценного Сосуда. Даже разделённый на три части, любой кусок останется таким же.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00026",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00027",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Потому её и не продают вместе с прочими шестьюдесятью одной горой: на неё три хозяина — кузнец [Жуань Цюн](../characters/master-ruan.md), [Храм Ветра и Снега](../factions/wind-snow-temple.md) и гора Чжэньу. Делить есть что.\n",
+      "links": [
+        {
+          "label": "Жуань Цюн",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Храм Ветра и Снега",
+          "target": "../factions/wind-snow-temple.md",
+          "target_entity_id": "fac.wind-snow-temple",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00028",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00029",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## В сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00030",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Главы 75–78:** гора в списке выставленных на продажу — единственная, что помечена «не продаётся».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00031",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 95:** четверо практиков Храма Ветра и Снега подходят к уезду пешком (по правилам нельзя ни лететь на ветре, ни идти на мече) — они идут осматривать именно её.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00032",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00033",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00034",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Места: [Горы у городка](mountains-near-town.md) · [Уезд Драконьего Родника](dragon-spring-prefecture.md)\n",
+      "links": [
+        {
+          "label": "Горы у городка",
+          "target": "mountains-near-town.md",
+          "target_entity_id": "loc.mountains-near-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Уезд Драконьего Родника",
+          "target": "dragon-spring-prefecture.md",
+          "target_entity_id": "loc.dragon-spring-prefecture",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00035",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Понятия: [Путь культиваторов меча](../cultivation/sword-cultivator.md) · [Облачные корни](../concepts/cloud-root-stone.md)\n",
+      "links": [
+        {
+          "label": "Путь культиваторов меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Облачные корни",
+          "target": "../concepts/cloud-root-stone.md",
+          "target_entity_id": "concept.cloud-root-stone",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.longji-mountain/content/00036",
+      "subject": "loc.longji-mountain",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Мастер Жуань](../characters/master-ruan.md) · [Храм Ветра и Снега](../factions/wind-snow-temple.md) · [Вэй Цзинь](../characters/wei-jin.md)\n",
+      "links": [
+        {
+          "label": "Мастер Жуань",
+          "target": "../characters/master-ruan.md",
+          "target_entity_id": "char.master-ruan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Храм Ветра и Снега",
+          "target": "../factions/wind-snow-temple.md",
+          "target_entity_id": "fac.wind-snow-temple",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Цзинь",
+          "target": "../characters/wei-jin.md",
+          "target_entity_id": "char.wei-jin",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

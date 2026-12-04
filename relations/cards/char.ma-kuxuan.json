@@ -1,0 +1,1515 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.ma-kuxuan",
+  "source_path": "wiki/characters/ma-kuxuan.md",
+  "source_sha256": "90e4aae368d7ba6d58d560b71ffd3801a12d302b72db99097c1b4fbaf0690f39",
+  "statements": [
+    {
+      "record_id": "char.ma-kuxuan/frontmatter/0001",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.ma-kuxuan",
+        "type": "character",
+        "zh": "马苦玄",
+        "zh_aliases": [
+          "苦玄"
+        ],
+        "pinyin": "Ma Kuxuan",
+        "palladius": "Ма Кусюань",
+        "ru": "Ма Кусюань",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 40,
+        "tags": [
+          "школа-военных",
+          "соперник",
+          "личжу",
+          "истинная-гора-воинства"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.ma-kuxuan\ntype: character\nzh: 马苦玄\nzh_aliases: [\"苦玄\"]\npinyin: Ma Kuxuan\npalladius: Ма Кусюань\nru: Ма Кусюань\nru_aliases: []\ngender: male\nfirst_chapter: 40\ntags: [\"школа-военных\", \"соперник\", \"личжу\", \"истинная-гора-воинства\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/ma-kuxuan.md",
+        "sha256": "90e4aae368d7ba6d58d560b71ffd3801a12d302b72db99097c1b4fbaf0690f39"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/id",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.ma-kuxuan",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.ma-kuxuan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/type",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/zh",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "马苦玄",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"马苦玄\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/zh-aliases",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "苦玄"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"苦玄\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/pinyin",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Ma Kuxuan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Ma Kuxuan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/palladius",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ма Кусюань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ма Кусюань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/ru",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Ма Кусюань",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Ма Кусюань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/ru-aliases",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/gender",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/first-chapter",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 40,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 40",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/attribute/tags",
+      "subject": "char.ma-kuxuan",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "школа-военных",
+        "соперник",
+        "личжу",
+        "истинная-гора-воинства"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"школа-военных\", \"соперник\", \"личжу\", \"истинная-гора-воинства\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00012",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00013",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.ма-кусюань",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Ма Кусюань (马苦玄)",
+      "heading": "Ма Кусюань (马苦玄)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Ма Кусюань (马苦玄)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00014",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.ма-кусюань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ма Кусюань (马苦玄)",
+      "heading": "Ма Кусюань (马苦玄)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00015",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.ма-кусюань",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Ма Кусюань (马苦玄)",
+      "heading": "Ма Кусюань (马苦玄)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00016",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.ма-кусюань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ма Кусюань (马苦玄)",
+      "heading": "Ма Кусюань (马苦玄)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00017",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.ма-кусюань",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Ма Кусюань (马苦玄)",
+      "heading": "Ма Кусюань (马苦玄)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 马苦玄 (*Mǎ Kǔxuán*) |\n| **Пол** | Мужской |\n| **Путь** | Практик [Школы Военных](../cultivation/militarians.md), ученик [Горы Чжэньу](../factions/zhenwu-mountain.md) |\n| **Первое появление** | Глава 40 |\n",
+      "links": [
+        {
+          "label": "Школы Военных",
+          "target": "../cultivation/militarians.md",
+          "target_entity_id": "cult.militarians",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Горы Чжэньу",
+          "target": "../factions/zhenwu-mountain.md",
+          "target_entity_id": "fac.zhenwu-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00018",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.ма-кусюань",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Ма Кусюань (马苦玄)",
+      "heading": "Ма Кусюань (马苦玄)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00019",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00020",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Ма Кусюань** — фамилия *Ма* неизменяема, имя *Кусюань* склоняется (*Ма Кусюаня, Ма Кусюаню*).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00021",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** тихая, ровная, без эмоций; он почти не говорит и от этого кажется ещё страшнее.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00022",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00023",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00024",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00025",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Ма Кусюань → собеседнику | Собеседник → Ма Кусюань | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*ровно*) | на «ты» (*настороженно*) | Соперник с детства, чья судьба зеркальна его собственной |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00026",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00027",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00028",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00029",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мальчик из [Переулка Абрикосовых Цветов](../locations/small-town.md), которого вырастила бабушка-повитуха. В детстве он казался странным, замкнутым, вечно бросал камешки у воды — и за этим скрывались точность и сила, которым завидовали взрослые.\n",
+      "links": [
+        {
+          "label": "Переулка Абрикосовых Цветов",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00030",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00031",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он — [практик Школы Военных](../cultivation/militarians.md), взятый на [Гору Чжэньу](../factions/zhenwu-mountain.md), и один из главных «зеркальных» соперников Чэнь Пинъаня: тот же возраст, та же эпоха, совершенно другой выбор.\n",
+      "links": [
+        {
+          "label": "практик Школы Военных",
+          "target": "../cultivation/militarians.md",
+          "target_entity_id": "cult.militarians",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гору Чжэньу",
+          "target": "../factions/zhenwu-mountain.md",
+          "target_entity_id": "fac.zhenwu-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00032",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00033",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00034",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00035",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Молчаливый, замкнутый, расчётливый. В детстве он притворялся тугодумом, чтобы его не трогали, и Чэнь Пинъань рано понял, что это притворство.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00036",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00037",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Он холоден и умеет изображать слабость, чтобы заманить врага в ловушку. В отличие от Чэнь Пинъаня, он не верит в «правду» — только в силу и в свою бабушку.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00038",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00039",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00040",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00041",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 40–82",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 40,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 40–82\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00042",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 40–82",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 40,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Конфликтует с Чэнь Пинъанем и Нин Яо; терпит поражение и едва спасается.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00043",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 40–82",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 40,
+        "chapter_to": 82,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00044",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 60–64\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00045",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 63,
+        "chapter_to": 63,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 63: [старик Ян](old-man-yang.md) признаёт его отмеченным небесной судьбой — не хуже [Чжигуй](zhigui.md); истинный бог по фамилии Инь ответил мальчишке: «Не то чтобы не хотел — воистину не могу»; на слова [Ли Эра](li-er.md), что Ма Кусюань «ту вещь не унесёт», старик отвечает: «Если не унесёт он — значит, не унесёт никто».\n",
+      "links": [
+        {
+          "label": "старик Ян",
+          "target": "old-man-yang.md",
+          "target_entity_id": "char.old-man-yang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжигуй",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Эра",
+          "target": "li-er.md",
+          "target_entity_id": "char.li-er",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00046",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 60,
+        "chapter_to": 64,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00047",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 82-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00048",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00049",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Уходит на Гору Чжэньу и становится её самым известным молодым практиком.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00050",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его путь и путь Чэнь Пинъаня вновь пересекаются — уже на высоких ступенях.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00051",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00052",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 83,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00053",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 42,
+        "chapter_to": 42,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 42: впервые говорит с Чэнь Пинъанем связно; предупреждает, что вода спала и хорошие камни остались лишь в двух местах. Нарочно рушит «созерцание воды» чужой практикующей — наживает врага на всю жизнь; учитель-воин с горы Чжэньу берёт его в ученики.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00054",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00055",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 52,
+        "chapter_to": 52,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 52: почувствовав, как «качнулся» мир, вскакивает на крыше с убийственной яростью.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00056",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": 53,
+        "chapter_to": 53,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 53: разговор с бабушкой: настоящее имя Ма Сюань, родовой запрет селиться на улице Фулу и в переулке Таое; на вопрос о смерти отца Чэнь Пинъаня слышит: «делать можно, говорить нельзя»; о Чжигуй говорит: «Красивая».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00057",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": 54,
+        "chapter_to": 54,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 54: предлагает Чэнь Пинъаню и Нин Яо сделку за два мешочка денег, затем признаётся, что награду в доме Ли уже получил; ищет у Нин Яо «одну вещь» и называет её «первым врагом своего Дао».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00058",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": 55,
+        "chapter_to": 55,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 55: нарочно показывает слабость, чтобы заманить Чэнь Пинъаня в ближний бой; его спасает учитель с горы Чжэньу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00059",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": 56,
+        "chapter_to": 56,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 56: узнаёт от учителя, почему ему нельзя было трогать ровесника; рассказывает о ночи, когда умер отец Чэнь Пинъаня, и о бабушкиных словах про род Чэнь из Переулка Глиняных Кувшинов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00060",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": 57,
+        "chapter_to": 57,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 57: чёрная кошка приводит его домой — бабушка мертва; золотой латник горы Чжэньу не находит её души: «не то что не хочу — не могу».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00061",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": 59,
+        "chapter_to": 59,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 59: выслеживает пару на улице, калечит мужчину и прижимает к грязи женщину — внучку военачальника Железной конницы Морского Прилива, — обещая «поиграть не спеша».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00062",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 60–64",
+      "order": 62,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00063",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 63,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00064",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 64,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь: [Школа Военных](../cultivation/militarians.md)\n",
+      "links": [
+        {
+          "label": "Школа Военных",
+          "target": "../cultivation/militarians.md",
+          "target_entity_id": "cult.militarians",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00065",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 65,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Городок](../locations/small-town.md) · [Гора Чжэньу](../factions/zhenwu-mountain.md)\n",
+      "links": [
+        {
+          "label": "Городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гора Чжэньу",
+          "target": "../factions/zhenwu-mountain.md",
+          "target_entity_id": "fac.zhenwu-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00066",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 66,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Нин Яо](ning-yao.md) · [Ма Ланьхуа](ma-lanhua.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ма Ланьхуа",
+          "target": "ma-lanhua.md",
+          "target_entity_id": "char.ma-lanhua",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00067",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 67,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00068",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 222–223",
+      "order": 68,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 222–223\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00069",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 222–223",
+      "order": 69,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00070",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 222–223",
+      "order": 70,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Ма Кусюань встречает Чэнь Пинъаня в префектуре Румян. Достигнув вершины пятого предела школы Военных, он вызывает земляка на поединок; тот пользуется стойкой «Железная конница прорывает строй» и приёмом «Божество бьёт в барабан». Появившийся практик Горы Чжэньу не допускает смертельного исхода. Ма считает бой ничейным по общему счёту, не замечая, что нога Чэнь Пинъаня за кругом не коснулась земли.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00071",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 222–223",
+      "order": 71,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 223,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00072",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 224",
+      "order": 72,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 224,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 224\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00073",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 224",
+      "order": 73,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 224,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.ma-kuxuan/content/00074",
+      "subject": "char.ma-kuxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 224",
+      "order": 74,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 224,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "После боя рассказывает сопровождающему его хранителю пути о своём желании превзойти Чэнь Пинъаня в сильнейшей для того области без помощи артефактов. Ранее, мстя за бабушку, Ма проник в лагерь Железной конницы Морского Прилива и убил трёх командиров.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

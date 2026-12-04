@@ -1,0 +1,701 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.ten-great-grotto-heavens",
+  "source_path": "wiki/locations/ten-great-grotto-heavens.md",
+  "source_sha256": "6392f60afa599502db1fe18310110bbdc8a451852029daa892f3a59c23323fce",
+  "statements": [
+    {
+      "record_id": "loc.ten-great-grotto-heavens/frontmatter/0001",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.ten-great-grotto-heavens",
+        "type": "location",
+        "zh": "十大洞天",
+        "zh_aliases": [
+          "大洞天"
+        ],
+        "pinyin": "Shi da dongtian",
+        "palladius": "Ши да дунтянь",
+        "ru": "Десять больших грот-небес",
+        "ru_aliases": [
+          "большие грот-небеса",
+          "десять больших миров"
+        ],
+        "first_chapter": 70,
+        "tags": [
+          "космология",
+          "большие-миры",
+          "три-учения"
+        ],
+        "parent_location": "loc.majestic-world"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.ten-great-grotto-heavens\ntype: location\nzh: 十大洞天\nzh_aliases: [\"大洞天\"]\npinyin: Shi da dongtian\npalladius: Ши да дунтянь\nru: Десять больших грот-небес\nru_aliases: [\"большие грот-небеса\", \"десять больших миров\"]\nfirst_chapter: 70\ntags: [\"космология\", \"большие-миры\", \"три-учения\"]\nparent_location: loc.majestic-world\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/ten-great-grotto-heavens.md",
+        "sha256": "6392f60afa599502db1fe18310110bbdc8a451852029daa892f3a59c23323fce"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/id",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.ten-great-grotto-heavens",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.ten-great-grotto-heavens\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/type",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/zh",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "十大洞天",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"十大洞天\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/zh-aliases",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "大洞天"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"大洞天\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/pinyin",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Shi da dongtian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Shi da dongtian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/palladius",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Ши да дунтянь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Ши да дунтянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/ru",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Десять больших грот-небес",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Десять больших грот-небес\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/ru-aliases",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "большие грот-небеса",
+        "десять больших миров"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"большие грот-небеса\", \"десять больших миров\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/first-chapter",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 70,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 70",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/tags",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "космология",
+        "большие-миры",
+        "три-учения"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"космология\", \"большие-миры\", \"три-учения\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/attribute/parent-location",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.majestic-world",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.majestic-world\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00012",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00013",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.десять-больших-грот-небес",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Десять больших грот-небес (十大洞天)",
+      "heading": "Десять больших грот-небес (十大洞天)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Десять больших грот-небес (十大洞天)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00014",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.десять-больших-грот-небес",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Десять больших грот-небес (十大洞天)",
+      "heading": "Десять больших грот-небес (十大洞天)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00015",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.десять-больших-грот-небес",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Десять больших грот-небес (十大洞天)",
+      "heading": "Десять больших грот-небес (十大洞天)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00016",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.десять-больших-грот-небес",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Десять больших грот-небес (十大洞天)",
+      "heading": "Десять больших грот-небес (十大洞天)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00017",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.десять-больших-грот-небес",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Десять больших грот-небес (十大洞天)",
+      "heading": "Десять больших грот-небес (十大洞天)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 十大洞天 (*Shí dà dòngtiān*) |\n| **Тип** | Десять главных миров внутри Необъятного Света |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00018",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.десять-больших-грот-небес",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Десять больших грот-небес (十大洞天)",
+      "heading": "Десять больших грот-небес (十大洞天)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00019",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00020",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `十大洞天` — **Десять больших грот-небес**; в тексте также **десять больших миров**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00021",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00022",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00023",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00024",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Десять больших миров** внутри [Поднебесной Необъятного Света](majestic-world.md). Они «пронизывают небо и землю», полны духовной энергии и считаются настоящими обителями бессмертных — в отличие от малых, часто повреждённых.\n",
+      "links": [
+        {
+          "label": "Поднебесной Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00025",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00026",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Все десять уже **поделены** между сильнейшими фигурами [трёх учений](../cultivation/three-teachings.md); правители этих миров получают огромную удачу.\n",
+      "links": [
+        {
+          "label": "трёх учений",
+          "target": "../cultivation/three-teachings.md",
+          "target_entity_id": "cult.three-teachings",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00027",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00028",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00029",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00030",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "`洞天` в больших мирах не переводить как «пещера»: это **мир**. В русском «грот-небеса» звучит странно только на первый раз — дальше это термин, и его надо держать.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00031",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00032",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00033",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Тридцать шесть малых грот-небес](small-grotto-heavens.md) · [Поднебесная Необъятного Света](majestic-world.md)\n",
+      "links": [
+        {
+          "label": "Тридцать шесть малых грот-небес",
+          "target": "small-grotto-heavens.md",
+          "target_entity_id": "loc.small-grotto-heavens",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.ten-great-grotto-heavens/content/00034",
+      "subject": "loc.ten-great-grotto-heavens",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Три учения](../cultivation/three-teachings.md) · [Судьбоносная удача](../concepts/qiyun.md)\n",
+      "links": [
+        {
+          "label": "Три учения",
+          "target": "../cultivation/three-teachings.md",
+          "target_entity_id": "cult.three-teachings",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Судьбоносная удача",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

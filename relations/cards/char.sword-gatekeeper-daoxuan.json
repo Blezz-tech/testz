@@ -1,0 +1,537 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.sword-gatekeeper-daoxuan",
+  "source_path": "wiki/characters/sword-gatekeeper-daoxuan.md",
+  "source_sha256": "cabf824c7f5d58546cd920d07099714289689e8198be0cacbeba457753990d1c",
+  "statements": [
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/frontmatter/0001",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.sword-gatekeeper-daoxuan",
+        "type": "character",
+        "zh": "倒悬山抱剑看门人",
+        "zh_aliases": [],
+        "pinyin": "Daoxuanshan baojian kanmenren",
+        "palladius": "привратник с мечом",
+        "ru": "Привратник с мечом на Перевёрнутой Горе",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 270,
+        "tags": [
+          "перевёрнутая-гора",
+          "великая-стена",
+          "главы-272-274"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.sword-gatekeeper-daoxuan\"\ntype: \"character\"\nzh: \"倒悬山抱剑看门人\"\nzh_aliases: []\npinyin: \"Daoxuanshan baojian kanmenren\"\npalladius: \"привратник с мечом\"\nru: \"Привратник с мечом на Перевёрнутой Горе\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 270\ntags: [\"перевёрнутая-гора\", \"великая-стена\", \"главы-272-274\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/sword-gatekeeper-daoxuan.md",
+        "sha256": "cabf824c7f5d58546cd920d07099714289689e8198be0cacbeba457753990d1c"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/id",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.sword-gatekeeper-daoxuan",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.sword-gatekeeper-daoxuan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/type",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/zh",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "倒悬山抱剑看门人",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"倒悬山抱剑看门人\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/zh-aliases",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/pinyin",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Daoxuanshan baojian kanmenren",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Daoxuanshan baojian kanmenren\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/palladius",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "привратник с мечом",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"привратник с мечом\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/ru",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Привратник с мечом на Перевёрнутой Горе",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Привратник с мечом на Перевёрнутой Горе\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/ru-aliases",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/gender",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/first-chapter",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 270,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 270",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/attribute/tags",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "перевёрнутая-гора",
+        "великая-стена",
+        "главы-272-274"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"перевёрнутая-гора\", \"великая-стена\", \"главы-272-274\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00012",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00013",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.привратник-с-мечом-на-перевернутой-горе",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Привратник с мечом на Перевёрнутой Горе",
+      "heading": "Привратник с мечом на Перевёрнутой Горе",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Привратник с мечом на Перевёрнутой Горе\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00014",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.привратник-с-мечом-на-перевернутой-горе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Привратник с мечом на Перевёрнутой Горе",
+      "heading": "Привратник с мечом на Перевёрнутой Горе",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00015",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.привратник-с-мечом-на-перевернутой-горе",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Привратник с мечом на Перевёрнутой Горе",
+      "heading": "Привратник с мечом на Перевёрнутой Горе",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00016",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.привратник-с-мечом-на-перевернутой-горе",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Привратник с мечом на Перевёрнутой Горе",
+      "heading": "Привратник с мечом на Перевёрнутой Горе",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00017",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00018",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00019",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Личное имя в главах 270–274 не раскрыто. Этот мечник в лохмотьях сидит у зеркальных врат на каменном коновязном столбе; не отождествлять его без подтверждения с другими мечниками.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00020",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00021",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00022",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00023",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Днём спит, а ночью бодрствует. По словам маленького даоса, даже по эту сторону врат он сохраняет предел Бессмертного. Сам мужчина говорит, что отбывает наказание, и рассуждает об узниках и изгнанниках старше десяти тысяч лет. Он знаком с А-Ляном, любит азартные споры и останавливает попытку соседа следить за Чэнем и Нин Яо с помощью талисманов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00024",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00025",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00026",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-gatekeeper-daoxuan/content/00027",
+      "subject": "char.sword-gatekeeper-daoxuan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Маленький даос](daoist-child-gatekeeper.md) · [А-Лян](aliang.md) · [Перевёрнутая Гора](../locations/daoxuan-mountain.md)\n",
+      "links": [
+        {
+          "label": "Маленький даос",
+          "target": "daoist-child-gatekeeper.md",
+          "target_entity_id": "char.daoist-child-gatekeeper",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "А-Лян",
+          "target": "aliang.md",
+          "target_entity_id": "char.aliang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Перевёрнутая Гора",
+          "target": "../locations/daoxuan-mountain.md",
+          "target_entity_id": "loc.daoxuan-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

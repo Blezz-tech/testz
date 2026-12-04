@@ -1,0 +1,776 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "cult.hundred-schools",
+  "source_path": "wiki/cultivation/hundred-schools.md",
+  "source_sha256": "e34983f1c871a801a2979d4e0f0d38c377d9a009eac6a9a4ea74542cd7d2abdd",
+  "statements": [
+    {
+      "record_id": "cult.hundred-schools/frontmatter/0001",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "cult.hundred-schools",
+        "type": "cultivation",
+        "zh": "诸子百家",
+        "zh_aliases": [
+          "百家",
+          "阴阳家",
+          "法家",
+          "墨家",
+          "农家",
+          "纵横家",
+          "小说家",
+          "杂家"
+        ],
+        "pinyin": "Zhuzi Baijia",
+        "palladius": "Чжуцзы байцзя",
+        "ru": "Сто школ мысли (Чжуцзы байцзя)",
+        "ru_aliases": [
+          "Сто школ",
+          "философские школы"
+        ],
+        "branch": "hundred_schools",
+        "first_chapter": 11,
+        "tags": [
+          "сто-школ",
+          "философия",
+          "система-мира"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: cult.hundred-schools\ntype: cultivation\nzh: 诸子百家\nzh_aliases: [\"百家\", \"阴阳家\", \"法家\", \"墨家\", \"农家\", \"纵横家\", \"小说家\", \"杂家\"]\npinyin: Zhuzi Baijia\npalladius: Чжуцзы байцзя\nru: Сто школ мысли (Чжуцзы байцзя)\nru_aliases: [\"Сто школ\", \"философские школы\"]\nbranch: hundred_schools\nfirst_chapter: 11\ntags: [\"сто-школ\", \"философия\", \"система-мира\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/cultivation/hundred-schools.md",
+        "sha256": "e34983f1c871a801a2979d4e0f0d38c377d9a009eac6a9a4ea74542cd7d2abdd"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/id",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "cult.hundred-schools",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"cult.hundred-schools\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/type",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "cultivation",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"cultivation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/zh",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "诸子百家",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"诸子百家\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/zh-aliases",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "百家",
+        "阴阳家",
+        "法家",
+        "墨家",
+        "农家",
+        "纵横家",
+        "小说家",
+        "杂家"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"百家\", \"阴阳家\", \"法家\", \"墨家\", \"农家\", \"纵横家\", \"小说家\", \"杂家\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/pinyin",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhuzi Baijia",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhuzi Baijia\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/palladius",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжуцзы байцзя",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжуцзы байцзя\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/ru",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Сто школ мысли (Чжуцзы байцзя)",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Сто школ мысли (Чжуцзы байцзя)\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/ru-aliases",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Сто школ",
+        "философские школы"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Сто школ\", \"философские школы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/branch",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.branch",
+      "kind": "entity_attribute",
+      "field": "branch",
+      "value": "hundred_schools",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "branch: \"hundred_schools\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/first-chapter",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 11,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 11",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/attribute/tags",
+      "subject": "cult.hundred-schools",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "сто-школ",
+        "философия",
+        "система-мира"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"сто-школ\", \"философия\", \"система-мира\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00012",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00013",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.сто-школ-мысли",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Сто школ мысли (诸子百家)",
+      "heading": "Сто школ мысли (诸子百家)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Сто школ мысли (诸子百家)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00014",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.сто-школ-мысли",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сто школ мысли (诸子百家)",
+      "heading": "Сто школ мысли (诸子百家)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00015",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.сто-школ-мысли",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сто школ мысли (诸子百家)",
+      "heading": "Сто школ мысли (诸子百家)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00016",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.сто-школ-мысли",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сто школ мысли (诸子百家)",
+      "heading": "Сто школ мысли (诸子百家)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00017",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.сто-школ-мысли",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сто школ мысли (诸子百家)",
+      "heading": "Сто школ мысли (诸子百家)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Сто школ мысли** (`诸子百家`) — собирательное название десятков древних интеллектуальных и мистических традиций [Поднебесной Необъятного Света](../locations/majestic-world.md), существующих наряду с [Тремя Учениями](three-teachings.md). В мире 《剑来》 каждая философская школа античности превратилась в полноценный путь совершенствования со своими законами, артефактами и сверхъестественными искусствами.\n",
+      "links": [
+        {
+          "label": "Поднебесной Необъятного Света",
+          "target": "../locations/majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Тремя Учениями",
+          "target": "three-teachings.md",
+          "target_entity_id": "cult.three-teachings",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00018",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.сто-школ-мысли",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сто школ мысли (诸子百家)",
+      "heading": "Сто школ мысли (诸子百家)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00019",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.канонический-перевод-ключевых-школ",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Канонический перевод ключевых школ",
+      "heading": "Канонический перевод ключевых школ",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Канонический перевод ключевых школ\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00020",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.канонический-перевод-ключевых-школ",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Канонический перевод ключевых школ",
+      "heading": "Канонический перевод ключевых школ",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00021",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.канонический-перевод-ключевых-школ",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Канонический перевод ключевых школ",
+      "heading": "Канонический перевод ключевых школ",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Оригинал | Чтение | Утверждённый перевод | Специализация в мире романа |\n| :--- | :--- | :--- | :--- |\n| `兵家` | *Бинцзя* | **[Школа Военных](militarians.md)** | Ратное дело, убойная мощь, полководческие формации |\n| `阴阳家` | *Иньянцзя* | **Школа Инь-Ян** | Гадание по триграммам, переплетение судеб, смена начал инь и ян (пример — [Лу Тай](../characters/lu-tai.md)) |\n| `法家` | *Фацзя* | **Школа Законников (Легисты)** | Государственные законы, карающие печати, железная дисциплина империй |\n| `墨家` | *Моцзя* | **Школа Моистов** | Боевые механизмы, летающие корабли, инженерные твердыни и кодекс неагрессивной обороны |\n| `农家` | *Нунцзя* | **Школа Земледельцев (Аграрии)** | Выращивание духовных злаков, целебных трав и священных деревьев |\n| `纵横家` | *Цзунхэнцзя* | **Школа Союзов (Дипломаты)** | Стратегия стравливания и объединения держав одним поворотом языка |\n| `小说家` | *Сяошоцзя* | **Школа Рассказчиков** | Превращение молвы, городских легенд и сказаний в реальные чары |\n| `名家` | *Минцзя* | **Школа Имён (Логики)** | Парадоксы имён и сущностей, способные сковать чужое заклинание одним определением |\n| `医家` | *Ицзя* | **Школа Лекарей** | Исцеление меридианов, яды и продление жизни |\n| `杂家` | *Цзацзя* | **Эклектики (Сводная школа)** | Соединение приёмов разных учений (прозвище [Пан Юаньцзи](../characters/pang-yuanji.md) — «Пан из Ста Школ») |\n| `佛家` | *Фоцзя* | **[Буддизм](buddhism.md)** | Учение о карме, пустоте и перерождении |\n| `儒家` | *Жуцзя* | **[Конфуцианство](confucianism.md)** | Ритуал, слово-закон, воспитание народа |\n| `道家` | *Даоцзя* | **[Даосизм](daoism.md)** | Пестование бессмертия, талисманы, алхимия |\n",
+      "links": [
+        {
+          "label": "Школа Военных",
+          "target": "militarians.md",
+          "target_entity_id": "cult.militarians",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лу Тай",
+          "target": "../characters/lu-tai.md",
+          "target_entity_id": "char.lu-tai",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пан Юаньцзи",
+          "target": "../characters/pang-yuanji.md",
+          "target_entity_id": "char.pang-yuanji",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Буддизм",
+          "target": "buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Конфуцианство",
+          "target": "confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Даосизм",
+          "target": "daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00022",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.канонический-перевод-ключевых-школ",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Канонический перевод ключевых школ",
+      "heading": "Канонический перевод ключевых школ",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00023",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.роль-в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Роль в сюжете",
+      "heading": "Роль в сюжете",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Роль в сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00024",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.роль-в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Роль в сюжете",
+      "heading": "Роль в сюжете",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Спор о том, чья «правда» (`道理`) вернее устраивает мир людей, не утихает тысячелетиями. Многие государственные реформы — включая железный курс [Цуй Чаня](../characters/cui-chan.md) в [Империи Великая Ли](../factions/great-li-empire.md) — опираются на синтез конфуцианства, легизма, Школы Военных и моистской инженерии.\n",
+      "links": [
+        {
+          "label": "Цуй Чаня",
+          "target": "../characters/cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Империи Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00025",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.роль-в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Роль в сюжете",
+      "heading": "Роль в сюжете",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00026",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.моисты-три-ветви-и-цзюйцзы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Моисты: три ветви и цзюйцзы",
+      "heading": "Моисты: три ветви и цзюйцзы",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Моисты: три ветви и цзюйцзы\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00027",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.моисты-три-ветви-и-цзюйцзы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Моисты: три ветви и цзюйцзы",
+      "heading": "Моисты: три ветви и цзюйцзы",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Титул главы:** `巨子` → **цзюйцзы** («великий мастер»); не «патриарх» и не «мастер школы».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00028",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.моисты-три-ветви-и-цзюйцзы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Моисты: три ветви и цзюйцзы",
+      "heading": "Моисты: три ветви и цзюйцзы",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Три ветви.** У моистов их три, и одна почти целиком состоит из вольных удальцов, что бродят по свету, — большей частью мечевых мастеров среди практиков ци (глава 114).\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00029",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.моисты-три-ветви-и-цзюйцзы",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Моисты: три ветви и цзюйцзы",
+      "heading": "Моисты: три ветви и цзюйцзы",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Изгнание.** Проиграв борьбу за место цзюйцзы, [Луань Чанъе](../characters/luan-changye.md) был вычеркнут из списков и сослан на север — и там построил [Столицу Белого Нефрита](../locations/white-jade-capital.md) для [Великой Ли](../factions/great-li-empire.md).\n",
+      "links": [
+        {
+          "label": "Луань Чанъе",
+          "target": "../characters/luan-changye.md",
+          "target_entity_id": "char.luan-changye",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Столицу Белого Нефрита",
+          "target": "../locations/white-jade-capital.md",
+          "target_entity_id": "loc.white-jade-capital",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00030",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.моисты-три-ветви-и-цзюйцзы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Моисты: три ветви и цзюйцзы",
+      "heading": "Моисты: три ветви и цзюйцзы",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00031",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00032",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Верховная триада: [Три Учения](three-teachings.md) · [Конфуцианство](confucianism.md) · [Даосизм](daoism.md) · [Буддизм](buddhism.md)\n",
+      "links": [
+        {
+          "label": "Три Учения",
+          "target": "three-teachings.md",
+          "target_entity_id": "cult.three-teachings",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Конфуцианство",
+          "target": "confucianism.md",
+          "target_entity_id": "cult.confucianism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Даосизм",
+          "target": "daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Буддизм",
+          "target": "buddhism.md",
+          "target_entity_id": "cult.buddhism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "cult.hundred-schools/content/00033",
+      "subject": "cult.hundred-schools",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Яркие носители: [Лу Тай](../characters/lu-tai.md) · [Пан Юаньцзи](../characters/pang-yuanji.md)\n",
+      "links": [
+        {
+          "label": "Лу Тай",
+          "target": "../characters/lu-tai.md",
+          "target_entity_id": "char.lu-tai",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Пан Юаньцзи",
+          "target": "../characters/pang-yuanji.md",
+          "target_entity_id": "char.pang-yuanji",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

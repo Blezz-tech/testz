@@ -1,0 +1,483 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.wang-shanhu",
+  "source_path": "wiki/characters/wang-shanhu.md",
+  "source_sha256": "30e8452fcfdb9414808a4e14bf375e89b9e5cbf17664787a514224a5c3948a6c",
+  "statements": [
+    {
+      "record_id": "char.wang-shanhu/frontmatter/0001",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.wang-shanhu",
+        "type": "character",
+        "zh": "珊瑚",
+        "zh_aliases": [],
+        "pinyin": "Shanhu",
+        "palladius": "Шаньху",
+        "ru": "Шаньху",
+        "ru_aliases": [],
+        "gender": "female",
+        "first_chapter": 241,
+        "tags": [
+          "главы-239-241"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.wang-shanhu\"\ntype: \"character\"\nzh: \"珊瑚\"\nzh_aliases: []\npinyin: \"Shanhu\"\npalladius: \"Шаньху\"\nru: \"Шаньху\"\nru_aliases: []\ngender: \"female\"\nfirst_chapter: 241\ntags: [\"главы-239-241\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/wang-shanhu.md",
+        "sha256": "30e8452fcfdb9414808a4e14bf375e89b9e5cbf17664787a514224a5c3948a6c"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/id",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.wang-shanhu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.wang-shanhu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/type",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/zh",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "珊瑚",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"珊瑚\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/zh-aliases",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/pinyin",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Shanhu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Shanhu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/palladius",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Шаньху",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Шаньху\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/ru",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Шаньху",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Шаньху\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/ru-aliases",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/gender",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/first-chapter",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 241,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 241",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/attribute/tags",
+      "subject": "char.wang-shanhu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-239-241"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-239-241\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00012",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00013",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.шаньху",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Шаньху (珊瑚)",
+      "heading": "Шаньху (珊瑚)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Шаньху (珊瑚)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00014",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.шаньху",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Шаньху (珊瑚)",
+      "heading": "Шаньху (珊瑚)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00015",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.шаньху",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Шаньху (珊瑚)",
+      "heading": "Шаньху (珊瑚)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00016",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.шаньху",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Шаньху (珊瑚)",
+      "heading": "Шаньху (珊瑚)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00017",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00018",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00019",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Шаньху** — передача в этой сцене.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00020",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00021",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00022",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00023",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Единственная дочь [Ван Ижаня](wang-yiran.md), наследница Усадьбы Поперечной Сабли. Как и отец, носит саблю обратным образом. Оскорбив Чэнь Пинъаня у водопада, вызывает его на состязание и одним ударом оказывается отброшена в водоём. В главе 241 отец называет её только по имени Шаньху; полное имя в сцене не произносится.\n",
+      "links": [
+        {
+          "label": "Ван Ижаня",
+          "target": "wang-yiran.md",
+          "target_entity_id": "char.wang-yiran",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00024",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.wang-shanhu/content/00025",
+      "subject": "char.wang-shanhu",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В этой сцене отец обращается к ней «Шаньху» и наставляет знать меру.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

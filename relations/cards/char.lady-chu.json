@@ -1,0 +1,1283 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.lady-chu",
+  "source_path": "wiki/characters/lady-chu.md",
+  "source_sha256": "c968b4ebc98ab0ac455fcf7356402173dcd55ed106436910891a710e07d838eb",
+  "statements": [
+    {
+      "record_id": "char.lady-chu/frontmatter/0001",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.lady-chu",
+        "type": "character",
+        "zh": "楚夫人",
+        "zh_aliases": [
+          "嫁衣女鬼"
+        ],
+        "pinyin": "Lady Chu",
+        "palladius": "Чу фужэнь",
+        "ru": "Госпожа Чу",
+        "ru_aliases": [
+          "женщина в свадебном платье"
+        ],
+        "gender": "female",
+        "first_chapter": 124,
+        "tags": [
+          "призрак",
+          "красный-фонарь",
+          "гордость",
+          "богиня"
+        ],
+        "needs_endnote": true
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.lady-chu\ntype: character\nzh: 楚夫人\nzh_aliases: [\"嫁衣女鬼\"]\npinyin: Lady Chu\npalladius: Чу фужэнь\nru: Госпожа Чу\nru_aliases: [\"женщина в свадебном платье\"]\ngender: female\nfirst_chapter: 124\ntags: [\"призрак\", \"красный-фонарь\", \"гордость\", \"богиня\"]\nneeds_endnote: true\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/lady-chu.md",
+        "sha256": "c968b4ebc98ab0ac455fcf7356402173dcd55ed106436910891a710e07d838eb"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/id",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.lady-chu",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.lady-chu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/type",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/zh",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "楚夫人",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"楚夫人\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/zh-aliases",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "嫁衣女鬼"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"嫁衣女鬼\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/pinyin",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lady Chu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lady Chu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/palladius",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чу фужэнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чу фужэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/ru",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Госпожа Чу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Госпожа Чу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/ru-aliases",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "женщина в свадебном платье"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"женщина в свадебном платье\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/gender",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/first-chapter",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 124,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 124",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/tags",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "призрак",
+        "красный-фонарь",
+        "гордость",
+        "богиня"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"призрак\", \"красный-фонарь\", \"гордость\", \"богиня\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/attribute/needs-endnote",
+      "subject": "char.lady-chu",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00013",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00014",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.госпожа-чу",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Госпожа Чу (楚夫人)",
+      "heading": "Госпожа Чу (楚夫人)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Госпожа Чу (楚夫人)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00015",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.госпожа-чу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Чу (楚夫人)",
+      "heading": "Госпожа Чу (楚夫人)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00016",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.госпожа-чу",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Госпожа Чу (楚夫人)",
+      "heading": "Госпожа Чу (楚夫人)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00017",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.госпожа-чу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Чу (楚夫人)",
+      "heading": "Госпожа Чу (楚夫人)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00018",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.госпожа-чу",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Госпожа Чу (楚夫人)",
+      "heading": "Госпожа Чу (楚夫人)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 楚夫人 (*Chǔ fūrén*) |\n| **Пол** | Женский |\n| **Статус** | Хозяйка гор и рек вдоль [Реки Вышитого Цветка](../locations/chundan-river.md); призрак в свадебном платье, уже имевшая право стать богиней гор и вод |\n| **Первое появление** | Глава 124 |\n",
+      "links": [
+        {
+          "label": "Реки Вышитого Цветка",
+          "target": "../locations/chundan-river.md",
+          "target_entity_id": "loc.chundan-river",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00019",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.госпожа-чу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Чу (楚夫人)",
+      "heading": "Госпожа Чу (楚夫人)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00020",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00021",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **госпожа Чу**. Она — призрак в **свадебном платье** (`嫁衣`), и это не деталь декора: платье — знак брака, которого не было.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00022",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** на её вратах висит доска с надписью **`秀水高风`** — «чистые воды, высокий нрав», а во дворце хранится **Железная грамота золотыми знаками** (`金书铁券`) с надписью **`山水永睦`** — «горы и воды в вечном мире». Это знаки признания её власти империей; без сноски читатель не поймёт, почему её территорию не трогают.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00023",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** гордая, вспыльчивая, страшная в гневе. К даосу, назвавшему её «барышней», она рычит: **«Госпожой зови!»** — потому что она в свадебном платье.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00024",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Угроза:** мечник-моист обещает ей великолискую водяную тюрьму (`水牢`), если она ещё раз погубит книжника, — и она верит, что он это сделает.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00025",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00026",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00027",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00028",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Госпожа Чу → собеседнику | Собеседник → Госпожа Чу | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «вы» (*надменно*) | на «вы» (*«госпожа Чу», с осторожностью*) | Мальчишка, проходящий через её земли |\n| [Цуй Чань](cui-chan.md) | на «вы» (*с уважением*) | на «ты» (*игриво*) | Тот, кто умеет говорить с ней на равных |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чань",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00029",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00030",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00031",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00032",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Призрак знатной женщины, чьё свадебное платье стало её вечным нарядом. Она правит полосой гор и рек вдоль [Реки Вышитого Цветка](../locations/mountains-near-town.md); [Великая Ли](../factions/great-li-empire.md) издавна признаёт её владения её территорией.\n",
+      "links": [
+        {
+          "label": "Реки Вышитого Цветка",
+          "target": "../locations/mountains-near-town.md",
+          "target_entity_id": "loc.mountains-near-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00033",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00034",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Один из прежних императоров был у неё в долгу, и в её дворце до сих пор выставлена **Железная грамота золотыми знаками** — знак вечного союза гор и рек. На вратах — доска «Чистые воды, высокий нрав».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00035",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00036",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00037",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00038",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Гордая, вспыльчивая, ужасающая в ярости. Она требует обращения «госпожа» и не прощает фамильярности — а за её гневом стоит женщина, чья свадьба не состоялась и чья жизнь закончилась слишком рано.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00039",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00040",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00041",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00042",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 122–124",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 122–124\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00043",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 122–124",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В горах Вышитого Цветка подменяет тропу своей «дорогой Жёлтых источников» (`黄泉路`) и выманивает [иньского бога](yin-god.md) фонарями-приманкой.\n",
+      "links": [
+        {
+          "label": "иньского бога",
+          "target": "yin-god.md",
+          "target_entity_id": "char.yin-god",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00044",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 122–124",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Бьётся со [слепым даосом](blind-daoist.md) и его учениками, не вставая с места: ловит летящие мечи двумя пальцами, держит белый гром масляным зонтом.\n",
+      "links": [
+        {
+          "label": "слепым даосом",
+          "target": "blind-daoist.md",
+          "target_entity_id": "char.blind-daoist",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00045",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 122–124",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- В 124 её встречает ланчжун ведомства обрядов [Великой Ли](../factions/great-li-empire.md) и просит не трогать детей; она отвечает через управителя: «пусть ваша Великая Ли попробует».\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00046",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 122–124",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Рассказывает, зачем закапывала книжников: её муж дал зарок стать достойным и благородным мужем, и она ждала, не прорастёт ли в земле «книжное семя».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00047",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 122–124",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 122,
+        "chapter_to": 124,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00048",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 129,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 129: правда\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00049",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 129,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Даёт слово не губить прохожих книжников — и честно предупреждает, что может не совладать с собой, если увидит книжника, славящего горы и воды.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00050",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 129,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Узнаёт от [водяного бога Вышитого Цветка](xuhua-river-god.md) то, что от неё скрывали: её книжник не был неверен. Его затравили в Академии Созерцания озера, а рядом с ним появилась женщина с её лицом — и он утонул в озере, узнав правду.\n",
+      "links": [
+        {
+          "label": "водяного бога Вышитого Цветка",
+          "target": "xuhua-river-god.md",
+          "target_entity_id": "char.xuhua-river-god",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00051",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 129,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- После этого она сидит на ступенях и, безмятежная лицом, разглаживает и складывает своё платье.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00052",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 129,
+        "chapter_to": 129,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00053",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 200-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00054",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00055",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Её отношения с домом Ли и с империей раскрываются в делах о наследии грот-небес.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00056",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00057",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 201,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00058",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 129: правда",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00059",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00060",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Горы и реки близ городка](../locations/mountains-near-town.md)\n",
+      "links": [
+        {
+          "label": "Горы и реки близ городка",
+          "target": "../locations/mountains-near-town.md",
+          "target_entity_id": "loc.mountains-near-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00061",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Механика: [Судьбоносная удача и благовония веры](../concepts/qiyun.md)\n",
+      "links": [
+        {
+          "label": "Судьбоносная удача и благовония веры",
+          "target": "../concepts/qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lady-chu/content/00062",
+      "subject": "char.lady-chu",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 62,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Чжигуй](zhigui.md) · [Вэй Бо](wei-bo.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжигуй",
+          "target": "zhigui.md",
+          "target_entity_id": "char.zhigui",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

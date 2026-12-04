@@ -1,0 +1,528 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.mountain-god-qin",
+  "source_path": "wiki/characters/mountain-god-qin.md",
+  "source_sha256": "290d59ba604c498645b8559a045341642c32e44b5cda952da3a8baeec45fad26",
+  "statements": [
+    {
+      "record_id": "char.mountain-god-qin/frontmatter/0001",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.mountain-god-qin",
+        "type": "character",
+        "zh": "秦山神",
+        "zh_aliases": [
+          "淫祠山神"
+        ],
+        "pinyin": "Qin Shanshen",
+        "palladius": "Горный бог Цинь",
+        "ru": "Горный бог Цинь",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 216,
+        "tags": [
+          "горный-бог",
+          "самочинное-святилище",
+          "царство-цветных-одежд"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.mountain-god-qin\ntype: character\nzh: 秦山神\nzh_aliases: [\"淫祠山神\"]\npinyin: Qin Shanshen\npalladius: Горный бог Цинь\nru: Горный бог Цинь\nru_aliases: []\ngender: male\nfirst_chapter: 216\ntags: [\"горный-бог\", \"самочинное-святилище\", \"царство-цветных-одежд\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/mountain-god-qin.md",
+        "sha256": "290d59ba604c498645b8559a045341642c32e44b5cda952da3a8baeec45fad26"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/id",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.mountain-god-qin",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.mountain-god-qin\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/type",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/zh",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "秦山神",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"秦山神\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/zh-aliases",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "淫祠山神"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"淫祠山神\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/pinyin",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qin Shanshen",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qin Shanshen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/palladius",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Горный бог Цинь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Горный бог Цинь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/ru",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Горный бог Цинь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Горный бог Цинь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/ru-aliases",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/gender",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/first-chapter",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 216,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 216",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/attribute/tags",
+      "subject": "char.mountain-god-qin",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "горный-бог",
+        "самочинное-святилище",
+        "царство-цветных-одежд"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"горный-бог\", \"самочинное-святилище\", \"царство-цветных-одежд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00012",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00013",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.горный-бог-цинь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Горный бог Цинь (秦山神)",
+      "heading": "Горный бог Цинь (秦山神)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Горный бог Цинь (秦山神)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00014",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.горный-бог-цинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горный бог Цинь (秦山神)",
+      "heading": "Горный бог Цинь (秦山神)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00015",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.горный-бог-цинь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Горный бог Цинь (秦山神)",
+      "heading": "Горный бог Цинь (秦山神)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00016",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.горный-бог-цинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Горный бог Цинь (秦山神)",
+      "heading": "Горный бог Цинь (秦山神)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00017",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00018",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00019",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Горный бог Цинь** — фамилию раскрывают в главе 217; в главе 216 он появляется без имени. Его святилище не признано двором Царства Цветных Одежд.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00020",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00021",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.главы-216-217",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 216–217",
+      "heading": "Главы 216–217",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 216–217\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00022",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.главы-216-217",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 216–217",
+      "heading": "Главы 216–217",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00023",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.главы-216-217",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 216–217",
+      "heading": "Главы 216–217",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Получив благовония в самочинном храме, он стал горным божеством и истощал местность ради совершенствования. В союзе с даосом Белого Оленя и книжником Чу собирается захватить старую усадьбу. Видит происходящее через огоньки факела и бежит, приняв Чэнь Пинъаня с летящим мечом за мечевого бессмертного.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00024",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.главы-216-217",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 216–217",
+      "heading": "Главы 216–217",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 216,
+        "chapter_to": 217,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00025",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.главы-218-220",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 218–220",
+      "heading": "Главы 218–220",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 218,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 218–220\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00026",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.главы-218-220",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 218–220",
+      "heading": "Главы 218–220",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 218,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.mountain-god-qin/content/00027",
+      "subject": "char.mountain-god-qin",
+      "predicate": "wiki.content.главы-218-220",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 218–220",
+      "heading": "Главы 218–220",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 218,
+        "chapter_to": 220,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чэнь Пинъань прогоняет Циня с помощью летящего меча. В главе 220 Чжао Лю тайно отпускает бога и советует ему добиться официального признания, но при очищении земель храм рушится, а золотое тело Циня рассыпается.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

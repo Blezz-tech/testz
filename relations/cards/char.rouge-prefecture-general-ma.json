@@ -1,0 +1,566 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.rouge-prefecture-general-ma",
+  "source_path": "wiki/characters/rouge-prefecture-general-ma.md",
+  "source_sha256": "3b2abe391e9c6c1d8e56eb94fc9106e02fd8d169004437648fd4d7c3645ef579",
+  "statements": [
+    {
+      "record_id": "char.rouge-prefecture-general-ma/frontmatter/0001",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.rouge-prefecture-general-ma",
+        "type": "character",
+        "zh": "马将军",
+        "zh_aliases": [],
+        "pinyin": "Ma Jiangjun",
+        "palladius": "Генерал Ма",
+        "ru": "Генерал Ма префектуры Румян",
+        "ru_aliases": [
+          "генерал Ма"
+        ],
+        "gender": "male",
+        "first_chapter": 222,
+        "tags": [
+          "военачальник",
+          "царство-цветных-одежд",
+          "префектура-румян"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.rouge-prefecture-general-ma\ntype: character\nzh: 马将军\nzh_aliases: []\npinyin: Ma Jiangjun\npalladius: Генерал Ма\nru: Генерал Ма префектуры Румян\nru_aliases: [\"генерал Ма\"]\ngender: male\nfirst_chapter: 222\ntags: [\"военачальник\", \"царство-цветных-одежд\", \"префектура-румян\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/rouge-prefecture-general-ma.md",
+        "sha256": "3b2abe391e9c6c1d8e56eb94fc9106e02fd8d169004437648fd4d7c3645ef579"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/id",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.rouge-prefecture-general-ma",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.rouge-prefecture-general-ma\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/type",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/zh",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "马将军",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"马将军\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/zh-aliases",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/pinyin",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Ma Jiangjun",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Ma Jiangjun\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/palladius",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Генерал Ма",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Генерал Ма\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/ru",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Генерал Ма префектуры Румян",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Генерал Ма префектуры Румян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/ru-aliases",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "генерал Ма"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"генерал Ма\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/gender",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/first-chapter",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 222,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 222",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/attribute/tags",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "военачальник",
+        "царство-цветных-одежд",
+        "префектура-румян"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"военачальник\", \"царство-цветных-одежд\", \"префектура-румян\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00012",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00013",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.генерал-ма-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Генерал Ма префектуры Румян (马将军)",
+      "heading": "Генерал Ма префектуры Румян (马将军)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Генерал Ма префектуры Румян (马将军)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00014",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.генерал-ма-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Генерал Ма префектуры Румян (马将军)",
+      "heading": "Генерал Ма префектуры Румян (马将军)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00015",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.генерал-ма-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Генерал Ма префектуры Румян (马将军)",
+      "heading": "Генерал Ма префектуры Румян (马将军)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00016",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.генерал-ма-префектуры-румян",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Генерал Ма префектуры Румян (马将军)",
+      "heading": "Генерал Ма префектуры Румян (马将军)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00017",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00018",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00019",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Генерал Ма**; фамилия названа в главе 224; до того он представлен без имени. Не отождествлять с другими персонажами по фамилии Ма.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00020",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00021",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 224–226\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00022",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00023",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Военачальник у префектуры Румян, ранее служивший на границе. Смотрит представление старого бессмертного, обещает проводить его за город и в главе 226 стоит с ним на городской башне. О введении охраны города должен распорядиться генерал.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00024",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00025",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Он служил на пограничье и вернулся из множества сражений. На празднике правитель и генерал лично приветствуют гостя. В главе 226 Чжан Шаньфэн считает его человеком, способным помочь подготовить город к опасности.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00026",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.главы-224-226",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 224–226",
+      "heading": "Главы 224–226",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 224,
+        "chapter_to": 226,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00027",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 229\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00028",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.rouge-prefecture-general-ma/content/00029",
+      "subject": "char.rouge-prefecture-general-ma",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На восточной городской башне благодарит старого бессмертного Хуана за предупреждение и обещанную помощь его друзей. Генерал не подозревает, что тот входит в число заговорщиков.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

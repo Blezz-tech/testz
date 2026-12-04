@@ -1,0 +1,545 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.lu-chen-ferryman",
+  "source_path": "wiki/characters/lu-chen-ferryman.md",
+  "source_sha256": "bbc9139760b77e7ed007c5a9d2c8443bebe8a0067972041496ef027c83806544",
+  "statements": [
+    {
+      "record_id": "char.lu-chen-ferryman/frontmatter/0001",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.lu-chen-ferryman",
+        "type": "character",
+        "zh": "舟子",
+        "zh_aliases": [
+          "撑船人"
+        ],
+        "pinyin": "Zhouzi",
+        "palladius": "Лодочник",
+        "ru": "Лодочник Лу Чэня",
+        "ru_aliases": [
+          "наставник старого лодочника"
+        ],
+        "gender": "male",
+        "first_chapter": 266,
+        "tags": [
+          "лу-чэнь",
+          "лодочник",
+          "главы-266-268"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"char.lu-chen-ferryman\"\ntype: \"character\"\nzh: \"舟子\"\nzh_aliases: [\"撑船人\"]\npinyin: \"Zhouzi\"\npalladius: \"Лодочник\"\nru: \"Лодочник Лу Чэня\"\nru_aliases: [\"наставник старого лодочника\"]\ngender: \"male\"\nfirst_chapter: 266\ntags: [\"лу-чэнь\", \"лодочник\", \"главы-266-268\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/lu-chen-ferryman.md",
+        "sha256": "bbc9139760b77e7ed007c5a9d2c8443bebe8a0067972041496ef027c83806544"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/id",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.lu-chen-ferryman",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.lu-chen-ferryman\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/type",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/zh",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "舟子",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"舟子\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/zh-aliases",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "撑船人"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"撑船人\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/pinyin",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhouzi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhouzi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/palladius",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лодочник",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лодочник\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/ru",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Лодочник Лу Чэня",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Лодочник Лу Чэня\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/ru-aliases",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "наставник старого лодочника"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"наставник старого лодочника\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/gender",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/first-chapter",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 266,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 266",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/attribute/tags",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "лу-чэнь",
+        "лодочник",
+        "главы-266-268"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"лу-чэнь\", \"лодочник\", \"главы-266-268\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00012",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00013",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.лодочник-лу-чэня",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Лодочник Лу Чэня (舟子)",
+      "heading": "Лодочник Лу Чэня (舟子)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Лодочник Лу Чэня (舟子)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00014",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.лодочник-лу-чэня",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лодочник Лу Чэня (舟子)",
+      "heading": "Лодочник Лу Чэня (舟子)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00015",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.лодочник-лу-чэня",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Лодочник Лу Чэня (舟子)",
+      "heading": "Лодочник Лу Чэня (舟子)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00016",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.лодочник-лу-чэня",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лодочник Лу Чэня (舟子)",
+      "heading": "Лодочник Лу Чэня (舟子)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00017",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00018",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00019",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Лодочник Лу Чэня** — описательное обозначение без раскрытого личного имени. Не смешивать с его именным учеником, старым лодочником Фань. Их отношения с наставниками не следует представлять как одинаковые: Лу Чэнь, по словам лодочника, не считал его настоящим учеником.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00020",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00021",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00022",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00023",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 266 простоватый мужчина в лодке сопровождает Цзо Ю к Рву и передаёт намерения Лу Чэня. В главе 268 он объясняет, что долгие годы искал господина и надеется официально стать его учеником. Он когда-то установил правила переправы во Рву и принял старого лодочника Фань своим именным учеником. Он любит госпожу Гуй, но та запретила ему высаживаться на остров; по просьбе Чэнь Пинъаня он передаёт ученику найденные на дне золотые страницы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00024",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00025",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00026",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen-ferryman/content/00027",
+      "subject": "char.lu-chen-ferryman",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Лу Чэнь](lu-chen.md) · [Старый лодочник Фань](fan-ferryman.md) · [Тётушка Гуй](gui-osmanthus.md)\n",
+      "links": [
+        {
+          "label": "Лу Чэнь",
+          "target": "lu-chen.md",
+          "target_entity_id": "char.lu-chen",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Старый лодочник Фань",
+          "target": "fan-ferryman.md",
+          "target_entity_id": "char.fan-ferryman",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Тётушка Гуй",
+          "target": "gui-osmanthus.md",
+          "target_entity_id": "char.gui-osmanthus",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

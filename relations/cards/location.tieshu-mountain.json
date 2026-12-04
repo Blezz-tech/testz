@@ -1,0 +1,399 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "location.tieshu-mountain",
+  "source_path": "wiki/locations/tieshu-mountain.md",
+  "source_sha256": "1ebbe6bf2cde15fae11664e4f4f363816a4a7a2e7a50fedff544bf6ef34ea9ff",
+  "statements": [
+    {
+      "record_id": "location.tieshu-mountain/frontmatter/0001",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "location.tieshu-mountain",
+        "type": "location",
+        "zh": "铁树山",
+        "zh_aliases": [
+          "铁树山"
+        ],
+        "pinyin": "Tieshu Shan",
+        "palladius": "Тэшуэшань",
+        "ru": "Гора Железного Дерева",
+        "ru_aliases": [
+          "Гора Железного Дерева",
+          "Тэшуэшань"
+        ],
+        "first_chapter": 162,
+        "tags": [
+          "гора",
+          "секта",
+          "Срединный Божественный материк"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: location.tieshu-mountain\ntype: location\nzh: 铁树山\nzh_aliases: [\"铁树山\"]\npinyin: Tieshu Shan\npalladius: Тэшуэшань\nru: Гора Железного Дерева\nru_aliases: [\"Гора Железного Дерева\", \"Тэшуэшань\"]\nfirst_chapter: 162\ntags: [\"гора\", \"секта\", \"Срединный Божественный материк\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/tieshu-mountain.md",
+        "sha256": "1ebbe6bf2cde15fae11664e4f4f363816a4a7a2e7a50fedff544bf6ef34ea9ff"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/id",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "location.tieshu-mountain",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"location.tieshu-mountain\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/type",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/zh",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "铁树山",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"铁树山\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/zh-aliases",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "铁树山"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"铁树山\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/pinyin",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Tieshu Shan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Tieshu Shan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/palladius",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Тэшуэшань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Тэшуэшань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/ru",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Гора Железного Дерева",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Гора Железного Дерева\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/ru-aliases",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Гора Железного Дерева",
+        "Тэшуэшань"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Гора Железного Дерева\", \"Тэшуэшань\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/first-chapter",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 162,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 162",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/attribute/tags",
+      "subject": "location.tieshu-mountain",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "гора",
+        "секта",
+        "Срединный Божественный материк"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"гора\", \"секта\", \"Срединный Божественный материк\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00011",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00012",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.гора-железного-дерева",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Гора Железного Дерева (`铁树山`)",
+      "heading": "Гора Железного Дерева (`铁树山`)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Гора Железного Дерева (`铁树山`)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00013",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.гора-железного-дерева",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Железного Дерева (`铁树山`)",
+      "heading": "Гора Железного Дерева (`铁树山`)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00014",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.гора-железного-дерева",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Гора Железного Дерева (`铁树山`)",
+      "heading": "Гора Железного Дерева (`铁树山`)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00015",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.гора-железного-дерева",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Железного Дерева (`铁树山`)",
+      "heading": "Гора Железного Дерева (`铁树山`)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00016",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.гора-железного-дерева",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Гора Железного Дерева (`铁树山`)",
+      "heading": "Гора Железного Дерева (`铁树山`)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Гора в субокруге за Рекой Средины на Срединном Божественном материке; резиденция секты **Стального цветка** (`铁花山门`). Хозяйка горы — **Госпожа Цун**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00017",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.гора-железного-дерева",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Гора Железного Дерева (`铁树山`)",
+      "heading": "Гора Железного Дерева (`铁树山`)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00018",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00019",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 162** — меч-талисман «Молния» (меч-бог войны) был оттуда украден; через сто лет вернулся обратно сам, со своей добычей — глиняной головой Цуй Чаня и отрезанной кишкой Чжан Хуая. Госпожа Цун с горы была вынуждена лично явиться в город Красных Свечей и принести извинения, разыскивая по всему субокругу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "location.tieshu-mountain/content/00020",
+      "subject": "location.tieshu-mountain",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Главы 786–787** — возвращение сюжета меча «Молния».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

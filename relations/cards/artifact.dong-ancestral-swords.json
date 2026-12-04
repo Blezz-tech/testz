@@ -1,0 +1,538 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.dong-ancestral-swords",
+  "source_path": "wiki/artifacts/dong-ancestral-swords.md",
+  "source_sha256": "04c96880527ff6b649f0955101b5865dc58408370c60e6b0c8179b235af6eb85",
+  "statements": [
+    {
+      "record_id": "artifact.dong-ancestral-swords/frontmatter/0001",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.dong-ancestral-swords",
+        "type": "artifact",
+        "zh": "三尸、竹箧、一丈高",
+        "zh_aliases": [
+          "三尸",
+          "竹箧",
+          "一丈高"
+        ],
+        "pinyin": "Sanshi; Zhuqie; Yizhanggao",
+        "palladius": "Три трупа; Бамбуковый короб; Высотой в чжан",
+        "ru": "Мечи предков рода Дун",
+        "ru_aliases": [
+          "Три трупа",
+          "Бамбуковый короб",
+          "Высотой в чжан"
+        ],
+        "first_chapter": 273,
+        "tags": [
+          "мечи",
+          "великая-стена",
+          "главы-272-274"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"artifact.dong-ancestral-swords\"\ntype: \"artifact\"\nzh: \"三尸、竹箧、一丈高\"\nzh_aliases: [\"三尸\", \"竹箧\", \"一丈高\"]\npinyin: \"Sanshi; Zhuqie; Yizhanggao\"\npalladius: \"Три трупа; Бамбуковый короб; Высотой в чжан\"\nru: \"Мечи предков рода Дун\"\nru_aliases: [\"Три трупа\", \"Бамбуковый короб\", \"Высотой в чжан\"]\nfirst_chapter: 273\ntags: [\"мечи\", \"великая-стена\", \"главы-272-274\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/dong-ancestral-swords.md",
+        "sha256": "04c96880527ff6b649f0955101b5865dc58408370c60e6b0c8179b235af6eb85"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/id",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.dong-ancestral-swords",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.dong-ancestral-swords\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/type",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/zh",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "三尸、竹箧、一丈高",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"三尸、竹箧、一丈高\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/zh-aliases",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "三尸",
+        "竹箧",
+        "一丈高"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"三尸\", \"竹箧\", \"一丈高\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/pinyin",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Sanshi; Zhuqie; Yizhanggao",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Sanshi; Zhuqie; Yizhanggao\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/palladius",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Три трупа; Бамбуковый короб; Высотой в чжан",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Три трупа; Бамбуковый короб; Высотой в чжан\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/ru",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Мечи предков рода Дун",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Мечи предков рода Дун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/ru-aliases",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Три трупа",
+        "Бамбуковый короб",
+        "Высотой в чжан"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Три трупа\", \"Бамбуковый короб\", \"Высотой в чжан\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/first-chapter",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 273,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 273",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/attribute/tags",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "мечи",
+        "великая-стена",
+        "главы-272-274"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"мечи\", \"великая-стена\", \"главы-272-274\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00011",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00012",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.мечи-предков-рода-дун",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Мечи предков рода Дун",
+      "heading": "Мечи предков рода Дун",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Мечи предков рода Дун\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00013",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.мечи-предков-рода-дун",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечи предков рода Дун",
+      "heading": "Мечи предков рода Дун",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00014",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.мечи-предков-рода-дун",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Мечи предков рода Дун",
+      "heading": "Мечи предков рода Дун",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00015",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.мечи-предков-рода-дун",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Мечи предков рода Дун",
+      "heading": "Мечи предков рода Дун",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00016",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00017",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00018",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**«Три трупа»** — меч основателя рода Дун; название связано с убитыми им тремя великими демонами, а не с даосской доктриной трёх духов-трупов. **«Высотой в чжан»** — родовой меч, с которым другой предок отправился по его следам. Вернувшись с головой демона тринадцатого предела в бамбуковом коробе, он выковал меч **«Бамбуковый короб»**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00019",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00020",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00021",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00022",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "О них рассказывает женщина, сопровождающая Чэнь Пинъаня в Павильоне Почитания меча. Второй предок вырезал на Стене знак «Дун» почти разрушенным старым мечом и возродил пришедший в упадок род.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00023",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00024",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00025",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.dong-ancestral-swords/content/00026",
+      "subject": "artifact.dong-ancestral-swords",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Павильон Почитания меча](../locations/sword-reverence-pavilion.md) · [Великая стена мечевой ци](../locations/sword-qi-great-wall.md) · [Дун Хуафу](../characters/dong-huafu.md)\n",
+      "links": [
+        {
+          "label": "Павильон Почитания меча",
+          "target": "../locations/sword-reverence-pavilion.md",
+          "target_entity_id": "loc.sword-reverence-pavilion",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великая стена мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дун Хуафу",
+          "target": "../characters/dong-huafu.md",
+          "target_entity_id": "char.dong-huafu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,1209 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.gu-shi",
+  "source_path": "wiki/characters/gu-shi.md",
+  "source_sha256": "63a4721e227214d8f251f15590ca9f9ffc21cc1bed944165da5bd8b9f2237d88",
+  "statements": [
+    {
+      "record_id": "char.gu-shi/frontmatter/0001",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.gu-shi",
+        "type": "character",
+        "zh": "顾氏",
+        "zh_aliases": [
+          "顾璨的母亲",
+          "顾璨他娘"
+        ],
+        "pinyin": "Gu shi",
+        "palladius": "Гу ши",
+        "ru": "Госпожа Гу",
+        "ru_aliases": [
+          "мать Гу Цаня"
+        ],
+        "gender": "female",
+        "first_chapter": 17,
+        "tags": [
+          "личжу",
+          "матери",
+          "озеро-бамбуковых-свитков"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.gu-shi\ntype: character\nzh: 顾氏\nzh_aliases: [\"顾璨的母亲\", \"顾璨他娘\"]\npinyin: Gu shi\npalladius: Гу ши\nru: Госпожа Гу\nru_aliases: [\"мать Гу Цаня\"]\ngender: female\nfirst_chapter: 17\ntags: [\"личжу\", \"матери\", \"озеро-бамбуковых-свитков\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/gu-shi.md",
+        "sha256": "63a4721e227214d8f251f15590ca9f9ffc21cc1bed944165da5bd8b9f2237d88"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/id",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.gu-shi",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.gu-shi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/type",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/zh",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "顾氏",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"顾氏\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/zh-aliases",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "顾璨的母亲",
+        "顾璨他娘"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"顾璨的母亲\", \"顾璨他娘\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/pinyin",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Gu shi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Gu shi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/palladius",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Гу ши",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Гу ши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/ru",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Госпожа Гу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Госпожа Гу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/ru-aliases",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "мать Гу Цаня"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"мать Гу Цаня\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/gender",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/first-chapter",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 17,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 17",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/attribute/tags",
+      "subject": "char.gu-shi",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "личжу",
+        "матери",
+        "озеро-бамбуковых-свитков"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"личжу\", \"матери\", \"озеро-бамбуковых-свитков\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00012",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00013",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.госпожа-гу",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Госпожа Гу (顾氏)",
+      "heading": "Госпожа Гу (顾氏)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Госпожа Гу (顾氏)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00014",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.госпожа-гу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Гу (顾氏)",
+      "heading": "Госпожа Гу (顾氏)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00015",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.госпожа-гу",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Госпожа Гу (顾氏)",
+      "heading": "Госпожа Гу (顾氏)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00016",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.госпожа-гу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Гу (顾氏)",
+      "heading": "Госпожа Гу (顾氏)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00017",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.госпожа-гу",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Госпожа Гу (顾氏)",
+      "heading": "Госпожа Гу (顾氏)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 顾氏 (*Gù shì*) — «госпожа Гу» |\n| **Пол** | Женский |\n| **Статус** | Соседка [Чэнь Пинъаня](chen-pingan.md), мать [Гу Цаня](gu-can.md) |\n| **Первое появление** | Глава 17 |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гу Цаня",
+          "target": "gu-can.md",
+          "target_entity_id": "char.gu-can",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00018",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.госпожа-гу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Гу (顾氏)",
+      "heading": "Госпожа Гу (顾氏)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00019",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00020",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **госпожа Гу** (`顾氏`; в традиции — «из рода Гу»). В тексте, где её зовут просто «женщина», переводить *«женщина»*, *«хозяйка»* по контексту.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00021",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** обаятельная, живая, с быстрой сменой интонаций; она умеет быть и очаровательной, и жёсткой в пределах одной фразы.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00022",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00023",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00024",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00025",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Соседка [Чэнь Пинъаня](chen-pingan.md) по [Переулку Глиняных Кувшинов](../locations/niping-alley.md), мать маленького [Гу Цаня](gu-can.md). Женщина «в годах, но всё ещё привлекательная», как её описывает автор, с острым умом и очень практичным взглядом на жизнь.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Переулку Глиняных Кувшинов",
+          "target": "../locations/niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Гу Цаня",
+          "target": "gu-can.md",
+          "target_entity_id": "char.gu-can",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00026",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00027",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Именно в Главе 17 она подробно рассказывает старому сказителю историю семьи Чэнь Пинъаня — и благодаря ей читатель узнаёт о разбитом [натальном фарфоре](../concepts/natal-porcelain.md) и смерти матери героя.\n",
+      "links": [
+        {
+          "label": "натальном фарфоре",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00028",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00029",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00030",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00031",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Общительная, находчивая, любящая сына до самозабвения. Ради Гу Цаня она готова на всё — включая союз с культиватором, от которого пахнет кровью.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00032",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00033",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "При этом в ней нет злобы: она искренне хорошо относится к Чэнь Пинъаню и искренне считает, что мир устроен так, что доброта — роскошь.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00034",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00035",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00036",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00037",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 17",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 17,
+        "chapter_to": 17,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 17\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00038",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 17",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 17,
+        "chapter_to": 17,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Рассказывает старому сказителю историю Чэнь Пинъаня; обсуждает будущее сына.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00039",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 17",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 17,
+        "chapter_to": 17,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00040",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 17",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Спойлеры после главы 17</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00041",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 17",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00042",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 25",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 25,
+        "chapter_to": 25,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "### Глава 25\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00043",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 25",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 25,
+        "chapter_to": 25,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "- Уезжает из городка вместе с сыном и [Лю Чжимао](liu-zhimao.md) на [Озеро Бамбуковых Свитков](../locations/bamboo-scroll-lake.md).\n",
+      "links": [
+        {
+          "label": "Лю Чжимао",
+          "target": "liu-zhimao.md",
+          "target_entity_id": "char.liu-zhimao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Озеро Бамбуковых Свитков",
+          "target": "../locations/bamboo-scroll-lake.md",
+          "target_entity_id": "loc.bamboo-scroll-lake",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00044",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 25",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 25,
+        "chapter_to": 25,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00045",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 24",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 24,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "### Глава 24\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00046",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 24",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 24,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "- Приходит в себя после «остановки», радуется, что сын стал учеником бессмертного, но получает приказ видеться с ним как можно реже. [Лю Чжимао](liu-zhimao.md) унижает её, а затем пинает, пока она вытаскивает из-под кровати сундук.\n",
+      "links": [
+        {
+          "label": "Лю Чжимао",
+          "target": "liu-zhimao.md",
+          "target_entity_id": "char.liu-zhimao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00047",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 24",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 24,
+        "chapter_to": 24,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00048",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 243–460",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 243,
+        "chapter_to": 460,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "### Главы 243–460\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00049",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 243–460",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 243,
+        "chapter_to": 460,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "- Живёт на [Озере Бамбуковых Свитков](../locations/bamboo-scroll-lake.md) вместе с сыном.\n",
+      "links": [
+        {
+          "label": "Озере Бамбуковых Свитков",
+          "target": "../locations/bamboo-scroll-lake.md",
+          "target_entity_id": "loc.bamboo-scroll-lake",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00050",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 243–460",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 243,
+        "chapter_to": 460,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00051",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Спойлеры после 460-й главы",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "### Спойлеры после 460-й главы\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00052",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Спойлеры после 460-й главы",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Её судьба неразрывно связана с развязкой линии Гу Цаня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00053",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Спойлеры после 460-й главы",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00054",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Спойлеры после 460-й главы",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 461,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00055",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Спойлеры после 460-й главы",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00056",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00057",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Переулок: [Переулок Глиняных Кувшинов](../locations/niping-alley.md)\n",
+      "links": [
+        {
+          "label": "Переулок Глиняных Кувшинов",
+          "target": "../locations/niping-alley.md",
+          "target_entity_id": "loc.niping-alley",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.gu-shi/content/00058",
+      "subject": "char.gu-shi",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Гу Цань](gu-can.md) · [Чэнь Пинъань](chen-pingan.md) · [Натальный фарфор](../concepts/natal-porcelain.md)\n",
+      "links": [
+        {
+          "label": "Гу Цань",
+          "target": "gu-can.md",
+          "target_entity_id": "char.gu-can",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Натальный фарфор",
+          "target": "../concepts/natal-porcelain.md",
+          "target_entity_id": "concept.natal-porcelain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

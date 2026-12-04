@@ -1,0 +1,467 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "faction.lingxi-school",
+  "source_path": "wiki/factions/lingxi-school.md",
+  "source_sha256": "42857a44d08aa30e770c853aef594dec0c0b157fb391e1521807f86129f2a942",
+  "statements": [
+    {
+      "record_id": "faction.lingxi-school/frontmatter/0001",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "faction.lingxi-school",
+        "type": "faction",
+        "zh": "灵犀派",
+        "zh_aliases": [],
+        "pinyin": "Lingxi Pai",
+        "palladius": "Школа Линси",
+        "ru": "Школа Линси",
+        "ru_aliases": [
+          "Линси"
+        ],
+        "first_chapter": 229,
+        "tags": [
+          "школа",
+          "царство-цветных-одежд"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: faction.lingxi-school\ntype: faction\nzh: 灵犀派\nzh_aliases: []\npinyin: Lingxi Pai\npalladius: Школа Линси\nru: Школа Линси\nru_aliases: [\"Линси\"]\nfirst_chapter: 229\ntags: [\"школа\", \"царство-цветных-одежд\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/lingxi-school.md",
+        "sha256": "42857a44d08aa30e770c853aef594dec0c0b157fb391e1521807f86129f2a942"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/id",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "faction.lingxi-school",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"faction.lingxi-school\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/type",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/zh",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "灵犀派",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"灵犀派\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/zh-aliases",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/pinyin",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lingxi Pai",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lingxi Pai\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/palladius",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Школа Линси",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Школа Линси\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/ru",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Школа Линси",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Школа Линси\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/ru-aliases",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Линси"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Линси\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/first-chapter",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 229,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 229",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/attribute/tags",
+      "subject": "faction.lingxi-school",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "школа",
+        "царство-цветных-одежд"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"школа\", \"царство-цветных-одежд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00011",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00012",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.школа-линси",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Школа Линси (灵犀派)",
+      "heading": "Школа Линси (灵犀派)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Школа Линси (灵犀派)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00013",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.школа-линси",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Линси (灵犀派)",
+      "heading": "Школа Линси (灵犀派)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00014",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.школа-линси",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Школа Линси (灵犀派)",
+      "heading": "Школа Линси (灵犀派)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00015",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.школа-линси",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Школа Линси (灵犀派)",
+      "heading": "Школа Линси (灵犀派)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00016",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00017",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00018",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Школа Линси** — горная школа; не подменять её названием Академии Созерцания Озера или Секты Божественного Эдикта.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00019",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00020",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 229\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00021",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00022",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Находится в девятистах ли от префектуры Румян. После разрушения сигнальной башни ей отправляют летящий меч с просьбой о помощи. По словам правителя Лю, у школы есть тысячелетняя птица луань, способная доставить пять или шесть наставников к полудню следующего дня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00023",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.lingxi-school/content/00024",
+      "subject": "faction.lingxi-school",
+      "predicate": "wiki.content.глава-229",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 229",
+      "heading": "Глава 229",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 229,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Птица прежде служила скакуном основателю школы и после его смерти осталась на горе. Местные рассчитывают, что с её помощью помощь прибудет быстрее обычного войска.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

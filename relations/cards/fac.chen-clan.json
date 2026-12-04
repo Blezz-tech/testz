@@ -1,0 +1,1010 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.chen-clan",
+  "source_path": "wiki/factions/chen-clan.md",
+  "source_sha256": "1aa7b3ebbdece3b98383f00f307d961d2c346c25315b97617650fc95797f6d0f",
+  "statements": [
+    {
+      "record_id": "fac.chen-clan/frontmatter/0001",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.chen-clan",
+        "type": "faction",
+        "zh": "陈氏",
+        "zh_aliases": [
+          "陈家族"
+        ],
+        "pinyin": "Chen shi",
+        "palladius": "Чэнь ши",
+        "ru": "Род Чэнь",
+        "ru_aliases": [
+          "род Чэнь",
+          "семья Чэнь"
+        ],
+        "first_chapter": 1,
+        "tags": [
+          "род",
+          "фамилия",
+          "разные-роды"
+        ],
+        "subtype": "clan"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: fac.chen-clan\ntype: faction\nzh: 陈氏\nzh_aliases: [\"陈家族\"]\npinyin: Chen shi\npalladius: Чэнь ши\nru: Род Чэнь\nru_aliases: [\"род Чэнь\", \"семья Чэнь\"]\nfirst_chapter: 1\ntags: [\"род\", \"фамилия\", \"разные-роды\"]\nsubtype: clan\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/chen-clan.md",
+        "sha256": "1aa7b3ebbdece3b98383f00f307d961d2c346c25315b97617650fc95797f6d0f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/id",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.chen-clan",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.chen-clan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/type",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/zh",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "陈氏",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"陈氏\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/zh-aliases",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "陈家族"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"陈家族\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/pinyin",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Chen shi",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Chen shi\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/palladius",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чэнь ши",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чэнь ши\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/ru",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Род Чэнь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Род Чэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/ru-aliases",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "род Чэнь",
+        "семья Чэнь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"род Чэнь\", \"семья Чэнь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/first-chapter",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 1,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 1",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/tags",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "род",
+        "фамилия",
+        "разные-роды"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"род\", \"фамилия\", \"разные-роды\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/attribute/subtype",
+      "subject": "fac.chen-clan",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "clan",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"clan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00012",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00013",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.род-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Род Чэнь (陈氏)",
+      "heading": "Род Чэнь (陈氏)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Род Чэнь (陈氏)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00014",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.род-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Род Чэнь (陈氏)",
+      "heading": "Род Чэнь (陈氏)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00015",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.род-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Род Чэнь (陈氏)",
+      "heading": "Род Чэнь (陈氏)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00016",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.род-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Род Чэнь (陈氏)",
+      "heading": "Род Чэнь (陈氏)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00017",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.род-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Род Чэнь (陈氏)",
+      "heading": "Род Чэнь (陈氏)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 陈氏 (*Chén shì*) |\n| **Тип** | Фамильный род (несколько разных) |\n| **Ветви** | городок, Стена, Инъинь |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00018",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.род-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Род Чэнь (陈氏)",
+      "heading": "Род Чэнь (陈氏)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00019",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00020",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `陈氏` — **род Чэнь**. Но в романе **несколько неродственных родов Чэнь**!\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00021",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Различать:** род Чэнь из [городка](../locations/small-town.md) (герой); род Чэнь на [Стене](../locations/sword-qi-great-wall.md) ([Чэнь Цинду](../characters/chen-qingdu.md)); инъиньский род Чэнь на [Южном Посо](../locations/southern-posha-continent.md) («Чистый конфуцианец»).\n",
+      "links": [
+        {
+          "label": "городка",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Стене",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Цинду",
+          "target": "../characters/chen-qingdu.md",
+          "target_entity_id": "char.chen-qingdu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Южном Посо",
+          "target": "../locations/southern-posha-continent.md",
+          "target_entity_id": "loc.southern-posha-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00022",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00023",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Три разных рода Чэнь",
+      "heading": "Три разных рода Чэнь",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Три разных рода Чэнь\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00024",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "Три разных рода Чэнь",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00025",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "### 1. Род Чэнь из городка\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00026",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00027",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Согласно [Старику Яо](../characters/old-man-yao.md), в [городке](../locations/small-town.md) когда-то было **две ветви рода Чэнь**. Одна ушла давно. Другая — ветвь [Чэнь Пинъаня](../characters/chen-pingan.md) — когда-то процветала, но так давно, что никто не мог сказать, пятьсот, восемьсот или тысячу лет назад. Потом она распалась на несколько подветвей и постепенно угасла.\n",
+      "links": [
+        {
+          "label": "Старику Яо",
+          "target": "../characters/old-man-yao.md",
+          "target_entity_id": "char.old-man-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "городке",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00028",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00029",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Многие могилы забыты, а некоторые горы, где они лежали, были закрыты надзирателями за печами. Старик Яо говорил, что даже бессмертные не найдут родовое кладбище этой ветви. За несколько веков она не дала никого примечательного, и её единственная гордость — что она **не стала прислугой** четырёх родов и десяти кланов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00030",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00031",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Большинство остальных Чэнь в городке прислужничали, многие — поколениями. Управляющий ведомством надзора за печами отмечал, что роды Сун и Чжао относятся к своим слугам Чэнь почти как к родне, а их старшие управляющие выходят из этого рода. Он помнил только одного, кто остался независим, — сына искусного гончара.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00032",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "1. Род Чэнь из городка",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00033",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Три разных рода Чэнь",
+      "heading": "2. Род Чэнь на Стене",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "### 2. Род Чэнь на Стене\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00034",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "2. Род Чэнь на Стене",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00035",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Три разных рода Чэнь",
+      "heading": "2. Род Чэнь на Стене",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Род [Чэнь Цинду](../characters/chen-qingdu.md) на [Великой стене мечевой ци](../locations/sword-qi-great-wall.md) — древний род мечников. С городком **не связан**.\n",
+      "links": [
+        {
+          "label": "Чэнь Цинду",
+          "target": "../characters/chen-qingdu.md",
+          "target_entity_id": "char.chen-qingdu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Великой стене мечевой ци",
+          "target": "../locations/sword-qi-great-wall.md",
+          "target_entity_id": "loc.sword-qi-great-wall",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00036",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "2. Род Чэнь на Стене",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00037",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Три разных рода Чэнь",
+      "heading": "3. Инъиньский род Чэнь",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "### 3. Инъиньский род Чэнь\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00038",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "3. Инъиньский род Чэнь",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00039",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Три разных рода Чэнь",
+      "heading": "3. Инъиньский род Чэнь",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "На [Южном Посо](../locations/southern-posha-continent.md) — единственный клан в мире, удостоенный звания **«Чистый конфуцианец»** (`纯儒`). С остальными **не родня**.\n",
+      "links": [
+        {
+          "label": "Южном Посо",
+          "target": "../locations/southern-posha-continent.md",
+          "target_entity_id": "loc.southern-posha-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00040",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.три-разных-рода-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Три разных рода Чэнь",
+      "heading": "3. Инъиньский род Чэнь",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00041",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00042",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00043",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> **⚠️ Это одна из главных ловушек романа.** Три разных рода с одной фамилией. В тех местах, где может возникнуть путаница, добавляйте определение: «род Чэнь из городка», «род Чэнь со Стены», «инъиньский род Чэнь».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00044",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00045",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00046",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Кланы и великие роды](clans-compendium.md) · [Городок](../locations/small-town.md)\n",
+      "links": [
+        {
+          "label": "Кланы и великие роды",
+          "target": "clans-compendium.md",
+          "target_entity_id": "fac.clans-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.chen-clan/content/00047",
+      "subject": "fac.chen-clan",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чэнь Пинъань](../characters/chen-pingan.md) · [Чэнь Цинду](../characters/chen-qingdu.md) · [Чэнь Цюань](../characters/chen-gong.md) · [Мать Чэнь](../characters/chen-mu.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Цинду",
+          "target": "../characters/chen-qingdu.md",
+          "target_entity_id": "char.chen-qingdu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Цюань",
+          "target": "../characters/chen-gong.md",
+          "target_entity_id": "char.chen-gong",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мать Чэнь",
+          "target": "../characters/chen-mu.md",
+          "target_entity_id": "char.chen-mu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.northern-jin-nation",
+  "source_path": "wiki/factions/northern-jin-nation.md",
+  "source_sha256": "376d3987dfafde30ddd19b1d1b2d67a3e4af890b994ac668b7ff3ebcab1c8c71",
+  "statements": [
+    {
+      "record_id": "fac.northern-jin-nation/frontmatter/0001",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.northern-jin-nation",
+        "type": "faction",
+        "zh": "北晋",
+        "zh_aliases": [],
+        "pinyin": "Bei Jin",
+        "palladius": "Бэй Цзинь",
+        "ru": "Северный Цзинь",
+        "ru_aliases": [
+          "Бэйцзинь"
+        ],
+        "first_chapter": 304,
+        "tags": [
+          "держава",
+          "благословенная-земля",
+          "падение-лу"
+        ],
+        "subtype": "nation",
+        "parent_faction": "fac.lotus-root-blessed-land"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: fac.northern-jin-nation\ntype: faction\nzh: 北晋\nzh_aliases: []\npinyin: Bei Jin\npalladius: Бэй Цзинь\nru: Северный Цзинь\nru_aliases: [\"Бэйцзинь\"]\nfirst_chapter: 304\ntags: [\"держава\", \"благословенная-земля\", \"падение-лу\"]\nsubtype: nation\nparent_faction: fac.lotus-root-blessed-land\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/northern-jin-nation.md",
+        "sha256": "376d3987dfafde30ddd19b1d1b2d67a3e4af890b994ac668b7ff3ebcab1c8c71"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/id",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.northern-jin-nation",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.northern-jin-nation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/type",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/zh",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "北晋",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"北晋\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/zh-aliases",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/pinyin",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Bei Jin",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Bei Jin\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/palladius",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Бэй Цзинь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Бэй Цзинь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/ru",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Северный Цзинь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Северный Цзинь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/ru-aliases",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Бэйцзинь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Бэйцзинь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/first-chapter",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 304,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 304",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/tags",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "держава",
+        "благословенная-земля",
+        "падение-лу"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"держава\", \"благословенная-земля\", \"падение-лу\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/subtype",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "nation",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"nation\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/attribute/parent-faction",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "entity.attribute.parent-faction",
+      "kind": "entity_attribute",
+      "field": "parent_faction",
+      "value": "fac.lotus-root-blessed-land",
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_faction: \"fac.lotus-root-blessed-land\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00013",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00014",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.северный-цзинь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Северный Цзинь (北晋)",
+      "heading": "Северный Цзинь (北晋)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Северный Цзинь (北晋)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00015",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.северный-цзинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Северный Цзинь (北晋)",
+      "heading": "Северный Цзинь (北晋)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00016",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.северный-цзинь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Северный Цзинь (北晋)",
+      "heading": "Северный Цзинь (北晋)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00017",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.северный-цзинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Северный Цзинь (北晋)",
+      "heading": "Северный Цзинь (北晋)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00018",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.северный-цзинь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Северный Цзинь (北晋)",
+      "heading": "Северный Цзинь (北晋)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 北晋 (*Běi Jìn*) |\n| **Тип** | Держава внутри [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md) |\n| **Связь** | Рядом — земли павшей державы Лу, откуда [Се Линъюэ](../characters/xie-lingyue.md) и [Юй Лу](../characters/yu-lu.md) |\n",
+      "links": [
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Линъюэ",
+          "target": "../characters/xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Юй Лу",
+          "target": "../characters/yu-lu.md",
+          "target_entity_id": "char.yu-lu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00019",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.северный-цзинь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Северный Цзинь (北晋)",
+      "heading": "Северный Цзинь (北晋)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00020",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00021",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `北晋` — **Северный Цзинь**. Не путать с державой Цзинь на других материках.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00022",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00023",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00024",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00025",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Держава на [материке Тунгового Листа](../locations/parasol-leaf-continent.md) в пределах [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md), с долгой историей и сильной армией.\n",
+      "links": [
+        {
+          "label": "материке Тунгового Листа",
+          "target": "../locations/parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00026",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00027",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Рядом с ней лежат земли павшей державы **Лу**, уничтоженной [Великой Ли](great-li-empire.md). Именно оттуда родом [Се Линъюэ](../characters/xie-lingyue.md) (последняя из рода Фэншэнь Се, погибшего за Лу) и [Юй Лу](../characters/yu-lu.md) (наследный принц Лу, прислуживающий врагу).\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Се Линъюэ",
+          "target": "../characters/xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Юй Лу",
+          "target": "../characters/yu-lu.md",
+          "target_entity_id": "char.yu-lu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00028",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00029",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00030",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00031",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "`卢` (Лу, держава) и `鲁` — разные иероглифы; в русском оба «Лу». Всегда сверяйтесь с иероглифом в оригинале, когда речь о державе.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00032",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00033",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00034",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Благословенная земля Цветка Лотоса](../locations/lotus-root-blessed-land.md) · [Материк Тунгового Листа](../locations/parasol-leaf-continent.md)\n",
+      "links": [
+        {
+          "label": "Благословенная земля Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Материк Тунгового Листа",
+          "target": "../locations/parasol-leaf-continent.md",
+          "target_entity_id": "loc.parasol-leaf-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.northern-jin-nation/content/00035",
+      "subject": "fac.northern-jin-nation",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Се Линъюэ](../characters/xie-lingyue.md) · [Юй Лу](../characters/yu-lu.md) · [Цуй Чань](../characters/cui-chan.md)\n",
+      "links": [
+        {
+          "label": "Се Линъюэ",
+          "target": "../characters/xie-lingyue.md",
+          "target_entity_id": "char.xie-lingyue",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Юй Лу",
+          "target": "../characters/yu-lu.md",
+          "target_entity_id": "char.yu-lu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чань",
+          "target": "../characters/cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

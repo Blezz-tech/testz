@@ -1,0 +1,931 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.divine-edict-sect",
+  "source_path": "wiki/factions/divine-edict-sect.md",
+  "source_sha256": "84e4a236bf5c9c98179b9cbf4b8c97dcf825617ade99a45dc87d52feb3bddf03",
+  "statements": [
+    {
+      "record_id": "fac.divine-edict-sect/frontmatter/0001",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.divine-edict-sect",
+        "type": "faction",
+        "zh": "神诰宗",
+        "zh_aliases": [],
+        "pinyin": "Shengao Zong",
+        "palladius": "Шэньгао цзун",
+        "ru": "Секта Божественного Эдикта",
+        "ru_aliases": [
+          "Шэньгао цзун"
+        ],
+        "first_chapter": 176,
+        "tags": [
+          "секта",
+          "даосизм",
+          "Восточный-Драгоценный-Сосуд"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.divine-edict-sect\"\ntype: \"faction\"\nzh: \"神诰宗\"\nzh_aliases: []\npinyin: \"Shengao Zong\"\npalladius: \"Шэньгао цзун\"\nru: \"Секта Божественного Эдикта\"\nru_aliases: [\"Шэньгао цзун\"]\nfirst_chapter: 176\ntags: [\"секта\", \"даосизм\", \"Восточный-Драгоценный-Сосуд\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/divine-edict-sect.md",
+        "sha256": "84e4a236bf5c9c98179b9cbf4b8c97dcf825617ade99a45dc87d52feb3bddf03"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/id",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.divine-edict-sect",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.divine-edict-sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/type",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/zh",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "神诰宗",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"神诰宗\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/zh-aliases",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/pinyin",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Shengao Zong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Shengao Zong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/palladius",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Шэньгао цзун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Шэньгао цзун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/ru",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Секта Божественного Эдикта",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Секта Божественного Эдикта\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/ru-aliases",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Шэньгао цзун"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Шэньгао цзун\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/first-chapter",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 176,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 176",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/tags",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "даосизм",
+        "Восточный-Драгоценный-Сосуд"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"даосизм\", \"Восточный-Драгоценный-Сосуд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/attribute/subtype",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00012",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00013",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.секта-божественного-эдикта",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Секта Божественного Эдикта (神诰宗)",
+      "heading": "Секта Божественного Эдикта (神诰宗)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Секта Божественного Эдикта (神诰宗)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00014",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.секта-божественного-эдикта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Божественного Эдикта (神诰宗)",
+      "heading": "Секта Божественного Эдикта (神诰宗)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00015",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.секта-божественного-эдикта",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Секта Божественного Эдикта (神诰宗)",
+      "heading": "Секта Божественного Эдикта (神诰宗)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00016",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.секта-божественного-эдикта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Божественного Эдикта (神诰宗)",
+      "heading": "Секта Божественного Эдикта (神诰宗)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00017",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.секта-божественного-эдикта",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Секта Божественного Эдикта (神诰宗)",
+      "heading": "Секта Божественного Эдикта (神诰宗)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `神诰宗` (*Shengao Zong*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 176 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00018",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.секта-божественного-эдикта",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Секта Божественного Эдикта (神诰宗)",
+      "heading": "Секта Божественного Эдикта (神诰宗)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00019",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00020",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00021",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- `神诰` передавать как **Божественный Эдикт**; в составе названия — **Секта Божественного Эдикта**. `宗主` — глава секты, а не обязательно «патриарх».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00022",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00023",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00024",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00025",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Одна из главных даосских сил [Восточного материка Драгоценного Сосуда](../locations/eastern-treasured-vial-continent.md). Её глава Ци Чжэнь имеет значение не только для секты: текст называет его даосским владыкой материка.\n",
+      "links": [
+        {
+          "label": "Восточного материка Драгоценного Сосуда",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00026",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00027",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00028",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00029",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В главе 176 Секта Божественного Эдикта показана как дом, в котором живут и служат Юй Сюань и Хэ Сяолян. Глава 191 поясняет статус её главы в религиозном устройстве материка.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00030",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00031",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00032",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00033",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Позднее в истории секты меняются отношения между поколениями наставников и учеников. Отделять личные решения Хэ Сяолян от официальной позиции всей секты.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00034",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00035",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00036",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00037",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 211\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00038",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00039",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "[Хэ Сяолян](../characters/he-xiaoliang.md) покидает секту. Ци Чжэнь решает не преследовать её за уход и останавливает её наставника; слухи о причинах её ухода не совпадают с открывшимися обстоятельствами.\n",
+      "links": [
+        {
+          "label": "Хэ Сяолян",
+          "target": "../characters/he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00040",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.глава-211",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 211",
+      "heading": "Глава 211",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00041",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00042",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00043",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Юй Сюань](../characters/yu-xuan.md)\n",
+      "links": [
+        {
+          "label": "Юй Сюань",
+          "target": "../characters/yu-xuan.md",
+          "target_entity_id": "char.yu-xuan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00044",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Хэ Сяолян](../characters/he-xiaoliang.md)\n",
+      "links": [
+        {
+          "label": "Хэ Сяолян",
+          "target": "../characters/he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00045",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Даосизм](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.divine-edict-sect/content/00046",
+      "subject": "fac.divine-edict-sect",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Восточный материк Драгоценного Сосуда](../locations/eastern-treasured-vial-continent.md)\n",
+      "links": [
+        {
+          "label": "Восточный материк Драгоценного Сосуда",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

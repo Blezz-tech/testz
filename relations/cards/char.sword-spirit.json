@@ -1,0 +1,1102 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.sword-spirit",
+  "source_path": "wiki/characters/sword-spirit.md",
+  "source_sha256": "1a8914d93b368876798751f4ac78fd09afab48991c8b4d773b74d08091b8460e",
+  "statements": [
+    {
+      "record_id": "char.sword-spirit/frontmatter/0001",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.sword-spirit",
+        "type": "character",
+        "zh": "剑灵",
+        "zh_aliases": [
+          "白衣女子",
+          "高大女子",
+          "前任主人"
+        ],
+        "pinyin": "Jiàn líng",
+        "palladius": "Цзянь лин",
+        "ru": "Дух меча",
+        "ru_aliases": [
+          "высокая женщина в белом",
+          "та женщина"
+        ],
+        "gender": "female",
+        "first_chapter": 78,
+        "tags": [
+          "меч",
+          "剑灵",
+          "дух",
+          "древний",
+          "загадка"
+        ],
+        "scan_hints": [
+          "`剑灵` — буквально «дух меча»; в главах 78–84 имя не названо, в тексте она — «тот человек», «высокая женщина»."
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.sword-spirit\ntype: character\nzh: 剑灵\nzh_aliases: [\"白衣女子\", \"高大女子\", \"前任主人\"]\npinyin: Jiàn líng\npalladius: Цзянь лин\nru: Дух меча\nru_aliases: [\"высокая женщина в белом\", \"та женщина\"]\ngender: female\nfirst_chapter: 78\ntags: [\"меч\", \"剑灵\", \"дух\", \"древний\", \"загадка\"]\nscan_hints:\n  - \"`剑灵` — буквально «дух меча»; в главах 78–84 имя не названо, в тексте она — «тот человек», «высокая женщина».\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/sword-spirit.md",
+        "sha256": "1a8914d93b368876798751f4ac78fd09afab48991c8b4d773b74d08091b8460e"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/id",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.sword-spirit",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.sword-spirit\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/type",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/zh",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "剑灵",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"剑灵\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/zh-aliases",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "白衣女子",
+        "高大女子",
+        "前任主人"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"白衣女子\", \"高大女子\", \"前任主人\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/pinyin",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Jiàn líng",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Jiàn líng\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/palladius",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цзянь лин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цзянь лин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/ru",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Дух меча",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Дух меча\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/ru-aliases",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "высокая женщина в белом",
+        "та женщина"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"высокая женщина в белом\", \"та женщина\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/gender",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/first-chapter",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 78,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 78",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/tags",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "меч",
+        "剑灵",
+        "дух",
+        "древний",
+        "загадка"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"меч\", \"剑灵\", \"дух\", \"древний\", \"загадка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/attribute/scan-hints",
+      "subject": "char.sword-spirit",
+      "predicate": "entity.attribute.scan-hints",
+      "kind": "entity_attribute",
+      "field": "scan_hints",
+      "value": [
+        "`剑灵` — буквально «дух меча»; в главах 78–84 имя не названо, в тексте она — «тот человек», «высокая женщина»."
+      ],
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "scan_hints: [\"`剑灵` — буквально «дух меча»; в главах 78–84 имя не названо, в тексте она — «тот человек», «высокая женщина».\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00013",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00014",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.дух-меча",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Дух меча (剑灵)",
+      "heading": "Дух меча (剑灵)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Дух меча (剑灵)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00015",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.дух-меча",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дух меча (剑灵)",
+      "heading": "Дух меча (剑灵)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00016",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.дух-меча",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Дух меча (剑灵)",
+      "heading": "Дух меча (剑灵)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00017",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.дух-меча",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дух меча (剑灵)",
+      "heading": "Дух меча (剑灵)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00018",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.дух-меча",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Дух меча (剑灵)",
+      "heading": "Дух меча (剑灵)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 剑灵 (*jiàn líng*, «дух меча») |\n| **Пол** | Женский |\n| **Статус** | Дух древнего клинка; ждала своего часа восемь тысяч лет |\n| **Первое появление** | Глава 78 (как «человек в белом»), Глава 84 (в истинном облике) |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00019",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.дух-меча",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Дух меча (剑灵)",
+      "heading": "Дух меча (剑灵)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00020",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00021",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Дух меча** — нарицательное описание, не имя. В тексте романа до поры она — «тот человек», «высокая женщина в белом»; имён у неё в главах 78–84 нет.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00022",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** спокойная, мягкая, чуть насмешливая; говорит короткими фразами, без чиновной и книжной цветистости. В клятве — чеканный ритм, который нельзя размывать.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00023",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Важно:** до Главы 84 повествование держит её пол загадкой — «тот человек» описывается как мужчина; разоблачение («и этот человек оказался женщиной») должно быть неожиданным и для читателя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00024",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00025",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00026",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00027",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Дух (или душа) древнего меча, который является Чэнь Пинъаню во снах. Трижды она приходила к нему как бесполый «человек в белом» — и в третьем видении отвесила ему хлёсткую оплеуху, которая болела и наяву. В четвёртый раз, в ночь после гибели [Ма Чжаня](ma-zhan.md), она предстала в истинном облике: высокая, статная, ослепительно красивая женщина, чьи белые рукава колышутся без ветра.\n",
+      "links": [
+        {
+          "label": "Ма Чжаня",
+          "target": "ma-zhan.md",
+          "target_entity_id": "char.ma-zhan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00028",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00029",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Она говорит, что ждала восемь тысяч лет, называет прежнего своего хозяина несравненно одарённее Чэнь Пинъаня — и всё же выбирает юношу. Её условие простое: передать четырём Поднебесным одну фразу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00030",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00031",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Клятва\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00032",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00033",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Опустившись на одно колено, она просит Чэнь Пинъаня повторить за ней клятву и сама произносит её:\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00034",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00035",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "> «Небесный путь рушится — и у меня, Чэнь Пинъаня, есть лишь один меч: им я сдвину горы, рассеку реки, опрокину моря, усмирю нечисть, подавлю демонов, повелю божествам, сорву звёзды, сокрушу твердыни и разверзну небеса!»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00036",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00037",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Это та же формула, что вынесена в [аннотацию романа](../idioms/one-sword-credo.md), но в Главе 84 порядок звеньев иной: `断江` («рассеку реки») стоит перед `倒海` («опрокину моря»).\n",
+      "links": [
+        {
+          "label": "аннотацию романа",
+          "target": "../idioms/one-sword-credo.md",
+          "target_entity_id": "idiom.one-sword-credo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00038",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.клятва",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Клятва",
+      "heading": "Клятва",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00039",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00040",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00041",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 78,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 78–84\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00042",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 78,
+        "chapter_to": 78,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 78: третье видение — «человек в белом» даёт Чэнь Пинъаню оплеуху, след которой болит и наяву.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00043",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 84,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Глава 84: четвёртое видение. Останавливается перед юношей, наклоняется, почти касаясь лбом его лба: «Я жду уже восемь тысяч лет. Чэнь Пинъань, хоть твой дар к совершенствованию куда уступает моему прежнему хозяину, это ничего». Просит передать четырём Поднебесным одну фразу; опускается на одно колено (и даже так смотрит ему в глаза снизу вверх) и объявляет его своим вторым и последним хозяином. Соединяет с ним ладонь и произносит клятву, которую он повторяет в сердце.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00044",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 78,
+        "chapter_to": 84,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00045",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 85,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 84-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00046",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 85,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00047",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 85,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Дальше этот союз определяет всю линию меча Чэнь Пинъаня: голос духа и её условия — постоянный фон его решений.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00048",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 85,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00049",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 85,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00050",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 78–84",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00051",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00052",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Кредо: [«У меня, Чэнь Пинъаня, есть лишь один меч»](../idioms/one-sword-credo.md) · [Мечник и Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "«У меня, Чэнь Пинъаня, есть лишь один меч»",
+          "target": "../idioms/one-sword-credo.md",
+          "target_entity_id": "idiom.one-sword-credo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00053",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чэнь Пинъань](chen-pingan.md) · [Цуй Чань](cui-chan.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цуй Чань",
+          "target": "cui-chan.md",
+          "target_entity_id": "char.cui-chan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sword-spirit/content/00054",
+      "subject": "char.sword-spirit",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Городок](../locations/small-town.md) · [Грот-небеса Личжу](../locations/lizhu-grotto-heaven.md)\n",
+      "links": [
+        {
+          "label": "Городок",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Грот-небеса Личжу",
+          "target": "../locations/lizhu-grotto-heaven.md",
+          "target_entity_id": "loc.lizhu-grotto-heaven",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

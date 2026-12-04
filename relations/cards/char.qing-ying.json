@@ -1,0 +1,767 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.qing-ying",
+  "source_path": "wiki/characters/qing-ying.md",
+  "source_sha256": "b5cbe02977e8172af7e28f6af643f0ba5bb94907fb5da8fa5410f2dae888b3b5",
+  "statements": [
+    {
+      "record_id": "char.qing-ying/frontmatter/0001",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.qing-ying",
+        "type": "character",
+        "zh": "青婴",
+        "zh_aliases": [],
+        "pinyin": "Qing Ying",
+        "palladius": "Цинъин",
+        "ru": "Цинъин",
+        "ru_aliases": [],
+        "gender": "female",
+        "first_chapter": 175,
+        "tags": [
+          "лисы-демоны",
+          "служанка",
+          "совершенствование"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.qing-ying\ntype: character\nzh: 青婴\nzh_aliases: []\npinyin: Qing Ying\npalladius: Цинъин\nru: Цинъин\nru_aliases: []\ngender: female\nfirst_chapter: 175\ntags: [\"лисы-демоны\", \"служанка\", \"совершенствование\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/qing-ying.md",
+        "sha256": "b5cbe02977e8172af7e28f6af643f0ba5bb94907fb5da8fa5410f2dae888b3b5"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/id",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.qing-ying",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.qing-ying\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/type",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/zh",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "青婴",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"青婴\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/zh-aliases",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/pinyin",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qing Ying",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qing Ying\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/palladius",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цинъин",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цинъин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/ru",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Цинъин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Цинъин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/ru-aliases",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/gender",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/first-chapter",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 175,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 175",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/attribute/tags",
+      "subject": "char.qing-ying",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "лисы-демоны",
+        "служанка",
+        "совершенствование"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"лисы-демоны\", \"служанка\", \"совершенствование\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00012",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00013",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.цинъин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Цинъин (青婴)",
+      "heading": "Цинъин (青婴)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Цинъин (青婴)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00014",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.цинъин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цинъин (青婴)",
+      "heading": "Цинъин (青婴)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00015",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.цинъин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Цинъин (青婴)",
+      "heading": "Цинъин (青婴)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00016",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.цинъин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цинъин (青婴)",
+      "heading": "Цинъин (青婴)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00017",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.цинъин",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Цинъин (青婴)",
+      "heading": "Цинъин (青婴)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Китайское имя** | 青婴 (*Qīng Yīng*) |\n| **Передача** | Цинъин |\n| **Пол** | Женский |\n| **Первое появление** | Глава 175 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00018",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.цинъин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Цинъин (青婴)",
+      "heading": "Цинъин (青婴)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00019",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00020",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00021",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Цинъин** — истинное имя лисы-демона. В главе 175 её также называют женщиной в дворцовом платье и служанкой господина Бая.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00022",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00023",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00024",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00025",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Лиса-демон, сопровождающая [господина Бая](bai-ze.md) во время путешествия. При встрече с [Чэнь Пинъанем](chen-pingan.md) она скрывает свою демоническую ци; мальчишка в синем полагает, что она достигла по меньшей мере девятого предела.\n",
+      "links": [
+        {
+          "label": "господина Бая",
+          "target": "bai-ze.md",
+          "target_entity_id": "char.bai-ze",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъанем",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00026",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00027",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.глава-175",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 175",
+      "heading": "Глава 175",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 175,
+        "chapter_to": 175,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 175\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00028",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.глава-175",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 175",
+      "heading": "Глава 175",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 175,
+        "chapter_to": 175,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00029",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.глава-175",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 175",
+      "heading": "Глава 175",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 175,
+        "chapter_to": 175,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Попытавшись бежать, Цинъин принимает облик огромной белой восьмихвостой лисы. Господин Бай произносит её истинное имя, и один из хвостов взрывается. После этого она продолжает путешествие вместе с ним.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00030",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.глава-175",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 175",
+      "heading": "Глава 175",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 175,
+        "chapter_to": 175,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00031",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00032",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00033",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Бай Цзэ](bai-ze.md)\n",
+      "links": [
+        {
+          "label": "Бай Цзэ",
+          "target": "bai-ze.md",
+          "target_entity_id": "char.bai-ze",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00034",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00035",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00036",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.глава-195",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 195",
+      "heading": "Глава 195",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 195\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00037",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.глава-195",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 195",
+      "heading": "Глава 195",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-ying/content/00038",
+      "subject": "char.qing-ying",
+      "predicate": "wiki.content.глава-195",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 195",
+      "heading": "Глава 195",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 195,
+        "chapter_to": 195,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Рыжая лисица, сопровождающая [Цао Цзюня](cao-jun.md), называет Цинъин своей младшей сестрой. Обе принадлежат к прародительницам лисьего рода и могут отрастить девятый хвост.\n",
+      "links": [
+        {
+          "label": "Цао Цзюня",
+          "target": "cao-jun.md",
+          "target_entity_id": "char.cao-jun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

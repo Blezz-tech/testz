@@ -1,0 +1,849 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "loc.parasol-leaf-continent",
+  "source_path": "wiki/locations/parasol-leaf-continent.md",
+  "source_sha256": "9f385b894101cfd0b50b66799f3a00d3a501f25c5ef8a29afe68097b8a428b97",
+  "statements": [
+    {
+      "record_id": "loc.parasol-leaf-continent/frontmatter/0001",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "loc.parasol-leaf-continent",
+        "type": "location",
+        "zh": "桐叶洲",
+        "zh_aliases": [],
+        "pinyin": "Tongye Zhou",
+        "palladius": "Тунъе чжоу",
+        "ru": "Материк Тунгового Листа",
+        "ru_aliases": [
+          "Тунговый материк"
+        ],
+        "first_chapter": 261,
+        "tags": [
+          "материк",
+          "юг",
+          "секты",
+          "благословенные-земли"
+        ],
+        "parent_location": "loc.majestic-world"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: loc.parasol-leaf-continent\ntype: location\nzh: 桐叶洲\nzh_aliases: []\npinyin: Tongye Zhou\npalladius: Тунъе чжоу\nru: Материк Тунгового Листа\nru_aliases: [\"Тунговый материк\"]\nfirst_chapter: 261\ntags: [\"материк\", \"юг\", \"секты\", \"благословенные-земли\"]\nparent_location: loc.majestic-world\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/locations/parasol-leaf-continent.md",
+        "sha256": "9f385b894101cfd0b50b66799f3a00d3a501f25c5ef8a29afe68097b8a428b97"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/id",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "loc.parasol-leaf-continent",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"loc.parasol-leaf-continent\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/type",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "location",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"location\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/zh",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "桐叶洲",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"桐叶洲\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/zh-aliases",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/pinyin",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Tongye Zhou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Tongye Zhou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/palladius",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Тунъе чжоу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Тунъе чжоу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/ru",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Материк Тунгового Листа",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Материк Тунгового Листа\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/ru-aliases",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Тунговый материк"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Тунговый материк\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/first-chapter",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 261,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 261",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/tags",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "материк",
+        "юг",
+        "секты",
+        "благословенные-земли"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"материк\", \"юг\", \"секты\", \"благословенные-земли\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/attribute/parent-location",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "entity.attribute.parent-location",
+      "kind": "entity_attribute",
+      "field": "parent_location",
+      "value": "loc.majestic-world",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "parent_location: \"loc.majestic-world\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00012",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00013",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.материк-тунгового-листа",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Материк Тунгового Листа (桐叶洲)",
+      "heading": "Материк Тунгового Листа (桐叶洲)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Материк Тунгового Листа (桐叶洲)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00014",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.материк-тунгового-листа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Материк Тунгового Листа (桐叶洲)",
+      "heading": "Материк Тунгового Листа (桐叶洲)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00015",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.материк-тунгового-листа",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Материк Тунгового Листа (桐叶洲)",
+      "heading": "Материк Тунгового Листа (桐叶洲)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00016",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.материк-тунгового-листа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Материк Тунгового Листа (桐叶洲)",
+      "heading": "Материк Тунгового Листа (桐叶洲)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00017",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.материк-тунгового-листа",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Материк Тунгового Листа (桐叶洲)",
+      "heading": "Материк Тунгового Листа (桐叶洲)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 桐叶洲 (*Tóngyè zhōu*) |\n| **Тип** | Материк |\n| **Главные силы** | [Секта Зонтика](../factions/sects-compendium.md), [Секта Юйгуй](../factions/sects-compendium.md) |\n",
+      "links": [
+        {
+          "label": "Секта Зонтика",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Секта Юйгуй",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00018",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.материк-тунгового-листа",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Материк Тунгового Листа (桐叶洲)",
+      "heading": "Материк Тунгового Листа (桐叶洲)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00019",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00020",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** `桐叶洲` — **Материк Тунгового Листа** (`桐` — тунговое дерево, `叶` — лист). Смысловой перевод лучше транскрипции: образ листа связан с формой материка.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00021",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00022",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00023",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00024",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Южный материк [Поднебесная Необъятного Света](majestic-world.md), крупнее [Восточного Драгоценного Сосуда](eastern-treasured-vial-continent.md). Здесь расположены мощные секты — [Секта Зонтика](../factions/sects-compendium.md), [Секта Юйгуй](../factions/sects-compendium.md) — и несколько благословенных земель, включая [Благословенную землю Цветка Лотоса](lotus-root-blessed-land.md).\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Восточного Драгоценного Сосуда",
+          "target": "eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Секта Зонтика",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Секта Юйгуй",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Благословенную землю Цветка Лотоса",
+          "target": "lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00025",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00026",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Именно на этот материк попадает [Чэнь Пинъань](../characters/chen-pingan.md), когда его судьба уводит его с родных мест.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00027",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00028",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-важно",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что важно",
+      "heading": "Что важно",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что важно\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00029",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-важно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что важно",
+      "heading": "Что важно",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00030",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-важно",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Что важно",
+      "heading": "Что важно",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Мир сект**, а не империй: здесь правят школы и их патриархи.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00031",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-важно",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Что важно",
+      "heading": "Что важно",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Войны сект** — обычное дело, и в них втянуты все, включая героя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00032",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-важно",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Что важно",
+      "heading": "Что важно",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Благословенные земли** здесь — самостоятельные «миры в мире».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00033",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.что-важно",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что важно",
+      "heading": "Что важно",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00034",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правило для переводчика\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00035",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00036",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Названия сект на этом материке — **смысловые** («Зонтик», «Юйгуй» = «нефритовая бирка»). Держать единый список в [Сводке великих сект](../factions/sects-compendium.md) и не менять варианты от главы к главе.\n",
+      "links": [
+        {
+          "label": "Сводке великих сект",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00037",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.правило-для-переводчика",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правило для переводчика",
+      "heading": "Правило для переводчика",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00038",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00039",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Поднебесная Необъятного Света](majestic-world.md) · [Благословенная земля Цветка Лотоса](lotus-root-blessed-land.md)\n",
+      "links": [
+        {
+          "label": "Поднебесная Необъятного Света",
+          "target": "majestic-world.md",
+          "target_entity_id": "loc.majestic-world",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Благословенная земля Цветка Лотоса",
+          "target": "lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "loc.parasol-leaf-continent/content/00040",
+      "subject": "loc.parasol-leaf-continent",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Сводка великих сект](../factions/sects-compendium.md)\n",
+      "links": [
+        {
+          "label": "Сводка великих сект",
+          "target": "../factions/sects-compendium.md",
+          "target_entity_id": "fac.sects-compendium",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

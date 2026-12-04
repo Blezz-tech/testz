@@ -1,0 +1,505 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.chen-zhenrong",
+  "source_path": "wiki/characters/chen-zhenrong.md",
+  "source_sha256": "8c49f330f3dce38d567f944d1618c6b0ce5baf71929bdcf5f392724fec871d21",
+  "statements": [
+    {
+      "record_id": "char.chen-zhenrong/frontmatter/0001",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.chen-zhenrong",
+        "type": "character",
+        "zh": "陈真容",
+        "zh_aliases": [],
+        "pinyin": "Chen Zhenrong",
+        "palladius": "Чэнь Чжэньжун",
+        "ru": "Чэнь Чжэньжун",
+        "ru_aliases": [],
+        "gender": "male",
+        "first_chapter": 193,
+        "tags": [
+          "конфуцианство",
+          "южный-континент-посо",
+          "учитель"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.chen-zhenrong\ntype: character\nzh: 陈真容\nzh_aliases: []\npinyin: Chen Zhenrong\npalladius: Чэнь Чжэньжун\nru: Чэнь Чжэньжун\nru_aliases: []\ngender: male\nfirst_chapter: 193\ntags: [\"конфуцианство\", \"южный-континент-посо\", \"учитель\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/chen-zhenrong.md",
+        "sha256": "8c49f330f3dce38d567f944d1618c6b0ce5baf71929bdcf5f392724fec871d21"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/id",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.chen-zhenrong",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.chen-zhenrong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/type",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/zh",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "陈真容",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"陈真容\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/zh-aliases",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/pinyin",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Chen Zhenrong",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Chen Zhenrong\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/palladius",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чэнь Чжэньжун",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чэнь Чжэньжун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/ru",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чэнь Чжэньжун",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чэнь Чжэньжун\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/ru-aliases",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/gender",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/first-chapter",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 193,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 193",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/attribute/tags",
+      "subject": "char.chen-zhenrong",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "конфуцианство",
+        "южный-континент-посо",
+        "учитель"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"конфуцианство\", \"южный-континент-посо\", \"учитель\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00012",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00013",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.чэнь-чжэньжун",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чэнь Чжэньжун (陈真容)",
+      "heading": "Чэнь Чжэньжун (陈真容)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чэнь Чжэньжун (陈真容)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00014",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.чэнь-чжэньжун",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Чжэньжун (陈真容)",
+      "heading": "Чэнь Чжэньжун (陈真容)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00015",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.чэнь-чжэньжун",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чэнь Чжэньжун (陈真容)",
+      "heading": "Чэнь Чжэньжун (陈真容)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00016",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.чэнь-чжэньжун",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Чжэньжун (陈真容)",
+      "heading": "Чэнь Чжэньжун (陈真容)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00017",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.чэнь-чжэньжун",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Чэнь Чжэньжун (陈真容)",
+      "heading": "Чэнь Чжэньжун (陈真容)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Имя** | 陈真容 (*Chén Zhēnróng*) — Чэнь Чжэньжун |\n| **Пол** | Мужской |\n| **Первое появление** | Глава 193 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00018",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.чэнь-чжэньжун",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чэнь Чжэньжун (陈真容)",
+      "heading": "Чэнь Чжэньжун (陈真容)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00019",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00020",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00021",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Чэнь Чжэньжун**. Его имя означает «истинный облик»; в главе 193 он шутит, что ему пора называться Цзяжун — «ложный облик».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00022",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Не смешивать род истинных конфуцианцев Чэнь с Южного континента Посо и местные ветви Чэнь: старик признаёт, что они с ним не связаны.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00023",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00024",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.глава-193",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 193",
+      "heading": "Глава 193",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 193,
+        "chapter_to": 193,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 193\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00025",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.глава-193",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 193",
+      "heading": "Глава 193",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 193,
+        "chapter_to": 193,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.chen-zhenrong/content/00026",
+      "subject": "char.chen-zhenrong",
+      "predicate": "wiki.content.глава-193",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 193",
+      "heading": "Глава 193",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 193,
+        "chapter_to": 193,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Невысокий, неряшливый и любящий выпить учитель городской школы, пользующийся уважением Чэнь Сунфэна. Старый друг Жуань Цюна из рода истинных конфуцианцев Чэнь; навещает кузнеца, спорит о его учениках и тревожится о судьбе местных однофамильцев. Сообщает, что больше не может рисовать настоящих драконов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

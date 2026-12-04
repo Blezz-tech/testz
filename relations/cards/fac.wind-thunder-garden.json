@@ -1,0 +1,943 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "fac.wind-thunder-garden",
+  "source_path": "wiki/factions/wind-thunder-garden.md",
+  "source_sha256": "19e3d6a4066c05b0cd20b99e25a99653d31d772590feaa178db45231b583175f",
+  "statements": [
+    {
+      "record_id": "fac.wind-thunder-garden/frontmatter/0001",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "fac.wind-thunder-garden",
+        "type": "faction",
+        "zh": "风雷园",
+        "zh_aliases": [],
+        "pinyin": "Fenglei Yuan",
+        "palladius": "Фэнлэй юань",
+        "ru": "Сад Ветра и Грома",
+        "ru_aliases": [
+          "Фэнлэйюань"
+        ],
+        "first_chapter": 44,
+        "tags": [
+          "секта",
+          "меч",
+          "Восточный-Драгоценный-Сосуд"
+        ],
+        "subtype": "sect"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"fac.wind-thunder-garden\"\ntype: \"faction\"\nzh: \"风雷园\"\nzh_aliases: []\npinyin: \"Fenglei Yuan\"\npalladius: \"Фэнлэй юань\"\nru: \"Сад Ветра и Грома\"\nru_aliases: [\"Фэнлэйюань\"]\nfirst_chapter: 44\ntags: [\"секта\", \"меч\", \"Восточный-Драгоценный-Сосуд\"]\nsubtype: \"sect\"\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/wind-thunder-garden.md",
+        "sha256": "19e3d6a4066c05b0cd20b99e25a99653d31d772590feaa178db45231b583175f"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/id",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "fac.wind-thunder-garden",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"fac.wind-thunder-garden\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/type",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/zh",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "风雷园",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"风雷园\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/zh-aliases",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/pinyin",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Fenglei Yuan",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Fenglei Yuan\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/palladius",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Фэнлэй юань",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Фэнлэй юань\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/ru",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Сад Ветра и Грома",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Сад Ветра и Грома\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/ru-aliases",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Фэнлэйюань"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Фэнлэйюань\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/first-chapter",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 44,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 44",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/tags",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "секта",
+        "меч",
+        "Восточный-Драгоценный-Сосуд"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"секта\", \"меч\", \"Восточный-Драгоценный-Сосуд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/attribute/subtype",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "sect",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"sect\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00012",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00013",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.сад-ветра-и-грома",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Сад Ветра и Грома (风雷园)",
+      "heading": "Сад Ветра и Грома (风雷园)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Сад Ветра и Грома (风雷园)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00014",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.сад-ветра-и-грома",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сад Ветра и Грома (风雷园)",
+      "heading": "Сад Ветра и Грома (风雷园)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00015",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.сад-ветра-и-грома",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Сад Ветра и Грома (风雷园)",
+      "heading": "Сад Ветра и Грома (风雷园)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Фракции и секты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Фракции и секты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00016",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.сад-ветра-и-грома",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сад Ветра и Грома (风雷园)",
+      "heading": "Сад Ветра и Грома (风雷园)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00017",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.сад-ветра-и-грома",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Сад Ветра и Грома (风雷园)",
+      "heading": "Сад Ветра и Грома (风雷园)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинальное название** | `风雷园` (*Fenglei Yuan*) |\n| **Тип** | Горная организация / школа |\n| **Первое упоминание в корпусе** | Глава 44 |\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00018",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.сад-ветра-и-грома",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Сад Ветра и Грома (风雷园)",
+      "heading": "Сад Ветра и Грома (风雷园)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00019",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00020",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00021",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Сад Ветра и Грома**. `园` сохранять как «сад», не заменять на «школу» или «секту» в названии.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00022",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00023",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что известно по тексту\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00024",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00025",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Мечная школа и давний противник [Горы Истинного Солнца](zhengyang-mountain.md). По ранним главам видно, что её ученики действуют быстро и не любят уступать сопернику.\n",
+      "links": [
+        {
+          "label": "Горы Истинного Солнца",
+          "target": "zhengyang-mountain.md",
+          "target_entity_id": "fac.zhengyang-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00026",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.что-известно-по-тексту",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что известно по тексту",
+      "heading": "Что известно по тексту",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00027",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Факты и хронология\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00028",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00029",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Первое упоминание — глава 44. В главе 45 Лю Бацяо объясняет, что конфликт с Горой Истинного Солнца старше нынешнего поколения и приводит к немедленным поединкам.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00030",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00031",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "<details><summary>Сведения из более поздних глав (спойлеры)</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00032",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00033",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "Не стирать различие между двумя школами, называя обе «сектой меча»: их история, речь и политические позиции различаются.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00034",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00035",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "spoiler_gate_unparsed"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00036",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.факты-и-хронология",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Факты и хронология",
+      "heading": "Факты и хронология",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00037",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.глава-213",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 213",
+      "heading": "Глава 213",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 213,
+        "chapter_to": 213,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 213\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00038",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.глава-213",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 213",
+      "heading": "Глава 213",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 213,
+        "chapter_to": 213,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00039",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.глава-213",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 213",
+      "heading": "Глава 213",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 213,
+        "chapter_to": 213,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "В поединке с [Горой Истинного Солнца](zhengyang-mountain.md) Сад теряет двух мечников, но его молодой боец [Хуан Хэ](../characters/huang-he-swordsman.md) побеждает Су Цзя. Глава [Ли Туаньцзин](../characters/li-tuanjing.md) вопреки слухам о смерти появляется и закрывает сражение от внешних зрителей. Причина давней вражды связана с телом убитой им женщины-патриарха Горы.\n",
+      "links": [
+        {
+          "label": "Горой Истинного Солнца",
+          "target": "zhengyang-mountain.md",
+          "target_entity_id": "fac.zhengyang-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Хуан Хэ",
+          "target": "../characters/huang-he-swordsman.md",
+          "target_entity_id": "char.huang-he-swordsman",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Ли Туаньцзин",
+          "target": "../characters/li-tuanjing.md",
+          "target_entity_id": "char.li-tuanjing",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00040",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.глава-213",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 213",
+      "heading": "Глава 213",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 213,
+        "chapter_to": 213,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00041",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00042",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00043",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Гора Истинного Солнца](zhengyang-mountain.md)\n",
+      "links": [
+        {
+          "label": "Гора Истинного Солнца",
+          "target": "zhengyang-mountain.md",
+          "target_entity_id": "fac.zhengyang-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00044",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Лю Бацяо](../characters/liu-baqiao.md)\n",
+      "links": [
+        {
+          "label": "Лю Бацяо",
+          "target": "../characters/liu-baqiao.md",
+          "target_entity_id": "char.liu-baqiao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00045",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "fac.wind-thunder-garden/content/00046",
+      "subject": "fac.wind-thunder-garden",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- [Восточный материк Драгоценного Сосуда](../locations/eastern-treasured-vial-continent.md)\n",
+      "links": [
+        {
+          "label": "Восточный материк Драгоценного Сосуда",
+          "target": "../locations/eastern-treasured-vial-continent.md",
+          "target_entity_id": "loc.eastern-treasured-vial-continent",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

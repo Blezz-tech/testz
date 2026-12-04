@@ -1,0 +1,427 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "faction.maidu-assassins",
+  "source_path": "wiki/factions/maidu-assassins.md",
+  "source_sha256": "01686ce4541e6c2d25b39e0b9b0fcbb5360720350ce9afef565809116847d481",
+  "statements": [
+    {
+      "record_id": "faction.maidu-assassins/frontmatter/0001",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "faction.maidu-assassins",
+        "type": "faction",
+        "zh": "买椟楼",
+        "zh_aliases": [],
+        "pinyin": "Maidu Lou",
+        "palladius": "Башня Купленного ларца",
+        "ru": "Башня Купленного ларца",
+        "ru_aliases": [],
+        "first_chapter": 222,
+        "tags": [
+          "убийцы",
+          "царство-гуюй",
+          "цзянху"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: faction.maidu-assassins\ntype: faction\nzh: 买椟楼\nzh_aliases: []\npinyin: Maidu Lou\npalladius: Башня Купленного ларца\nru: Башня Купленного ларца\nru_aliases: []\nfirst_chapter: 222\ntags: [\"убийцы\", \"царство-гуюй\", \"цзянху\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/factions/maidu-assassins.md",
+        "sha256": "01686ce4541e6c2d25b39e0b9b0fcbb5360720350ce9afef565809116847d481"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/id",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "faction.maidu-assassins",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"faction.maidu-assassins\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/type",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "faction",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"faction\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/zh",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "买椟楼",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"买椟楼\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/zh-aliases",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/pinyin",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Maidu Lou",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Maidu Lou\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/palladius",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Башня Купленного ларца",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Башня Купленного ларца\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/ru",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Башня Купленного ларца",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Башня Купленного ларца\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/ru-aliases",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/first-chapter",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 222,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 222",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/attribute/tags",
+      "subject": "faction.maidu-assassins",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "убийцы",
+        "царство-гуюй",
+        "цзянху"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"убийцы\", \"царство-гуюй\", \"цзянху\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00011",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00012",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.башня-купленного-ларца",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Башня Купленного ларца (买椟楼)",
+      "heading": "Башня Купленного ларца (买椟楼)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Башня Купленного ларца (买椟楼)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00013",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.башня-купленного-ларца",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Башня Купленного ларца (买椟楼)",
+      "heading": "Башня Купленного ларца (买椟楼)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00014",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.башня-купленного-ларца",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Башня Купленного ларца (买椟楼)",
+      "heading": "Башня Купленного ларца (买椟楼)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00015",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.башня-купленного-ларца",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Башня Купленного ларца (买椟楼)",
+      "heading": "Башня Купленного ларца (买椟楼)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00016",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00017",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00018",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Башня Купленного ларца** — организация убийц из Гуюя. Название связано с историей о покупателе, предпочитавшем ларец жемчужине; в главе 222 названию придаётся смысл выгодной для заказчика сделки.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00019",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00020",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.главы-222-233",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 222–233",
+      "heading": "Главы 222–233",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 233,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 222–233\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00021",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.главы-222-233",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 222–233",
+      "heading": "Главы 222–233",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 233,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "faction.maidu-assassins/content/00022",
+      "subject": "faction.maidu-assassins",
+      "predicate": "wiki.content.главы-222-233",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 222–233",
+      "heading": "Главы 222–233",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 233,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Известна в нескольких странах. После покушения на практика средних пяти пределов пережила многолетнюю вражду с бессмертной школой, завершившуюся посредничеством наставника Гуюя. В главе 233 выясняется, что скрывавшийся под именем Доу воин — глава Башни, прозванный Тысячеликим; он участвует в охоте на Чэнь Пинъаня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

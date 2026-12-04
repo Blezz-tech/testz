@@ -1,0 +1,682 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "art.cloud-ringing-book",
+  "source_path": "wiki/artifacts/cloud-ringing-book.md",
+  "source_sha256": "af3c9c058ed86d5b87e4c67e26c7827a03e54cdb58aa30219dbe144d74a118a7",
+  "statements": [
+    {
+      "record_id": "art.cloud-ringing-book/frontmatter/0001",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "art.cloud-ringing-book",
+        "type": "artifact",
+        "zh": "云上琅琅书",
+        "zh_aliases": [
+          "道家古籍",
+          "泛黄古籍"
+        ],
+        "pinyin": "Yunshang Langlang Shu",
+        "palladius": "Юньшан ланлан шу",
+        "ru": "«Книга звона над облаками»",
+        "ru_aliases": [
+          "«Книга звона над облаками»",
+          "даосская книга"
+        ],
+        "first_chapter": 104,
+        "tags": [
+          "книга",
+          "даосизм",
+          "лин-шоуи",
+          "сокровище",
+          "бамбуковый-ларец"
+        ],
+        "subtype": "book"
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: art.cloud-ringing-book\ntype: artifact\nzh: 云上琅琅书\nzh_aliases: [\"道家古籍\", \"泛黄古籍\"]\npinyin: Yunshang Langlang Shu\npalladius: Юньшан ланлан шу\nru: «Книга звона над облаками»\nru_aliases: [\"«Книга звона над облаками»\", \"даосская книга\"]\nfirst_chapter: 104\ntags: [\"книга\", \"даосизм\", \"лин-шоуи\", \"сокровище\", \"бамбуковый-ларец\"]\nsubtype: book\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/cloud-ringing-book.md",
+        "sha256": "af3c9c058ed86d5b87e4c67e26c7827a03e54cdb58aa30219dbe144d74a118a7"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/id",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "art.cloud-ringing-book",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"art.cloud-ringing-book\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/type",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/zh",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "云上琅琅书",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"云上琅琅书\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/zh-aliases",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "道家古籍",
+        "泛黄古籍"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"道家古籍\", \"泛黄古籍\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/pinyin",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Yunshang Langlang Shu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Yunshang Langlang Shu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/palladius",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Юньшан ланлан шу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Юньшан ланлан шу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/ru",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "«Книга звона над облаками»",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"«Книга звона над облаками»\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/ru-aliases",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "«Книга звона над облаками»",
+        "даосская книга"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"«Книга звона над облаками»\", \"даосская книга\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/first-chapter",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 104,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 104",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/tags",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "книга",
+        "даосизм",
+        "лин-шоуи",
+        "сокровище",
+        "бамбуковый-ларец"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"книга\", \"даосизм\", \"лин-шоуи\", \"сокровище\", \"бамбуковый-ларец\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/attribute/subtype",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "entity.attribute.subtype",
+      "kind": "entity_attribute",
+      "field": "subtype",
+      "value": "book",
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "subtype: \"book\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00012",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00013",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.книга-звона-над-облаками",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "«Книга звона над облаками» (云上琅琅书)",
+      "heading": "«Книга звона над облаками» (云上琅琅书)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# «Книга звона над облаками» (云上琅琅书)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00014",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.книга-звона-над-облаками",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Книга звона над облаками» (云上琅琅书)",
+      "heading": "«Книга звона над облаками» (云上琅琅书)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00015",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.книга-звона-над-облаками",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "«Книга звона над облаками» (云上琅琅书)",
+      "heading": "«Книга звона над облаками» (云上琅琅书)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Артефакты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Артефакты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00016",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.книга-звона-над-облаками",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Книга звона над облаками» (云上琅琅书)",
+      "heading": "«Книга звона над облаками» (云上琅琅书)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00017",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.книга-звона-над-облаками",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "«Книга звона над облаками» (云上琅琅书)",
+      "heading": "«Книга звона над облаками» (云上琅琅书)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 云上琅琅书 (*Yúnshàng Lángláng Shū*) |\n| **Тип** | Свёрнутая пожелтевшая рукопись, перевязанная золотистой нитью |\n| **Владелец** | [Линь Шоуи](../characters/lin-shouyi.md) |\n| **Первое появление** | Глава 104 |\n",
+      "links": [
+        {
+          "label": "Линь Шоуи",
+          "target": "../characters/lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00018",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.книга-звона-над-облаками",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Книга звона над облаками» (云上琅琅书)",
+      "heading": "«Книга звона над облаками» (云上琅琅书)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00019",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00020",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`云上琅琅书`** — **«Книга звона над облаками»**: `琅琅` — звон яшмы и звук чтения вслух; не «книга Ланлана».\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00021",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`云篆`** → **узорное письмо** (буквально «письмо облачных печатей»): древняя вязь на переплёте.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00022",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00023",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00024",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00025",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Даосское сочинение из ларца [Вэй Бо](../characters/wei-bo.md): пожелтевшие листы, золотистая нить, название, писанное узорным письмом. Название странное, «древности в нём много».\n",
+      "links": [
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00026",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00027",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## В сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00028",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 104:** [Линь Шоуи](../characters/lin-shouyi.md) отказывается от тесака и выбирает эту книгу — и впервые в жизни светлеет лицом от радости.\n",
+      "links": [
+        {
+          "label": "Линь Шоуи",
+          "target": "../characters/lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00029",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00030",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00031",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Понятия: [Даосизм](../cultivation/daoism.md)\n",
+      "links": [
+        {
+          "label": "Даосизм",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "art.cloud-ringing-book/content/00032",
+      "subject": "art.cloud-ringing-book",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Линь Шоуи](../characters/lin-shouyi.md) · [Вэй Бо](../characters/wei-bo.md) · [«Книга пурпурного дыхания»](purple-qi-book.md)\n",
+      "links": [
+        {
+          "label": "Линь Шоуи",
+          "target": "../characters/lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Бо",
+          "target": "../characters/wei-bo.md",
+          "target_entity_id": "char.wei-bo",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "«Книга пурпурного дыхания»",
+          "target": "purple-qi-book.md",
+          "target_entity_id": "art.purple-qi-book",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.qing-niangniang",
+  "source_path": "wiki/characters/qing-niangniang.md",
+  "source_sha256": "97eec6ef2fc69a21c4bd7e71e680d7afbf86a164079f196c9939ec21f966bd16",
+  "statements": [
+    {
+      "record_id": "char.qing-niangniang/frontmatter/0001",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.qing-niangniang",
+        "type": "character",
+        "zh": "青姑娘",
+        "zh_aliases": [
+          "青娘娘",
+          "青娘娘庙的鬼魅"
+        ],
+        "pinyin": "Qing Niangniang",
+        "palladius": "Цин Няннян",
+        "ru": "Госпожа Цин",
+        "ru_aliases": [
+          "Госпожа Цин",
+          "призрак из храма Госпожи Цин",
+          "женщина-призрак"
+        ],
+        "gender": "female",
+        "first_chapter": 134,
+        "needs_endnote": true,
+        "tags": [
+          "призрак",
+          "го",
+          "хэншань",
+          "храм",
+          "игрок"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.qing-niangniang\ntype: character\nzh: 青姑娘\nzh_aliases: [\"青娘娘\", \"青娘娘庙的鬼魅\"]\npinyin: Qing Niangniang\npalladius: Цин Няннян\nru: Госпожа Цин\nru_aliases: [\"Госпожа Цин\", \"призрак из храма Госпожи Цин\", \"женщина-призрак\"]\ngender: female\nfirst_chapter: 134\nneeds_endnote: true\ntags: [\"призрак\", \"го\", \"хэншань\", \"храм\", \"игрок\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/qing-niangniang.md",
+        "sha256": "97eec6ef2fc69a21c4bd7e71e680d7afbf86a164079f196c9939ec21f966bd16"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/id",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.qing-niangniang",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.qing-niangniang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/type",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/zh",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "青姑娘",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"青姑娘\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/zh-aliases",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "青娘娘",
+        "青娘娘庙的鬼魅"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"青娘娘\", \"青娘娘庙的鬼魅\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/pinyin",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Qing Niangniang",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Qing Niangniang\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/palladius",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цин Няннян",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цин Няннян\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/ru",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Госпожа Цин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Госпожа Цин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/ru-aliases",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "Госпожа Цин",
+        "призрак из храма Госпожи Цин",
+        "женщина-призрак"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"Госпожа Цин\", \"призрак из храма Госпожи Цин\", \"женщина-призрак\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/gender",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/first-chapter",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 134,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 134",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/needs-endnote",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.needs-endnote",
+      "kind": "entity_attribute",
+      "field": "needs_endnote",
+      "value": true,
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "needs_endnote: true",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/attribute/tags",
+      "subject": "char.qing-niangniang",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "призрак",
+        "го",
+        "хэншань",
+        "храм",
+        "игрок"
+      ],
+      "order": 12,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"призрак\", \"го\", \"хэншань\", \"храм\", \"игрок\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00013",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00014",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.госпожа-цин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Госпожа Цин (青娘娘)",
+      "heading": "Госпожа Цин (青娘娘)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Госпожа Цин (青娘娘)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00015",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.госпожа-цин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Цин (青娘娘)",
+      "heading": "Госпожа Цин (青娘娘)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00016",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.госпожа-цин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Госпожа Цин (青娘娘)",
+      "heading": "Госпожа Цин (青娘娘)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00017",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.госпожа-цин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Цин (青娘娘)",
+      "heading": "Госпожа Цин (青娘娘)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00018",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.госпожа-цин",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Госпожа Цин (青娘娘)",
+      "heading": "Госпожа Цин (青娘娘)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 青娘娘 (*Qīng Niángniáng*) — «Госпожа Цин»; в народе так зовут божество храма |\n| **Пол** | Женский |\n| **Статус** | Призрак (не внесена в [реестр гор и рек](../concepts/imperial-kilns.md), потому с точки зрения двора — тёмная тварь) |\n| **Обитает** | Малый храм на вершине [горы Хэншань](../locations/hengshan-mountain.md) |\n| **Первое появление** | Глава 134 |\n",
+      "links": [
+        {
+          "label": "реестр гор и рек",
+          "target": "../concepts/imperial-kilns.md",
+          "target_entity_id": "concept.imperial-kilns",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "горы Хэншань",
+          "target": "../locations/hengshan-mountain.md",
+          "target_entity_id": "loc.hengshan-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00019",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.госпожа-цин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Госпожа Цин (青娘娘)",
+      "heading": "Госпожа Цин (青娘娘)",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00020",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00021",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Госпожа Цин** — `娘娘` здесь не «императрица», а вежливое обращение к женскому божеству; в русском — *Госпожа Цин*, без склонения второй части.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00022",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **⚠️ Сноска:** при первом появлении нужна сноска о том, кто она: дочь сановника прежней династии, что погиб за державу; она перерезала себе горло у старой туи, и душа прилепилась к дереву.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00023",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** тихая, ровная, с достоинством; она не пугает и не мстит — она устала от людей.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00024",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к [Линь Шоуи](lin-shouyi.md) — учтиво, как к достойному противнику за доской.\n",
+      "links": [
+        {
+          "label": "Линь Шоуи",
+          "target": "lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00025",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00026",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00027",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Местное божество малого храма на [горе Хэншань](../locations/hengshan-mountain.md), которое на деле — призрак. По преданию, она дочь сановника прежней династии: когда держава пала, родня разбежалась, а девушка не ушла, подняла меч и перерезала себе горло; кровь пропитала корни древней туи, и душа осталась в дереве.\n",
+      "links": [
+        {
+          "label": "горе Хэншань",
+          "target": "../locations/hengshan-mountain.md",
+          "target_entity_id": "loc.hengshan-mountain",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00028",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00029",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Смерть у неё вышла громкая, а существование — тихое: днём её будят пьяные книжники, что приходят к храму «искать диковин», ночью она уходит гулять по склону.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00030",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00031",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00032",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Прямодушная до неловкости: с первого же взгляда честно признаётся незнакомым людям, что она призрак. Больше всего на свете любит играть в го — и играет самозабвенно, подперев подбородок чёрным камнем.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00033",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00034",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00035",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00036",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 134\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00037",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Пьяные книжники в её храме поднимают чаши за её здоровье и грозятся стащить статую с алтаря; в храме звучит тихий вздох, и повеявший ветерок остаётся никем не замечен.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00038",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Уходит от шума вниз по склону, видит, как [Линь Шоуи](lin-shouyi.md) разбирает партию, и просит сыграть, обещая в награду единственный список сборника задач по го.\n",
+      "links": [
+        {
+          "label": "Линь Шоуи",
+          "target": "lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00039",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- [Дух-инь](yin-god.md) расспрашивает её и решает, что беды не будет.\n",
+      "links": [
+        {
+          "label": "Дух-инь",
+          "target": "yin-god.md",
+          "target_entity_id": "char.yin-god",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00040",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Играет самозабвенно, но слабее Линь Шоуи: тот держит верх.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00041",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 134",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": 134,
+        "chapter_to": 134,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00042",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00043",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Гора Хэншань](../locations/hengshan-mountain.md) · [Горы близ городка](../locations/mountains-near-town.md)\n",
+      "links": [
+        {
+          "label": "Гора Хэншань",
+          "target": "../locations/hengshan-mountain.md",
+          "target_entity_id": "loc.hengshan-mountain",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Горы близ городка",
+          "target": "../locations/mountains-near-town.md",
+          "target_entity_id": "loc.mountains-near-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.qing-niangniang/content/00044",
+      "subject": "char.qing-niangniang",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Линь Шоуи](lin-shouyi.md) · [Дух-инь Гу Тао](yin-god.md) · [Чэнь Пинъань](chen-pingan.md)\n",
+      "links": [
+        {
+          "label": "Линь Шоуи",
+          "target": "lin-shouyi.md",
+          "target_entity_id": "char.lin-shouyi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Дух-инь Гу Тао",
+          "target": "yin-god.md",
+          "target_entity_id": "char.yin-god",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

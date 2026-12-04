@@ -1,0 +1,829 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "concept.mean-households",
+  "source_path": "wiki/concepts/mean-households.md",
+  "source_sha256": "102d4497bbbbea395a6f784c5a28a97cdaaa6f21b13264ccaf26f0376a9e7d16",
+  "statements": [
+    {
+      "record_id": "concept.mean-households/frontmatter/0001",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "concept.mean-households",
+        "type": "concept",
+        "zh": "贱户",
+        "zh_aliases": [
+          "贱籍",
+          "贱户",
+          "诰命",
+          "诰命夫人",
+          "无根浮萍"
+        ],
+        "pinyin": "Jianhu",
+        "palladius": "Цзянь ху",
+        "ru": "«Подлые дворы» и звание гаомин",
+        "ru_aliases": [
+          "подлый список",
+          "подлые дворы",
+          "гаомин"
+        ],
+        "first_chapter": 105,
+        "tags": [
+          "сословия",
+          "великая-ли",
+          "подлые-дворы",
+          "гаомин",
+          "лодочные-девы"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: concept.mean-households\ntype: concept\nzh: 贱户\nzh_aliases: [\"贱籍\", \"贱户\", \"诰命\", \"诰命夫人\", \"无根浮萍\"]\npinyin: Jianhu\npalladius: Цзянь ху\nru: «Подлые дворы» и звание гаомин\nru_aliases: [\"подлый список\", \"подлые дворы\", \"гаомин\"]\nfirst_chapter: 105\ntags: [\"сословия\", \"великая-ли\", \"подлые-дворы\", \"гаомин\", \"лодочные-девы\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/concepts/mean-households.md",
+        "sha256": "102d4497bbbbea395a6f784c5a28a97cdaaa6f21b13264ccaf26f0376a9e7d16"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/id",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "concept.mean-households",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"concept.mean-households\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/type",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "concept",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"concept\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/zh",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "贱户",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"贱户\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/zh-aliases",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "贱籍",
+        "贱户",
+        "诰命",
+        "诰命夫人",
+        "无根浮萍"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"贱籍\", \"贱户\", \"诰命\", \"诰命夫人\", \"无根浮萍\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/pinyin",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Jianhu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Jianhu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/palladius",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Цзянь ху",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Цзянь ху\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/ru",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "«Подлые дворы» и звание гаомин",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"«Подлые дворы» и звание гаомин\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/ru-aliases",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "подлый список",
+        "подлые дворы",
+        "гаомин"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"подлый список\", \"подлые дворы\", \"гаомин\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/first-chapter",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 105,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 105",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/attribute/tags",
+      "subject": "concept.mean-households",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "сословия",
+        "великая-ли",
+        "подлые-дворы",
+        "гаомин",
+        "лодочные-девы"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"сословия\", \"великая-ли\", \"подлые-дворы\", \"гаомин\", \"лодочные-девы\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00011",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00012",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.подлые-дворы-и-звание-гаомин",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "heading": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# «Подлые дворы» и звание гаомин (贱户 · 诰命)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00013",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.подлые-дворы-и-звание-гаомин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "heading": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00014",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.подлые-дворы-и-звание-гаомин",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "heading": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Концепты](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Концепты",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00015",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.подлые-дворы-и-звание-гаомин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "heading": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00016",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.подлые-дворы-и-звание-гаомин",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "heading": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 贱户 / 贱籍 · 诰命 |\n| **Тип** | Сословное устройство [Великой Ли](../factions/great-li-empire.md) |\n| **Первое упоминание** | Глава 105 |\n",
+      "links": [
+        {
+          "label": "Великой Ли",
+          "target": "../factions/great-li-empire.md",
+          "target_entity_id": "fac.great-li-empire",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00017",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.подлые-дворы-и-звание-гаомин",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "heading": "«Подлые дворы» и звание гаомин (贱户 · 诰命)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00018",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00019",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`贱户`** → **«подлые дворы»**; **`贱籍`** → **«подлый список»**. Не «рабы»: они не рабы, а низкое сословие с особым учётом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00020",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`诰命`** → **звание гаомин**; **`诰命夫人`** → **«госпожа по высочайшему пожалованию»**.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00021",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **`无根浮萍`** → **ряска без корней**: образ судьбы тех, кому запрещено сходить на берег.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00022",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00023",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Что это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00024",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00025",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В Великой Ли есть сословие, которому по указу государя навеки запрещено сходить на землю: лодочные девы [заводи Фушуй](../locations/fushui-bay.md) и женщины весёлых домов. Их учёт ведёт Управление музыки и танцев, и даже уездный начальник не властен перевести их в добрые. Отсюда и название главы 105 — «ряска без корней».\n",
+      "links": [
+        {
+          "label": "заводи Фушуй",
+          "target": "../locations/fushui-bay.md",
+          "target_entity_id": "loc.fushui-bay",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00026",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00027",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Выйти из подлого списка можно: по словам второго господина рода Ли, в столице на это есть способы, а на границе Великая Ли охотно берёт в войско женщин-бойцов. Наберёшь военных заслуг — и получишь звание гаомин, «госпожи по высочайшему пожалованию». Это и есть мечта [Чжу Лу](../characters/zhu-lu.md) и её отца.\n",
+      "links": [
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00028",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.что-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Что это",
+      "heading": "Что это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00029",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## В сюжете\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00030",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 105:** смотритель [Чэн Шэн](../characters/cheng-sheng.md) рассказывает, почему запрет на Чундани и вокруг неё так строг.\n",
+      "links": [
+        {
+          "label": "Чэн Шэн",
+          "target": "../characters/cheng-sheng.md",
+          "target_entity_id": "char.cheng-sheng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00031",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 107:** [Чжу Лу](../characters/zhu-lu.md) говорит отцу, что пойдёт в войско ради звания; в тот же вечер она читает письмо второго господина.\n",
+      "links": [
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00032",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Глава 109:** те семь знаков уставного письма обещают ей звание — за смерть [Чэнь Пинъаня](../characters/chen-pingan.md).\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "../characters/chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00033",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.в-сюжете",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "В сюжете",
+      "heading": "В сюжете",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00034",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00035",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Понятия: [Дворовые по рождению](house-born-servants.md) · [Курения веры](qiyun.md)\n",
+      "links": [
+        {
+          "label": "Дворовые по рождению",
+          "target": "house-born-servants.md",
+          "target_entity_id": "concept.house-born-servants",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Курения веры",
+          "target": "qiyun.md",
+          "target_entity_id": "concept.qiyun",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00036",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Места: [Заводь Фушуй](../locations/fushui-bay.md) · [Городок Красных Свечей](../locations/red-candle-town.md)\n",
+      "links": [
+        {
+          "label": "Заводь Фушуй",
+          "target": "../locations/fushui-bay.md",
+          "target_entity_id": "loc.fushui-bay",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Городок Красных Свечей",
+          "target": "../locations/red-candle-town.md",
+          "target_entity_id": "loc.red-candle-town",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "concept.mean-households/content/00037",
+      "subject": "concept.mean-households",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Чжу Лу](../characters/zhu-lu.md) · [Чжу Хэ](../characters/zhu-he.md) · [Второй господин рода Ли](../characters/li-second-master.md)\n",
+      "links": [
+        {
+          "label": "Чжу Лу",
+          "target": "../characters/zhu-lu.md",
+          "target_entity_id": "char.zhu-lu",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Хэ",
+          "target": "../characters/zhu-he.md",
+          "target_entity_id": "char.zhu-he",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Второй господин рода Ли",
+          "target": "../characters/li-second-master.md",
+          "target_entity_id": "char.li-second-master",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

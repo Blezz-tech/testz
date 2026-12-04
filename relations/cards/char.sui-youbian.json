@@ -1,0 +1,969 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.sui-youbian",
+  "source_path": "wiki/characters/sui-youbian.md",
+  "source_sha256": "4d7aeda3884f564f249bd56916b5a35e3152d7d3307aadb42b34d985a7cec67d",
+  "statements": [
+    {
+      "record_id": "char.sui-youbian/frontmatter/0001",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.sui-youbian",
+        "type": "character",
+        "zh": "隋右边",
+        "zh_aliases": [
+          "女子剑仙隋右边"
+        ],
+        "pinyin": "Sui Youbian",
+        "palladius": "Суй Юбянь",
+        "ru": "Суй Юбянь",
+        "ru_aliases": [],
+        "gender": "female",
+        "first_chapter": 315,
+        "tags": [
+          "благословенная-земля",
+          "меч",
+          "легенда",
+          "загадка"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.sui-youbian\ntype: character\nzh: 隋右边\nzh_aliases: [\"女子剑仙隋右边\"]\npinyin: Sui Youbian\npalladius: Суй Юбянь\nru: Суй Юбянь\nru_aliases: []\ngender: female\nfirst_chapter: 315\ntags: [\"благословенная-земля\", \"меч\", \"легенда\", \"загадка\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/sui-youbian.md",
+        "sha256": "4d7aeda3884f564f249bd56916b5a35e3152d7d3307aadb42b34d985a7cec67d"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/id",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.sui-youbian",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.sui-youbian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/type",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/zh",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "隋右边",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"隋右边\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/zh-aliases",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "女子剑仙隋右边"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"女子剑仙隋右边\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/pinyin",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Sui Youbian",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Sui Youbian\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/palladius",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Суй Юбянь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Суй Юбянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/ru",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Суй Юбянь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Суй Юбянь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/ru-aliases",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/gender",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "female",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"female\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/first-chapter",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 315,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 315",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/attribute/tags",
+      "subject": "char.sui-youbian",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "благословенная-земля",
+        "меч",
+        "легенда",
+        "загадка"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"благословенная-земля\", \"меч\", \"легенда\", \"загадка\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00012",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00013",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.суй-юбянь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Суй Юбянь (隋右边)",
+      "heading": "Суй Юбянь (隋右边)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Суй Юбянь (隋右边)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00014",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.суй-юбянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Суй Юбянь (隋右边)",
+      "heading": "Суй Юбянь (隋右边)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00015",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.суй-юбянь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Суй Юбянь (隋右边)",
+      "heading": "Суй Юбянь (隋右边)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00016",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.суй-юбянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Суй Юбянь (隋右边)",
+      "heading": "Суй Юбянь (隋右边)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00017",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.суй-юбянь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Суй Юбянь (隋右边)",
+      "heading": "Суй Юбянь (隋右边)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 隋右边 (*Suí Yòubiān*) |\n| **Пол** | Женский |\n| **Статус** | Женщина-бессмертная меча из истории [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md) |\n| **Первое появление** | Глава 315 |\n",
+      "links": [
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00018",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.суй-юбянь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Суй Юбянь (隋右边)",
+      "heading": "Суй Юбянь (隋右边)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00019",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00020",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Суй Юбянь** — имя не склоняется (*у Суй Юбянь*). Не путать с [Суй Цзинчэн](sui-jingcheng.md).\n",
+      "links": [
+        {
+          "label": "Суй Цзинчэн",
+          "target": "sui-jingcheng.md",
+          "target_entity_id": "char.sui-jingcheng",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00021",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00022",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00023",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00024",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Женщина-меченосец, которой восхищается даже [Юй Чжэньи](yu-zhenyi.md) — одна из легенд [Благословенной земли Цветка Лотоса](../locations/lotus-root-blessed-land.md), упоминаемая рядом с [Вэй Сянем](wei-xian.md), [Лу Байсяном](lu-baixiang.md) и [Чжу Лянем](zhu-lian.md).\n",
+      "links": [
+        {
+          "label": "Юй Чжэньи",
+          "target": "yu-zhenyi.md",
+          "target_entity_id": "char.yu-zhenyi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Благословенной земли Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Сянем",
+          "target": "wei-xian.md",
+          "target_entity_id": "char.wei-xian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лу Байсяном",
+          "target": "lu-baixiang.md",
+          "target_entity_id": "char.lu-baixiang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Лянем",
+          "target": "zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00025",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00026",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "В списке «первых людей» благословенной земли она стоит отдельно — единственная женщина среди имён, которые произносят с трепетом.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00027",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00028",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00029",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00030",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Известна по легендам, а не по сценам: холодная, недосягаемая, чей меч сравнивают с чужой славой. В поздних главах её образ раскрывается подробнее.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00031",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00032",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00033",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00034",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": 315,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 315–360\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00035",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": 315,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Упоминается как легенда; её имя служит мерой силы для других.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00036",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": 315,
+        "chapter_to": 360,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00037",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 360-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00038",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00039",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Раскрывается её действительная роль в истории благословенной земли.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00040",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00041",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 361,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00042",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 315–360",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00043",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00044",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Место: [Благословенная земля Цветка Лотоса](../locations/lotus-root-blessed-land.md)\n",
+      "links": [
+        {
+          "label": "Благословенная земля Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00045",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Путь: [Мечник и Культиватор меча](../cultivation/sword-cultivator.md)\n",
+      "links": [
+        {
+          "label": "Мечник и Культиватор меча",
+          "target": "../cultivation/sword-cultivator.md",
+          "target_entity_id": "cult.sword-cultivator",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.sui-youbian/content/00046",
+      "subject": "char.sui-youbian",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Юй Чжэньи](yu-zhenyi.md) · [Вэй Сянь](wei-xian.md) · [Лу Байсян](lu-baixiang.md) · [Чжу Лянь](zhu-lian.md)\n",
+      "links": [
+        {
+          "label": "Юй Чжэньи",
+          "target": "yu-zhenyi.md",
+          "target_entity_id": "char.yu-zhenyi",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Вэй Сянь",
+          "target": "wei-xian.md",
+          "target_entity_id": "char.wei-xian",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лу Байсян",
+          "target": "lu-baixiang.md",
+          "target_entity_id": "char.lu-baixiang",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чжу Лянь",
+          "target": "zhu-lian.md",
+          "target_entity_id": "char.zhu-lian",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

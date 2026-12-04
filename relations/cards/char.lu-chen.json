@@ -1,0 +1,1687 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.lu-chen",
+  "source_path": "wiki/characters/lu-chen.md",
+  "source_sha256": "57c7b5e720a9af6e4769bfa9b5969a3cd4aa5781831441df75a942a3ece7259a",
+  "statements": [
+    {
+      "record_id": "char.lu-chen/frontmatter/0001",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.lu-chen",
+        "type": "character",
+        "zh": "陆沉",
+        "zh_aliases": [
+          "陆道长",
+          "白玉京三掌教"
+        ],
+        "pinyin": "Lu Chen",
+        "palladius": "Лу Чэнь",
+        "ru": "Лу Чэнь",
+        "ru_aliases": [
+          "даос Лу Чэнь"
+        ],
+        "gender": "male",
+        "first_chapter": 14,
+        "tags": [
+          "даосизм",
+          "байюйцзин",
+          "интриган",
+          "шут"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.lu-chen\ntype: character\nzh: 陆沉\nzh_aliases: [\"陆道长\", \"白玉京三掌教\"]\npinyin: Lu Chen\npalladius: Лу Чэнь\nru: Лу Чэнь\nru_aliases: [\"даос Лу Чэнь\"]\ngender: male\nfirst_chapter: 14\ntags: [\"даосизм\", \"байюйцзин\", \"интриган\", \"шут\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/lu-chen.md",
+        "sha256": "57c7b5e720a9af6e4769bfa9b5969a3cd4aa5781831441df75a942a3ece7259a"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/id",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.lu-chen",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.lu-chen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/type",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/zh",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "陆沉",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"陆沉\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/zh-aliases",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "陆道长",
+        "白玉京三掌教"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"陆道长\", \"白玉京三掌教\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/pinyin",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Lu Chen",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Lu Chen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/palladius",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Лу Чэнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Лу Чэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/ru",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Лу Чэнь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Лу Чэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/ru-aliases",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "даос Лу Чэнь"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"даос Лу Чэнь\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/gender",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/first-chapter",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 14,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 14",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/attribute/tags",
+      "subject": "char.lu-chen",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "даосизм",
+        "байюйцзин",
+        "интриган",
+        "шут"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"даосизм\", \"байюйцзин\", \"интриган\", \"шут\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00012",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00013",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.лу-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Лу Чэнь (陆沉)",
+      "heading": "Лу Чэнь (陆沉)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Лу Чэнь (陆沉)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00014",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.лу-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лу Чэнь (陆沉)",
+      "heading": "Лу Чэнь (陆沉)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00015",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.лу-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Лу Чэнь (陆沉)",
+      "heading": "Лу Чэнь (陆沉)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00016",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.лу-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лу Чэнь (陆沉)",
+      "heading": "Лу Чэнь (陆沉)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00017",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.лу-чэнь",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Лу Чэнь (陆沉)",
+      "heading": "Лу Чэнь (陆沉)",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Параметр | Сведения |\n| :--- | :--- |\n| **Оригинал** | 陆沉 (*Lù Chén*) |\n| **Пол** | Мужской |\n| **Статус** | Третий ученик Патриарха Дао, один из трёх Владык Учения [Столицы Белого Нефрита](../locations/heavenly-world.md) |\n| **Первое появление** | Глава 14 (безымянный молодой даос; имя называет в главе 15) |\n",
+      "links": [
+        {
+          "label": "Столицы Белого Нефрита",
+          "target": "../locations/heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00018",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.лу-чэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Лу Чэнь (陆沉)",
+      "heading": "Лу Чэнь (陆沉)",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00019",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода и речи\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00020",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Передача:** **Лу Чэнь** — фамилия *Лу* неизменяема, имя *Чэнь* склоняется (*Лу Чэня, Лу Чэню, с Лу Чэнем*). **Не путать с [Чэнь Пинъанем](chen-pingan.md)** — у них совпадает иероглиф `沉/陈` только на слух.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъанем",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00021",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Речь:** игривая, ленивая, бесстыдная. Он торгуется с гадалками, ест в гостях и заставляет хозяев готовить, флиртует с молодыми женщинами, читая им по ладони.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00022",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — *«малой»*, *«братец»*; к [Нин Яо](ning-yao.md) — *«девчонка»*.\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъаню",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00023",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.правила-перевода-и-речи",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода и речи",
+      "heading": "Правила перевода и речи",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00024",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Отношения и регистр «ты / вы»\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00025",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00026",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "markdown_table",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "| Собеседник | Лу Чэнь → собеседнику | Собеседник → Лу Чэнь | Контекст отношений |\n| :--- | :--- | :--- | :--- |\n| [Чэнь Пинъань](chen-pingan.md) | на «ты» (*бесцеремонно, весело*) | на «вы» (*«даос Лу», с подозрением*) | Спас Нин Яо и подбросил её ему на попечение |\n| [Нин Яо](ning-yao.md) | на «ты» (*подшучивая*) | на «вы» (*«даос», с благодарностью*) | Её спаситель |\n| [Хэ Сяолян](he-xiaoliang.md) | на «ты» | на «вы» (*«учитель»*) | Его ученица, ставшая главой собственной секты |\n",
+      "links": [
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Хэ Сяолян",
+          "target": "he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00027",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.отношения-и-регистр-ты-вы",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Отношения и регистр «ты / вы»",
+      "heading": "Отношения и регистр «ты / вы»",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00028",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Кто это\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00029",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00030",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Даос-бродяга в залатанном халате, гадатель и шутник, который появляется в [городке](../locations/small-town.md) как обычный странствующий монах — и оказывается одним из трёх Владык Учения [Столицы Белого Нефрита](../locations/heavenly-world.md), третьим учеником самого Патриарха Дао.\n",
+      "links": [
+        {
+          "label": "городке",
+          "target": "../locations/small-town.md",
+          "target_entity_id": "loc.small-town",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Столицы Белого Нефрита",
+          "target": "../locations/heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00031",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00032",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 32,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Именно он спасает тяжело раненную [Нин Яо](ning-yao.md) и оставляет её в доме [Чэнь Пинъаня](chen-pingan.md). Зачем — вопрос, на который роман отвечает сотни глав спустя.\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъаня",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00033",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.кто-это",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Кто это",
+      "heading": "Кто это",
+      "order": 33,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00034",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 34,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Характер\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00035",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 35,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00036",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 36,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Игривый, ленивый и бесстыдный до обаяния. Он способен торговаться из-за пары монет, спать на чужой кровати и увиливать от любых обещаний — и при этом ведёт партию сразу на нескольких уровнях мироздания.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00037",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 37,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00038",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 38,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Его главная черта — **нежелание быть важным**: он с равным удовольствием читает по ладони крестьянке и вмешивается в судьбу мира.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00039",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.характер",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Характер",
+      "heading": "Характер",
+      "order": 39,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00040",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 40,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Хронология по главам (Spoiler-gated)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00041",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Хронология по главам (Spoiler-gated)",
+      "order": 41,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00042",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 14",
+      "order": 42,
+      "chapter_scope": {
+        "chapter_from": 14,
+        "chapter_to": 14,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 14\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00043",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 14",
+      "order": 43,
+      "chapter_scope": {
+        "chapter_from": 14,
+        "chapter_to": 14,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Впервые появляется как безымянный молодой даос, который приносит раненую Нин Яо в дом Чэнь Пинъаня.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00044",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 14",
+      "order": 44,
+      "chapter_scope": {
+        "chapter_from": 14,
+        "chapter_to": 14,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00045",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 15",
+      "order": 45,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 15\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00046",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 15",
+      "order": 46,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "- Называет себя Лу Чэнем; представляется даосом Лу и просит не винить Чэнь Пинъаня за помощь, оказанную девушке.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00047",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 15",
+      "order": 47,
+      "chapter_scope": {
+        "chapter_from": 15,
+        "chapter_to": 15,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00048",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 200–201",
+      "order": 48,
+      "chapter_scope": {
+        "chapter_from": 200,
+        "chapter_to": 201,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 200–201\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00049",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 200–201",
+      "order": 49,
+      "chapter_scope": {
+        "chapter_from": 200,
+        "chapter_to": 201,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00050",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 200–201",
+      "order": 50,
+      "chapter_scope": {
+        "chapter_from": 200,
+        "chapter_to": 201,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Возвращается к городку с жёлтой птичкой; в главе 200 раскрывается, что Лу Чэнь был ключом к безвыходному положению Ци Цзинчуня. По дороге он сопровождает [Хэ Сяолян](he-xiaoliang.md) и не отвечает, как именно мог противостоять Ци Цзинчуню. Он вспоминает о собственных четырёх знаках и засахаренных фруктах, предложенных Чэнь Пинъаню; не раскрывать не названных в тексте лиц как установленный факт.\n",
+      "links": [
+        {
+          "label": "Хэ Сяолян",
+          "target": "he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00051",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Главы 200–201",
+      "order": 51,
+      "chapter_scope": {
+        "chapter_from": 200,
+        "chapter_to": 201,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00052",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 52,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 211\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00053",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 53,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00054",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 54,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Через [Хэ Сяолян](he-xiaoliang.md) возвращает Чэнь Пинъаню камень змеиной желчи и забирает рецепт. Раскрывается, что два камня и рецепт связали их судьбы; испытав Хэ Сяолян, он принимает её шестой прямой ученицей.\n",
+      "links": [
+        {
+          "label": "Хэ Сяолян",
+          "target": "he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00055",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 55,
+      "chapter_scope": {
+        "chapter_from": 211,
+        "chapter_to": 211,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00056",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 56,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 212,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "<details><summary>Спойлеры после 211-й главы</summary>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00057",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 57,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 212,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00058",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 58,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 212,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Раскрывается как Владыка Учения даосской ветви; его вмешательства в судьбу Чэнь Пинъаня неслучайны и восходят к договорённостям Патриархов.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00059",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 59,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 212,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "- Его линия ведёт к [Благословенной земле Цветка Лотоса](../locations/lotus-root-blessed-land.md) и к [Хэ Сяолян](he-xiaoliang.md).\n",
+      "links": [
+        {
+          "label": "Благословенной земле Цветка Лотоса",
+          "target": "../locations/lotus-root-blessed-land.md",
+          "target_entity_id": "loc.lotus-root-blessed-land",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Хэ Сяолян",
+          "target": "he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00060",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 60,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 212,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00061",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "html_or_spoiler",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 61,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": 212,
+        "temporal_status": "spoiler_gated"
+      },
+      "text": "</details>\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00062",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 211",
+      "order": 62,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00063",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 212",
+      "order": 63,
+      "chapter_scope": {
+        "chapter_from": 212,
+        "chapter_to": 212,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 212\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00064",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 212",
+      "order": 64,
+      "chapter_scope": {
+        "chapter_from": 212,
+        "chapter_to": 212,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00065",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 212",
+      "order": 65,
+      "chapter_scope": {
+        "chapter_from": 212,
+        "chapter_to": 212,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Забирает Хэ Сяолян с корабля в заброшенную школу городка, объясняет испытания и показывает ей прошлое и возможные пути Чэнь Пинъаня, воспользовавшись даром Патриарха Дао. Он говорит, что прямой ученик должен стремиться однажды превзойти учителя.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00066",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.хронология-по-главам-spoiler-gated",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Хронология по главам (Spoiler-gated)",
+      "heading": "Глава 212",
+      "order": 66,
+      "chapter_scope": {
+        "chapter_from": 212,
+        "chapter_to": 212,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00067",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 67,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00068",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 68,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Учение: [Даосизм и Столица Белого Нефрита](../cultivation/daoism.md) · [Лазурная Поднебесная](../locations/heavenly-world.md)\n",
+      "links": [
+        {
+          "label": "Даосизм и Столица Белого Нефрита",
+          "target": "../cultivation/daoism.md",
+          "target_entity_id": "cult.daoism",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Лазурная Поднебесная",
+          "target": "../locations/heavenly-world.md",
+          "target_entity_id": "loc.heavenly-world",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00069",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_list_or_quote",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 69,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "- Связанные: [Нин Яо](ning-yao.md) · [Чэнь Пинъань](chen-pingan.md) · [Хэ Сяолян](he-xiaoliang.md)\n",
+      "links": [
+        {
+          "label": "Нин Яо",
+          "target": "ning-yao.md",
+          "target_entity_id": "char.ning-yao",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Чэнь Пинъань",
+          "target": "chen-pingan.md",
+          "target_entity_id": "char.chen-pingan",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Хэ Сяолян",
+          "target": "he-xiaoliang.md",
+          "target_entity_id": "char.he-xiaoliang",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00070",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 70,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00071",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 222",
+      "order": 71,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 222,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 222\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00072",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 222",
+      "order": 72,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 222,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00073",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 222",
+      "order": 73,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 222,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "На Лопо Лу Чэнь одновременно появляется у пруда, мальчика в синем, девочки в розовом и старика в бамбуковом доме. Он оставляет воду и семя золотого лотоса Чэнь Пинъаню, просит в будущем защитить мальчика при превращении в цзяо и отвергает его догадки о своём родстве с ним.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00074",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 222",
+      "order": 74,
+      "chapter_scope": {
+        "chapter_from": 222,
+        "chapter_to": 222,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00075",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 265",
+      "order": 75,
+      "chapter_scope": {
+        "chapter_from": 265,
+        "chapter_to": 265,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Глава 265\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00076",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 265",
+      "order": 76,
+      "chapter_scope": {
+        "chapter_from": 265,
+        "chapter_to": 265,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00077",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 265",
+      "order": 77,
+      "chapter_scope": {
+        "chapter_from": 265,
+        "chapter_to": 265,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чэнь Пинъань, не сумев написать на голубом листе знаки «повелитель дождя», заменяет их именем Лу Чэня. После приказа и слов о сокрытом драконе голоса из глубины Рва цзяолунов отвечают согласием. Происхождение листа и природу действия не следует домысливать.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00078",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Глава 265",
+      "order": 78,
+      "chapter_scope": {
+        "chapter_from": 265,
+        "chapter_to": 265,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00079",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 266–268",
+      "order": 79,
+      "chapter_scope": {
+        "chapter_from": 266,
+        "chapter_to": 268,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "### Главы 266–268\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00080",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 266–268",
+      "order": 80,
+      "chapter_scope": {
+        "chapter_from": 266,
+        "chapter_to": 268,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.lu-chen/content/00081",
+      "subject": "char.lu-chen",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Главы 266–268",
+      "order": 81,
+      "chapter_scope": {
+        "chapter_from": 266,
+        "chapter_to": 268,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Лодочник Лу Чэня передаёт, что господин хочет принять Чэнь Пинъаня последним учеником и открыть ему путь в Лазурную Поднебесную. После рассказа юноши старому лодочнику о случившемся у Рва и новых слов в его конфуцианской книге Лу Чэнь на вершине Столицы Белого Нефрита падает в облачное море; его спутники принимают это как привычное поведение.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

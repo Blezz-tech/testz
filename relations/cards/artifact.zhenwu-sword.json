@@ -1,0 +1,550 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "artifact.zhenwu-sword",
+  "source_path": "wiki/artifacts/zhenwu-sword.md",
+  "source_sha256": "81743a3c318cd10ef27055ba3e1b3332142c5438d2cdd5225f20c87752900809",
+  "statements": [
+    {
+      "record_id": "artifact.zhenwu-sword/frontmatter/0001",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "artifact.zhenwu-sword",
+        "type": "artifact",
+        "zh": "真武法剑",
+        "zh_aliases": [],
+        "pinyin": "Zhenwu",
+        "palladius": "Чжэньу",
+        "ru": "Чжэньу",
+        "ru_aliases": [],
+        "first_chapter": 249,
+        "tags": [
+          "главы-248-250"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: \"artifact.zhenwu-sword\"\ntype: \"artifact\"\nzh: \"真武法剑\"\nzh_aliases: []\npinyin: \"Zhenwu\"\npalladius: \"Чжэньу\"\nru: \"Чжэньу\"\nru_aliases: []\nfirst_chapter: 249\ntags: [\"главы-248-250\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/artifacts/zhenwu-sword.md",
+        "sha256": "81743a3c318cd10ef27055ba3e1b3332142c5438d2cdd5225f20c87752900809"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/id",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "artifact.zhenwu-sword",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"artifact.zhenwu-sword\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/type",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "artifact",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"artifact\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/zh",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "真武法剑",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"真武法剑\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/zh-aliases",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/pinyin",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Zhenwu",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Zhenwu\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/palladius",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Чжэньу",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Чжэньу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/ru",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Чжэньу",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Чжэньу\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/ru-aliases",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: []",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/first-chapter",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 249,
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 249",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/attribute/tags",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "главы-248-250"
+      ],
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"главы-248-250\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00011",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 11,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00012",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.чжэньу",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Чжэньу (真武)",
+      "heading": "Чжэньу (真武)",
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Чжэньу (真武)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00013",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.чжэньу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжэньу (真武)",
+      "heading": "Чжэньу (真武)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00014",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.чжэньу",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Чжэньу (真武)",
+      "heading": "Чжэньу (真武)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00015",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.чжэньу",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Чжэньу (真武)",
+      "heading": "Чжэньу (真武)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00016",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00017",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00018",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Чжэньу** — установленная передача.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00019",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00020",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Контекст\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00021",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00022",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Старинный бронзовый магический меч с неясной надписью «Чжэньу». Ножны утрачены, клинок сильно повреждён, хотя материал хорош. Чэнь Пинъань покупает его в Цинфуфане за четыреста монет Снежинки для Чжан Шаньфэна, желавшего приобрести оружие против чудовищ. Перед расставанием он передаёт меч Сюй Юанься для друга и говорит, что деньги тот остаётся должен.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00023",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.контекст",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Контекст",
+      "heading": "Контекст",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00024",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Перекрёстные ссылки\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00025",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00026",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[Чжан Шаньфэн](../characters/zhang-shanfeng.md) · [Цинфуфан](../factions/qingfu-shop.md)\n",
+      "links": [
+        {
+          "label": "Чжан Шаньфэн",
+          "target": "../characters/zhang-shanfeng.md",
+          "target_entity_id": "char.zhang-shanfeng",
+          "edge_type": "wiki_link"
+        },
+        {
+          "label": "Цинфуфан",
+          "target": "../factions/qingfu-shop.md",
+          "target_entity_id": "faction.qingfu-shop",
+          "edge_type": "wiki_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00027",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "artifact.zhenwu-sword/content/00028",
+      "subject": "artifact.zhenwu-sword",
+      "predicate": "wiki.content.перекрестные-ссылки",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Перекрёстные ссылки",
+      "heading": "Перекрёстные ссылки",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "Название отсылает к Чжэньу; в тексте оно плохо различимо на бронзе. Лавка снабдила купленное оружие новыми ножнами. Не путать клинок с Горой Чжэньу.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}

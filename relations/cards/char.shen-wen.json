@@ -1,0 +1,612 @@
+{
+  "schema": "wiki-knowledge-records/v1",
+  "entity_id": "char.shen-wen",
+  "source_path": "wiki/characters/shen-wen.md",
+  "source_sha256": "53926b688fe11b98cc564f68536d5bfc402727fbe29005c712f5849b40b3a0a9",
+  "statements": [
+    {
+      "record_id": "char.shen-wen/frontmatter/0001",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.frontmatter",
+      "kind": "frontmatter",
+      "original_metadata": {
+        "id": "char.shen-wen",
+        "type": "character",
+        "zh": "沈温",
+        "zh_aliases": [
+          "胭脂郡城隍",
+          "金城隍"
+        ],
+        "pinyin": "Shen Wen",
+        "palladius": "Шэнь Вэнь",
+        "ru": "Шэнь Вэнь",
+        "ru_aliases": [
+          "городской бог префектуры Румян",
+          "Золотой городской бог"
+        ],
+        "gender": "male",
+        "first_chapter": 226,
+        "tags": [
+          "городской-бог",
+          "префектура-румян",
+          "царство-цветных-одежд"
+        ]
+      },
+      "section": "frontmatter",
+      "order": 0,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "---\nid: char.shen-wen\ntype: character\nzh: 沈温\nzh_aliases: [\"胭脂郡城隍\", \"金城隍\"]\npinyin: Shen Wen\npalladius: Шэнь Вэнь\nru: Шэнь Вэнь\nru_aliases: [\"городской бог префектуры Румян\", \"Золотой городской бог\"]\ngender: male\nfirst_chapter: 226\ntags: [\"городской-бог\", \"префектура-румян\", \"царство-цветных-одежд\"]\n---\n",
+      "links": [],
+      "origin": {
+        "path": "wiki/characters/shen-wen.md",
+        "sha256": "53926b688fe11b98cc564f68536d5bfc402727fbe29005c712f5849b40b3a0a9"
+      },
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/id",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.id",
+      "kind": "entity_attribute",
+      "field": "id",
+      "value": "char.shen-wen",
+      "order": 1,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "id: \"char.shen-wen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/type",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.type",
+      "kind": "entity_attribute",
+      "field": "type",
+      "value": "character",
+      "order": 2,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "type: \"character\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/zh",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.zh",
+      "kind": "entity_attribute",
+      "field": "zh",
+      "value": "沈温",
+      "order": 3,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh: \"沈温\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/zh-aliases",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.zh-aliases",
+      "kind": "entity_attribute",
+      "field": "zh_aliases",
+      "value": [
+        "胭脂郡城隍",
+        "金城隍"
+      ],
+      "order": 4,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "zh_aliases: [\"胭脂郡城隍\", \"金城隍\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/pinyin",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.pinyin",
+      "kind": "entity_attribute",
+      "field": "pinyin",
+      "value": "Shen Wen",
+      "order": 5,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "pinyin: \"Shen Wen\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/palladius",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.palladius",
+      "kind": "entity_attribute",
+      "field": "palladius",
+      "value": "Шэнь Вэнь",
+      "order": 6,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "palladius: \"Шэнь Вэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/ru",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.ru",
+      "kind": "entity_attribute",
+      "field": "ru",
+      "value": "Шэнь Вэнь",
+      "order": 7,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru: \"Шэнь Вэнь\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/ru-aliases",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.ru-aliases",
+      "kind": "entity_attribute",
+      "field": "ru_aliases",
+      "value": [
+        "городской бог префектуры Румян",
+        "Золотой городской бог"
+      ],
+      "order": 8,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "ru_aliases: [\"городской бог префектуры Румян\", \"Золотой городской бог\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/gender",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.gender",
+      "kind": "entity_attribute",
+      "field": "gender",
+      "value": "male",
+      "order": 9,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "gender: \"male\"",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/first-chapter",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.first-chapter",
+      "kind": "entity_attribute",
+      "field": "first_chapter",
+      "value": 226,
+      "order": 10,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "first_chapter: 226",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/attribute/tags",
+      "subject": "char.shen-wen",
+      "predicate": "entity.attribute.tags",
+      "kind": "entity_attribute",
+      "field": "tags",
+      "value": [
+        "городской-бог",
+        "префектура-румян",
+        "царство-цветных-одежд"
+      ],
+      "order": 11,
+      "chapter_scope": {
+        "status": "not_applicable"
+      },
+      "text": "tags: [\"городской-бог\", \"префектура-румян\", \"царство-цветных-одежд\"]",
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00012",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.без-раздела",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Без раздела",
+      "heading": null,
+      "order": 12,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00013",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.шэнь-вэнь",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Шэнь Вэнь (沈温)",
+      "heading": "Шэнь Вэнь (沈温)",
+      "order": 13,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "# Шэнь Вэнь (沈温)\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00014",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.шэнь-вэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Шэнь Вэнь (沈温)",
+      "heading": "Шэнь Вэнь (沈温)",
+      "order": 14,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00015",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.шэнь-вэнь",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Шэнь Вэнь (沈温)",
+      "heading": "Шэнь Вэнь (沈温)",
+      "order": 15,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "[← Персонажи](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)\n",
+      "links": [
+        {
+          "label": "← Персонажи",
+          "target": "README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Портал Вики",
+          "target": "../README.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        },
+        {
+          "label": "Полный указатель",
+          "target": "../INDEX.md",
+          "target_entity_id": null,
+          "edge_type": "unresolved_or_external_link"
+        }
+      ],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00016",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.шэнь-вэнь",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Шэнь Вэнь (沈温)",
+      "heading": "Шэнь Вэнь (沈温)",
+      "order": 16,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00017",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 17,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "## Правила перевода\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00018",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 18,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00019",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 19,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "**Шэнь Вэнь** — имя названо в главе 227; ранее он упоминается как городской бог префектуры Румян. **Золотой городской бог** — прозвище его позолоченной статуи.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00020",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.правила-перевода",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Правила перевода",
+      "heading": "Правила перевода",
+      "order": 20,
+      "chapter_scope": {
+        "chapter_from": null,
+        "chapter_to": null,
+        "known_from_chapter": null,
+        "temporal_status": "unclassified"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00021",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-226-229",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 226–229",
+      "heading": "Главы 226–229",
+      "order": 21,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 226–229\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00022",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-226-229",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 226–229",
+      "heading": "Главы 226–229",
+      "order": 22,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00023",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-226-229",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 226–229",
+      "heading": "Главы 226–229",
+      "order": 23,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "При жизни был честным главным цензором Царства Цветных Одежд. Его храм в префектуре Румян подвергается нападению, а сам он оказывается заперт в главном зале. В главе 228 Чэнь Пинъань разбивает построение и возвращает найденную коробочку, после чего статуя нападает на него. Глава 229 раскрывает, что демон Ми долгие годы незаметно искажал храмовые подношения.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00024",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-226-229",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 226–229",
+      "heading": "Главы 226–229",
+      "order": 24,
+      "chapter_scope": {
+        "chapter_from": 226,
+        "chapter_to": 229,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00025",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-230-232",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Главы 230–232",
+      "heading": "Главы 230–232",
+      "order": 25,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Главы 230–232\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00026",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-230-232",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 230–232",
+      "heading": "Главы 230–232",
+      "order": 26,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00027",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-230-232",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Главы 230–232",
+      "heading": "Главы 230–232",
+      "order": 27,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Чэнь Пинъань усмиряет одержимую статую. Позднее Шэнь Вэнь появляется в храме бога земли и благодарит его за спасение от окончательного превращения в демона, объясняет назначение обломков золотого тела и печати. Он ценит не только поступок Чэня, но и доброту его намерения.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00028",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.главы-230-232",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Главы 230–232",
+      "heading": "Главы 230–232",
+      "order": 28,
+      "chapter_scope": {
+        "chapter_from": 230,
+        "chapter_to": 232,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00029",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.глава-233",
+      "value_type": "markdown",
+      "kind": "markdown_heading",
+      "section": "Глава 233",
+      "heading": "Глава 233",
+      "order": 29,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 233,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "## Глава 233\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00030",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.глава-233",
+      "value_type": "markdown",
+      "kind": "layout_separator",
+      "section": "Глава 233",
+      "heading": "Глава 233",
+      "order": 30,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 233,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    },
+    {
+      "record_id": "char.shen-wen/content/00031",
+      "subject": "char.shen-wen",
+      "predicate": "wiki.content.глава-233",
+      "value_type": "markdown",
+      "kind": "markdown_text",
+      "section": "Глава 233",
+      "heading": "Глава 233",
+      "order": 31,
+      "chapter_scope": {
+        "chapter_from": 233,
+        "chapter_to": 233,
+        "known_from_chapter": null,
+        "temporal_status": "explicit_chapter_heading"
+      },
+      "text": "Отдаёт Чэнь Пинъаню печать и золотую сердцевину учёного духа и просит однажды помочь царству. Шэнь Вэнь объясняет ценность обломков божественного тела и ограниченность подаренных господином Ци печатей гор и вод. Узнав об отношениях юноши с Ци Цзинчунем и Святым Словесности, смеётся и исчезает с последней искрой божественности.\n",
+      "links": [],
+      "status": "imported_unreviewed"
+    }
+  ]
+}
