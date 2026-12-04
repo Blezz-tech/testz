@@ -204,7 +204,7 @@ def build_brief(
     records_dir: Path = DEFAULT_RECORDS,
     chapter: int | None = None,
     include_unscoped_notes: bool = False,
-    max_notes_per_entity: int = 4,
+    max_notes_per_entity: int = 2,
 ) -> str:
     chapter_file = chapter_file.resolve()
     if not chapter_file.is_file():
@@ -332,7 +332,7 @@ def main() -> int:
     parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS)
     parser.add_argument("--output", type=Path, help="Markdown-файл результата; без него печать в stdout")
     parser.add_argument("--include-unscoped-notes", action="store_true", help="Включить непомеченные по главам переводческие заметки (возможны спойлеры)")
-    parser.add_argument("--max-notes-per-entity", type=int, default=4, help="Максимум недавних заметок на сущность (заметки самой главы всегда сохраняются)")
+    parser.add_argument("--max-notes-per-entity", type=int, default=2, help="Максимум недавних заметок на сущность (заметки самой главы всегда сохраняются)")
     args = parser.parse_args()
     chapter_file = args.chapter if args.chapter.is_absolute() else (ROOT / args.chapter).resolve()
     index_path = args.index if args.index.is_absolute() else (ROOT / args.index).resolve()
