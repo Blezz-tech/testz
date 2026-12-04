@@ -17,7 +17,7 @@
 | [Бай Цзин](characters/bai-jing.md) | `白鲸` | 120 |
 | [Бай Цзэ](characters/bai-ze.md) | `白泽 / 白老爷` | 175 |
 | [Бай Шоу](characters/bai-shou.md) | `白首 / 小剑仙` | 539 |
-| [Бай Юань](characters/mountain-moving-ape.md) | `搬山猿 / 老畜生` | 43 |
+| [Бай Юань](characters/mountain-moving-ape.md) | `搬山猿 / 老畜生` | 34 |
 | [Бессмертный меча Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙 / 苏琅` | 238 |
 | [Бессмертный наставник Хань](characters/han-immortal.md) | `韩仙师` | 209 |
 | [Бог Суйшаня](characters/sui-mountain-god.md) | `穗山山神 / 穗山正神 / 穗山大神 / 金甲神人` | 151 |
@@ -41,7 +41,7 @@
 | [Госпожа Великой Ли](characters/great-li-empress.md) | `大骊娘娘 / 娘娘 / 宋睦之母` | 89 |
 | [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 8 |
 | [Госпожа Скорпион](characters/scorpion-lady.md) | `蛇蝎夫人` | 222 |
-| [Госпожа Сюй](characters/madam-xu.md) | `许夫人 / 清风城算计夫人` | 44 |
+| [Госпожа Сюй](characters/madam-xu.md) | `许夫人 / 清风城算计夫人` | 34 |
 | [Госпожа Цин](characters/qing-niangniang.md) | `青姑娘 / 青娘娘 / 青娘娘庙的鬼魅` | 134 |
 | [Госпожа Цингу](characters/lady-qinggu.md) | `青骨夫人` | 213 |
 | [Госпожа Чу](characters/lady-chu.md) | `楚夫人 / 嫁衣女鬼` | 124 |
@@ -184,7 +184,7 @@
 | [Сяохэ](characters/xiaohe-pharmacy.md) | `小荷` | 254 |
 | [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
-| [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
+| [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 34 |
 | [Тётушка Гуй](characters/gui-osmanthus.md) | `桂姨 / 桂夫人` | 259 |
 | [Тётушка Лю с ледяных равнин](characters/liu-aunt-icefield.md) | `柳姨` | 275 |
 | [Тётя-наставница Фу](characters/fu-sect-disciple.md) | `傅师叔 / 傅姓少女` | 219 |
@@ -206,7 +206,7 @@
 | [Хуань Юнь](characters/huan-yun.md) | `桓云` | 542 |
 | [Хулюй Иньцзы](characters/hulyu-yinzi.md) | `斛律银子` | 213 |
 | [Хун Янбо](characters/hong-yangbo.md) | `洪扬波` | 249 |
-| [Хэ Сяолян](characters/he-xiaoliang.md) | `贺小凉 / 贺仙子 / 小凉` | 40 |
+| [Хэ Сяолян](characters/he-xiaoliang.md) | `贺小凉 / 贺仙子 / 小凉` | 34 |
 | [Цай Цзиншэнь](characters/cai-jingshen.md) | `蔡京神 / 蔡京神` | 167 |
 | [Цай Цзиньцзянь](characters/cai-jinjian.md) | `蔡金简 / 蔡仙子 / 金简` | 9 |
 | [Цао Гэнсинь](characters/cao-gengxin.md) | `曹耕心 / 曹茂` | 191 |

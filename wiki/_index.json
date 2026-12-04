@@ -5711,7 +5711,7 @@
       "palladius": "Хэ Сяолян",
       "ru": "Хэ Сяолян",
       "ru_aliases": [],
-      "first_chapter": 40,
+      "first_chapter": 34,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -5732,7 +5732,8 @@
         "char.wei-jin",
         "cult.daoism",
         "fac.sects-compendium",
-        "loc.eastern-treasured-vial-continent"
+        "loc.eastern-treasured-vial-continent",
+        "loc.lizhu-grotto-heaven"
       ],
       "referenced_by": [
         "char.chen-pingan",
@@ -8017,7 +8018,7 @@
       "ru_aliases": [
         "расчётливая госпожа"
       ],
-      "first_chapter": 44,
+      "first_chapter": 34,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -8025,7 +8026,7 @@
       "scan_skip": false,
       "scan_hints": [],
       "tags": [
-        "清风城",
+        "город-чистого-ветра",
         "расчёт",
         "мать",
         "интриги"
@@ -8035,6 +8036,8 @@
         "char.chen-pingan",
         "char.mountain-moving-ape",
         "char.tao-zi",
+        "fac.sects-compendium",
+        "loc.niping-alley",
         "loc.qingfeng-city",
         "loc.small-town"
       ],
@@ -8340,7 +8343,7 @@
       "ru_aliases": [
         "Обезьяна, Сдвигающая Горы"
       ],
-      "first_chapter": 43,
+      "first_chapter": 34,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -8348,7 +8351,7 @@
       "scan_skip": false,
       "scan_hints": [],
       "tags": [
-        "гора-согревающего-солнца",
+        "гора-истинного-солнца",
         "демон",
         "вражда",
         "грубость"
@@ -8361,7 +8364,8 @@
         "char.madam-xu",
         "char.qi-jingchun",
         "char.tao-zi",
-        "fac.sects-compendium"
+        "fac.sects-compendium",
+        "loc.niping-alley"
       ],
       "referenced_by": [
         "char.liu-baqiao",
@@ -11093,7 +11097,7 @@
       "palladius": "Тао Цзы",
       "ru": "Тао Цзы",
       "ru_aliases": [],
-      "first_chapter": 48,
+      "first_chapter": 34,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -11101,7 +11105,7 @@
       "scan_skip": false,
       "scan_hints": [],
       "tags": [
-        "гора-согревающего-солнца",
+        "гора-истинного-солнца",
         "гений",
         "меч",
         "вражда"
@@ -11114,7 +11118,8 @@
         "char.madam-xu",
         "char.mountain-moving-ape",
         "char.song-jixin",
-        "fac.sects-compendium"
+        "fac.sects-compendium",
+        "loc.niping-alley"
       ],
       "referenced_by": [
         "char.madam-xu",
@@ -16833,6 +16838,7 @@
         "char.liu-baqiao",
         "char.liu-yu",
         "char.luan-changye",
+        "char.madam-xu",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.ning-yao",
@@ -19630,6 +19636,7 @@
         "char.cui-dongshan",
         "char.cui-minghuang",
         "char.fu-nanhua",
+        "char.he-xiaoliang",
         "char.li-er",
         "char.master-ruan",
         "char.ning-yao",
@@ -20239,9 +20246,12 @@
         "char.gu-can",
         "char.gu-shi",
         "char.ma-kuxuan",
+        "char.madam-xu",
+        "char.mountain-moving-ape",
         "char.shi-chunjia",
         "char.song-changjing",
         "char.song-jixin",
+        "char.tao-zi",
         "char.wang-yifu",
         "char.xu-hunran",
         "char.yang-hua",
