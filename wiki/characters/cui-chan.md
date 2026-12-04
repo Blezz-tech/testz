@@ -2,11 +2,11 @@
 id: char.cui-chan
 type: character
 zh: 崔瀺
-zh_aliases: []
+zh_aliases: ["绣虎"]
 pinyin: Cui Chan
 palladius: Цуй Чань
 ru: Цуй Чань
-ru_aliases: ["Цуй Чань"]
+ru_aliases: ["Вышитый тигр"]
 gender: male
 first_chapter: 81
 tags: ["конфуцианство", "интриган", "великая-ли", "отступник"]
