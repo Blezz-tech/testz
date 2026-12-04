@@ -36,7 +36,7 @@ def render_page(proposal: dict[str, Any], source_text: dict[str, str]) -> str:
     lines = [
         f"# Проверка предложения `{proposal_id}`",
         "",
-        "> Эта страница сгенерирована из staging и не подтверждает утверждение. "
+        "> Эта страница сгенерирована из staging и не подтверждает утверждение.",
         "> Статус меняется только в JSONL после сверки с первоисточником.",
         "",
         f"- **Статус:** `{proposal.get('status', 'unknown')}`",
@@ -67,6 +67,30 @@ def render_page(proposal: dict[str, Any], source_text: dict[str, str]) -> str:
         quote = item.get("quote", "")
         fence = safe_fence(quote)
         lines.extend(["", fence + "text", quote.rstrip("\n"), fence, ""])
+
+    review_search = proposal.get("review_context_search")
+    if isinstance(review_search, dict):
+        lines.extend([
+            "## Лексические подсказки",
+            "",
+            "> Совпадение имени — только навигационная подсказка, не доказательство утверждения.",
+            "",
+            f"Метод: `{review_search.get('method', 'unknown')}`; результат: `{review_search.get('finding', 'unknown')}`; "
+            f"кандидатная глава: `{review_search.get('candidate_chapter')}`; "
+            f"самое раннее лексическое совпадение: `{review_search.get('earliest_lexical_match_chapter')}`.",
+            "",
+        ])
+        for context in proposal.get("review_contexts", []):
+            if not isinstance(context, dict):
+                continue
+            lines.extend([
+                f"Контекст: `{context.get('source_path', '')}`; offset `[{context.get('start_offset')}, {context.get('end_offset')})`; "
+                f"совпавший термин `{context.get('matched_subject_term', '')}`; SHA-256 `{context.get('source_sha256', '')}`.",
+                "",
+            ])
+            quote = context.get("quote", "")
+            fence = safe_fence(quote)
+            lines.extend([fence + "text", quote.rstrip("\\n"), fence, ""])
 
     lines.extend([
         "## Сверка с первоисточником",

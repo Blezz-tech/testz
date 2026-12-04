@@ -24,6 +24,20 @@ class ClaimReviewPageTests(unittest.TestCase):
                 "end_offset": 30,
                 "quote": "first_chapter: 12\n",
             }],
+            "review_context_search": {
+                "method": "earliest_exact_chinese_name_mention",
+                "candidate_chapter": 12,
+                "earliest_lexical_match_chapter": 10,
+                "finding": "name_mention_before_candidate_chapter",
+            },
+            "review_contexts": [{
+                "source_path": "chapters/zh/0010.md",
+                "start_offset": 40,
+                "end_offset": 53,
+                "quote": "人物出现。",
+                "matched_subject_term": "人物",
+                "source_sha256": "abc",
+            }],
         }
         page = build_claim_review_pages.render_page(proposal, {})
         self.assertIn("`proposed`", page)
@@ -31,6 +45,9 @@ class ClaimReviewPageTests(unittest.TestCase):
         self.assertIn("не подтверждает утверждение", page)
         self.assertIn("Найти соответствующий фрагмент в китайском оригинале", page)
         self.assertIn("Решение рецензента:** pending", page)
+        self.assertIn("name_mention_before_candidate_chapter", page)
+        self.assertIn("chapters/zh/0010.md", page)
+        self.assertIn("人物出现。", page)
 
     def test_fence_is_longer_than_backtick_runs_in_quote(self):
         fence = build_claim_review_pages.safe_fence("quote ``` with ``")

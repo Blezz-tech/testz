@@ -72,6 +72,16 @@ python3 scripts/typed_claims.py relations/staging/extractions/first-chapter-001/
 
 Текущий прогон даёт 507 предложений для 507 карточек; это количество явных полей, не количество проверенных появлений.
 
+Для review можно найти первое лексическое упоминание китайского имени/алиаса в главах не позже максимальной кандидатной главы:
+
+```bash
+python3 scripts/audit_first_chapter_mentions.py relations/staging/extractions/first-chapter-001/proposals.jsonl
+python3 scripts/typed_claims.py relations/staging/extractions/first-chapter-001/proposals-with-mention-audit.jsonl
+python3 scripts/build_claim_review_pages.py relations/staging/extractions/first-chapter-001/proposals-with-mention-audit.jsonl --output-dir relations/staging/extractions/first-chapter-001/review-pages --overwrite
+```
+
+В текущем срезе среди 507 полей точное имя нашлось раньше заявленной главы в 105 случаях, в самой заявленной главе — в 350, впервые лексически встретилось позже — в 45; для 7 совпадений не найдено. Это только навигационные сигналы: упоминание имени не доказывает появление персонажа/предмета, пропуск может объясняться алиасом, главы позже максимального значения среди кандидатов не сканируются. Статусы не меняются.
+
 Также можно перенести явно заданную иерархию локаций из frontmatter `parent_location` в предложения `relation.part_of`:
 
 ```bash
