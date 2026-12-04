@@ -2,12 +2,16 @@
 id: char.ning-yao.cultivation
 type: character
 zh: 宁姚
+pinyin: Ning Yao
+palladius: Нин Яо
 ru: Нин Яо
 first_chapter: 15
 parent: char.ning-yao
 ---
 
 # Нин Яо — культивация (宁姚)
+
+[← Нин Яо](../ning-yao.md) · [Персонажи](../README.md) · [Портал Вики](../../README.md) · [Полный указатель](../../INDEX.md)
 
 > [← Нин Яо](../ning-yao.md) · [Портал Вики](../../README.md) · [Указатель](../../INDEX.md)
 
@@ -52,3 +56,7 @@ parent: char.ning-yao
 ## Правило счётности
 
 Как и у [Чэнь Пинъаня](../chen-pingan.md), у Нин Яо важны числа: количество шагов, вдохов, клинков. В переводе сохраняйте точные числительные.
+
+## Перекрёстные ссылки
+
+- [← Нин Яо](../ning-yao.md) · [культиватор меча](../../cultivation/sword-cultivator.md) · [Чэнь Пинъаня](../chen-pingan.md) · [Стене](../../locations/sword-qi-great-wall.md) · [Ступени культивации](../../cultivation/realms-overview.md) · [Лу Чэнь](../lu-chen.md) · [мастером Жуанем](../master-ruan.md)

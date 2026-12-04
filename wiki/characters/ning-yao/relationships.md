@@ -2,12 +2,16 @@
 id: char.ning-yao.relationships
 type: character
 zh: 宁姚
+pinyin: Ning Yao
+palladius: Нин Яо
 ru: Нин Яо
 first_chapter: 15
 parent: char.ning-yao
 ---
 
 # Нин Яо — отношения (宁姚)
+
+[← Нин Яо](../ning-yao.md) · [Персонажи](../README.md) · [Портал Вики](../../README.md) · [Полный указатель](../../INDEX.md)
 
 > [← Нин Яо](../ning-yao.md) · [Портал Вики](../../README.md) · [Указатель](../../INDEX.md)
 
@@ -42,3 +46,7 @@ parent: char.ning-yao
 ## Главное правило
 
 Нин Яо **никогда не переходит на «вы»** с теми, кто ей близок, и **никогда не смягчает** формулировок. Если в переводе у неё появляется «пожалуйста» или «может быть», это ошибка.
+
+## Перекрёстные ссылки
+
+- [← Нин Яо](../ning-yao.md) · [Чэнь Пинъань](../chen-pingan.md) · [Бай Ляньшуан](../bai-lianshuang.md) · [Налань Есин](../nalan-yexing.md) · [А-Лян](../aliang.md) · [Дун Хуафу](../dong-huafu.md) · [Чэнь Саньцю](../chen-sanqiu.md) · [Дэ Чжан](../die-zhang.md) · [Янь Чжо](../yan-zhuo.md) · [Чэнь Цинду](../chen-qingdu.md) · [Цзо Ю](../zuo-you.md) · [Ци Цзинчунь](../qi-jingchun.md)

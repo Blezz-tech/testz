@@ -2,12 +2,16 @@
 id: char.chen-pingan.cultivation
 type: character
 zh: 陈平安
+pinyin: Chen Ping'an
+palladius: Чэнь Пинъань
 ru: Чэнь Пинъань
 first_chapter: 1
 parent: char.chen-pingan
 ---
 
 # Чэнь Пинъань — культивация (陈平安)
+
+[← Чэнь Пинъань](../chen-pingan.md) · [Персонажи](../README.md) · [Портал Вики](../../README.md) · [Полный указатель](../../INDEX.md)
 
 > [← Чэнь Пинъань](../chen-pingan.md) · [Портал Вики](../../README.md) · [Указатель](../../INDEX.md)
 
@@ -68,3 +72,7 @@ parent: char.chen-pingan
 ## Порядок роста и «счётность»
 
 Автор намеренно ведёт счёт: ступени, шаги, монеты, вдохи. В переводе важно сохранять **числовую конкретику**: если в тексте сказано «три шага», нельзя писать «несколько шагов»; если сказано «семь вдохов» — не «мгновение».
+
+## Перекрёстные ссылки
+
+- [← Чэнь Пинъань](../chen-pingan.md) · [чистого мастера боевых искусств](../../cultivation/martial-arts.md) · [культиватора меча](../../cultivation/sword-cultivator.md) · [А-Лян](../aliang.md) · [Техники и каноны](techniques.md) · [Ступени культивации](../../cultivation/realms-overview.md) · [Путь культиваторов ци](../../cultivation/qi-refinement.md) · [Натальный фарфор](../../concepts/natal-porcelain.md) · [мастером Жуанем](../master-ruan.md) · [Нин Яо](../ning-yao.md) · [Великую стену мечевой ци](../../locations/sword-qi-great-wall.md)

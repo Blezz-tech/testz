@@ -2,12 +2,16 @@
 id: char.chen-pingan.fights
 type: character
 zh: 陈平安
+pinyin: Chen Ping'an
+palladius: Чэнь Пинъань
 ru: Чэнь Пинъань
 first_chapter: 1
 parent: char.chen-pingan
 ---
 
 # Чэнь Пинъань — бои и поединки (陈平安)
+
+[← Чэнь Пинъань](../chen-pingan.md) · [Персонажи](../README.md) · [Портал Вики](../../README.md) · [Полный указатель](../../INDEX.md)
 
 > [← Чэнь Пинъань](../chen-pingan.md) · [Портал Вики](../../README.md) · [Указатель](../../INDEX.md)
 
@@ -40,3 +44,7 @@ parent: char.chen-pingan
 - Он **никогда** не наслаждается победой: после каждого боя он считает убытки — свои и чужие.
 
 Если в переводе бой выглядит как сцена из сянься-боевика, значит, перевод неверен.
+
+## Перекрёстные ссылки
+
+- [← Чэнь Пинъань](../chen-pingan.md) · [Ма Кусюань](../ma-kuxuan.md) · [Благословенной земле](../../locations/lotus-root-blessed-land.md) · [Ду Мао](../du-mao.md) · [Великой стены мечевой ци](../../locations/sword-qi-great-wall.md) · [А-Ляна](../aliang.md)

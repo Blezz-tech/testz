@@ -18,11 +18,12 @@
 | [Бай Цзэ](characters/bai-ze.md) | `白泽 / 白老爷` | 175 |
 | [Бай Шоу](characters/bai-shou.md) | `白首 / 小剑仙` | 539 |
 | [Бай Юань](characters/mountain-moving-ape.md) | `搬山猿 / 老畜生` | 43 |
+| [Бессмертный меча Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙 / 苏琅` | 238 |
 | [Бессмертный наставник Хань](characters/han-immortal.md) | `韩仙师` | 209 |
 | [Бог Суйшаня](characters/sui-mountain-god.md) | `穗山山神 / 穗山正神 / 穗山大神 / 金甲神人` | 151 |
 | [Ван Ижань](characters/wang-yiran.md) | `王毅然` | 241 |
 | [Ван Ифу](characters/wang-yifu.md) | `王毅甫 / 卢氏王朝头号猛将 / 上柱国` | 89 |
-| [Великий небесный владыка Перевёрнутой Горы](characters/daos-dao-second-disciple.md) | `倒悬山大天君 / 高大道士` | 266 |
+| [Великий небесный владыка Горы Даосюань](characters/daos-dao-second-disciple.md) | `倒悬山大天君 / 高大道士` | 266 |
 | [Водяной бог Вышитого Цветка](characters/xuhua-river-god.md) | `绣花江水神 / 江水正神 / 江神` | 126 |
 | [Воин Доу из префектуры Румян](characters/dou-warrior-rouge.md) | `窦姓武人` | 232 |
 | [Второй господин рода Ли](characters/li-second-master.md) | `李家二公子 / 二公子 / 李家二公子` | 105 |
@@ -114,10 +115,9 @@
 | [Ма Лу](characters/ma-lu-shushui.md) | `马录` | 242 |
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Ма Чжи](characters/ma-zhi.md) | `马致 / 马爷爷` | 258 |
-| [Маленький даос — привратник Перевёрнутой Горы](characters/daoist-child-gatekeeper.md) | `倒悬山看门小道童` | 270 |
+| [Маленький даос — привратник Горы Даосюань](characters/daoist-child-gatekeeper.md) | `倒悬山看门小道童` | 270 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
-| [Мечевой бессмертный Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙 / 苏琅` | 238 |
 | [Мечевой Кувшин](characters/sword-urn.md) | `剑瓮` | 213 |
 | [Ми Юй](characters/mi-yu.md) | `米裕 / 泥瓶巷米裕` | 610 |
 | [Молодой господин из усадьбы Чжао](characters/zhao-residence-young-master.md) | `赵府公子哥` | 232 |
@@ -132,7 +132,7 @@
 | [Пан Юаньцзи](characters/pang-yuanji.md) | `庞元济` | 578 |
 | [Первейшая старейшина Дворца Вечной Весны](characters/eternal-spring-elder.md) | `长春宫太上长老 / 太上长老 / 妇人` | 110 |
 | [Правитель префектуры Румян Лю](characters/rouge-governor-liu.md) | `刘郡守 / 刘太守` | 221 |
-| [Привратник с мечом на Перевёрнутой Горе](characters/sword-gatekeeper-daoxuan.md) | `倒悬山抱剑看门人` | 270 |
+| [Привратник с мечом на Горе Даосюань](characters/sword-gatekeeper-daoxuan.md) | `倒悬山抱剑看门人` | 270 |
 | [Пэй Бэй](characters/tall-martial-goddess.md) | `裴杯 / 女子武神` | 270 |
 | [Пэй Цянь](characters/pei-qian.md) | `裴钱 / 裴丫头 / 钱儿 / 大师姐` | 328 |
 | [Распорядитель Чу](characters/steward-chu-sword-water.md) | `楚管事` | 238 |
