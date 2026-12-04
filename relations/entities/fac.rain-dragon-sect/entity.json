@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.rain-dragon-sect",
+  "source_path": "wiki/factions/rain-dragon-sect.md",
+  "imported_source_sha256": "0f18ca85fdeadeffcbfdd68385431dbada0dc08ada19aa29e368c1823db2231b",
+  "frontmatter_raw": "---\nid: \"fac.rain-dragon-sect\"\ntype: \"faction\"\nzh: \"雨龙宗\"\nzh_aliases: []\npinyin: \"Yulong Zong\"\npalladius: \"Юйлун цзун\"\nru: \"Секта Дождевого Дракона\"\nru_aliases: [\"Юйлун цзун\"]\nfirst_chapter: 623\ntags: [\"секта\", \"даосизм\", \"переправа\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.rain-dragon-sect",
+    "type": "faction",
+    "zh": "雨龙宗",
+    "first_chapter": 623,
+    "tags": [
+      "секта",
+      "даосизм",
+      "переправа"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.twelve-legged-archway",
+  "source_path": "wiki/locations/twelve-legged-archway.md",
+  "imported_source_sha256": "c0c24ccc9b544855e224cf437d5cbe9a0520978caa162caf49b3998c16496938",
+  "frontmatter_raw": "---\nid: loc.twelve-legged-archway\ntype: location\nzh: 十二脚牌坊楼\nzh_aliases: [\"牌坊楼\", \"牌坊\"]\npinyin: Shi'er Jiao Paifang Lou\npalladius: Шиэр цзяо пайфан лоу\nru: Арка на двенадцати опорах\nru_aliases: [\"двенадцатиногая арка\"]\nfirst_chapter: 23\ntags: [\"ориентир\", \"городок\", \"роды\", \"таблицы\"]\nparent_location: loc.small-town\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.twelve-legged-archway",
+    "type": "location",
+    "zh": "十二脚牌坊楼",
+    "first_chapter": 23,
+    "tags": [
+      "ориентир",
+      "городок",
+      "роды",
+      "таблицы"
+    ],
+    "parent_location": "loc.small-town"
+  },
+  "status": "imported_unreviewed"
+}

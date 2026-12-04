@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.post-station-pillow",
+  "source_path": "wiki/locations/post-station-pillow.md",
+  "imported_source_sha256": "078be8a3af25a1a2c47d5b5ed76b6450ac987662e560a6d5bc669b17a2baba44",
+  "frontmatter_raw": "---\nid: loc.post-station-pillow\ntype: location\nzh: 枕头驿\nzh_aliases: [\"枕头驿馆\", \"驿馆\"]\npinyin: Zhentou Yi\npalladius: Чжэньтоу и\nru: Почтовая станция «Подушка»\nru_aliases: [\"станция «Подушка»\", \"«Подушка»\"]\nfirst_chapter: 105\ntags: [\"почтовая-станция\", \"красные-свечи\", \"ночлег\", \"письма\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.post-station-pillow",
+    "type": "location",
+    "zh": "枕头驿",
+    "first_chapter": 105,
+    "tags": [
+      "почтовая-станция",
+      "красные-свечи",
+      "ночлег",
+      "письма"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

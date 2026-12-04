@@ -1,0 +1,43 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.second-sage",
+  "source_path": "wiki/characters/second-sage.md",
+  "imported_source_sha256": "43c2e6d210ee36eb9ab519c14a594d3e66eea98faf0f06ccbc70160174d529d8",
+  "frontmatter_raw": "---\nid: \"char.second-sage\"\ntype: \"character\"\nzh: \"亚圣\"\nzh_aliases: []\npinyin: \"Ya Sheng\"\npalladius: \"Я Шэн\"\nru: \"Второй Святой\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 58\ntags: [\"конфуцианство\", \"святые\", \"храм-культуры\", \"мэнцзы\"]\nscan_hints:\n  - \"`亚圣` встречается редко (единицы вхождений): 58, 147, 149 и поздние главы. В 58 это «один из южных святых конфуцианства», оставивший в городке знак-оберег.\"\n  - \"Не путать с `压胜` (Яшэн, оберег) — пиньинь совпадает, карточка концепта другая.\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.second-sage",
+    "type": "character",
+    "zh": "亚圣",
+    "gender": "male",
+    "first_chapter": 58,
+    "tags": [
+      "конфуцианство",
+      "святые",
+      "храм-культуры",
+      "мэнцзы"
+    ],
+    "scan_hints": [
+      "`亚圣` встречается редко (единицы вхождений): 58, 147, 149 и поздние главы. В 58 это «один из южных святых конфуцианства», оставивший в городке знак-оберег.",
+      "Не путать с `压胜` (Яшэн, оберег) — пиньинь совпадает, карточка концепта другая."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.golden-armor-continent",
+  "source_path": "wiki/locations/golden-armor-continent.md",
+  "imported_source_sha256": "26f980325bfbd3ab21d7b3fdf7c7080777ffb62f461cdd526c0d9e39c01af663",
+  "frontmatter_raw": "---\nid: loc.golden-armor-continent\ntype: location\nzh: 金甲洲\nzh_aliases: []\npinyin: Jinjia Zhou\npalladius: Цзиньцзя чжоу\nru: Материк Золотых Доспехов\nru_aliases: [\"Цзиньцзя\"]\nfirst_chapter: 195\ntags: [\"материк\", \"война\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.golden-armor-continent",
+    "type": "location",
+    "zh": "金甲洲",
+    "first_chapter": 195,
+    "tags": [
+      "материк",
+      "война"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

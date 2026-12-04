@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.li-hun",
+  "source_path": "wiki/characters/li-hun.md",
+  "imported_source_sha256": "3cc54612d1824bdd3d196e23b3183e5a35c57f2d9fe8fa0f79fd6069354806d7",
+  "frontmatter_raw": "---\nid: char.li-hun\ntype: character\nzh: 李虹\nzh_aliases: []\npinyin: Li Hong\npalladius: Ли Хун\nru: Ли Хун\nru_aliases: []\ngender: male\nfirst_chapter: 127\ntags: [\"фортуна-стрит\", \"род-ли\", \"глава-рода\", \"расчёт\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.li-hun",
+    "type": "character",
+    "zh": "李虹",
+    "gender": "male",
+    "first_chapter": 127,
+    "tags": [
+      "фортуна-стрит",
+      "род-ли",
+      "глава-рода",
+      "расчёт"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

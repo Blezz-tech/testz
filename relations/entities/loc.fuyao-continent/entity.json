@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.fuyao-continent",
+  "source_path": "wiki/locations/fuyao-continent.md",
+  "imported_source_sha256": "433a9e0a81d7ebaa8a7c62d470b3252d42bb1a95032325c28e72e5d4ac878c11",
+  "frontmatter_raw": "---\nid: loc.fuyao-continent\ntype: location\nzh: 扶摇洲\nzh_aliases: []\npinyin: Fuyao Zhou\npalladius: Фуяо чжоу\nru: Фуяо\nru_aliases: [\"материк Фуяо\"]\nfirst_chapter: 259\ntags: [\"материк\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.fuyao-continent",
+    "type": "location",
+    "zh": "扶摇洲",
+    "first_chapter": 259,
+    "tags": [
+      "материк"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

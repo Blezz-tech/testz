@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.northern-juilu-continent",
+  "source_path": "wiki/locations/northern-juilu-continent.md",
+  "imported_source_sha256": "5c0d5683472a37096381870c74a9d6a4b95f501c4ad2d27f49b8357fbe6f5fcd",
+  "frontmatter_raw": "---\nid: loc.northern-juilu-continent\ntype: location\nzh: 北俱芦洲\nzh_aliases: []\npinyin: Bei Julu Zhou\npalladius: Бэй Цзюйлу чжоу\nru: Северный Цзюйлу\nru_aliases: [\"Северный материк Цзюйлу\", \"Цзюйлу\"]\nfirst_chapter: 189\ntags: [\"материк\", \"север\", \"мечи\", \"суровость\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.northern-juilu-continent",
+    "type": "location",
+    "zh": "北俱芦洲",
+    "first_chapter": 189,
+    "tags": [
+      "материк",
+      "север",
+      "мечи",
+      "суровость"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

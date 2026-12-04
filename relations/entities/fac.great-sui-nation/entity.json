@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.great-sui-nation",
+  "source_path": "wiki/factions/great-sui-nation.md",
+  "imported_source_sha256": "66336035b74a9f9353fdbddb01523209eee269c18cd5043b62c9144fff95e362",
+  "frontmatter_raw": "---\nid: fac.great-sui-nation\ntype: faction\nzh: 大隋\nzh_aliases: [\"大隋王朝\"]\npinyin: Da Sui\npalladius: Да Суй\nru: Великая Суй\nru_aliases: [\"Суй\"]\nfirst_chapter: 132\ntags: [\"империя\", \"академия\", \"соперник-ли\"]\nsubtype: empire\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.great-sui-nation",
+    "type": "faction",
+    "zh": "大隋",
+    "first_chapter": 132,
+    "tags": [
+      "империя",
+      "академия",
+      "соперник-ли"
+    ],
+    "subtype": "empire"
+  },
+  "status": "imported_unreviewed"
+}

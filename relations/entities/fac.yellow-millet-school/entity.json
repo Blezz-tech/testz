@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.yellow-millet-school",
+  "source_path": "wiki/factions/yellow-millet-school.md",
+  "imported_source_sha256": "216c54cb0934ba1f7565838c90bbb6ca3f0b06d1e477c5ecfec18260c150cf1d",
+  "frontmatter_raw": "---\nid: \"fac.yellow-millet-school\"\ntype: \"faction\"\nzh: \"黄粱派\"\nzh_aliases: []\npinyin: \"Huangliang Pai\"\npalladius: \"Хуанлян пай\"\nru: \"Школа Хуанлян\"\nru_aliases: [\"Школа Жёлтого Проса\"]\nfirst_chapter: 926\ntags: [\"школа\", \"страна-Мэнлян\", \"поздняя-арка\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.yellow-millet-school",
+    "type": "faction",
+    "zh": "黄粱派",
+    "first_chapter": 926,
+    "tags": [
+      "школа",
+      "страна-Мэнлян",
+      "поздняя-арка"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.three-teachings",
+  "source_path": "wiki/cultivation/three-teachings.md",
+  "imported_source_sha256": "80d745b5102e84e1ceb732722abd1dfd2d5c886dea71becce55576938f2d499d",
+  "frontmatter_raw": "---\nid: cult.three-teachings\ntype: cultivation\nzh: 三教\nzh_aliases: [\"三教祖师\", \"三教圣人\"]\npinyin: Sanjiao\npalladius: Саньцзяо\nru: Три Учения (конфуцианство, даосизм, буддизм)\nru_aliases: [\"Три Учения\", \"патриархи Трёх Учений\"]\nbranch: system\nfirst_chapter: 11\ntags: [\"три-учения\", \"космология\", \"система-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.three-teachings",
+    "type": "cultivation",
+    "zh": "三教",
+    "branch": "system",
+    "first_chapter": 11,
+    "tags": [
+      "три-учения",
+      "космология",
+      "система-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.die-zhang",
+  "source_path": "wiki/characters/die-zhang.md",
+  "imported_source_sha256": "88ad2f09077f53b1b79aae0e7c25233ab573e03e4f1cd43873846c44d006abff",
+  "frontmatter_raw": "---\nid: char.die-zhang\ntype: character\nzh: 叠嶂\nzh_aliases: [\"叠嶂姑娘\"]\npinyin: Die Zhang\npalladius: Дэ Чжан\nru: Дэ Чжан\nru_aliases: []\ngender: female\nfirst_chapter: 487\ntags: [\"великая-стена\", \"молодой-гений\", \"подруга\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.die-zhang",
+    "type": "character",
+    "zh": "叠嶂",
+    "gender": "female",
+    "first_chapter": 487,
+    "tags": [
+      "великая-стена",
+      "молодой-гений",
+      "подруга"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

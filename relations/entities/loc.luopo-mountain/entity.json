@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.luopo-mountain",
+  "source_path": "wiki/locations/luopo-mountain.md",
+  "imported_source_sha256": "87b2a50220acc7a00a1c36a0b32c9cd877c7178cafd222c896f67f3f03453b02",
+  "frontmatter_raw": "---\nid: loc.luopo-mountain\ntype: location\nzh: 落魄山\nzh_aliases: [\"落落魄山\"]\npinyin: Luopo Shan\npalladius: Лопо шань\nru: Гора Лопо\nru_aliases: [\"гора Лопо\", \"Лопошань\"]\nfirst_chapter: 80\ntags: [\"гора\", \"дом-героя\", \"школа\", \"убежище\"]\nparent_location: loc.dragon-spring-prefecture\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.luopo-mountain",
+    "type": "location",
+    "zh": "落魄山",
+    "first_chapter": 80,
+    "tags": [
+      "гора",
+      "дом-героя",
+      "школа",
+      "убежище"
+    ],
+    "parent_location": "loc.dragon-spring-prefecture"
+  },
+  "status": "imported_unreviewed"
+}

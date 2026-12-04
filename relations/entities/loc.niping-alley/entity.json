@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.niping-alley",
+  "source_path": "wiki/locations/niping-alley.md",
+  "imported_source_sha256": "c8da9b7e8e6dc55deb959afb19dec87df0e8fc7e7dbaf04ec71a6ebf620f043b",
+  "frontmatter_raw": "---\nid: loc.niping-alley\ntype: location\nzh: 泥瓶巷\nzh_aliases: []\npinyin: Niping Xiang\npalladius: Нипинсян\nru: Переулок Глиняных Кувшинов\nru_aliases: []\nparent_location: loc.lizhu-grotto-heaven\nfirst_chapter: 1\ntags: [\"переулок\", \"дом-героя\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "parent_location": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.niping-alley",
+    "type": "location",
+    "zh": "泥瓶巷",
+    "parent_location": "loc.lizhu-grotto-heaven",
+    "first_chapter": 1,
+    "tags": [
+      "переулок",
+      "дом-героя"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

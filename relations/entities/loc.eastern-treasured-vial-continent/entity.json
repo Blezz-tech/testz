@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.eastern-treasured-vial-continent",
+  "source_path": "wiki/locations/eastern-treasured-vial-continent.md",
+  "imported_source_sha256": "986cff61017defa8a30a9e8f35fb9386cbaefdf5dda38a62375aa8762893d701",
+  "frontmatter_raw": "---\nid: loc.eastern-treasured-vial-continent\ntype: location\nzh: 东宝瓶洲\nzh_aliases: [\"宝瓶洲\"]\npinyin: Dong Baoping Zhou\npalladius: Дун Баопин чжоу\nru: Восточный материк Драгоценного Сосуда\nru_aliases: [\"Восточный материк\", \"материк Драгоценного Сосуда\"]\nfirst_chapter: 13\ntags: [\"материк\", \"родина-героя\", \"великая-ли\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.eastern-treasured-vial-continent",
+    "type": "location",
+    "zh": "东宝瓶洲",
+    "first_chapter": 13,
+    "tags": [
+      "материк",
+      "родина-героя",
+      "великая-ли"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

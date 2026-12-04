@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.parasol-leaf-continent",
+  "source_path": "wiki/locations/parasol-leaf-continent.md",
+  "imported_source_sha256": "9f385b894101cfd0b50b66799f3a00d3a501f25c5ef8a29afe68097b8a428b97",
+  "frontmatter_raw": "---\nid: loc.parasol-leaf-continent\ntype: location\nzh: 桐叶洲\nzh_aliases: []\npinyin: Tongye Zhou\npalladius: Тунъе чжоу\nru: Материк Тунгового Листа\nru_aliases: [\"Тунговый материк\"]\nfirst_chapter: 261\ntags: [\"материк\", \"юг\", \"секты\", \"благословенные-земли\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.parasol-leaf-continent",
+    "type": "location",
+    "zh": "桐叶洲",
+    "first_chapter": 261,
+    "tags": [
+      "материк",
+      "юг",
+      "секты",
+      "благословенные-земли"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

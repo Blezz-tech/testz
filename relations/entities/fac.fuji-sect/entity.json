@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.fuji-sect",
+  "source_path": "wiki/factions/fuji-sect.md",
+  "imported_source_sha256": "5936c998269abe199211afc34fd237466d98403fce4b54661505dedd60b5410c",
+  "frontmatter_raw": "---\nid: \"fac.fuji-sect\"\ntype: \"faction\"\nzh: \"扶乩宗\"\nzh_aliases: []\npinyin: \"Fuji Zong\"\npalladius: \"Фуцзи цзун\"\nru: \"Секта Фуцзи\"\nru_aliases: [\"Секта гадательных дощечек\"]\nfirst_chapter: 282\ntags: [\"секта\", \"Тунговый-Лист\", \"扶乩\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.fuji-sect",
+    "type": "faction",
+    "zh": "扶乩宗",
+    "first_chapter": 282,
+    "tags": [
+      "секта",
+      "Тунговый-Лист",
+      "扶乩"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

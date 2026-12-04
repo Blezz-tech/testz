@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.song-he",
+  "source_path": "wiki/characters/song-he.md",
+  "imported_source_sha256": "0a737cd0390cbadecca1fb8b92e80f5e6fc1364cf04bce44dce9a7bc25a4f058",
+  "frontmatter_raw": "---\nid: char.song-he\ntype: character\nzh: 宋和\nzh_aliases: [\"大骊太子\"]\npinyin: Song He\npalladius: Сун Хэ\nru: Сун Хэ\nru_aliases: [\"наследный принц\", \"Хэ-эр\"]\ngender: male\nfirst_chapter: 117\ntags: [\"великая-ли\", \"политика\", \"учтивость\", \"наследник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.song-he",
+    "type": "character",
+    "zh": "宋和",
+    "gender": "male",
+    "first_chapter": 117,
+    "tags": [
+      "великая-ли",
+      "политика",
+      "учтивость",
+      "наследник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.mountains-near-town",
+  "source_path": "wiki/locations/mountains-near-town.md",
+  "imported_source_sha256": "9e54311f59fa5d1d4ab038af365908f8828f9346b36fb8aa0dd4faf87a521eab",
+  "frontmatter_raw": "---\nid: loc.mountains-near-town\ntype: location\nzh: 小镇附近的山\nzh_aliases: [\"群山\", \"棋墩山\", \"云遮山\", \"龙头山\", \"神仙坟\"]\npinyin: Xiaozhen fujin de shan\npalladius: Сяочжэнь фуцзинь дэ шань\nru: Горы близ городка\nru_aliases: [\"горы вокруг городка\"]\nfirst_chapter: 43\ntags: [\"горы\", \"божества\", \"печати\", \"покупка-гор\"]\nparent_location: loc.dragon-spring-prefecture\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.mountains-near-town",
+    "type": "location",
+    "zh": "小镇附近的山",
+    "first_chapter": 43,
+    "tags": [
+      "горы",
+      "божества",
+      "печати",
+      "покупка-гор"
+    ],
+    "parent_location": "loc.dragon-spring-prefecture"
+  },
+  "status": "imported_unreviewed"
+}

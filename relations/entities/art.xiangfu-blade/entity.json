@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "art.xiangfu-blade",
+  "source_path": "wiki/artifacts/xiangfu-blade.md",
+  "imported_source_sha256": "5772c03e6752888ed0b5c744018cde567ce0f109fddd53b3d719275951f6aef1",
+  "frontmatter_raw": "---\nid: art.xiangfu-blade\ntype: artifact\nzh: 祥符\nzh_aliases: [\"狭刀\", \"白色刀鞘\"]\npinyin: Xiangfu\npalladius: Сянфу\nru: Тесак «Благой знак»\nru_aliases: [\"«Благой знак»\", \"Сянфу\", \"узкий тесак\"]\nfirst_chapter: 104\ntags: [\"тесак\", \"меч\", \"сокровище\", \"ли-баопин\", \"бамбуковый-ларец\"]\nsubtype: sword\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "art.xiangfu-blade",
+    "type": "artifact",
+    "zh": "祥符",
+    "first_chapter": 104,
+    "tags": [
+      "тесак",
+      "меч",
+      "сокровище",
+      "ли-баопин",
+      "бамбуковый-ларец"
+    ],
+    "subtype": "sword"
+  },
+  "status": "imported_unreviewed"
+}

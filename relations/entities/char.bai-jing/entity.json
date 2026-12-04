@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.bai-jing",
+  "source_path": "wiki/characters/bai-jing.md",
+  "imported_source_sha256": "a3de7f239398ad842a2940e825a9ad4c8a39f4b0902472819324414015cecfb6",
+  "frontmatter_raw": "---\nid: char.bai-jing\ntype: character\nzh: 白鲸\nzh_aliases: []\npinyin: Bai Jing\npalladius: Бай Цзин\nru: Бай Цзин\nru_aliases: [\"Белый кит\", \"мечник в белом\"]\ngender: male\nfirst_chapter: 120\ntags: [мечник, вольный-практик, река, смерть]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.bai-jing",
+    "type": "character",
+    "zh": "白鲸",
+    "gender": "male",
+    "first_chapter": 120,
+    "tags": "[мечник, вольный-практик, река, смерть]",
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

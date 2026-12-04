@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.great-li-empire",
+  "source_path": "wiki/factions/great-li-empire.md",
+  "imported_source_sha256": "de0da41f1875d18927023f97a8c56b6752cd8b823daa9937721fff6e494e85d6",
+  "frontmatter_raw": "---\nid: fac.great-li-empire\ntype: faction\nzh: 大骊王朝\nzh_aliases: [\"大骊\"]\npinyin: Da Li Wangchao\npalladius: Да Ли ванчао\nru: Великая Ли\nru_aliases: [\"империя Великая Ли\", \"Ли\"]\nfirst_chapter: 13\ntags: [\"империя\", \"главная-сила\", \"военные\", \"экспансия\"]\nsubtype: empire\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.great-li-empire",
+    "type": "faction",
+    "zh": "大骊王朝",
+    "first_chapter": 13,
+    "tags": [
+      "империя",
+      "главная-сила",
+      "военные",
+      "экспансия"
+    ],
+    "subtype": "empire"
+  },
+  "status": "imported_unreviewed"
+}

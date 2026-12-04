@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.southern-garden-nation",
+  "source_path": "wiki/factions/southern-garden-nation.md",
+  "imported_source_sha256": "70126fe4f112494a8a6add00bafc7a10b9ea21e9bb2ef9659356ea606a166a60",
+  "frontmatter_raw": "---\nid: fac.southern-garden-nation\ntype: faction\nzh: 南苑国\nzh_aliases: []\npinyin: Nanyuan Guo\npalladius: Наньюань го\nru: Царство Наньюань\nru_aliases: [\"Южные Сады\"]\nfirst_chapter: 305\ntags: [\"держава\", \"благословенная-земля\", \"копьё\"]\nsubtype: nation\nparent_faction: fac.lotus-root-blessed-land\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10,
+    "parent_faction": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.southern-garden-nation",
+    "type": "faction",
+    "zh": "南苑国",
+    "first_chapter": 305,
+    "tags": [
+      "держава",
+      "благословенная-земля",
+      "копьё"
+    ],
+    "subtype": "nation",
+    "parent_faction": "fac.lotus-root-blessed-land"
+  },
+  "status": "imported_unreviewed"
+}

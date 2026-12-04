@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.ten-great-grotto-heavens",
+  "source_path": "wiki/locations/ten-great-grotto-heavens.md",
+  "imported_source_sha256": "6392f60afa599502db1fe18310110bbdc8a451852029daa892f3a59c23323fce",
+  "frontmatter_raw": "---\nid: loc.ten-great-grotto-heavens\ntype: location\nzh: 十大洞天\nzh_aliases: [\"大洞天\"]\npinyin: Shi da dongtian\npalladius: Ши да дунтянь\nru: Десять больших грот-небес\nru_aliases: [\"большие грот-небеса\", \"десять больших миров\"]\nfirst_chapter: 70\ntags: [\"космология\", \"большие-миры\", \"три-учения\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.ten-great-grotto-heavens",
+    "type": "location",
+    "zh": "十大洞天",
+    "first_chapter": 70,
+    "tags": [
+      "космология",
+      "большие-миры",
+      "три-учения"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

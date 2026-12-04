@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zhu-he",
+  "source_path": "wiki/characters/zhu-he.md",
+  "imported_source_sha256": "40e704b5ccbe10dc040eb07c63a7eb6f6cdfdb553f45bf33eac37a6596e2eec4",
+  "frontmatter_raw": "---\nid: char.zhu-he\ntype: character\nzh: 朱河\nzh_aliases: [\"朱师傅\"]\npinyin: Zhu He\npalladius: Чжу Хэ\nru: Чжу Хэ\nru_aliases: []\ngender: male\nfirst_chapter: 87\ntags: [\"фортуна-стрит\", \"слуга\", \"учитель\", \"доброта\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zhu-he",
+    "type": "character",
+    "zh": "朱河",
+    "gender": "male",
+    "first_chapter": 87,
+    "tags": [
+      "фортуна-стрит",
+      "слуга",
+      "учитель",
+      "доброта"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

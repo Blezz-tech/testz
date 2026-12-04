@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.dou-warrior-rouge",
+  "source_path": "wiki/characters/dou-warrior-rouge.md",
+  "imported_source_sha256": "741166ab9842e148afcc70798dd451c70713ebf7ecda2e42b3a1380a87a2ba51",
+  "frontmatter_raw": "---\nid: char.dou-warrior-rouge\ntype: character\nzh: 窦姓武人\nzh_aliases: []\npinyin: Dou Xing Wuren\npalladius: Воин Доу\nru: Воин Доу из префектуры Румян\nru_aliases: [\"саблист Доу\", \"воин Доу\"]\ngender: male\nfirst_chapter: 232\ntags: [\"воин\", \"сабля\", \"префектура-румян\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.dou-warrior-rouge",
+    "type": "character",
+    "zh": "窦姓武人",
+    "gender": "male",
+    "first_chapter": 232,
+    "tags": [
+      "воин",
+      "сабля",
+      "префектура-румян"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

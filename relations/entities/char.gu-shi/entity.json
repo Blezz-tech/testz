@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.gu-shi",
+  "source_path": "wiki/characters/gu-shi.md",
+  "imported_source_sha256": "63a4721e227214d8f251f15590ca9f9ffc21cc1bed944165da5bd8b9f2237d88",
+  "frontmatter_raw": "---\nid: char.gu-shi\ntype: character\nzh: 顾氏\nzh_aliases: [\"顾璨的母亲\", \"顾璨他娘\"]\npinyin: Gu shi\npalladius: Гу ши\nru: Госпожа Гу\nru_aliases: [\"мать Гу Цаня\"]\ngender: female\nfirst_chapter: 17\ntags: [\"личжу\", \"матери\", \"озеро-бамбуковых-свитков\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.gu-shi",
+    "type": "character",
+    "zh": "顾氏",
+    "gender": "female",
+    "first_chapter": 17,
+    "tags": [
+      "личжу",
+      "матери",
+      "озеро-бамбуковых-свитков"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "concept.mean-households",
+  "source_path": "wiki/concepts/mean-households.md",
+  "imported_source_sha256": "102d4497bbbbea395a6f784c5a28a97cdaaa6f21b13264ccaf26f0376a9e7d16",
+  "frontmatter_raw": "---\nid: concept.mean-households\ntype: concept\nzh: 贱户\nzh_aliases: [\"贱籍\", \"贱户\", \"诰命\", \"诰命夫人\", \"无根浮萍\"]\npinyin: Jianhu\npalladius: Цзянь ху\nru: «Подлые дворы» и звание гаомин\nru_aliases: [\"подлый список\", \"подлые дворы\", \"гаомин\"]\nfirst_chapter: 105\ntags: [\"сословия\", \"великая-ли\", \"подлые-дворы\", \"гаомин\", \"лодочные-девы\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "concept.mean-households",
+    "type": "concept",
+    "zh": "贱户",
+    "first_chapter": 105,
+    "tags": [
+      "сословия",
+      "великая-ли",
+      "подлые-дворы",
+      "гаомин",
+      "лодочные-девы"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

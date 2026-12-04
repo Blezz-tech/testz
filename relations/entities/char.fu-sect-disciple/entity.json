@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.fu-sect-disciple",
+  "source_path": "wiki/characters/fu-sect-disciple.md",
+  "imported_source_sha256": "c087a8a1a55f145360102a51308a5e0fc21751c884940547ebbebb162cee67b9",
+  "frontmatter_raw": "---\nid: char.fu-sect-disciple\ntype: character\nzh: 傅师叔\nzh_aliases: [\"傅姓少女\"]\npinyin: Fu Shishu\npalladius: Тётя-наставница Фу\nru: Тётя-наставница Фу\nru_aliases: [\"девушка Фу\"]\ngender: female\nfirst_chapter: 219\ntags: [\"мечница\", \"секта-божественного-эдикта\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.fu-sect-disciple",
+    "type": "character",
+    "zh": "傅师叔",
+    "gender": "female",
+    "first_chapter": 219,
+    "tags": [
+      "мечница",
+      "секта-божественного-эдикта"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

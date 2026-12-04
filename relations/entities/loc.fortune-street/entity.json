@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.fortune-street",
+  "source_path": "wiki/locations/fortune-street.md",
+  "imported_source_sha256": "10217edfd3d48c1759ee8dbb9428fc5bfd382fe085de0f34fa3fb468a3a0f82f",
+  "frontmatter_raw": "---\nid: loc.fortune-street\ntype: location\nzh: 福禄街\nzh_aliases: [\"福鹿街\"]\npinyin: Fulu Jie\npalladius: Фулу цзе\nru: Проспект Фортуны\nru_aliases: [\"улица Фортуны\", \"Фулуцзе\"]\nfirst_chapter: 5\ntags: [\"улица\", \"богатство\", \"четыре-рода\"]\nparent_location: loc.small-town\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.fortune-street",
+    "type": "location",
+    "zh": "福禄街",
+    "first_chapter": 5,
+    "tags": [
+      "улица",
+      "богатство",
+      "четыре-рода"
+    ],
+    "parent_location": "loc.small-town"
+  },
+  "status": "imported_unreviewed"
+}

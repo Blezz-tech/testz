@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.pima-sect",
+  "source_path": "wiki/factions/pima-sect.md",
+  "imported_source_sha256": "45c3a395e6c4597e8ebf1ab3a47b6ee376b2f1758f9c6476428891d63c3d681a",
+  "frontmatter_raw": "---\nid: \"fac.pima-sect\"\ntype: \"faction\"\nzh: \"披麻宗\"\nzh_aliases: []\npinyin: \"Pima Zong\"\npalladius: \"Пима цзун\"\nru: \"Секта Пима\"\nru_aliases: [\"Секта Траурного Полотна\"]\nfirst_chapter: 485\ntags: [\"секта\", \"Северный-Цзюйлу\", \"призраки\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.pima-sect",
+    "type": "faction",
+    "zh": "披麻宗",
+    "first_chapter": 485,
+    "tags": [
+      "секта",
+      "Северный-Цзюйлу",
+      "призраки"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.dong-hu",
+  "source_path": "wiki/characters/dong-hu.md",
+  "imported_source_sha256": "090bba0eb7b77354c43f4d00eef35b59ca9562bfc135256e4b4887010db846af",
+  "frontmatter_raw": "---\nid: char.dong-hu\ntype: character\nzh: 董湖\nzh_aliases: [\"董侍郎\", \"礼部右侍郎\"]\npinyin: Dǒng Hú\npalladius: Дун Ху\nru: Дун Ху\nru_aliases: [\"заместитель министра Дун\", \"господин Дун\"]\ngender: male\nfirst_chapter: 83\ntags: [\"大骊\", \"礼部\", \"侍郎\", \"чиновник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.dong-hu",
+    "type": "character",
+    "zh": "董湖",
+    "gender": "male",
+    "first_chapter": 83,
+    "tags": [
+      "大骊",
+      "礼部",
+      "侍郎",
+      "чиновник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.chen-mu",
+  "source_path": "wiki/characters/chen-mu.md",
+  "imported_source_sha256": "eafe8c3818082544112c7a5c922d756b30976ac6e75f0ea7b306b3f6fe849f81",
+  "frontmatter_raw": "---\nid: char.chen-mu\ntype: character\nzh: 陈淑\nzh_aliases: [\"陈平安他娘\"]\npinyin: Chen Shu\npalladius: Чэнь Шу\nru: Чэнь Шу\nru_aliases: [\"мать Пинъаня\", \"мать Чэнь Пинъаня\"]\ngender: female\nfirst_chapter: 1\ntags: [\"семья\", \"личжу\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.chen-mu",
+    "type": "character",
+    "zh": "陈淑",
+    "gender": "female",
+    "first_chapter": 1,
+    "tags": [
+      "семья",
+      "личжу"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.yin-god",
+  "source_path": "wiki/characters/yin-god.md",
+  "imported_source_sha256": "52ce0f2c564f91fd4eaa1845f9959b7b52e179621796885f7d1c7ae4162e0447",
+  "frontmatter_raw": "---\nid: char.yin-god\ntype: character\nzh: 阴神\nzh_aliases: [\"顾韬\", \"阴神顾韬\"]\npinyin: Yin shen / Gu Tao\npalladius: Инь шэнь / Гу Тао\nru: Иньский бог Гу Тао\nru_aliases: [\"Гу Тао\"]\ngender: male\nfirst_chapter: 56\ntags: [\"божество\", \"инь\", \"великая-ли\", \"личжу\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.yin-god",
+    "type": "character",
+    "zh": "阴神",
+    "gender": "male",
+    "first_chapter": 56,
+    "tags": [
+      "божество",
+      "инь",
+      "великая-ли",
+      "личжу"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

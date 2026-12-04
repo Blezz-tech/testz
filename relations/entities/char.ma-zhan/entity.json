@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.ma-zhan",
+  "source_path": "wiki/characters/ma-zhan.md",
+  "imported_source_sha256": "aba77c9ef346d7f393840c01a0f7ece35dee36724135faca0409472ff49aa894",
+  "frontmatter_raw": "---\nid: char.ma-zhan\ntype: character\nzh: 马瞻\nzh_aliases: [\"马老先生\"]\npinyin: Ma Zhan\npalladius: Ма Чжань\nru: Ма Чжань\nru_aliases: []\ngender: male\nfirst_chapter: 82\ntags: [\"академия\", \"учитель\", \"конфуцианство\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.ma-zhan",
+    "type": "character",
+    "zh": "马瞻",
+    "gender": "male",
+    "first_chapter": 82,
+    "tags": [
+      "академия",
+      "учитель",
+      "конфуцианство"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

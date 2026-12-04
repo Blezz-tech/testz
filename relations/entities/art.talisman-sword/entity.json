@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "art.talisman-sword",
+  "source_path": "wiki/artifacts/talisman-sword.md",
+  "imported_source_sha256": "46d9f9f9ee17bc54fef4a6b112cb2b3ef0d3c62ce4315e957c7cb3ff51ae9d9c",
+  "frontmatter_raw": "---\nid: art.talisman-sword\ntype: artifact\nzh: 符箓\nzh_aliases: [\"京城符剑\", \"符箓剑\"]\npinyin: Fulü\npalladius: Фулу\nru: Меч «Талисман»\nru_aliases: [\"«Талисман»\", \"столичный меч-талисман\"]\nfirst_chapter: 117\ntags: [\"меч\", \"великая-ли\", \"сокровище\", \"ян-хуа\", \"прочность\"]\nsubtype: sword\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "art.talisman-sword",
+    "type": "artifact",
+    "zh": "符箓",
+    "first_chapter": 117,
+    "tags": [
+      "меч",
+      "великая-ли",
+      "сокровище",
+      "ян-хуа",
+      "прочность"
+    ],
+    "subtype": "sword"
+  },
+  "status": "imported_unreviewed"
+}

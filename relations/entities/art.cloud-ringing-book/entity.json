@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "art.cloud-ringing-book",
+  "source_path": "wiki/artifacts/cloud-ringing-book.md",
+  "imported_source_sha256": "af3c9c058ed86d5b87e4c67e26c7827a03e54cdb58aa30219dbe144d74a118a7",
+  "frontmatter_raw": "---\nid: art.cloud-ringing-book\ntype: artifact\nzh: 云上琅琅书\nzh_aliases: [\"道家古籍\", \"泛黄古籍\"]\npinyin: Yunshang Langlang Shu\npalladius: Юньшан ланлан шу\nru: «Книга звона над облаками»\nru_aliases: [\"«Книга звона над облаками»\", \"даосская книга\"]\nfirst_chapter: 104\ntags: [\"книга\", \"даосизм\", \"лин-шоуи\", \"сокровище\", \"бамбуковый-ларец\"]\nsubtype: book\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "art.cloud-ringing-book",
+    "type": "artifact",
+    "zh": "云上琅琅书",
+    "first_chapter": 104,
+    "tags": [
+      "книга",
+      "даосизм",
+      "лин-шоуи",
+      "сокровище",
+      "бамбуковый-ларец"
+    ],
+    "subtype": "book"
+  },
+  "status": "imported_unreviewed"
+}

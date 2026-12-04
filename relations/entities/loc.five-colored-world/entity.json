@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.five-colored-world",
+  "source_path": "wiki/locations/five-colored-world.md",
+  "imported_source_sha256": "3a99445418299afec36277b6393119be4d5e839949a54b4ec37d0389a55acac0",
+  "frontmatter_raw": "---\nid: loc.five-colored-world\ntype: location\nzh: 五彩天下\nzh_aliases: []\npinyin: Wucai Tianxia\npalladius: Уцай тянься\nru: Пятицветная Поднебесная\nru_aliases: [\"Новый мир\"]\nfirst_chapter: 787\ntags: [\"мир\", \"новый\", \"космология\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.five-colored-world",
+    "type": "location",
+    "zh": "五彩天下",
+    "first_chapter": 787,
+    "tags": [
+      "мир",
+      "новый",
+      "космология"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

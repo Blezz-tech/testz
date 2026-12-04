@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.lady-chu",
+  "source_path": "wiki/characters/lady-chu.md",
+  "imported_source_sha256": "c968b4ebc98ab0ac455fcf7356402173dcd55ed106436910891a710e07d838eb",
+  "frontmatter_raw": "---\nid: char.lady-chu\ntype: character\nzh: 楚夫人\nzh_aliases: [\"嫁衣女鬼\"]\npinyin: Lady Chu\npalladius: Чу фужэнь\nru: Госпожа Чу\nru_aliases: [\"женщина в свадебном платье\"]\ngender: female\nfirst_chapter: 124\ntags: [\"призрак\", \"красный-фонарь\", \"гордость\", \"богиня\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.lady-chu",
+    "type": "character",
+    "zh": "楚夫人",
+    "gender": "female",
+    "first_chapter": 124,
+    "tags": [
+      "призрак",
+      "красный-фонарь",
+      "гордость",
+      "богиня"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

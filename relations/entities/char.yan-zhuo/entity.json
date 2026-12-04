@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.yan-zhuo",
+  "source_path": "wiki/characters/yan-zhuo.md",
+  "imported_source_sha256": "68b37d126b13b15a1651a4611fbf7425cd930fd2cab9f6ca2f15da811a77c71c",
+  "frontmatter_raw": "---\nid: char.yan-zhuo\ntype: character\nzh: 晏琢\nzh_aliases: [\"晏胖子\"]\npinyin: Yan Zhuo\npalladius: Янь Чжо\nru: Янь Чжо\nru_aliases: []\ngender: male\nfirst_chapter: 575\ntags: [\"великая-стена\", \"молодой-гений\", \"толстяк\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.yan-zhuo",
+    "type": "character",
+    "zh": "晏琢",
+    "gender": "male",
+    "first_chapter": 575,
+    "tags": [
+      "великая-стена",
+      "молодой-гений",
+      "толстяк"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

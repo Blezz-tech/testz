@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.fulong-temple",
+  "source_path": "wiki/factions/fulong-temple.md",
+  "imported_source_sha256": "c1a72dcea55208a5b69c8936c97fe8a87d5a1e18e1a27ecb3a565cd86f13080f",
+  "frontmatter_raw": "---\nid: fac.fulong-temple\ntype: faction\nsubtype: sect\nzh: 伏龙观\nzh_aliases: []\npinyin: Fulong Guan\npalladius: Фулун гуань\nru: Храм Усмиряющего Дракона\nru_aliases: [\"Фулун\"]\nfirst_chapter: 142\ntags: [\"секта\", \"даосизм\", \"жёлтый-двор\", \"меченосцы\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "subtype": 2,
+    "zh": 3,
+    "zh_aliases": 4,
+    "pinyin": 5,
+    "palladius": 6,
+    "ru": 7,
+    "ru_aliases": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.fulong-temple",
+    "type": "faction",
+    "subtype": "sect",
+    "zh": "伏龙观",
+    "first_chapter": 142,
+    "tags": [
+      "секта",
+      "даосизм",
+      "жёлтый-двор",
+      "меченосцы"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

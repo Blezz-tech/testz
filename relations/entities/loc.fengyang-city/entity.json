@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.fengyang-city",
+  "source_path": "wiki/locations/fengyang-city.md",
+  "imported_source_sha256": "e447559f2b742a0226948ecb90cdbb23223367dff7227ff390b9baecfe841c51",
+  "frontmatter_raw": "---\nid: loc.fengyang-city\ntype: location\nzh: 丰阳\nzh_aliases: [\"丰阳城\"]\npinyin: Fengyang\npalladius: Фэнъян\nru: Фэнъян\nru_aliases: []\nfirst_chapter: 176\ntags: [\"город\", \"столица\", \"южный ручей\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.fengyang-city",
+    "type": "location",
+    "zh": "丰阳",
+    "first_chapter": 176,
+    "tags": [
+      "город",
+      "столица",
+      "южный ручей"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

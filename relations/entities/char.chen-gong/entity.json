@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.chen-gong",
+  "source_path": "wiki/characters/chen-gong.md",
+  "imported_source_sha256": "6da73379e831269a97fa594a3ba964237cb7240b7c518ad95bacbc79e648be0c",
+  "frontmatter_raw": "---\nid: char.chen-gong\ntype: character\nzh: 陈全\nzh_aliases: [\"陈平安的父亲\", \"陈父\"]\npinyin: Chen Quan\npalladius: Чэнь Цюань\nru: Чэнь Цюань\nru_aliases: [\"отец Пинъаня\", \"отец Чэнь Пинъаня\"]\ngender: male\nfirst_chapter: 1\ntags: [\"семья\", \"гончар\", \"личжу\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.chen-gong",
+    "type": "character",
+    "zh": "陈全",
+    "gender": "male",
+    "first_chapter": 1,
+    "tags": [
+      "семья",
+      "гончар",
+      "личжу"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

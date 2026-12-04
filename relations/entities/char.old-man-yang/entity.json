@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.old-man-yang",
+  "source_path": "wiki/characters/old-man-yang.md",
+  "imported_source_sha256": "06d27ce4a462c8f8ee989302183a336b607e42251affdb021363ad8fccd4560d",
+  "frontmatter_raw": "---\nid: char.old-man-yang\ntype: character\nzh: 杨老头\nzh_aliases: [\"杨掌柜\", \"药铺杨老头\"]\npinyin: Yang Laotou\npalladius: Ян лаотоу\nru: Старик Ян\nru_aliases: [\"старик Ян\", \"хозяин аптеки Ян\"]\ngender: male\nfirst_chapter: 50\ntags: [\"личжу\", \"аптека\", \"древний\", \"натальный-фарфор\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.old-man-yang",
+    "type": "character",
+    "zh": "杨老头",
+    "gender": "male",
+    "first_chapter": 50,
+    "tags": [
+      "личжу",
+      "аптека",
+      "древний",
+      "натальный-фарфор"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

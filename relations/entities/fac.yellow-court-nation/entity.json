@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.yellow-court-nation",
+  "source_path": "wiki/factions/yellow-court-nation.md",
+  "imported_source_sha256": "442d059ebedb7c21446c79634634e06e644904cab8547806205dd170fddb84ff",
+  "frontmatter_raw": "---\nid: fac.yellow-court-nation\ntype: faction\nzh: 黄庭国\nzh_aliases: []\npinyin: Huangting Guo\npalladius: Хуантин го\nru: Жёлтый Двор\nru_aliases: [\"Хуантин\"]\nfirst_chapter: 133\ntags: [\"держава\", \"вассал\", \"даосизм\"]\nsubtype: nation\nparent_faction: fac.great-sui-nation\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10,
+    "parent_faction": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.yellow-court-nation",
+    "type": "faction",
+    "zh": "黄庭国",
+    "first_chapter": 133,
+    "tags": [
+      "держава",
+      "вассал",
+      "даосизм"
+    ],
+    "subtype": "nation",
+    "parent_faction": "fac.great-sui-nation"
+  },
+  "status": "imported_unreviewed"
+}

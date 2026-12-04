@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.mirage-city",
+  "source_path": "wiki/locations/mirage-city.md",
+  "imported_source_sha256": "261087b9fa0b6ea78876c49a0f05c2045851e4ef492eaf044bbc99626896075e",
+  "frontmatter_raw": "---\nid: loc.mirage-city\ntype: location\nzh: 蜃景城\nzh_aliases: []\npinyin: Shenjing Cheng\npalladius: Шэнь цзин чэн\nru: Город Миражей\nru_aliases: [\"Шэньцзинчэн\"]\nfirst_chapter: 336\ntags: [\"город\", \"столица\", \"великая-цюань\"]\nparent_location: loc.parasol-leaf-continent\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.mirage-city",
+    "type": "location",
+    "zh": "蜃景城",
+    "first_chapter": 336,
+    "tags": [
+      "город",
+      "столица",
+      "великая-цюань"
+    ],
+    "parent_location": "loc.parasol-leaf-continent"
+  },
+  "status": "imported_unreviewed"
+}

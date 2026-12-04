@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.scorpion-lady",
+  "source_path": "wiki/characters/scorpion-lady.md",
+  "imported_source_sha256": "b15c9233022febdf7c7f0b8605bb4b42dc80b938cf6cf165c8ee6ea82fd674cc",
+  "frontmatter_raw": "---\nid: char.scorpion-lady\ntype: character\nzh: 蛇蝎夫人\nzh_aliases: []\npinyin: Shexie Furen\npalladius: Госпожа Скорпион\nru: Госпожа Скорпион\nru_aliases: []\ngender: female\nfirst_chapter: 222\ntags: [\"яды\", \"практик-ци\", \"царство-гуюй\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.scorpion-lady",
+    "type": "character",
+    "zh": "蛇蝎夫人",
+    "gender": "female",
+    "first_chapter": 222,
+    "tags": [
+      "яды",
+      "практик-ци",
+      "царство-гуюй"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

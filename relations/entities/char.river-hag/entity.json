@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.river-hag",
+  "source_path": "wiki/characters/river-hag.md",
+  "imported_source_sha256": "ff75cf7d1d5a4fb631652e93fb0112589c870899cad113524ffc06a8946b4527",
+  "frontmatter_raw": "---\nid: char.river-hag\ntype: character\nzh: 河婆\nzh_aliases: [\"河神\"]\npinyin: Hepo\npalladius: Хэпо\nru: речная хозяйка\nru_aliases: [\"речная старуха\", \"речная хозяйка\"]\ngender: female\nfirst_chapter: 63\ntags: [\"личжу\", \"ручей\", \"речные божества\", \"инь-дух\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.river-hag",
+    "type": "character",
+    "zh": "河婆",
+    "gender": "female",
+    "first_chapter": 63,
+    "tags": [
+      "личжу",
+      "ручей",
+      "речные божества",
+      "инь-дух"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

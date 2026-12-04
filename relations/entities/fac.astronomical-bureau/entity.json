@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.astronomical-bureau",
+  "source_path": "wiki/factions/astronomical-bureau.md",
+  "imported_source_sha256": "b0bb080bef21c72f2b0d696ef606bb23dd61d7bf2f34ae4628160fd5832f6c4f",
+  "frontmatter_raw": "---\nid: fac.astronomical-bureau\ntype: faction\nzh: 钦天监\nzh_aliases: [\"钦天监衙门\"]\npinyin: Qintianjian\npalladius: Циньтяньцзянь\nru: Палата астрономии\nru_aliases: [\"Палата астрономических наблюдений\", \"Циньтяньцзянь\"]\nfirst_chapter: 118\ntags: [\"великая-ли\", \"ведомство\", \"фэншуй\", \"геомантия\", \"обряды\"]\nsubtype: agency\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.astronomical-bureau",
+    "type": "faction",
+    "zh": "钦天监",
+    "first_chapter": 118,
+    "tags": [
+      "великая-ли",
+      "ведомство",
+      "фэншуй",
+      "геомантия",
+      "обряды"
+    ],
+    "subtype": "agency"
+  },
+  "status": "imported_unreviewed"
+}

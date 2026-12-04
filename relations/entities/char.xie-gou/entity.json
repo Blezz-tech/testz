@@ -1,0 +1,41 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.xie-gou",
+  "source_path": "wiki/characters/xie-gou.md",
+  "imported_source_sha256": "460a881e4d84bf0263b9ad6dffadd11628df08bebe0ff7892bc8eda4d68e0482",
+  "frontmatter_raw": "---\nid: \"char.xie-gou\"\ntype: \"character\"\nzh: \"谢狗\"\nzh_aliases: [\"白景\", \"朝晕\", \"耀灵\"]\nunindexed_zh_aliases: [\"外景\"]\npinyin: \"Xie Gou\"\npalladius: \"Се Гоу\"\nru: \"Се Гоу\"\nru_aliases: [\"Бай Цзин\"]\ngender: \"female\"\nfirst_chapter: 928\ntags: [\"мечница\", \"древние демоны\", \"прозвища\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "unindexed_zh_aliases": 4,
+    "pinyin": 5,
+    "palladius": 6,
+    "ru": 7,
+    "ru_aliases": 8,
+    "gender": 9,
+    "first_chapter": 10,
+    "tags": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.xie-gou",
+    "type": "character",
+    "zh": "谢狗",
+    "unindexed_zh_aliases": [
+      "外景"
+    ],
+    "gender": "female",
+    "first_chapter": 928,
+    "tags": [
+      "мечница",
+      "древние демоны",
+      "прозвища"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

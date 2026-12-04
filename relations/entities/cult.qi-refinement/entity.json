@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.qi-refinement",
+  "source_path": "wiki/cultivation/qi-refinement.md",
+  "imported_source_sha256": "870e717fd6960bf15a8fdb8d6d0e8749dc5640078190d60535c5d26cc82eb492",
+  "frontmatter_raw": "---\nid: cult.qi-refinement\ntype: cultivation\nzh: 练气士\nzh_aliases: [\"山上神仙\", \"谱牒仙师\", \"山泽野修\", \"地仙\", \"窍穴\"]\npinyin: Lianqishi\npalladius: Ляньциши\nru: Путь культиваторов ци\nru_aliases: [\"культиватор ци\", \"практик ци\", \"горный бессмертный\"]\nbranch: qi_refiner\nfirst_chapter: 10\ntags: [\"культивация\", \"система-мира\", \"дао\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.qi-refinement",
+    "type": "cultivation",
+    "zh": "练气士",
+    "branch": "qi_refiner",
+    "first_chapter": 10,
+    "tags": [
+      "культивация",
+      "система-мира",
+      "дао"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

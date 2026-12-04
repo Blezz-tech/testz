@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.southern-posha-continent",
+  "source_path": "wiki/locations/southern-posha-continent.md",
+  "imported_source_sha256": "ef0d317d5b5b64e3504f537f33c3999b4790e35fc82ed392da5d0ee304a50ca6",
+  "frontmatter_raw": "---\nid: loc.southern-posha-continent\ntype: location\nzh: 南婆娑洲\nzh_aliases: []\npinyin: Nan Posha Zhou\npalladius: Нань Посо чжоу\nru: Южный Посо\nru_aliases: [\"Южный материк Посо\", \"Посо\"]\nfirst_chapter: 184\ntags: [\"материк\", \"юг\", \"конфуцианство\", \"чистый-конфуцианец\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.southern-posha-continent",
+    "type": "location",
+    "zh": "南婆娑洲",
+    "first_chapter": 184,
+    "tags": [
+      "материк",
+      "юг",
+      "конфуцианство",
+      "чистый-конфуцианец"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.fox-town",
+  "source_path": "wiki/locations/fox-town.md",
+  "imported_source_sha256": "3c1c62d0e3e8a628b4272c0c6feef027fb9df4011012f1aa629f5f31fb0d1f9f",
+  "frontmatter_raw": "---\nid: loc.fox-town\ntype: location\nzh: 狐儿镇\nzh_aliases: []\npinyin: Hu'er Zhen\npalladius: Ху эр чжэнь\nru: Лисье Местечко\nru_aliases: [\"Хуэрчжэнь\"]\nfirst_chapter: 333\ntags: [\"городок\", \"граница\", \"интриги\", \"оборотни\"]\nparent_location: loc.parasol-leaf-continent\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.fox-town",
+    "type": "location",
+    "zh": "狐儿镇",
+    "first_chapter": 333,
+    "tags": [
+      "городок",
+      "граница",
+      "интриги",
+      "оборотни"
+    ],
+    "parent_location": "loc.parasol-leaf-continent"
+  },
+  "status": "imported_unreviewed"
+}

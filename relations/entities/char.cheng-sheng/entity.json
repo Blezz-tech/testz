@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.cheng-sheng",
+  "source_path": "wiki/characters/cheng-sheng.md",
+  "imported_source_sha256": "b2bea6c062107d27646eeb6d797c5559239b6d61c842af4bb1b92f26b4fafb06",
+  "frontmatter_raw": "---\nid: char.cheng-sheng\ntype: character\nzh: 程昇\nzh_aliases: [\"老程\", \"程驿丞\", \"驿丞\"]\npinyin: Cheng Sheng\npalladius: Чэн Шэн\nru: Чэн Шэн\nru_aliases: [\"смотритель станции Чэн Шэн\", \"старый Чэн\"]\ngender: male\nfirst_chapter: 105\ntags: [\"смотритель-станции\", \"красные-свечи\", \"сюжет\", \"второстепенный\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.cheng-sheng",
+    "type": "character",
+    "zh": "程昇",
+    "gender": "male",
+    "first_chapter": 105,
+    "tags": [
+      "смотритель-станции",
+      "красные-свечи",
+      "сюжет",
+      "второстепенный"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

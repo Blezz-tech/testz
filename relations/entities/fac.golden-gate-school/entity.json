@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.golden-gate-school",
+  "source_path": "wiki/factions/golden-gate-school.md",
+  "imported_source_sha256": "ac6118bb94c64179672bb52a22a90697be9d5224fd992d9a32397299bdb2fd6e",
+  "frontmatter_raw": "---\nid: \"fac.golden-gate-school\"\ntype: \"faction\"\nzh: \"金阙派\"\nzh_aliases: []\npinyin: \"Jinque Pai\"\npalladius: \"Цзюэцзюэ пай\"\nru: \"Школа Золотых Врат\"\nru_aliases: [\"Школа Цзиньцюэ\"]\nfirst_chapter: 1016\ntags: [\"школа\", \"горные-силы\", \"поздняя-арка\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.golden-gate-school",
+    "type": "faction",
+    "zh": "金阙派",
+    "first_chapter": 1016,
+    "tags": [
+      "школа",
+      "горные-силы",
+      "поздняя-арка"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

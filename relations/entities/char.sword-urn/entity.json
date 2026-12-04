@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.sword-urn",
+  "source_path": "wiki/characters/sword-urn.md",
+  "imported_source_sha256": "51df67d8decab2f888171fdcea061c15c76c62a6ab4be875870998858a0f4eff",
+  "frontmatter_raw": "---\nid: char.sword-urn\ntype: character\nzh: 剑瓮\nzh_aliases: []\npinyin: Jianweng\npalladius: Мечевой Кувшин\nru: Мечевой Кувшин\nru_aliases: []\ngender: male\nfirst_chapter: 213\ntags: [\"мечник\", \"цзюйлу\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.sword-urn",
+    "type": "character",
+    "zh": "剑瓮",
+    "gender": "male",
+    "first_chapter": 213,
+    "tags": [
+      "мечник",
+      "цзюйлу"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

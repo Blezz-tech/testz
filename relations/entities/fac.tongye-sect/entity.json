@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.tongye-sect",
+  "source_path": "wiki/factions/tongye-sect.md",
+  "imported_source_sha256": "93107bec01def2c6f0ff7c5c2824d4eb17ff2d1fb547ca62d9f00bc08f4f55fe",
+  "frontmatter_raw": "---\nid: \"fac.tongye-sect\"\ntype: \"faction\"\nzh: \"桐叶宗\"\nzh_aliases: []\npinyin: \"Tongye Zong\"\npalladius: \"Тунъе цзун\"\nru: \"Секта Тунгового Листа\"\nru_aliases: [\"Секта Тунъе\"]\nfirst_chapter: 262\ntags: [\"секта\", \"Тунговый-Лист\", \"война\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.tongye-sect",
+    "type": "faction",
+    "zh": "桐叶宗",
+    "first_chapter": 262,
+    "tags": [
+      "секта",
+      "Тунговый-Лист",
+      "война"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.ma-steward",
+  "source_path": "wiki/characters/ma-steward.md",
+  "imported_source_sha256": "8b1b9793adbd42f19b787aba6be79357d2df080af2fa96a02ffb2ef410e0c976",
+  "frontmatter_raw": "---\nid: char.ma-steward\ntype: character\nzh: 马管事\nzh_aliases: []\npinyin: Ma Guanshi\npalladius: Управляющий Ма\nru: Управляющий Ма\nru_aliases: [\"Ма\"]\ngender: male\nfirst_chapter: 209\ntags: [\"дацзяо\", \"корабль-кунь\", \"управляющий\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.ma-steward",
+    "type": "character",
+    "zh": "马管事",
+    "gender": "male",
+    "first_chapter": 209,
+    "tags": [
+      "дацзяо",
+      "корабль-кунь",
+      "управляющий"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

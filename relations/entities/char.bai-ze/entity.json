@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.bai-ze",
+  "source_path": "wiki/characters/bai-ze.md",
+  "imported_source_sha256": "66d5ed187d78086e648f27a0064d32f1d80ff391e2ed686d4ce77d464303763d",
+  "frontmatter_raw": "---\nid: \"char.bai-ze\"\ntype: \"character\"\nzh: \"白泽\"\nzh_aliases: [\"白老爷\"]\npinyin: \"Bai Ze\"\npalladius: \"Бай Цзэ\"\nru: \"Бай Цзэ\"\nru_aliases: [\"господин Бай\"]\ngender: \"male\"\nfirst_chapter: 175\ntags: [\"древние демоны\", \"знания\", \"镇白泽\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.bai-ze",
+    "type": "character",
+    "zh": "白泽",
+    "gender": "male",
+    "first_chapter": 175,
+    "tags": [
+      "древние демоны",
+      "знания",
+      "镇白泽"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

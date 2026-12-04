@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.divine-edict-sect",
+  "source_path": "wiki/factions/divine-edict-sect.md",
+  "imported_source_sha256": "84e4a236bf5c9c98179b9cbf4b8c97dcf825617ade99a45dc87d52feb3bddf03",
+  "frontmatter_raw": "---\nid: \"fac.divine-edict-sect\"\ntype: \"faction\"\nzh: \"神诰宗\"\nzh_aliases: []\npinyin: \"Shengao Zong\"\npalladius: \"Шэньгао цзун\"\nru: \"Секта Божественного Эдикта\"\nru_aliases: [\"Шэньгао цзун\"]\nfirst_chapter: 176\ntags: [\"секта\", \"даосизм\", \"Восточный-Драгоценный-Сосуд\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.divine-edict-sect",
+    "type": "faction",
+    "zh": "神诰宗",
+    "first_chapter": 176,
+    "tags": [
+      "секта",
+      "даосизм",
+      "Восточный-Драгоценный-Сосуд"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

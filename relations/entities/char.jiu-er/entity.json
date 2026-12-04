@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.jiu-er",
+  "source_path": "wiki/characters/jiu-er.md",
+  "imported_source_sha256": "4d1b683cbd8556869fe519bb8ce0f4467bf1b8c0d4eba426362cde18169cb89c",
+  "frontmatter_raw": "---\nid: char.jiu-er\ntype: character\nzh: 酒儿\nzh_aliases: [\"小酒儿\", \"圆脸小姑娘\"]\npinyin: Jiuer\npalladius: Цзюэр\nru: Цзюэр\nru_aliases: [\"круглолицая девчушка\", \"маленькая Цзюэр\"]\ngender: female\nfirst_chapter: 122\ntags: [\"даос\", \"ученица\", \"кровь\", \"жалость\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.jiu-er",
+    "type": "character",
+    "zh": "酒儿",
+    "gender": "female",
+    "first_chapter": 122,
+    "tags": [
+      "даос",
+      "ученица",
+      "кровь",
+      "жалость"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

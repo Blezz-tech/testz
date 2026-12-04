@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.daoism",
+  "source_path": "wiki/cultivation/daoism.md",
+  "imported_source_sha256": "9c5692b4bcb04f5cd0570eda689c694934fe480b74f05ff3c76ee3c4b535aa0f",
+  "frontmatter_raw": "---\nid: cult.daoism\ntype: cultivation\nzh: 道家\nzh_aliases: [\"道教\", \"道祖\", \"天师\", \"真君\", \"真人\"]\npinyin: Daojia / Baiyujing\npalladius: Даоцзя / Байюйцзин\nru: Даосизм и Столица Белого Нефрита\nru_aliases: [\"даосы\", \"даосское учение\", \"Столица Белого Нефрита\"]\nbranch: daoist\nfirst_chapter: 5\ntags: [\"три-учения\", \"даосизм\", \"байюйцзин\", \"система-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.daoism",
+    "type": "cultivation",
+    "zh": "道家",
+    "branch": "daoist",
+    "first_chapter": 5,
+    "tags": [
+      "три-учения",
+      "даосизм",
+      "байюйцзин",
+      "система-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

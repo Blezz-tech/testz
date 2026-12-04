@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.li-jin",
+  "source_path": "wiki/characters/li-jin.md",
+  "imported_source_sha256": "d612c88b468702b7457b068cd58d81421ed331a4b14ac58ce24122b8eda43efc",
+  "frontmatter_raw": "---\nid: char.li-jin\ntype: character\nzh: 李锦\nzh_aliases: [\"年轻店主\", \"年轻公子哥\", \"书铺主人\"]\npinyin: Li Jin\npalladius: Ли Цзинь\nru: Ли Цзинь\nru_aliases: [\"хозяин книжной лавки\", \"молодой господин\"]\ngender: male\nfirst_chapter: 106\ntags: [\"нечисть\", \"книжная-лавка\", \"красные-свечи\", \"цинмин\", \"чудак\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.li-jin",
+    "type": "character",
+    "zh": "李锦",
+    "gender": "male",
+    "first_chapter": 106,
+    "tags": [
+      "нечисть",
+      "книжная-лавка",
+      "красные-свечи",
+      "цинмин",
+      "чудак"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

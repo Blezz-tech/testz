@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zhu-lian",
+  "source_path": "wiki/characters/zhu-lian.md",
+  "imported_source_sha256": "f6bcda938909a5c547d161de8666fd11bd96259b9e460f60f9064504320ff4c4",
+  "frontmatter_raw": "---\nid: char.zhu-lian\ntype: character\nzh: 朱敛\nzh_aliases: [\"武疯子朱敛\", \"老厨子\"]\npinyin: Zhu Lian\npalladius: Чжу Лянь\nru: Чжу Лянь\nru_aliases: [\"безумец боевых искусств\"]\ngender: male\nfirst_chapter: 315\ntags: [\"благословенная-земля\", \"кухня\", \"боевые-искусства\", \"улыбка\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zhu-lian",
+    "type": "character",
+    "zh": "朱敛",
+    "gender": "male",
+    "first_chapter": 315,
+    "tags": [
+      "благословенная-земля",
+      "кухня",
+      "боевые-искусства",
+      "улыбка"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

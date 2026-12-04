@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "faction.guyu-nation",
+  "source_path": "wiki/factions/guyu-nation.md",
+  "imported_source_sha256": "5ed2ed5860bc308aec559b726c59b5cbfad6bd504a65105f54961df4db79a0a1",
+  "frontmatter_raw": "---\nid: faction.guyu-nation\ntype: faction\nzh: 古榆国\nzh_aliases: []\npinyin: Guyu Guo\npalladius: Гуюй го\nru: Государство Гуюй\nru_aliases: [\"Гуюй\", \"Государство Древнего Вяза\"]\nfirst_chapter: 214\ntags: [\"держава\", \"драгоценная-бутыль\", \"род-чу\"]\nsubtype: nation\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "faction.guyu-nation",
+    "type": "faction",
+    "zh": "古榆国",
+    "first_chapter": 214,
+    "tags": [
+      "держава",
+      "драгоценная-бутыль",
+      "род-чу"
+    ],
+    "subtype": "nation"
+  },
+  "status": "imported_unreviewed"
+}

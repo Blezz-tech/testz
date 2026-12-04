@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.tang-jiang",
+  "source_path": "wiki/characters/tang-jiang.md",
+  "imported_source_sha256": "578527ef9e758291ec1d7a6eee12096983c20cedcf7936b159aa851d675adead",
+  "frontmatter_raw": "---\nid: char.tang-jiang\ntype: character\nzh: 唐疆\nzh_aliases: [\"黄老道人\", \"文豪\"]\npinyin: Tang Jiang\npalladius: Тан Цзян\nru: Тан Цзян\nru_aliases: [\"старец-даос Хуан\", \"великолипкий литератор\"]\ngender: male\nfirst_chapter: 141\nneeds_endnote: false\ntags: [\"разведчик\", \"литератор\", \"жёлтый-двор\", \"великая-ли\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "needs_endnote": 10,
+    "tags": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.tang-jiang",
+    "type": "character",
+    "zh": "唐疆",
+    "gender": "male",
+    "first_chapter": 141,
+    "needs_endnote": false,
+    "tags": [
+      "разведчик",
+      "литератор",
+      "жёлтый-двор",
+      "великая-ли"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

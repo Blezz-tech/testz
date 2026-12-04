@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.wine-shop-master",
+  "source_path": "wiki/characters/wine-shop-master.md",
+  "imported_source_sha256": "9db9e9ed79615f8b658dbb323d34f93a293acc20cf244d334e68d397198046a2",
+  "frontmatter_raw": "---\nid: \"char.wine-shop-master\"\ntype: \"character\"\nzh: \"黄粱酒铺老掌柜\"\nzh_aliases: []\npinyin: \"Huangliang jiupu lao zhanggui\"\npalladius: \"старый хозяин винной лавки Жёлтого проса\"\nru: \"Старый хозяин винной лавки Жёлтого проса\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 273\ntags: [\"перевёрнутая-гора\", \"вино\", \"главы-272-274\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.wine-shop-master",
+    "type": "character",
+    "zh": "黄粱酒铺老掌柜",
+    "gender": "male",
+    "first_chapter": 273,
+    "tags": [
+      "перевёрнутая-гора",
+      "вино",
+      "главы-272-274"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

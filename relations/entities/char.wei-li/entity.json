@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.wei-li",
+  "source_path": "wiki/characters/wei-li.md",
+  "imported_source_sha256": "1b823688e92699d134d5a9e65520970117a15bf75939ff0e0aa7ad06fdd6f3eb",
+  "frontmatter_raw": "---\nid: char.wei-li\ntype: character\nzh: 魏礼\nzh_aliases: [\"魏郡守\", \"魏姓郡守\"]\npinyin: Wei Li\npalladius: Вэй Ли\nru: Вэй Ли\nru_aliases: [\"управитель Вэй\", \"魏郡守\"]\ngender: male\nfirst_chapter: 139\nneeds_endnote: false\ntags: [\"управитель\", \"жёлтый-двор\", \"чиновник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "needs_endnote": 10,
+    "tags": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.wei-li",
+    "type": "character",
+    "zh": "魏礼",
+    "gender": "male",
+    "first_chapter": 139,
+    "needs_endnote": false,
+    "tags": [
+      "управитель",
+      "жёлтый-двор",
+      "чиновник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.li-second-master",
+  "source_path": "wiki/characters/li-second-master.md",
+  "imported_source_sha256": "87eb5a07ddbcd09edc65b27cc0f0e2add1e075db3731bd892f780cc6115e5bbd",
+  "frontmatter_raw": "---\nid: char.li-second-master\ntype: character\nzh: 李家二公子\nzh_aliases: [\"二公子\", \"李家二公子\"]\npinyin: Li jia er gongzi\npalladius: Ли цзя эр гунцзы\nru: Второй господин рода Ли\nru_aliases: [\"второй господин\", \"второй сын рода Ли\"]\ngender: male\nfirst_chapter: 105\ntags: [\"род-ли\", \"книжник\", \"столица\", \"интрига\", \"отсутствующий\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.li-second-master",
+    "type": "character",
+    "zh": "李家二公子",
+    "gender": "male",
+    "first_chapter": 105,
+    "tags": [
+      "род-ли",
+      "книжник",
+      "столица",
+      "интрига",
+      "отсутствующий"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

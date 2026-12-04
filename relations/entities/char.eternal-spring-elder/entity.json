@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.eternal-spring-elder",
+  "source_path": "wiki/characters/eternal-spring-elder.md",
+  "imported_source_sha256": "02c28158695d2fa09601b8eb446413c7fd7db5272f59064475b9370038954cfe",
+  "frontmatter_raw": "---\nid: char.eternal-spring-elder\ntype: character\nzh: 长春宫太上长老\nzh_aliases: [\"太上长老\", \"妇人\"]\npinyin: Changchun Gong Taishang ZhangLao\npalladius: Чанчуньгун Тайшан чжанлао\nru: Первейшая старейшина Дворца Вечной Весны\nru_aliases: [\"старейшина Дворца Вечной Весны\", \"женщина из Дворца Вечной Весны\"]\ngender: female\nfirst_chapter: 110\ntags: [\"дворец-вечной-весны\", \"даосизм\", \"наставница\", \"великая-ли\", \"пять-громов\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.eternal-spring-elder",
+    "type": "character",
+    "zh": "长春宫太上长老",
+    "gender": "female",
+    "first_chapter": 110,
+    "tags": [
+      "дворец-вечной-весны",
+      "даосизм",
+      "наставница",
+      "великая-ли",
+      "пять-громов"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

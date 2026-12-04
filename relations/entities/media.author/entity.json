@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "media.author",
+  "source_path": "wiki/media/author.md",
+  "imported_source_sha256": "3bb49d6214b0eee35aa3b68cec720bcc9edbe720175507e4da351fb87fc9a37e",
+  "frontmatter_raw": "---\nid: media.author\ntype: media\nzh: 烽火戏诸侯\nzh_aliases: []\npinyin: Fenghuo Xi Zhuhou\npalladius: Фэнхо Си Чжухоу\nru: Фэнхо Си Чжухоу (автор)\nru_aliases: [\"автор 《剑来》\"]\nfirst_chapter: 0\ntags: [\"медиа\", \"автор\", \"сеть\", \"псевдоним\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "media.author",
+    "type": "media",
+    "zh": "烽火戏诸侯",
+    "first_chapter": 0,
+    "tags": [
+      "медиа",
+      "автор",
+      "сеть",
+      "псевдоним"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

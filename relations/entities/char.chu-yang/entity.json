@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.chu-yang",
+  "source_path": "wiki/characters/chu-yang.md",
+  "imported_source_sha256": "b5dc022e89e5268800ea409b16675f791b415798b1004acc8cc2e624f7fa7b16",
+  "frontmatter_raw": "---\nid: \"char.chu-yang\"\ntype: \"character\"\nzh: \"楚阳\"\nzh_aliases: [\"楚爷爷\"]\npinyin: \"Chu Yang\"\npalladius: \"Чу Ян\"\nru: \"Чу Ян\"\nru_aliases: [\"дедушка Чу\"]\ngender: \"male\"\nfirst_chapter: 256\ntags: [\"старый-драконий-город\", \"хранитель\", \"главы-257-259\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.chu-yang",
+    "type": "character",
+    "zh": "楚阳",
+    "gender": "male",
+    "first_chapter": 256,
+    "tags": [
+      "старый-драконий-город",
+      "хранитель",
+      "главы-257-259"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

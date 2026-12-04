@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.old-locust-tree",
+  "source_path": "wiki/locations/old-locust-tree.md",
+  "imported_source_sha256": "efc5daa317d5a9d4a6e8bb1e619bee3b2d35d55057b1c00143eb3183ab9d638c",
+  "frontmatter_raw": "---\nid: loc.old-locust-tree\ntype: location\nzh: 老槐树\nzh_aliases: [\"槐树\"]\npinyin: Laohuai Shu\npalladius: Лао хуай шу\nru: Старая софора\nru_aliases: []\nfirst_chapter: 2\ntags: [\"ориентир\", \"место-сборов\", \"дерево\"]\nparent_location: loc.small-town\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.old-locust-tree",
+    "type": "location",
+    "zh": "老槐树",
+    "first_chapter": 2,
+    "tags": [
+      "ориентир",
+      "место-сборов",
+      "дерево"
+    ],
+    "parent_location": "loc.small-town"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.ziyang-manor",
+  "source_path": "wiki/factions/ziyang-manor.md",
+  "imported_source_sha256": "159d9fb4338937699b0f15f2cfa092806562eb4268c72c9be5e2bf5e6a33d400",
+  "frontmatter_raw": "---\nid: fac.ziyang-manor\ntype: faction\nsubtype: sect\nzh: 紫阳府\nzh_aliases: []\npinyin: Ziyang Fu\npalladius: Цзыян фу\nru: Двор Пурпурного Солнца\nru_aliases: [\"Пурпурное Солнце\"]\nfirst_chapter: 143\ntags: [\"секта\", \"жёлтый-двор\", \"север\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "subtype": 2,
+    "zh": 3,
+    "zh_aliases": 4,
+    "pinyin": 5,
+    "palladius": 6,
+    "ru": 7,
+    "ru_aliases": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.ziyang-manor",
+    "type": "faction",
+    "subtype": "sect",
+    "zh": "紫阳府",
+    "first_chapter": 143,
+    "tags": [
+      "секта",
+      "жёлтый-двор",
+      "север"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

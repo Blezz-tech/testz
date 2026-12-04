@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.sword-qi-great-wall",
+  "source_path": "wiki/locations/sword-qi-great-wall.md",
+  "imported_source_sha256": "b567be6ebd3eb5621814d99c2136d3e421ee1f0e456ad7e83955bead0f8a16d0",
+  "frontmatter_raw": "---\nid: loc.sword-qi-great-wall\ntype: location\nzh: 剑气长城\nzh_aliases: []\npinyin: Jianqi Changcheng\npalladius: Цзяньци чанчэн\nru: Великая стена мечевой ци\nru_aliases: [\"Стена\"]\nfirst_chapter: 112\ntags: [\"стена\", \"мечи\", \"война\", \"граница\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.sword-qi-great-wall",
+    "type": "location",
+    "zh": "剑气长城",
+    "first_chapter": 112,
+    "tags": [
+      "стена",
+      "мечи",
+      "война",
+      "граница"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

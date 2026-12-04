@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.buddhism",
+  "source_path": "wiki/cultivation/buddhism.md",
+  "imported_source_sha256": "e4e53181ef7bcfd3dcbeb4214ba8415c7bfc50c68ebc50fc40579769aa432d1a",
+  "frontmatter_raw": "---\nid: cult.buddhism\ntype: cultivation\nzh: 佛家\nzh_aliases: [\"佛教\", \"金刚\", \"罗汉\", \"菩萨\"]\npinyin: Fojia\npalladius: Фоцзя\nru: Буддизм и Поднебесная Лотоса\nru_aliases: [\"буддисты\", \"учение Будды\", \"Поднебесная Лотоса\"]\nbranch: buddhist\nfirst_chapter: 10\ntags: [\"три-учения\", \"буддизм\", \"система-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.buddhism",
+    "type": "cultivation",
+    "zh": "佛家",
+    "branch": "buddhist",
+    "first_chapter": 10,
+    "tags": [
+      "три-учения",
+      "буддизм",
+      "система-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

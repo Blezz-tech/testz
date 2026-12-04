@@ -1,0 +1,43 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.sword-spirit",
+  "source_path": "wiki/characters/sword-spirit.md",
+  "imported_source_sha256": "1a8914d93b368876798751f4ac78fd09afab48991c8b4d773b74d08091b8460e",
+  "frontmatter_raw": "---\nid: char.sword-spirit\ntype: character\nzh: 剑灵\nzh_aliases: [\"白衣女子\", \"高大女子\", \"前任主人\"]\npinyin: Jiàn líng\npalladius: Цзянь лин\nru: Дух меча\nru_aliases: [\"высокая женщина в белом\", \"та женщина\"]\ngender: female\nfirst_chapter: 78\ntags: [\"меч\", \"剑灵\", \"дух\", \"древний\", \"загадка\"]\nscan_hints:\n  - \"`剑灵` — буквально «дух меча»; в главах 78–84 имя не названо, в тексте она — «тот человек», «высокая женщина».\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.sword-spirit",
+    "type": "character",
+    "zh": "剑灵",
+    "gender": "female",
+    "first_chapter": 78,
+    "tags": [
+      "меч",
+      "剑灵",
+      "дух",
+      "древний",
+      "загадка"
+    ],
+    "scan_hints": [
+      "`剑灵` — буквально «дух меча»; в главах 78–84 имя не названо, в тексте она — «тот человек», «высокая женщина»."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

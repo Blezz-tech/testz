@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.shen-wen",
+  "source_path": "wiki/characters/shen-wen.md",
+  "imported_source_sha256": "53926b688fe11b98cc564f68536d5bfc402727fbe29005c712f5849b40b3a0a9",
+  "frontmatter_raw": "---\nid: char.shen-wen\ntype: character\nzh: 沈温\nzh_aliases: [\"胭脂郡城隍\", \"金城隍\"]\npinyin: Shen Wen\npalladius: Шэнь Вэнь\nru: Шэнь Вэнь\nru_aliases: [\"городской бог префектуры Румян\", \"Золотой городской бог\"]\ngender: male\nfirst_chapter: 226\ntags: [\"городской-бог\", \"префектура-румян\", \"царство-цветных-одежд\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.shen-wen",
+    "type": "character",
+    "zh": "沈温",
+    "gender": "male",
+    "first_chapter": 226,
+    "tags": [
+      "городской-бог",
+      "префектура-румян",
+      "царство-цветных-одежд"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

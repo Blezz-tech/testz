@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.taihui-sword-sect",
+  "source_path": "wiki/factions/taihui-sword-sect.md",
+  "imported_source_sha256": "5db3a2d335dfe7899caf0c87b35725174fd2bf341f58082f11a1e54cac3d4690",
+  "frontmatter_raw": "---\nid: \"fac.taihui-sword-sect\"\ntype: \"faction\"\nzh: \"太徽剑宗\"\nzh_aliases: []\npinyin: \"Taihui Jianzong\"\npalladius: \"Тайхуэй цзяньцзун\"\nru: \"Секта Меча Тайхуэй\"\nru_aliases: [\"Великая секта Тайхуэй\"]\nfirst_chapter: 528\ntags: [\"секта\", \"меч\", \"Северный-Цзюйлу\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.taihui-sword-sect",
+    "type": "faction",
+    "zh": "太徽剑宗",
+    "first_chapter": 528,
+    "tags": [
+      "секта",
+      "меч",
+      "Северный-Цзюйлу"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

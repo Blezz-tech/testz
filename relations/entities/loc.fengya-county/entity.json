@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.fengya-county",
+  "source_path": "wiki/locations/fengya-county.md",
+  "imported_source_sha256": "294178923742771d1ffa99f19d4ae5c4f1066dcc434bd6d661f9d8e593f718b0",
+  "frontmatter_raw": "---\nid: loc.fengya-county\ntype: location\nzh: 风雅县\nzh_aliases: [\"风雅镇\"]\npinyin: Fengya Xian\npalladius: Фэнъя\nru: Уезд Фэнъя\nru_aliases: [\"городок Фэнъя\"]\nfirst_chapter: 178\ntags: [\"уезд\", \"город\", \"великая ли\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.fengya-county",
+    "type": "location",
+    "zh": "风雅县",
+    "first_chapter": 178,
+    "tags": [
+      "уезд",
+      "город",
+      "великая ли"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

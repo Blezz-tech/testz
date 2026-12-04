@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.qingfeng-city",
+  "source_path": "wiki/locations/qingfeng-city.md",
+  "imported_source_sha256": "94b1b25a7803202a4b2bd4035eb55b60712c3f591978cbbe98029e52b66d8b5e",
+  "frontmatter_raw": "---\nid: loc.qingfeng-city\ntype: location\nzh: 清风城\nzh_aliases: []\npinyin: Qingfeng Cheng\npalladius: Цинфэн чэн\nru: Город Чистого Ветра\nru_aliases: [\"Цинфэн\"]\nfirst_chapter: 35\ntags: [\"город\", \"род-сюй\", \"расчёт\"]\nparent_location: loc.eastern-treasured-vial-continent\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.qingfeng-city",
+    "type": "location",
+    "zh": "清风城",
+    "first_chapter": 35,
+    "tags": [
+      "город",
+      "род-сюй",
+      "расчёт"
+    ],
+    "parent_location": "loc.eastern-treasured-vial-continent"
+  },
+  "status": "imported_unreviewed"
+}

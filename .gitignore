@@ -5,3 +5,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Производные промежуточные представления; воспроизводятся scripts/semantic_ast.py
+/chapters/ast/*
+!/chapters/ast/README.md

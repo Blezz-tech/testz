@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.hengshan-mountain",
+  "source_path": "wiki/locations/hengshan-mountain.md",
+  "imported_source_sha256": "41371bb7c7dee015dea79c5cf83426d2abde0874936d71861ded4f4964ad1abf",
+  "frontmatter_raw": "---\nid: loc.hengshan-mountain\ntype: location\nzh: 横山\nzh_aliases: [\"横山山巅\", \"青娘娘庙\"]\npinyin: Hengshan\npalladius: Хэншань\nru: Гора Хэншань\nru_aliases: [\"Хэншань\", \"гора Хэншань\"]\nfirst_chapter: 133\ntags: [\"гора\", \"храм\", \"призрак\", \"хуантин\", \"ночлег\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.hengshan-mountain",
+    "type": "location",
+    "zh": "横山",
+    "first_chapter": 133,
+    "tags": [
+      "гора",
+      "храм",
+      "призрак",
+      "хуантин",
+      "ночлег"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

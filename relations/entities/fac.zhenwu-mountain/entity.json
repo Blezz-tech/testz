@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.zhenwu-mountain",
+  "source_path": "wiki/factions/zhenwu-mountain.md",
+  "imported_source_sha256": "041fba69196af685657f9d7a2cf90e3039a50e169e132bf772f63cdfec86ec85",
+  "frontmatter_raw": "---\nid: fac.zhenwu-mountain\ntype: faction\nzh: 真武山\nzh_aliases: [\"真武\"]\npinyin: Zhenwu Shan\npalladius: Чжэньу шань\nru: Гора Чжэньу\nru_aliases: [\"гора Истинного Воинства\"]\nfirst_chapter: 88\ntags: [\"школа-военных\", \"милитаристы\", \"пилюли\", \"великая-ли\", \"великая-суй\"]\nsubtype: sect\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.zhenwu-mountain",
+    "type": "faction",
+    "zh": "真武山",
+    "first_chapter": 88,
+    "tags": [
+      "школа-военных",
+      "милитаристы",
+      "пилюли",
+      "великая-ли",
+      "великая-суй"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}
