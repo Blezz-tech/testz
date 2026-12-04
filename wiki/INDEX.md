@@ -39,7 +39,7 @@
 | [Горный бог Цинь](characters/mountain-god-qin.md) | `秦山神 / 淫祠山神` | 216 |
 | [Господин Рыбак](characters/fisherman-rouge.md) | `渔翁先生` | 233 |
 | [Госпожа Великой Ли](characters/great-li-empress.md) | `大骊娘娘 / 娘娘 / 宋睦之母` | 89 |
-| [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 17 |
+| [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 8 |
 | [Госпожа Скорпион](characters/scorpion-lady.md) | `蛇蝎夫人` | 222 |
 | [Госпожа Сюй](characters/madam-xu.md) | `许夫人 / 清风城算计夫人` | 44 |
 | [Госпожа Цин](characters/qing-niangniang.md) | `青姑娘 / 青娘娘 / 青娘娘庙的鬼魅` | 134 |
@@ -124,7 +124,7 @@
 | [Молодой мечник рода Лу](characters/lu-swordsman-crossdresser.md) | `陆氏年轻剑修 / 身着女装的男子` | 269 |
 | [Налань Есин](characters/nalan-yexing.md) | `纳兰夜行 / 纳兰爷爷 / 老管事` | 576 |
 | [Наставник царства Чу](characters/gu-yu-preceptor-chu.md) | `楚国师 / 古榆国国师` | 222 |
-| [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 15 |
+| [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 14 |
 | [Нин Яо](characters/ning-yao/cultivation.md) | `宁姚` | 15 |
 | [Нин Яо](characters/ning-yao/history.md) | `宁姚` | 15 |
 | [Нин Яо](characters/ning-yao/relationships.md) | `宁姚` | 15 |
@@ -490,7 +490,7 @@
 | [«Небесная Истина»](artifacts/heavenly-truths-swords.md) | `天真 / 宁姚的剑` | 600 |
 | [«Рассекающая воду круча»](artifacts/shuduan-cliff.md) | `断水大崖 / 蠹鱼 / 书铺孤本` | 106 |
 | [«Свиток, осеняющий благостью духов и чудищ»](artifacts/zebei-scroll.md) | `泽被精怪图 / 《泽被精怪图》` | 133 |
-| [Белая чаша](artifacts/white-bowl.md) | `白碗 / 大白碗` | 18 |
+| [Белая чаша](artifacts/white-bowl.md) | `白碗 / 大白碗` | 5 |
 | [Браслет «Ледяной рис»](artifacts/ice-rice-bracelet.md) | `冰糯` | 228 |
 | [Ветер и снег — малое шило](artifacts/fengxue-xiaozhui.md) | `风雪小锥` | 192 |
 | [Вспышка молнии](artifacts/lightning-flash-sword.md) | `电掣` | 213 |

@@ -1016,7 +1016,7 @@
       "ru_aliases": [
         "большая белая чаша"
       ],
-      "first_chapter": 18,
+      "first_chapter": 5,
       "gender": null,
       "subtype": "vessel",
       "parent": null,
@@ -1037,7 +1037,8 @@
         "loc.bamboo-scroll-lake"
       ],
       "referenced_by": [
-        "char.gu-can"
+        "char.gu-can",
+        "char.gu-shi"
       ]
     },
     "art.xiangfu-blade": {
@@ -2278,9 +2279,11 @@
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "char.qi-jingchun",
         "char.song-jixin",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "concept.mountain-seals",
@@ -5434,7 +5437,7 @@
       "ru_aliases": [
         "мать Гу Цаня"
       ],
-      "first_chapter": 17,
+      "first_chapter": 8,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -5448,6 +5451,8 @@
       ],
       "path": "wiki/characters/gu-shi.md",
       "links_to": [
+        "art.white-bowl",
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
@@ -5462,6 +5467,7 @@
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
+        "concept.cloud-root-stone",
         "concept.entry-thresholds"
       ]
     },
@@ -8415,7 +8421,7 @@
       "ru_aliases": [
         "госпожа Нин"
       ],
-      "first_chapter": 15,
+      "first_chapter": 14,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -8455,6 +8461,7 @@
         "char.ruan-xiu",
         "char.song-jixin",
         "char.sword-gatekeeper-daoxuan",
+        "char.zhigui",
         "cult.sword-cultivator",
         "fac.sects-compendium",
         "loc.daoxuan-mountain",
@@ -8501,6 +8508,7 @@
         "char.ruan-xiu",
         "char.sword-gatekeeper-daoxuan",
         "char.yan-zhuo",
+        "char.zhigui",
         "concept.dharma-ending-land",
         "concept.snake-gall-stones",
         "cult.daoism",
@@ -12868,10 +12876,12 @@
       ],
       "path": "wiki/characters/zhigui.md",
       "links_to": [
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.liu-xianyang",
         "char.lu-chen",
         "char.ma-kuxuan",
+        "char.ning-yao",
         "char.old-man-yang",
         "char.song-changjing",
         "char.song-jixin",
@@ -12880,6 +12890,7 @@
         "cult.demon-tribe",
         "loc.lizhu-grotto-heaven",
         "loc.niping-alley",
+        "loc.old-dragon-city",
         "loc.white-jade-capital"
       ],
       "referenced_by": [
@@ -12892,6 +12903,7 @@
         "char.liu-xianyang",
         "char.ma-kuxuan",
         "char.ma-lanhua",
+        "char.ning-yao",
         "char.ning-yao.relationships",
         "char.old-man-yang",
         "char.qi-jingchun",
@@ -13644,6 +13656,7 @@
       "links_to": [
         "char.cai-jinjian",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "concept.currency",
         "concept.mountain-seals",
@@ -20316,6 +20329,7 @@
         "char.old-man-yang",
         "char.sun-jiashu",
         "char.zheng-dafeng",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "fac.azure-phoenix-nation",

@@ -997,7 +997,7 @@
       "ru_aliases": [
         "большая белая чаша"
       ],
-      "first_chapter": 18,
+      "first_chapter": 5,
       "gender": null,
       "subtype": "vessel",
       "parent": null,
@@ -1010,7 +1010,7 @@
         "озеро-бамбуковых-свитков",
         "лю-чжимао"
       ],
-      "translation_rule": "## Правила перевода\n\n- `白碗` → **белая чаша** (не «пиала» и не «миска»: сосуд должен звучать как ритуальная утварь).\n- Внутренний простор передавать словами «в чаше», не добавляя терминов вроде «карманное измерение».\n- При первом появлении нужна сноска: без неё реплика «В чаше» выглядит бессмыслицей.",
+      "translation_rule": "## Правила перевода\n\n- `白碗` → **белая чаша** (не «пиала» и не «миска»: сосуд должен звучать как ритуальная утварь).\n- Внутренний простор передавать словами «в чаше», не добавляя терминов вроде «карманное измерение».\n- При первом появлении внутреннего простора нужна сноска: без неё реплика «В чаше» выглядит бессмыслицей.",
       "links_to": [
         "char.gu-can",
         "char.liu-zhimao",
@@ -1018,7 +1018,8 @@
         "loc.bamboo-scroll-lake"
       ],
       "referenced_by": [
-        "char.gu-can"
+        "char.gu-can",
+        "char.gu-shi"
       ],
       "card": "wiki/artifacts/white-bowl.md"
     },
@@ -4060,7 +4061,7 @@
       "ru_aliases": [
         "мать Гу Цаня"
       ],
-      "first_chapter": 17,
+      "first_chapter": 8,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -4074,6 +4075,8 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **госпожа Гу** (`顾氏`; в традиции — «из рода Гу»). В тексте, где её зовут просто «женщина», переводить *«женщина»*, *«хозяйка»* по контексту.\n- **Речь:** обаятельная, живая, с быстрой сменой интонаций; она умеет быть и очаровательной, и жёсткой в пределах одной фразы.",
       "links_to": [
+        "art.white-bowl",
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
@@ -4088,6 +4091,7 @@
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
+        "concept.cloud-root-stone",
         "concept.entry-thresholds"
       ],
       "card": "wiki/characters/gu-shi.md"
@@ -7020,6 +7024,7 @@
       "links_to": [
         "char.cai-jinjian",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "concept.currency",
         "concept.mountain-seals",
@@ -10770,7 +10775,7 @@
       "ru_aliases": [
         "госпожа Нин"
       ],
-      "first_chapter": 15,
+      "first_chapter": 14,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -10810,6 +10815,7 @@
         "char.ruan-xiu",
         "char.song-jixin",
         "char.sword-gatekeeper-daoxuan",
+        "char.zhigui",
         "cult.sword-cultivator",
         "fac.sects-compendium",
         "loc.daoxuan-mountain",
@@ -10856,6 +10862,7 @@
         "char.ruan-xiu",
         "char.sword-gatekeeper-daoxuan",
         "char.yan-zhuo",
+        "char.zhigui",
         "concept.dharma-ending-land",
         "concept.snake-gall-stones",
         "cult.daoism",
@@ -14847,6 +14854,7 @@
         "char.old-man-yang",
         "char.sun-jiashu",
         "char.zheng-dafeng",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "fac.azure-phoenix-nation",
@@ -17933,9 +17941,11 @@
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "char.qi-jingchun",
         "char.song-jixin",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "concept.mountain-seals",
@@ -19865,10 +19875,12 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Чжигуй** — женское имя на `-й` в русском языке **не склоняется** (*служанка Чжигуй, вместе с Чжигуй, у Чжигуй*).\n- **Этимология (осторожно со спойлерами!):** `稚` — «юный, малый», `圭` — ритуальный нефритовый скипетр высшей знати. В Главе 1 можно дать сноску только о книжном, «скипетровом» звучании имени; созвучие с древним названием водяной черепахи — тонкое предзнаменование, которое нельзя раскрывать в примечании.\n- **Регистр:** до поры до времени она говорит как покорная служанка — тихо, потупившись, короткими фразами; но в её репликах всегда есть двойное дно, и переводчик должен сохранять эту вежливую холодность.",
       "links_to": [
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.liu-xianyang",
         "char.lu-chen",
         "char.ma-kuxuan",
+        "char.ning-yao",
         "char.old-man-yang",
         "char.song-changjing",
         "char.song-jixin",
@@ -19877,6 +19889,7 @@
         "cult.demon-tribe",
         "loc.lizhu-grotto-heaven",
         "loc.niping-alley",
+        "loc.old-dragon-city",
         "loc.white-jade-capital"
       ],
       "referenced_by": [
@@ -19889,6 +19902,7 @@
         "char.liu-xianyang",
         "char.ma-kuxuan",
         "char.ma-lanhua",
+        "char.ning-yao",
         "char.ning-yao.relationships",
         "char.old-man-yang",
         "char.qi-jingchun",
