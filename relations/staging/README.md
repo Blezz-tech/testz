@@ -63,6 +63,15 @@ python3 scripts/typed_claims.py relations/staging/extractions/artifact-owners-00
 
 В начальном прогоне получено 11 предложений из 13 явных строк владельца; 2 неоднозначные строки пропущены. Это число — результат текущего среза, не обещание полноты.
 
+Явное целочисленное поле `first_chapter` можно скопировать в предложения факта `fact.first_appearance_chapter`. Это особенно осторожный перенос: метка поля сама по себе не подтверждает, что глава сверена с оригиналом, поэтому весь набор остаётся `proposed`, а временная область не угадывается.
+
+```bash
+python3 scripts/extract_first_chapter_proposals.py --overwrite
+python3 scripts/typed_claims.py relations/staging/extractions/first-chapter-001/proposals.jsonl
+```
+
+Текущий прогон даёт 507 предложений для 507 карточек; это количество явных полей, не количество проверенных появлений.
+
 Также можно перенести явно заданную иерархию локаций из frontmatter `parent_location` в предложения `relation.part_of`:
 
 ```bash
