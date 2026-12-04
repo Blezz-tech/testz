@@ -5,13 +5,14 @@
 > Файл генерируется автоматически командой `python3 scripts/wiki_tool.py index`.
 > Не редактируйте его вручную: после правки карточек просто перегенерируйте указатель.
 
-**Всего статей: 460.**
+**Всего статей: 507.**
 
-## Персонажи (246)
+## Персонажи (277)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
 | [А-Лян](characters/aliang.md) | `阿良 / 阿良哥 / 梁上君子` | 87 |
+| [Бабушка Лю](characters/granny-liu-osmanthus.md) | `柳婆婆` | 264 |
 | [Бай Ляньшуан](characters/bai-lianshuang.md) | `白炼霜 / 白婆婆 / 白姥姥` | 576 |
 | [Бай Цзин](characters/bai-jing.md) | `白鲸` | 120 |
 | [Бай Цзэ](characters/bai-ze.md) | `白泽 / 白老爷` | 175 |
@@ -21,6 +22,7 @@
 | [Бог Суйшаня](characters/sui-mountain-god.md) | `穗山山神 / 穗山正神 / 穗山大神 / 金甲神人` | 151 |
 | [Ван Ижань](characters/wang-yiran.md) | `王毅然` | 241 |
 | [Ван Ифу](characters/wang-yifu.md) | `王毅甫 / 卢氏王朝头号猛将 / 上柱国` | 89 |
+| [Великий небесный владыка Перевёрнутой Горы](characters/daos-dao-second-disciple.md) | `倒悬山大天君 / 高大道士` | 266 |
 | [Водяной бог Вышитого Цветка](characters/xuhua-river-god.md) | `绣花江水神 / 江水正神 / 江神` | 126 |
 | [Воин Доу из префектуры Румян](characters/dou-warrior-rouge.md) | `窦姓武人` | 232 |
 | [Второй господин рода Ли](characters/li-second-master.md) | `李家二公子 / 二公子 / 李家二公子` | 105 |
@@ -50,7 +52,7 @@
 | [Ду Мао](characters/du-mao.md) | `杜懋 / 杜懋老祖` | 367 |
 | [Дун Буде](characters/dong-bude.md) | `董不得` | 575 |
 | [Дун Ху](characters/dong-hu.md) | `董湖 / 董侍郎 / 礼部右侍郎` | 83 |
-| [Дун Хуафу](characters/dong-huafu.md) | `董画符 / 董炭 / 炭儿` | 575 |
+| [Дун Хуафу](characters/dong-huafu.md) | `董画符 / 董炭 / 炭儿` | 254 |
 | [Дун Цзин](characters/dong-jing.md) | `董静 / 董静` | 162 |
 | [Дун Шуйцзин](characters/dong-shuijing.md) | `董水井 / 水井` | 72 |
 | [Дух меча](characters/sword-spirit.md) | `剑灵 / 白衣女子 / 高大女子 / 前任主人` | 78 |
@@ -60,9 +62,13 @@
 | [Жуань Сю](characters/ruan-xiu.md) | `阮秀 / 阮姑娘 / 秀秀` | 24 |
 | [Жуань Цюн](characters/master-ruan.md) | `阮邛 / 阮师傅 / 姓阮的外乡老铁匠 / 阮铁匠` | 13 |
 | [Золотая девочка](characters/golden-clad-girl.md) | `金衣女童 / 金衣童女` | 149 |
+| [Золотой старый цзяо](characters/golden-jiao-trench.md) | `金色老蛟 / 金袍老蛟` | 263 |
+| [Император Великой Дуань](characters/daduan-emperor.md) | `大端皇帝` | 270 |
 | [Инъин](characters/yingying.md) | `莺莺` | 216 |
 | [Инь Чэнь](characters/yin-chen.md) | `殷沉 / 殷老哥 / 元婴老剑修` | 653 |
 | [Иньский бог Гу Тао](characters/yin-god.md) | `阴神 / 顾韬 / 阴神顾韬` | 56 |
+| [Иньский дух Чжао](characters/yin-spirit-zhao.md) | `赵先生` | 254 |
+| [Истинный владыка цзяолунов](characters/flood-dragon-true-lord.md) | `蛟龙真君` | 269 |
 | [Истинный человек Огненный Дракон](characters/fire-dragon-zhiren.md) | `火龙真人` | 219 |
 | [Книжник Чу](characters/scholar-chu.md) | `楚姓书生 / 楚兄` | 214 |
 | [Костяная красавица-призрак](characters/rouge-white-ghost.md) | `枯骨艳鬼` | 222 |
@@ -81,6 +87,7 @@
 | [Линь Цзюньби](characters/lin-junbi.md) | `林君璧` | 594 |
 | [Линь Цзянсянь](characters/lin-jiangxian.md) | `林江仙` | 876 |
 | [Линь Шоуи](characters/lin-shouyi.md) | `林守一 / 守一` | 72 |
+| [Лодочник Лу Чэня](characters/lu-chen-ferryman.md) | `舟子 / 撑船人` | 266 |
 | [Лу Байсян](characters/lu-baixiang.md) | `卢白象 / 魔教开山鼻祖` | 315 |
 | [Лу Тай](characters/lu-tai.md) | `陆台 / 台儿` | 285 |
 | [Лу Чжи](characters/lu-zhi.md) | `陆芝` | 598 |
@@ -98,17 +105,21 @@
 | [Лю Чичэн](characters/liu-chicheng.md) | `柳赤诚` | 226 |
 | [Лю Шилю](characters/liu-shiliu.md) | `刘十六` | 708 |
 | [Лю Юй](characters/liu-yu.md) | `刘狱 / 刘彧` | 119 |
+| [Лю Ючжоу](characters/liu-youzhou.md) | `刘幽州` | 264 |
 | [Люй Янь](characters/lu-yan.md) | `吕喦` | 925 |
 | [Ма Кусюань](characters/ma-kuxuan.md) | `马苦玄 / 苦玄` | 40 |
 | [Ма Ланьхуа](characters/ma-lanhua.md) | `马兰花 / 马婆婆` | 59 |
 | [Ма Лу](characters/ma-lu-shushui.md) | `马录` | 242 |
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
+| [Ма Чжи](characters/ma-zhi.md) | `马致 / 马爷爷` | 258 |
+| [Маленький даос — привратник Перевёрнутой Горы](characters/daoist-child-gatekeeper.md) | `倒悬山看门小道童` | 270 |
 | [Мальчик в алом](characters/scarlet-censer-boy.md) | `朱衣童子 / 香火童子 / 小家伙 / 小童子` | 108 |
 | [Мао Сяодун](characters/mao-xiaodong.md) | `茅小冬 / 茅先生` | 160 |
 | [Мечевой бессмертный Зелёного Бамбука](characters/green-bamboo-sword-immortal.md) | `青竹剑仙 / 苏琅` | 238 |
 | [Мечевой Кувшин](characters/sword-urn.md) | `剑瓮` | 213 |
 | [Ми Юй](characters/mi-yu.md) | `米裕 / 泥瓶巷米裕` | 610 |
 | [Молодой господин из усадьбы Чжао](characters/zhao-residence-young-master.md) | `赵府公子哥` | 232 |
+| [Молодой мечник рода Лу](characters/lu-swordsman-crossdresser.md) | `陆氏年轻剑修 / 身着女装的男子` | 269 |
 | [Налань Есин](characters/nalan-yexing.md) | `纳兰夜行 / 纳兰爷爷 / 老管事` | 576 |
 | [Наставник царства Чу](characters/gu-yu-preceptor-chu.md) | `楚国师 / 古榆国国师` | 222 |
 | [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 15 |
@@ -119,9 +130,12 @@
 | [Пан Юаньцзи](characters/pang-yuanji.md) | `庞元济` | 578 |
 | [Первейшая старейшина Дворца Вечной Весны](characters/eternal-spring-elder.md) | `长春宫太上长老 / 太上长老 / 妇人` | 110 |
 | [Правитель префектуры Румян Лю](characters/rouge-governor-liu.md) | `刘郡守 / 刘太守` | 221 |
+| [Привратник с мечом на Перевёрнутой Горе](characters/sword-gatekeeper-daoxuan.md) | `倒悬山抱剑看门人` | 270 |
+| [Пэй Бэй](characters/tall-martial-goddess.md) | `裴杯 / 女子武神` | 270 |
 | [Пэй Цянь](characters/pei-qian.md) | `裴钱 / 裴丫头 / 钱儿 / 大师姐` | 328 |
 | [Распорядитель Чу](characters/steward-chu-sword-water.md) | `楚管事` | 238 |
 | [речная хозяйка](characters/river-hag.md) | `河婆 / 河神` | 63 |
+| [Родители Нин Яо](characters/ning-yao-parents.md) | `宁姚父母` | 254 |
 | [Святой Ритуала](characters/li-sheng.md) | `礼圣 / 礼圣老爷` | 147 |
 | [Святой Словесности](characters/scholarly-sage.md) | `文圣 / 老秀才 / 文圣老爷` | 82 |
 | [Се Гоу](characters/xie-gou.md) | `谢狗 / 白景 / 朝晕 / 耀灵` | 928 |
@@ -129,17 +143,23 @@
 | [Се Линъюэ](characters/xie-lingyue.md) | `谢灵越 / 谢谢 / 谢姑娘` | 131 |
 | [Се Ши](characters/xie-shi.md) | `谢实` | 24 |
 | [Сипин](characters/xiping.md) | `熙平` | 218 |
+| [Скрытая чиновница Стены](characters/hidden-official-girl.md) | `隐官大人` | 279 |
 | [Слепой даос](characters/blind-daoist.md) | `目盲老道 / 目盲道人 / 老道人 / 牛鼻子老道` | 122 |
 | [Советник Сун](characters/song-adviser-rouge.md) | `宋叔叔` | 229 |
+| [Старейшина Су из Юйгуй](characters/su-elder-yugui.md) | `苏老` | 262 |
+| [Старейшина Ци со Стены](characters/qi-elder-sword-wall.md) | `齐前辈 / 齐姓老人` | 279 |
 | [Старик Ян](characters/old-man-yang.md) | `杨老头 / 杨掌柜 / 药铺杨老头` | 50 |
 | [Старик Яо](characters/old-man-yao.md) | `姚老头 / 老姚 / 姚师傅` | 1 |
 | [Старшая сестра Лю Гаохуа](characters/liu-gaohua-sister.md) | `刘姑娘 / 刘高华姐姐` | 224 |
 | [Старший Хуан из префектуры Румян](characters/huang-immortal-rouge.md) | `黄老 / 老神仙 / 琉璃仙翁 / 陈老儿` | 221 |
 | [Старый Глухой](characters/old-deaf-sword-immortal.md) | `老聋儿` | 598 |
 | [Старый демон Ми](characters/mi-old-demon.md) | `米老魔 / 米掌柜` | 229 |
+| [Старый лодочник Фань](characters/fan-ferryman.md) | `舟子老汉 / 老舟子` | 263 |
 | [Старый Слепец](characters/old-blind-man.md) | `老瞎子` | 123 |
+| [Старый хозяин винной лавки Жёлтого проса](characters/wine-shop-master.md) | `黄粱酒铺老掌柜` | 273 |
 | [Старый цзяо](characters/old-flood-dragon.md) | `老蛟 / 古稀老人 / 黄庭国前户部侍郎 / 程水东` | 135 |
 | [Су Цзя](characters/su-jia.md) | `苏稼 / 苏仙子 / 苏稼苏仙子` | 65 |
+| [Су Юйтин](characters/su-yuting-painter.md) | `苏玉亭` | 260 |
 | [Суй Бинь](characters/sui-bin.md) | `隋彬 / 河伯文士 / 儒衫军师` | 141 |
 | [Суй Цзинчэн](characters/sui-jingcheng.md) | `隋景澄 / 斗笠女子` | 520 |
 | [Суй Юбянь](characters/sui-youbian.md) | `隋右边 / 女子剑仙隋右边` | 315 |
@@ -157,17 +177,25 @@
 | [Супруги-заговорщики в префектуре Румян](characters/rouge-plot-couple.md) | `米铺夫妇` | 230 |
 | [Сюй Жо](characters/mohist-gatekeeper.md) | `许弱 / 墨家游侠 / 年轻剑客 / 京城守门人` | 119 |
 | [Сюй Хуньжань](characters/xu-hunran.md) | `徐浑然 / 大骊第一剑师` | 89 |
+| [Сюй Цзя](characters/xu-jia-wine-shop.md) | `许甲` | 273 |
 | [Сюй Юанься](characters/xu-yuanxia.md) | `徐远霞 / 徐大侠` | 215 |
+| [Сяохэ](characters/xiaohe-pharmacy.md) | `小荷` | 254 |
 | [Тан Сюфэн](characters/tang-xiufeng.md) | `唐休风` | 206 |
 | [Тан Цзян](characters/tang-jiang.md) | `唐疆 / 黄老道人 / 文豪` | 141 |
 | [Тао Цзы](characters/tao-zi.md) | `陶紫 / 紫衣` | 48 |
+| [Тётушка Гуй](characters/gui-osmanthus.md) | `桂姨 / 桂夫人` | 259 |
+| [Тётушка Лю с ледяных равнин](characters/liu-aunt-icefield.md) | `柳姨` | 275 |
 | [Тётя-наставница Фу](characters/fu-sect-disciple.md) | `傅师叔 / 傅姓少女` | 219 |
 | [У Шуанцзян](characters/wu-shuangjiang.md) | `吴霜降` | 682 |
 | [У Юань](characters/wu-yuan.md) | `吴鸢 / 小吴大人 / 督造官` | 75 |
 | [Управляющий Ма](characters/ma-steward.md) | `马管事` | 209 |
-| [Фан Эр](characters/fan-er.md) | `范二 / 范二郎` | 256 |
+| [Фань Гаошуй](characters/fan-gaoshui.md) | `范高水` | 255 |
 | [Фань Цзюньмао](characters/fan-junmao.md) | `范峻茂 / 范大小姐` | 257 |
+| [Фань Эр](characters/fan-er.md) | `范二 / 范二郎` | 256 |
+| [Фу Дунхай](characters/fu-donghai.md) | `苻东海` | 255 |
 | [Фу Наньхуа](characters/fu-nanhua.md) | `苻南华 / 苻公子` | 9 |
+| [Фу Ци](characters/fu-qi.md) | `苻畦` | 252 |
+| [Фу Чуньхуа](characters/fu-chunhua.md) | `苻春花` | 255 |
 | [Фу Юй](characters/fu-yu.md) | `傅玉 / 傅大人 / 小傅` | 131 |
 | [Фэн Сюэтао](characters/feng-xuetao.md) | `冯雪涛 / 青秘` | 799 |
 | [Хань Юаньсюэ](characters/han-yuanxue-shushui.md) | `韩元学` | 242 |
@@ -185,10 +213,12 @@
 | [Цао Цзи](characters/cao-ji.md) | `曹霁 / 曹氏子弟 / 曹氏年轻俊彦` | 131 |
 | [Цао Цзюнь](characters/cao-jun.md) | `曹峻` | 182 |
 | [Цао Цинлан](characters/cao-qinglang.md) | `曹晴朗 / 晴朗 / 曹小子` | 312 |
-| [Цао Цы](characters/cao-ci.md) | `曹慈 / 武夫曹慈` | 277 |
+| [Цао Цы](characters/cao-ci.md) | `曹慈 / 武夫曹慈` | 276 |
+| [Цзиньсу](characters/jinsu-osmanthus.md) | `金粟` | 259 |
 | [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 12 |
 | [Цзэн Е](characters/zeng-ye.md) | `曾掖 / 竹刀少年` | 442 |
 | [Цзюэр](characters/jiu-er.md) | `酒儿 / 小酒儿 / 圆脸小姑娘` | 122 |
+| [Цзян Бэйхай](characters/jiang-beihai.md) | `姜北海` | 262 |
 | [Цзян Шанчжэнь](characters/jiang-shangzhen.md) | `姜尚真 / 姜氏家主 / 周肥` | 359 |
 | [Цзян Шэ](characters/jiang-she.md) | `姜赦` | 1143 |
 | [Ци Тинцзи](characters/qi-tingji.md) | `齐廷济` | 593 |
@@ -223,6 +253,7 @@
 | [Чжэн Дафэн](characters/zheng-dafeng.md) | `郑大风` | 50 |
 | [Чжэн Цзюйчжун](characters/zheng-juzhong.md) | `郑居中 / 怀仙` | 692 |
 | [Чу Хао](characters/chu-hao-shushui.md) | `楚濠` | 244 |
+| [Чу Ян](characters/chu-yang.md) | `楚阳 / 楚爷爷` | 256 |
 | [Чуньшуй](characters/chunshui.md) | `春水` | 207 |
 | [Чэн Шэн](characters/cheng-sheng.md) | `程昇 / 老程 / 程驿丞 / 驿丞` | 105 |
 | [Чэнь Дуй](characters/chen-dui.md) | `陈对` | 50 |
@@ -237,7 +268,7 @@
 | [Чэнь Пинъань](characters/chen-pingan/techniques.md) | `陈平安` | 1 |
 | [Чэнь Саньцю](characters/chen-sanqiu.md) | `陈三秋 / 三秋` | 575 |
 | [Чэнь Сунфэн](characters/chen-songfeng.md) | `陈松风 / 松风` | 45 |
-| [Чэнь Цинду](characters/chen-qingdu.md) | `陈清都 / 老剑仙 / 陈老剑仙` | 280 |
+| [Чэнь Цинду](characters/chen-qingdu.md) | `陈清都 / 老剑仙 / 陈老剑仙 / 老大剑仙` | 275 |
 | [Чэнь Цинлю](characters/chen-qingliu.md) | `陈清流` | 849 |
 | [Чэнь Цюань](characters/chen-gong.md) | `陈全 / 陈平安的父亲 / 陈父` | 1 |
 | [Чэнь Чжэньжун](characters/chen-zhenrong.md) | `陈真容` | 193 |
@@ -275,7 +306,7 @@
 | [Чистые мастера боевых искусств](cultivation/martial-arts.md) | `纯粹武夫 / 武夫 / 武道 / 一口真气` | 13 |
 | [Школа Военных (Бинцзя)](cultivation/militarians.md) | `兵家 / 兵家祖庭 / 兵家修士 / 杀力` | 11 |
 
-## Фракции, империи и секты (53)
+## Фракции, империи и секты (55)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -295,7 +326,9 @@
 | [Государство Гуюй](factions/guyu-nation.md) | `古榆国` | 214 |
 | [Гоцзыцзянь](factions/guozijian.md) | `国子监 / 国子监` | 131 |
 | [Двор Пурпурного Солнца](factions/ziyang-manor.md) | `紫阳府` | 143 |
+| [Династия Великая Дуань](factions/daduan-dynasty.md) | `大端王朝 / 大端` | 275 |
 | [Жёлтый Двор](factions/yellow-court-nation.md) | `黄庭国` | 133 |
+| [Зал Янчжи](factions/yangzhi-hall.md) | `羊脂堂` | 251 |
 | [Императорский двор (Нынешняя династия)](factions/imperial-court.md) | `朝廷 / 本朝 / 言官 / 清流` | 1 |
 | [Кланы и великие роды](factions/clans-compendium.md) | `世家 / 家族` | 5 |
 | [Лавка дорожного узла](factions/travel-bundle-shop.md) | `包袱斋` | 188 |
@@ -333,14 +366,16 @@
 | [Школа Озёрных Гор](factions/lake-mountain-school.md) | `湖山派` | 308 |
 | [Школа Хуанлян](factions/yellow-millet-school.md) | `黄粱派` | 926 |
 
-## Миры, континенты и локации (72)
+## Миры, континенты и локации (78)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
+| [Аптека Серой Пыли](locations/huichen-pharmacy.md) | `灰尘药铺` | 252 |
 | [Арка на двенадцати опорах](locations/twelve-legged-archway.md) | `十二脚牌坊楼 / 牌坊楼 / 牌坊` | 23 |
 | [Благословенная земля Цветка Лотоса](locations/lotus-root-blessed-land.md) | `藕花福地 / 莲藕福地` | 315 |
 | [Блаженная земля Чистого Омута](locations/qingtan-blessed-land.md) | `清潭福地` | 176 |
 | [Великая стена мечевой ци](locations/sword-qi-great-wall.md) | `剑气长城` | 112 |
+| [Винная лавка Жёлтого проса](locations/yellow-millet-wine-shop.md) | `黄粱酒铺 / 黄粱福地` | 273 |
 | [Восточный материк Драгоценного Сосуда](locations/eastern-treasured-vial-continent.md) | `东宝瓶洲 / 宝瓶洲` | 13 |
 | [Гора Даосюань](locations/daoxuan-mountain.md) | `倒悬山` | 16 |
 | [Гора Дилун](locations/dilong-mountain.md) | `地龙山` | 235 |
@@ -377,9 +412,12 @@
 | [Небеса за пределами Небес](locations/heavens-beyond.md) | `天外天` | 112 |
 | [Озеро Бамбуковых Свитков](locations/bamboo-scroll-lake.md) | `书简湖` | 17 |
 | [Округ Драконий Хвост](locations/dragon-tail-commandery.md) | `龙尾郡 / 龙尾郡陈氏 / 龙尾郡陈松风` | 45 |
+| [Остров Бога Ветра](locations/wind-god-island.md) | `风神岛` | 267 |
 | [Остров Лазурного Ущелья](locations/qingxia-island.md) | `青峡岛` | 24 |
+| [Павильон Почитания меча](locations/sword-reverence-pavilion.md) | `敬剑阁` | 270 |
 | [Первобытная Пустошь](locations/savage-world.md) | `蛮荒天下 / 蛮荒` | 189 |
 | [Переправа Гаоюй](locations/gaoyu-ferry.md) | `膏腴渡口` | 250 |
+| [Переправа Инюй](locations/yinv-ferry.md) | `懿女渡口` | 251 |
 | [Переулок Абрикосовых Цветов](locations/apricot-blossom-alley.md) | `杏花巷` | 2 |
 | [Переулок Глиняных Кувшинов](locations/niping-alley.md) | `泥瓶巷` | 1 |
 | [Переулок Оседлавшего Дракона](locations/qilong-alley.md) | `骑龙巷` | 1 |
@@ -392,6 +430,7 @@
 | [Пятицветная Поднебесная](locations/five-colored-world.md) | `五彩天下` | 787 |
 | [Река Ханьши](locations/hanshi-river.md) | `寒食江` | 139 |
 | [Река Чундань](locations/chundan-river.md) | `冲澹江 / 绣花江 / 玉液江 / 馒头山` | 102 |
+| [Ров цзяолунов](locations/jiaolong-trench.md) | `蛟龙沟` | 263 |
 | [Ручей Сокровищ](locations/baoxi-stream.md) | `宝溪` | 4 |
 | [Северный Цзюйлу](locations/northern-juilu-continent.md) | `北俱芦洲` | 189 |
 | [Срединный Божественный материк](locations/middle-earth-continent.md) | `中土神洲 / 中土` | 127 |
@@ -439,7 +478,7 @@
 | [Цикада времени](concepts/time-cicada.md) | `光阴蝉` | 208 |
 | [Яшэн](concepts/yasheng.md) | `压胜` | 15 |
 
-## Артефакты и снаряжение (40)
+## Артефакты и снаряжение (48)
 
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
@@ -460,22 +499,30 @@
 | [Железная вода](artifacts/iron-water-sword.md) | `铁水` | 238 |
 | [Зелёная жемчужина](artifacts/green-pearl-sword.md) | `绿珠` | 238 |
 | [Зелёная нефритовая шпилька и печати](artifacts/jade-hairpin-and-seals.md) | `碧玉簪 / 簪子 / 印章` | 24 |
+| [Истинное руководство по мечу](artifacts/true-swordsmanship-manual.md) | `剑术正经` | 259 |
 | [Канон Дунсюань](artifacts/dongxuan-canon.md) | `洞玄经` | 199 |
 | [Колокольчик, что отпугивает нечисть](artifacts/zhen-yao-bell.md) | `震妖铃 / 铜铃 / 红色铃铛 / 篆文铜铃` | 93 |
 | [Колокольчик, чующий чудовищ](artifacts/demon-detecting-bell.md) | `听妖铃` | 214 |
 | [Корабль-кунь](artifacts/kun-ship.md) | `鲲船 / 鲲鱼` | 205 |
+| [Корзина царя драконов](artifacts/dragon-king-basket.md) | `龙王篓` | 263 |
+| [Мантия «Прохлада»](artifacts/coolness-bamboo-robe.md) | `清凉` | 264 |
 | [Меч «Талисман»](artifacts/talisman-sword.md) | `符箓 / 京城符剑 / 符箓剑` | 117 |
 | [Мечи «Птаха в Клетке» и «Луна в Колодце»](artifacts/chen-pingans-swords.md) | `笼中雀 / 井中月 / 笼中雀 / 井中月` | 273 |
+| [Мечи «Чжуюй» и «Юхуан»](artifacts/zhuyu-youhuang-swords.md) | `茱萸、幽篁 / 茱萸 / 幽篁` | 271 |
+| [Мечи предков рода Дун](artifacts/dong-ancestral-swords.md) | `三尸、竹箧、一丈高 / 三尸 / 竹箧 / 一丈高` | 273 |
 | [Несокрушимый](artifacts/yiran-sword.md) | `屹然` | 245 |
 | [Нефритовый кулон «Старый дракон проливает дождь»](artifacts/old-dragon-rain-pendant.md) | `老龙布雨 / 老龙佩` | 9 |
 | [Переправа «Остров Османтуса»](artifacts/osmanthus-island-ferry.md) | `桂花岛` | 253 |
 | [Печать благодетельного графа — городского бога префектуры Румян](artifacts/rouge-city-god-seal.md) | `彩衣国胭脂郡城隍显佑伯印 / 城隍显佑伯印` | 227 |
 | [Пилюля «Желчь героя»](artifacts/hero-gall.md) | `英雄胆 / 英雄胆` | 104 |
 | [Подлинные начертания киноварного письма](artifacts/cinnabar-writing-manual.md) | `丹书真迹` | 205 |
+| [Прохладная тень](artifacts/liangyin-sword.md) | `凉荫 / 荫凉` | 259 |
 | [Рисунки Бай Цзэ](artifacts/bai-ze-illustrations.md) | `白泽图` | 189 |
 | [Стеклянная чаша Люли](artifacts/liuli-immortal-cup.md) | `琉璃盏` | 230 |
 | [Талисман восьми лянов истинной ци](artifacts/eight-liang-qi-talisman.md) | `真气八两符` | 250 |
 | [Талисман прорыва преград](artifacts/barrier-breaking-talisman.md) | `破障符 / 山水符 / 五岳破障符` | 119 |
+| [Талисман рассечения замков](artifacts/sever-lock-talisman.md) | `斩锁符 / 雨师敕令` | 263 |
+| [Талисманы эха и лёгкого ветра](artifacts/echo-breeze-talismans.md) | `天地回声符、清风拂面符 / 天地回声符 / 清风拂面符` | 272 |
 | [Тесак «Благой знак»](artifacts/xiangfu-blade.md) | `祥符 / 狭刀 / 白色刀鞘` | 104 |
 | [Чайник с клеймом «Горный демон»](artifacts/shanxiao-pot.md) | `山魈壶 / 养心壶` | 17 |
 | [Чашечка для кистей Госпожи Скорпион](artifacts/scorpion-brush-washer.md) | `粉瓷笔洗` | 234 |
