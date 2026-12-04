@@ -98,6 +98,22 @@ class TranslationBriefTests(unittest.TestCase):
         self.assertEqual({item["record_id"] for item in selected}, {"old/4", "old/5", "current/1"})
         self.assertEqual(omitted, 3)
 
+    def test_future_identity_collision_suppresses_current_entity_details(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            chapter = Path(tmp) / "0001.md"
+            chapter.write_text("甲在原文中。", encoding="utf-8")
+            index = {"entities": {
+                "char.alpha": {"id": "char.alpha", "type": "character", "zh": "甲", "zh_aliases": [],
+                               "ru": "Альфа", "first_chapter": 1, "path": "wiki/alpha.md"},
+                "char.later": {"id": "char.later", "type": "character", "zh": "甲", "zh_aliases": [],
+                               "ru": "Поздний", "first_chapter": 9, "path": "wiki/later.md"},
+            }, "zh_lookup": {"甲": ["char.alpha", "char.later"]}}
+            brief = translation_brief.build_brief(chapter, index, Path(tmp) / "entities", chapter=1)
+            self.assertNotIn("Альфа", brief)
+            self.assertNotIn("Поздний", brief)
+            self.assertIn("Совпадения, скрытые анти-спойлерным фильтром", brief)
+            self.assertIn("скрытых кандидатных карточек", brief)
+
     def test_unscoped_translation_notes_require_explicit_opt_in(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

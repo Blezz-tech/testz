@@ -69,6 +69,30 @@ def validate_chapter_source(chapter_file: Path, entry: dict[str, Any]) -> None:
         raise ValueError(f"Хеш {chapter_file.name} не совпадает с реестром глав; обновите или проверьте источник")
 
 
+def find_future_name_candidates(source: str, lookup: dict[str, Any], entities: dict[str, Any], chapter: int) -> list[dict[str, Any]]:
+    import semantic_ast
+
+    all_matches, all_ambiguous = semantic_ast.collect_matches(source, lookup, entities, None)
+    grouped: dict[tuple[int, int], set[str]] = {}
+    for item in all_matches + all_ambiguous:
+        start, end = item.get("start"), item.get("end")
+        future_ids: set[str] = set()
+        for entity_id in item.get("ids", []):
+            metadata = entities.get(entity_id, {})
+            try:
+                first_chapter = int(metadata.get("first_chapter", 0))
+            except (TypeError, ValueError):
+                continue
+            if first_chapter > chapter:
+                future_ids.add(entity_id)
+        if future_ids and isinstance(start, int) and isinstance(end, int):
+            grouped.setdefault((start, end), set()).update(future_ids)
+    return [
+        {"start": start, "end": end, "candidate_count": len(ids)}
+        for (start, end), ids in sorted(grouped.items())
+    ]
+
+
 def record_is_visible(record: dict[str, Any], chapter: int) -> bool:
     scope = record.get("chapter_scope")
     if not isinstance(scope, dict):
@@ -196,6 +220,13 @@ def build_brief(
     if not isinstance(entities, dict) or not isinstance(lookup, dict):
         raise ValueError("wiki index должен содержать entities и zh_lookup")
     matches, ambiguous = semantic_ast.collect_matches(source, lookup, entities, number)
+    future_candidates = find_future_name_candidates(source, lookup, entities, number)
+    future_ranges = [(item["start"], item["end"]) for item in future_candidates]
+    # If a surface also maps to a later-gated entity, don't silently select an
+    # earlier card merely because its candidate first_chapter is smaller.
+    matches = [item for item in matches if not any(
+        item["start"] < end and item["end"] > start for start, end in future_ranges
+    )]
     entity_ids = sorted({item["ids"][0] for item in matches})
     digest = hashlib.sha256(source.encode("utf-8")).hexdigest()
     lines = [
@@ -203,7 +234,8 @@ def build_brief(
         "",
         f"Источник: `{chapter_file.relative_to(ROOT).as_posix() if chapter_file.is_relative_to(ROOT) else chapter_file}`  ",
         f"SHA-256: `{digest}`  ",
-        f"Точные совпадения: **{len(matches)}**, сущностей: **{len(entity_ids)}**, неоднозначных поверхностей: **{len(ambiguous)}**.",
+        f"Точные совпадения: **{len(matches)}**, сущностей: **{len(entity_ids)}**, неоднозначных поверхностей: **{len(ambiguous)}**, "
+        f"совпадений скрыто как возможные будущие: **{len(future_candidates)}**.",
         "",
         "> Справка построена из импортированной вики и точных совпадений словаря. Метаданные и заметки имеют статус `imported_unreviewed`, если не указано иное. Это не подтверждённые каноном сведения; не используйте как основание для добавления фактов.",
         "> Анти-спойлерный фильтр использует импортированное поле `first_chapter`, которое тоже требует проверки. Непривязанные по главам заметки по умолчанию скрыты.",
@@ -257,6 +289,20 @@ def build_brief(
             f"скрытые по временной области (в т. ч. будущие/нулевая глава): `{future_count}`; не показаны из-за лимита: `{omitted_notes}`.",
             "",
         ])
+
+    if future_candidates:
+        lines.extend([
+            "## Совпадения, скрытые анти-спойлерным фильтром",
+            "",
+            "> В тексте есть точные совпадения с карточками, у которых импортированное поле `first_chapter` позже текущей главы. Их ID и справочные данные намеренно не раскрыты. Это поле не проверено, поэтому совпадения требуют ручной проверки; здесь не выбирается сущность.",
+            "",
+        ])
+        for item in future_candidates:
+            lines.append(
+                f"- `{source[item['start']:item['end']]}` [{item['start']}:{item['end']}) — "
+                f"скрытых кандидатных карточек: `{item['candidate_count']}`"
+            )
+        lines.append("")
 
     if ambiguous:
         lines.extend(["## Неоднозначные совпадения — не разрешены автоматически", ""])
