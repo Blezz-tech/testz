@@ -5869,6 +5869,7 @@
         "char.master-ruan",
         "char.ning-yao",
         "char.wu-yuan",
+        "char.zhigui",
         "fac.mount-yaoling",
         "fac.sects-compendium",
         "faction.imperial-court",
@@ -9354,6 +9355,7 @@
         "char.zhigui",
         "cult.militarians",
         "fac.zhenwu-mountain",
+        "loc.niping-alley",
         "loc.small-town"
       ],
       "referenced_by": [
@@ -9390,7 +9392,7 @@
       "palladius": "Ма Ланьхуа",
       "ru": "Ма Ланьхуа",
       "ru_aliases": [],
-      "first_chapter": 59,
+      "first_chapter": 31,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -9404,6 +9406,7 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Ма Ланьхуа** — женское имя, в проекте **не склоняется** (*у Ма Ланьхуа, к Ма Ланьхуа*). В деревне её зовут *бабушка Ма*.\n- **Речь:** ворчливая, приземлённая, полная деревенских присказок; после обожествления — торжественная и медленная.",
       "links_to": [
+        "char.chen-pingan",
         "char.ma-kuxuan",
         "char.old-man-yang",
         "char.wei-bo",
@@ -9411,6 +9414,7 @@
         "char.zhigui",
         "concept.natal-porcelain",
         "concept.qiyun",
+        "loc.apricot-blossom-alley",
         "loc.small-town"
       ],
       "referenced_by": [
@@ -11640,6 +11644,7 @@
         "char.dong-shuijing",
         "char.li-baoping",
         "char.lin-shouyi",
+        "char.ma-lanhua",
         "char.river-hag",
         "char.ruan-xiu",
         "fac.mount-yaoling",
@@ -11686,6 +11691,7 @@
         "char.great-li-empress",
         "char.gu-can",
         "char.gu-shi",
+        "char.ma-kuxuan",
         "char.shi-chunjia",
         "char.song-changjing",
         "char.song-jixin",
@@ -19924,6 +19930,7 @@
         "char.ning-yao.relationships",
         "char.old-man-yang",
         "char.qi-jingchun",
+        "char.ruan-xiu",
         "char.song-changjing",
         "char.song-jixin",
         "char.xie-shi",
@@ -21111,6 +21118,7 @@
         "char.lu-tai",
         "char.lu-yan",
         "char.ma-kuxuan",
+        "char.ma-lanhua",
         "char.ma-zhi",
         "char.madam-xu",
         "char.master-ruan",

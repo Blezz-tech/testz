@@ -111,7 +111,7 @@
 | [Лю Ючжоу](characters/liu-youzhou.md) | `刘幽州` | 264 |
 | [Люй Янь](characters/lu-yan.md) | `吕喦` | 925 |
 | [Ма Кусюань](characters/ma-kuxuan.md) | `马苦玄 / 苦玄` | 40 |
-| [Ма Ланьхуа](characters/ma-lanhua.md) | `马兰花 / 马婆婆` | 59 |
+| [Ма Ланьхуа](characters/ma-lanhua.md) | `马兰花 / 马婆婆` | 31 |
 | [Ма Лу](characters/ma-lu-shushui.md) | `马录` | 242 |
 | [Ма Чжань](characters/ma-zhan.md) | `马瞻 / 马老先生` | 82 |
 | [Ма Чжи](characters/ma-zhi.md) | `马致 / 马爷爷` | 258 |
