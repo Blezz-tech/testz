@@ -232,7 +232,7 @@
 | [Цуй Дуншань](characters/cui-dongshan.md) | `崔东山 / 崔公子 / 东山` | 131 |
 | [Цуй Минхуан](characters/cui-minghuang.md) | `崔明皇 / 崔先生` | 45 |
 | [Цуй Цы](characters/cui-ci.md) | `崔赐` | 189 |
-| [Цуй Чань](characters/cui-chan.md) | `崔瀺` | 81 |
+| [Цуй Чань](characters/cui-chan.md) | `崔瀺 / 绣虎` | 81 |
 | [Цуй Чэн](characters/cui-cheng.md) | `崔诚 / 崔老爷子 / 武疯子` | 177 |
 | [Цуйин](characters/cuiying-qingfu.md) | `翠莹` | 249 |
 | [Цюши](characters/qiushi.md) | `秋实` | 207 |

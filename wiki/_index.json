@@ -3753,12 +3753,14 @@
       "id": "char.cui-chan",
       "type": "character",
       "zh": "崔瀺",
-      "zh_aliases": [],
+      "zh_aliases": [
+        "绣虎"
+      ],
       "pinyin": "Cui Chan",
       "palladius": "Цуй Чань",
       "ru": "Цуй Чань",
       "ru_aliases": [
-        "Цуй Чань"
+        "Вышитый тигр"
       ],
       "first_chapter": 81,
       "gender": "male",
@@ -9150,6 +9152,7 @@
         "char.song-jixin",
         "char.song-yuzhang",
         "char.zhao-yao",
+        "char.zhigui",
         "char.zuo-you",
         "con.river-of-time",
         "concept.ancestral-shade-leaves",
@@ -12906,6 +12909,7 @@
         "char.ma-kuxuan",
         "char.ning-yao",
         "char.old-man-yang",
+        "char.qi-jingchun",
         "char.song-changjing",
         "char.song-jixin",
         "char.xie-shi",
@@ -12914,6 +12918,7 @@
         "loc.lizhu-grotto-heaven",
         "loc.niping-alley",
         "loc.old-dragon-city",
+        "loc.old-locust-tree",
         "loc.white-jade-capital"
       ],
       "referenced_by": [
@@ -20420,6 +20425,7 @@
         "char.liu-xianyang",
         "char.liu-zhimao",
         "char.qi-jingchun",
+        "char.zhigui",
         "concept.ancestral-shade-leaves",
         "loc.lizhu-grotto-heaven",
         "loc.small-town"
@@ -24525,6 +24531,9 @@
     ],
     "繇儿": [
       "char.zhao-yao"
+    ],
+    "绣虎": [
+      "char.cui-chan"
     ],
     "绿珠": [
       "artifact.green-pearl-sword"
