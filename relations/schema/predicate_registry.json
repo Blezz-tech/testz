@@ -35,7 +35,13 @@
     },
     "relation.owns": {
       "kind": "relation",
-      "description": "The subject is explicitly established as owning or possessing the object in the stated scope.",
+      "description": "The subject is explicitly established as the owner of the object; do not infer ownership from merely holding, borrowing, carrying, receiving, or using it.",
+      "subject_types": ["character", "faction"],
+      "object_types": ["artifact"]
+    },
+    "relation.has_custody_of": {
+      "kind": "relation",
+      "description": "The subject explicitly has temporary or physical custody of the object; this does not assert ownership.",
       "subject_types": ["character", "faction"],
       "object_types": ["artifact"]
     },

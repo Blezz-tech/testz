@@ -67,13 +67,17 @@ def validate_evidence(
     evidence: Any,
     source_text: dict[str, str],
     root: Path = ROOT,
+    label_prefix: str = "evidence",
+    require_nonempty: bool = True,
 ) -> list[str]:
     errors: list[str] = []
-    if not isinstance(evidence, list) or not evidence:
-        return ["evidence должен содержать хотя бы одно точное указание на источник"]
+    if not isinstance(evidence, list):
+        return [f"{label_prefix} должен быть списком указаний на источник"]
+    if require_nonempty and not evidence:
+        return [f"{label_prefix} должен содержать хотя бы одно точное указание на источник"]
 
     for i, item in enumerate(evidence):
-        label = f"evidence[{i}]"
+        label = f"{label_prefix}[{i}]"
         if not isinstance(item, dict):
             errors.append(f"{label}: ожидается объект")
             continue
@@ -177,6 +181,13 @@ def validate_proposal(
         errors.append("provenance.method должен быть manual, llm или rule")
 
     errors.extend(validate_evidence(proposal.get("evidence"), source_text, root))
+    if "review_contexts" in proposal:
+        contexts = proposal.get("review_contexts")
+        errors.extend(validate_evidence(contexts, source_text, root, "review_contexts", require_nonempty=False))
+        if isinstance(contexts, list):
+            for i, context in enumerate(contexts):
+                if isinstance(context, dict) and context.get("context_type") != "lexical_cooccurrence_only":
+                    errors.append(f"review_contexts[{i}]: контекст должен быть помечен lexical_cooccurrence_only")
     scope = proposal.get("temporal_scope")
     if scope is not None:
         if not isinstance(scope, dict):

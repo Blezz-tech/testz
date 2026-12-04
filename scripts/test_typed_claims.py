@@ -85,6 +85,14 @@ class TypedClaimsTests(unittest.TestCase):
         self.assertTrue(any("review.decision" in error for error in errors))
         self.assertTrue(any("chapters/zh" in error for error in errors))
 
+    def test_empty_review_contexts_are_allowed_but_not_treated_as_evidence(self):
+        proposal = self.relation()
+        proposal["review_contexts"] = []
+        errors = typed_claims.validate_proposal(
+            proposal, self.entities, self.predicates, self.source_text
+        )
+        self.assertEqual(errors, [])
+
     def test_chapter_evidence_checks_hash_and_exact_character_offsets(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
@@ -109,6 +117,9 @@ class TypedClaimsTests(unittest.TestCase):
                 "end_offset": start + len("甲拜乙为师"),
                 "quote": "甲拜乙为师",
             })
+            proposal["review_contexts"] = [
+                {**proposal["evidence"][-1], "context_type": "lexical_cooccurrence_only"}
+            ]
             errors = typed_claims.validate_proposal(
                 proposal, self.entities, self.predicates, self.source_text, root
             )
