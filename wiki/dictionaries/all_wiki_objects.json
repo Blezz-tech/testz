@@ -648,7 +648,7 @@
       "ru_aliases": [
         "двенадцатиногая арка"
       ],
-      "first_chapter": 23,
+      "first_chapter": 2,
       "gender": null,
       "subtype": null,
       "parent": null,
@@ -663,6 +663,7 @@
       ],
       "translation_rule": "## Правила перевода\n\n- **`牌坊`** — *пайфан*, парадная арка в честь добродетели или заслуг рода; по-русски — **арка** (не «ворота» и не «обелиск»).\n- **`十二脚`** — «двенадцать ног», то есть двенадцать каменных столпов; в тексте — **арка на двенадцати опорах**.\n- Таблицы с надписями (`匾额`) — **таблицы** или **доски с надписями**, не «вывески».",
       "links_to": [
+        "char.chen-pingan",
         "char.old-man-yang",
         "char.song-jixin",
         "char.zhao-yao",
@@ -674,6 +675,8 @@
       ],
       "referenced_by": [
         "char.dong-hu",
+        "char.qi-jingchun",
+        "char.zhao-yao",
         "fac.great-li-empire",
         "loc.nine-bastion-towers"
       ],
@@ -994,7 +997,7 @@
       "ru_aliases": [
         "большая белая чаша"
       ],
-      "first_chapter": 18,
+      "first_chapter": 5,
       "gender": null,
       "subtype": "vessel",
       "parent": null,
@@ -1007,7 +1010,7 @@
         "озеро-бамбуковых-свитков",
         "лю-чжимао"
       ],
-      "translation_rule": "## Правила перевода\n\n- `白碗` → **белая чаша** (не «пиала» и не «миска»: сосуд должен звучать как ритуальная утварь).\n- Внутренний простор передавать словами «в чаше», не добавляя терминов вроде «карманное измерение».\n- При первом появлении нужна сноска: без неё реплика «В чаше» выглядит бессмыслицей.",
+      "translation_rule": "## Правила перевода\n\n- `白碗` → **белая чаша** (не «пиала» и не «миска»: сосуд должен звучать как ритуальная утварь).\n- Внутренний простор передавать словами «в чаше», не добавляя терминов вроде «карманное измерение».\n- При первом появлении внутреннего простора нужна сноска: без неё реплика «В чаше» выглядит бессмыслицей.",
       "links_to": [
         "char.gu-can",
         "char.liu-zhimao",
@@ -1015,7 +1018,8 @@
         "loc.bamboo-scroll-lake"
       ],
       "referenced_by": [
-        "char.gu-can"
+        "char.gu-can",
+        "char.gu-shi"
       ],
       "card": "wiki/artifacts/white-bowl.md"
     },
@@ -1654,7 +1658,6 @@
         "char.mao-xiaodong",
         "char.master-ruan",
         "char.mohist-gatekeeper",
-        "char.qi-jingchun",
         "char.song-changjing",
         "char.song-he",
         "char.song-jixin",
@@ -3741,7 +3744,6 @@
         "char.wu-yuan",
         "char.xie-shi",
         "char.yin-god",
-        "char.zhao-yao",
         "char.zheng-dafeng",
         "char.zhu-he",
         "char.zhu-lu",
@@ -4059,7 +4061,7 @@
       "ru_aliases": [
         "мать Гу Цаня"
       ],
-      "first_chapter": 17,
+      "first_chapter": 8,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -4073,6 +4075,8 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **госпожа Гу** (`顾氏`; в традиции — «из рода Гу»). В тексте, где её зовут просто «женщина», переводить *«женщина»*, *«хозяйка»* по контексту.\n- **Речь:** обаятельная, живая, с быстрой сменой интонаций; она умеет быть и очаровательной, и жёсткой в пределах одной фразы.",
       "links_to": [
+        "art.white-bowl",
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
@@ -4087,6 +4091,7 @@
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
+        "concept.cloud-root-stone",
         "concept.entry-thresholds"
       ],
       "card": "wiki/characters/gu-shi.md"
@@ -4568,7 +4573,7 @@
       "palladius": "Гу Цань",
       "ru": "Гу Цань",
       "ru_aliases": [],
-      "first_chapter": 243,
+      "first_chapter": 7,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -4581,12 +4586,13 @@
         "озеро-бамбуковых-свитков",
         "тьма"
       ],
-      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Гу Цань** — фамилия *Гу* неизменяема, имя *Цань* не склоняется (*с Гу Цань, к Гу Цань*).\n- **Речь:** в детстве — ласковая и восторженная; позже — вкрадчивая, вежливая до жути.\n- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — *«дядюшка Пинъань»* с детства и до конца.",
+      "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Гу Цань** — фамилия *Гу* неизменяема, мужское имя *Цань* **склоняется** (*Гу Цаня, Гу Цаню, Гу Цанем*).\n- **Речь:** в детстве — бойкая, дерзкая, бранчливая, а с [Чэнь Пинъанем](chen-pingan.md) — по-мальчишески доверчивая; позже — вкрадчивая, вежливая до жути.\n- **Обращения:** в детстве называет [Чэнь Пинъаня](chen-pingan.md) просто **«Чэнь Пинъань»** (прозвище самого Гу Цаня у соседей — **«Сопляк»**, `鼻涕虫`).",
       "links_to": [
         "art.white-bowl",
         "char.chen-pingan",
         "char.gu-shi",
         "char.liu-zhimao",
+        "char.song-jixin",
         "concept.ancestral-shade-leaves",
         "loc.bamboo-scroll-lake",
         "loc.niping-alley",
@@ -4594,6 +4600,7 @@
       ],
       "referenced_by": [
         "art.white-bowl",
+        "char.cai-jinjian",
         "char.cao-qinglang",
         "char.chen-gong",
         "char.chen-pingan",
@@ -4605,6 +4612,7 @@
         "char.liu-laocheng",
         "char.liu-zhimao",
         "char.shi-rou",
+        "char.song-jixin",
         "char.zeng-ye",
         "char.zheng-juzhong",
         "concept.entry-thresholds",
@@ -4921,7 +4929,7 @@
         "артефакты",
         "система-мира"
       ],
-      "translation_rule": "## Правила перевода\n\n- **Канон:** мирские медные монеты (`铜钱`), медные монеты золотой эссенции (`金精铜钱`), монеты бессмертных (`神仙钱`) трёх ступеней — монеты Малого Жара (`小暑钱`), Снежинки (`雪花钱`), Зёрна (`谷雨钱`).\n- **Запрещено:** не заменять китайские меры денег на русские («копейки», «гроши», «рубли»).",
+      "translation_rule": "## Правила перевода\n\n- **Канон:** мирские медные монеты (`铜钱`), медные монеты золотой эссенции (`金精铜钱`), монеты бессмертных (`神仙钱`) трёх ступеней — **Монета Снежинки** (`雪花钱`), **Монета Малого Зноя** (`小暑钱`), **Монета Хлебных Дождей** (`谷雨钱`).\n- **Запрещено:** не заменять китайские меры денег на русские («копейки», «гроши», «рубли»).",
       "links_to": [
         "char.cai-jinjian",
         "char.chen-pingan",
@@ -6898,7 +6906,7 @@
         "быт",
         "городок"
       ],
-      "translation_rule": "## Правила перевода\n\n### Ремесленная лексика\n\n- **`官窑` → казённые гончарные печи** (или кратко **казённые печи**; когда речь о готовой посуде — *фарфор казённого обжига*).\n- **`龙窑` → драконья печь (драконий горн)** — длинная ступенчатая печь для обжига, сложенная вдоль горного склона и очертаниями напоминающая спящего дракона (`卧龙`). Вокруг городка насчитывалось несколько десятков таких печей, лучшие десять из которых принадлежали [четырём великим фамилиям](../factions/clans-compendium.md).\n- **`奉诏监烧献陵祭器` → по высочайшему указу надзирать за обжигом жертвенной утвари для императорских усыпальниц** (`献陵` — обозначение императорского мавзолея).\n- **`监造大人` / `督造大人` → господин надзиратель казённых печей** — присланный [двором](../factions/imperial-court.md) сановник, в чьём ведомстве хранились секретные списки уроженцев городка; временно этот пост занимал и князь [Сун Чанцзин](../characters/song-changjing.md), а прежде — [Сун Юйчжан](../characters/song-yuzhang.md).\n- **`拉坯` (*лапи*) → тянуть заготовку / формовать глину на гончарном круге** — точный ремесленный глагол; избегать детского «лепить горшки».\n- **`跳刀` / `跳-刀` → «Прыгающий нож»** — особый приём старика Яо при изготовлении фарфора, упомянутый Лю Сяньянем в главе 4; передавать как ремесленную технику.",
+      "translation_rule": "## Правила перевода\n\n### Ремесленная лексика\n\n- **`官窑` → казённые гончарные печи** (или кратко **казённые печи**; когда речь о готовой посуде — *фарфор казённого обжига*).\n- **`龙窑` → драконья печь (драконий горн)** — длинная ступенчатая печь для обжига, сложенная вдоль горного склона и очертаниями напоминающая спящего дракона (`卧龙`). Вокруг городка насчитывалось несколько десятков таких печей, лучшие десять из которых принадлежали [четырём великим фамилиям](../factions/clans-compendium.md).\n- **`奉诏监烧献陵祭器` → по высочайшему указу надзирать за обжигом жертвенной утвари для императорских усыпальниц** (`献陵` — обозначение императорского мавзолея).\n- **`监造大人` / `督造大人` → господин надзиратель казённых печей** — присланный [двором](../factions/imperial-court.md) сановник, в чьём ведомстве хранились секретные списки уроженцев городка; временно этот пост занимал и князь [Сун Чанцзин](../characters/song-changjing.md), а прежде — [Сун Юйчжан](../characters/song-yuzhang.md).\n- **`拉坯` (*лапи*) → тянуть заготовку / формовать глину на гончарном круге** — точный ремесленный глагол; избегать детского «лепить горшки».\n- **`跳刀` / `跳-刀` → «Прыгающий нож»** — особый приём старика Яо при изготовлении фарфора, упомянутый Лю Сяньяном в главе 4; передавать как ремесленную технику.",
       "links_to": [
         "char.chen-gong",
         "char.chen-pingan",
@@ -7016,6 +7024,7 @@
       "links_to": [
         "char.cai-jinjian",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "concept.currency",
         "concept.mountain-seals",
@@ -8620,7 +8629,7 @@
       "ru_aliases": [
         "даос Лу Чэнь"
       ],
-      "first_chapter": 14,
+      "first_chapter": 3,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -8637,7 +8646,9 @@
       "links_to": [
         "char.chen-pingan",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.ning-yao",
+        "char.song-jixin",
         "cult.daoism",
         "loc.heavenly-world",
         "loc.lotus-root-blessed-land",
@@ -8647,6 +8658,7 @@
         "art.sever-lock-talisman",
         "char.daoist-child-gatekeeper",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.lu-chen-ferryman",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
@@ -8705,7 +8717,6 @@
         "art.talisman-sword",
         "art.twelve-flying-swords",
         "char.aliang",
-        "char.song-jixin",
         "cult.hundred-schools",
         "loc.white-jade-capital"
       ],
@@ -8904,6 +8915,7 @@
         "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -8928,6 +8940,7 @@
         "char.great-li-empress",
         "char.jiang-she",
         "char.liu-baqiao",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -9032,7 +9045,7 @@
       "ru_aliases": [
         "Истинный Владыка, Рассекающий Реку"
       ],
-      "first_chapter": 17,
+      "first_chapter": 5,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -9051,9 +9064,11 @@
         "char.chen-pingan",
         "char.gu-can",
         "char.gu-shi",
+        "char.qi-jingchun",
         "cult.qi-refinement",
         "cult.realms-overview",
         "loc.bamboo-scroll-lake",
+        "loc.old-locust-tree",
         "loc.small-town"
       ],
       "referenced_by": [
@@ -9468,7 +9483,6 @@
         "char.li-baoping",
         "char.li-huai",
         "char.lin-shouyi",
-        "char.qi-jingchun",
         "char.shi-chunjia",
         "char.sword-spirit",
         "concept.ancestral-shade-leaves",
@@ -10552,7 +10566,6 @@
         "loc.lizhu-grotto-heaven"
       ],
       "referenced_by": [
-        "char.cai-jinjian",
         "char.chen-gong",
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
@@ -10736,9 +10749,12 @@
       "links_to": [
         "art.jade-hairpin-and-seals",
         "char.fu-nanhua",
+        "char.song-jixin",
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.fu-nanhua",
+        "char.song-jixin",
         "concept.artifact-tiers"
       ],
       "card": "wiki/artifacts/old-dragon-rain-pendant.md"
@@ -10759,7 +10775,7 @@
       "ru_aliases": [
         "госпожа Нин"
       ],
-      "first_chapter": 15,
+      "first_chapter": 14,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -10799,6 +10815,7 @@
         "char.ruan-xiu",
         "char.song-jixin",
         "char.sword-gatekeeper-daoxuan",
+        "char.zhigui",
         "cult.sword-cultivator",
         "fac.sects-compendium",
         "loc.daoxuan-mountain",
@@ -10845,6 +10862,7 @@
         "char.ruan-xiu",
         "char.sword-gatekeeper-daoxuan",
         "char.yan-zhuo",
+        "char.zhigui",
         "concept.dharma-ending-land",
         "concept.snake-gall-stones",
         "cult.daoism",
@@ -11640,9 +11658,11 @@
         "loc.qilong-alley"
       ],
       "referenced_by": [
+        "char.cai-jinjian",
         "char.chen-gong",
         "char.chen-pingan",
         "char.chen-pingan.history",
+        "char.fu-nanhua",
         "char.great-li-empress",
         "char.gu-can",
         "char.gu-shi",
@@ -12377,6 +12397,7 @@
         "char.fu-yu",
         "char.liu-xianyang",
         "char.song-changjing",
+        "char.zhao-yao",
         "concept.three-mountains-nine-lords",
         "fac.clans-compendium",
         "loc.lizhu-grotto-heaven",
@@ -12993,6 +13014,7 @@
       "referenced_by": [
         "char.chen-gong",
         "char.li-baozhen",
+        "char.old-man-yao",
         "fac.clans-compendium",
         "loc.dragon-tail-commandery",
         "loc.fortune-street",
@@ -14429,6 +14451,7 @@
         "char.chen-dui",
         "char.chen-pingan",
         "char.liu-xianyang",
+        "char.liu-zhimao",
         "char.qi-jingchun",
         "concept.ancestral-shade-leaves",
         "loc.lizhu-grotto-heaven",
@@ -14625,6 +14648,7 @@
         "char.xie-lingyue",
         "concept.imperial-kilns",
         "concept.natal-porcelain",
+        "fac.chen-clan",
         "loc.hengshan-mountain",
         "loc.small-town"
       ],
@@ -14821,6 +14845,7 @@
       "referenced_by": [
         "art.old-dragon-rain-pendant",
         "art.shanxiao-pot",
+        "char.cai-jinjian",
         "char.fan-er",
         "char.fan-gaoshui",
         "char.fan-junmao",
@@ -14829,6 +14854,7 @@
         "char.old-man-yang",
         "char.sun-jiashu",
         "char.zheng-dafeng",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "fac.azure-phoenix-nation",
@@ -15606,17 +15632,22 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Сун Цзисинь** — фамилия *Сун* неизменяема, имя *Цзисинь* склоняется (*Сун Цзисиня, Сун Цзисиню, Сун Цзисинем*).\n- **Этимология (требует сноски в Главе 1):** `集薪` буквально «собирать хворост» — прямая аллюзия на чэнъюй `卧薪尝胆` (*«спать на хворосте и вкушать желчь»*, то есть затаиться в унижении и копить силы ради возвышения или мести). В конце Главы 1 автор специально подчёркивает контраст между его благородно-книжным именем и простонародным именем [Чэнь Пинъаня](chen-pingan.md).\n- **Речь:** насмешливая, высокомерная, провокационная; любит сидеть на корточках на глинобитной ограде и смотреть на соседа сверху вниз.\n- **Обращения:** к [Чэнь Пинъаню](chen-pingan.md) — *«нищий»*, *«глиняный»*, по фамилии с пренебрежением; к [Чжигуй](zhigui.md) — повелительно, как к прислуге.",
       "links_to": [
+        "art.old-dragon-rain-pendant",
         "char.aliang",
+        "char.cai-jinjian",
         "char.chen-dui",
         "char.chen-pingan",
+        "char.fu-nanhua",
         "char.great-li-empress",
+        "char.gu-can",
         "char.liu-xianyang",
-        "char.luan-changye",
         "char.ma-kuxuan",
+        "char.qi-jingchun",
         "char.song-changjing",
         "char.song-he",
         "char.song-yuzhang",
         "char.tao-zi",
+        "char.zhao-yao",
         "char.zhigui",
         "fac.great-li-empire",
         "loc.dragon-spring-prefecture",
@@ -15625,14 +15656,18 @@
         "loc.white-jade-capital"
       ],
       "referenced_by": [
+        "art.old-dragon-rain-pendant",
         "art.shanxiao-pot",
         "art.twelve-flying-swords",
         "char.cao-xi",
         "char.chen-dui",
         "char.chen-pingan",
         "char.chen-pingan.history",
+        "char.fu-nanhua",
         "char.gao-xuan",
         "char.great-li-empress",
+        "char.gu-can",
+        "char.lu-chen",
         "char.ning-yao",
         "char.qi-jingchun",
         "char.song-changjing",
@@ -17247,14 +17282,17 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Фу Наньхуа** — в проекте **не склоняется** (*у Фу Наньхуа, к Фу Наньхуа*).\n- **Речь:** изысканная, плавная, с лёгкой насмешкой; он может наклониться поговорить с бедным мальчиком глаза в глаза — и через минуту спокойно планировать убийство союзника.",
       "links_to": [
+        "art.old-dragon-rain-pendant",
         "char.cai-jinjian",
         "char.chen-pingan",
         "char.liu-zhimao",
         "char.qi-jingchun",
+        "char.song-jixin",
         "char.sun-jiashu",
         "concept.natal-porcelain",
         "fac.clans-compendium",
         "loc.lizhu-grotto-heaven",
+        "loc.niping-alley",
         "loc.old-dragon-city"
       ],
       "referenced_by": [
@@ -17267,6 +17305,7 @@
         "char.fu-yu",
         "char.great-li-empress",
         "char.old-man-yang",
+        "char.song-jixin",
         "char.sun-jiashu",
         "char.zheng-dafeng",
         "concept.cloud-root-stone",
@@ -17884,24 +17923,29 @@
       "links_to": [
         "char.chen-pingan",
         "char.fu-nanhua",
+        "char.gu-can",
         "char.gu-shi",
         "char.liu-zhimao",
         "char.qi-jingchun",
         "concept.cloud-root-stone",
         "concept.mountain-seals",
-        "concept.natal-porcelain",
         "cult.buddhism",
         "cult.qi-refinement",
         "fac.sects-compendium",
         "loc.lizhu-grotto-heaven",
+        "loc.niping-alley",
+        "loc.old-dragon-city",
         "loc.small-town"
       ],
       "referenced_by": [
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "char.qi-jingchun",
+        "char.song-jixin",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "concept.mountain-seals",
@@ -18416,7 +18460,7 @@
       "ru_aliases": [
         "Цзо Ю"
       ],
-      "first_chapter": 12,
+      "first_chapter": 151,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -18751,7 +18795,7 @@
         "учитель Ци",
         "господин Ци"
       ],
-      "first_chapter": 11,
+      "first_chapter": 6,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -18775,7 +18819,6 @@
         "char.li-huai",
         "char.lin-shouyi",
         "char.liu-zhimao",
-        "char.ma-zhan",
         "char.mao-xiaodong",
         "char.master-ruan",
         "char.mountain-moving-ape",
@@ -18783,16 +18826,18 @@
         "char.scholarly-sage",
         "char.song-changjing",
         "char.song-jixin",
+        "char.zhao-yao",
+        "char.zhigui",
         "char.zuo-you",
         "concept.ancestral-shade-leaves",
         "concept.entry-thresholds",
         "cult.confucianism",
-        "fac.great-li-empire",
         "fac.zhengyang-mountain",
         "idiom.hengqu-four-sentences",
         "loc.lizhu-grotto-heaven",
         "loc.old-locust-tree",
-        "loc.small-town"
+        "loc.small-town",
+        "loc.twelve-legged-archway"
       ],
       "referenced_by": [
         "art.jade-hairpin-and-seals",
@@ -18812,6 +18857,7 @@
         "char.li-huai",
         "char.li-xisheng",
         "char.lin-shouyi",
+        "char.liu-zhimao",
         "char.luan-changye",
         "char.ma-zhan",
         "char.mao-xiaodong",
@@ -18823,6 +18869,7 @@
         "char.scholarly-sage",
         "char.second-sage",
         "char.shi-chunjia",
+        "char.song-jixin",
         "char.song-yuzhang",
         "char.zhao-yao",
         "char.zuo-you",
@@ -19783,11 +19830,14 @@
         "char.qi-jingchun",
         "char.song-jixin",
         "cult.confucianism",
-        "loc.small-town"
+        "loc.fortune-street",
+        "loc.twelve-legged-archway"
       ],
       "referenced_by": [
         "art.jade-hairpin-and-seals",
         "char.cui-chan",
+        "char.qi-jingchun",
+        "char.song-jixin",
         "fac.clans-compendium",
         "fac.mountain-cliff-academy",
         "loc.fortune-street",
@@ -19825,10 +19875,12 @@
       ],
       "translation_rule": "## Правила перевода и речи\n\n- **Передача:** **Чжигуй** — женское имя на `-й` в русском языке **не склоняется** (*служанка Чжигуй, вместе с Чжигуй, у Чжигуй*).\n- **Этимология (осторожно со спойлерами!):** `稚` — «юный, малый», `圭` — ритуальный нефритовый скипетр высшей знати. В Главе 1 можно дать сноску только о книжном, «скипетровом» звучании имени; созвучие с древним названием водяной черепахи — тонкое предзнаменование, которое нельзя раскрывать в примечании.\n- **Регистр:** до поры до времени она говорит как покорная служанка — тихо, потупившись, короткими фразами; но в её репликах всегда есть двойное дно, и переводчик должен сохранять эту вежливую холодность.",
       "links_to": [
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.liu-xianyang",
         "char.lu-chen",
         "char.ma-kuxuan",
+        "char.ning-yao",
         "char.old-man-yang",
         "char.song-changjing",
         "char.song-jixin",
@@ -19837,6 +19889,7 @@
         "cult.demon-tribe",
         "loc.lizhu-grotto-heaven",
         "loc.niping-alley",
+        "loc.old-dragon-city",
         "loc.white-jade-capital"
       ],
       "referenced_by": [
@@ -19849,8 +19902,10 @@
         "char.liu-xianyang",
         "char.ma-kuxuan",
         "char.ma-lanhua",
+        "char.ning-yao",
         "char.ning-yao.relationships",
         "char.old-man-yang",
+        "char.qi-jingchun",
         "char.song-changjing",
         "char.song-jixin",
         "char.xie-shi",
@@ -21158,6 +21213,7 @@
         "loc.small-town",
         "loc.sui-mountain",
         "loc.sword-qi-great-wall",
+        "loc.twelve-legged-archway",
         "media.novel"
       ],
       "card": "wiki/characters/chen-pingan.md"

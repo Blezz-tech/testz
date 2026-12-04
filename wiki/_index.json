@@ -635,9 +635,12 @@
       "links_to": [
         "art.jade-hairpin-and-seals",
         "char.fu-nanhua",
+        "char.song-jixin",
         "loc.old-dragon-city"
       ],
       "referenced_by": [
+        "char.fu-nanhua",
+        "char.song-jixin",
         "concept.artifact-tiers"
       ]
     },
@@ -1013,7 +1016,7 @@
       "ru_aliases": [
         "большая белая чаша"
       ],
-      "first_chapter": 18,
+      "first_chapter": 5,
       "gender": null,
       "subtype": "vessel",
       "parent": null,
@@ -1034,7 +1037,8 @@
         "loc.bamboo-scroll-lake"
       ],
       "referenced_by": [
-        "char.gu-can"
+        "char.gu-can",
+        "char.gu-shi"
       ]
     },
     "art.xiangfu-blade": {
@@ -2257,24 +2261,29 @@
       "links_to": [
         "char.chen-pingan",
         "char.fu-nanhua",
+        "char.gu-can",
         "char.gu-shi",
         "char.liu-zhimao",
         "char.qi-jingchun",
         "concept.cloud-root-stone",
         "concept.mountain-seals",
-        "concept.natal-porcelain",
         "cult.buddhism",
         "cult.qi-refinement",
         "fac.sects-compendium",
         "loc.lizhu-grotto-heaven",
+        "loc.niping-alley",
+        "loc.old-dragon-city",
         "loc.small-town"
       ],
       "referenced_by": [
         "char.chen-pingan",
         "char.chen-pingan.history",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "char.qi-jingchun",
+        "char.song-jixin",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "concept.mountain-seals",
@@ -3130,6 +3139,7 @@
         "loc.small-town",
         "loc.sui-mountain",
         "loc.sword-qi-great-wall",
+        "loc.twelve-legged-archway",
         "media.novel"
       ]
     },
@@ -4983,14 +4993,17 @@
       ],
       "path": "wiki/characters/fu-nanhua.md",
       "links_to": [
+        "art.old-dragon-rain-pendant",
         "char.cai-jinjian",
         "char.chen-pingan",
         "char.liu-zhimao",
         "char.qi-jingchun",
+        "char.song-jixin",
         "char.sun-jiashu",
         "concept.natal-porcelain",
         "fac.clans-compendium",
         "loc.lizhu-grotto-heaven",
+        "loc.niping-alley",
         "loc.old-dragon-city"
       ],
       "referenced_by": [
@@ -5003,6 +5016,7 @@
         "char.fu-yu",
         "char.great-li-empress",
         "char.old-man-yang",
+        "char.song-jixin",
         "char.sun-jiashu",
         "char.zheng-dafeng",
         "concept.cloud-root-stone",
@@ -5360,7 +5374,7 @@
       "palladius": "Гу Цань",
       "ru": "Гу Цань",
       "ru_aliases": [],
-      "first_chapter": 243,
+      "first_chapter": 7,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -5379,6 +5393,7 @@
         "char.chen-pingan",
         "char.gu-shi",
         "char.liu-zhimao",
+        "char.song-jixin",
         "concept.ancestral-shade-leaves",
         "loc.bamboo-scroll-lake",
         "loc.niping-alley",
@@ -5386,6 +5401,7 @@
       ],
       "referenced_by": [
         "art.white-bowl",
+        "char.cai-jinjian",
         "char.cao-qinglang",
         "char.chen-gong",
         "char.chen-pingan",
@@ -5397,6 +5413,7 @@
         "char.liu-laocheng",
         "char.liu-zhimao",
         "char.shi-rou",
+        "char.song-jixin",
         "char.zeng-ye",
         "char.zheng-juzhong",
         "concept.entry-thresholds",
@@ -5420,7 +5437,7 @@
       "ru_aliases": [
         "мать Гу Цаня"
       ],
-      "first_chapter": 17,
+      "first_chapter": 8,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -5434,6 +5451,8 @@
       ],
       "path": "wiki/characters/gu-shi.md",
       "links_to": [
+        "art.white-bowl",
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
@@ -5448,6 +5467,7 @@
         "char.chen-pingan",
         "char.gu-can",
         "char.liu-zhimao",
+        "concept.cloud-root-stone",
         "concept.entry-thresholds"
       ]
     },
@@ -7244,6 +7264,7 @@
         "char.chen-chunan",
         "char.chen-dui",
         "char.chen-pingan",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -7268,6 +7289,7 @@
         "char.great-li-empress",
         "char.jiang-she",
         "char.liu-baqiao",
+        "char.lu-chen",
         "char.master-ruan",
         "char.mountain-moving-ape",
         "char.old-man-yao",
@@ -7376,7 +7398,7 @@
       "ru_aliases": [
         "Истинный Владыка, Рассекающий Реку"
       ],
-      "first_chapter": 17,
+      "first_chapter": 5,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -7395,9 +7417,11 @@
         "char.chen-pingan",
         "char.gu-can",
         "char.gu-shi",
+        "char.qi-jingchun",
         "cult.qi-refinement",
         "cult.realms-overview",
         "loc.bamboo-scroll-lake",
+        "loc.old-locust-tree",
         "loc.small-town"
       ],
       "referenced_by": [
@@ -7476,7 +7500,7 @@
       "ru_aliases": [
         "даос Лу Чэнь"
       ],
-      "first_chapter": 14,
+      "first_chapter": 3,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -7493,7 +7517,9 @@
       "links_to": [
         "char.chen-pingan",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.ning-yao",
+        "char.song-jixin",
         "cult.daoism",
         "loc.heavenly-world",
         "loc.lotus-root-blessed-land",
@@ -7503,6 +7529,7 @@
         "art.sever-lock-talisman",
         "char.daoist-child-gatekeeper",
         "char.he-xiaoliang",
+        "char.liu-xianyang",
         "char.lu-chen-ferryman",
         "char.lu-swordsman-crossdresser",
         "char.ning-yao",
@@ -7720,7 +7747,6 @@
         "art.talisman-sword",
         "art.twelve-flying-swords",
         "char.aliang",
-        "char.song-jixin",
         "cult.hundred-schools",
         "loc.white-jade-capital"
       ]
@@ -7924,7 +7950,6 @@
         "char.li-baoping",
         "char.li-huai",
         "char.lin-shouyi",
-        "char.qi-jingchun",
         "char.shi-chunjia",
         "char.sword-spirit",
         "concept.ancestral-shade-leaves",
@@ -8396,7 +8421,7 @@
       "ru_aliases": [
         "госпожа Нин"
       ],
-      "first_chapter": 15,
+      "first_chapter": 14,
       "gender": "female",
       "subtype": null,
       "parent": null,
@@ -8436,6 +8461,7 @@
         "char.ruan-xiu",
         "char.song-jixin",
         "char.sword-gatekeeper-daoxuan",
+        "char.zhigui",
         "cult.sword-cultivator",
         "fac.sects-compendium",
         "loc.daoxuan-mountain",
@@ -8482,6 +8508,7 @@
         "char.ruan-xiu",
         "char.sword-gatekeeper-daoxuan",
         "char.yan-zhuo",
+        "char.zhigui",
         "concept.dharma-ending-land",
         "concept.snake-gall-stones",
         "cult.daoism",
@@ -8867,6 +8894,7 @@
         "char.xie-lingyue",
         "concept.imperial-kilns",
         "concept.natal-porcelain",
+        "fac.chen-clan",
         "loc.hengshan-mountain",
         "loc.small-town"
       ],
@@ -9028,7 +9056,7 @@
         "учитель Ци",
         "господин Ци"
       ],
-      "first_chapter": 11,
+      "first_chapter": 6,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -9052,7 +9080,6 @@
         "char.li-huai",
         "char.lin-shouyi",
         "char.liu-zhimao",
-        "char.ma-zhan",
         "char.mao-xiaodong",
         "char.master-ruan",
         "char.mountain-moving-ape",
@@ -9060,16 +9087,18 @@
         "char.scholarly-sage",
         "char.song-changjing",
         "char.song-jixin",
+        "char.zhao-yao",
+        "char.zhigui",
         "char.zuo-you",
         "concept.ancestral-shade-leaves",
         "concept.entry-thresholds",
         "cult.confucianism",
-        "fac.great-li-empire",
         "fac.zhengyang-mountain",
         "idiom.hengqu-four-sentences",
         "loc.lizhu-grotto-heaven",
         "loc.old-locust-tree",
-        "loc.small-town"
+        "loc.small-town",
+        "loc.twelve-legged-archway"
       ],
       "referenced_by": [
         "art.jade-hairpin-and-seals",
@@ -9089,6 +9118,7 @@
         "char.li-huai",
         "char.li-xisheng",
         "char.lin-shouyi",
+        "char.liu-zhimao",
         "char.luan-changye",
         "char.ma-zhan",
         "char.mao-xiaodong",
@@ -9100,6 +9130,7 @@
         "char.scholarly-sage",
         "char.second-sage",
         "char.shi-chunjia",
+        "char.song-jixin",
         "char.song-yuzhang",
         "char.zhao-yao",
         "char.zuo-you",
@@ -10236,17 +10267,22 @@
       ],
       "path": "wiki/characters/song-jixin.md",
       "links_to": [
+        "art.old-dragon-rain-pendant",
         "char.aliang",
+        "char.cai-jinjian",
         "char.chen-dui",
         "char.chen-pingan",
+        "char.fu-nanhua",
         "char.great-li-empress",
+        "char.gu-can",
         "char.liu-xianyang",
-        "char.luan-changye",
         "char.ma-kuxuan",
+        "char.qi-jingchun",
         "char.song-changjing",
         "char.song-he",
         "char.song-yuzhang",
         "char.tao-zi",
+        "char.zhao-yao",
         "char.zhigui",
         "fac.great-li-empire",
         "loc.dragon-spring-prefecture",
@@ -10255,14 +10291,18 @@
         "loc.white-jade-capital"
       ],
       "referenced_by": [
+        "art.old-dragon-rain-pendant",
         "art.shanxiao-pot",
         "art.twelve-flying-swords",
         "char.cao-xi",
         "char.chen-dui",
         "char.chen-pingan",
         "char.chen-pingan.history",
+        "char.fu-nanhua",
         "char.gao-xuan",
         "char.great-li-empress",
+        "char.gu-can",
+        "char.lu-chen",
         "char.ning-yao",
         "char.qi-jingchun",
         "char.song-changjing",
@@ -12705,11 +12745,14 @@
         "char.qi-jingchun",
         "char.song-jixin",
         "cult.confucianism",
-        "loc.small-town"
+        "loc.fortune-street",
+        "loc.twelve-legged-archway"
       ],
       "referenced_by": [
         "art.jade-hairpin-and-seals",
         "char.cui-chan",
+        "char.qi-jingchun",
+        "char.song-jixin",
         "fac.clans-compendium",
         "fac.mountain-cliff-academy",
         "loc.fortune-street",
@@ -12833,10 +12876,12 @@
       ],
       "path": "wiki/characters/zhigui.md",
       "links_to": [
+        "char.cai-jinjian",
         "char.chen-pingan",
         "char.liu-xianyang",
         "char.lu-chen",
         "char.ma-kuxuan",
+        "char.ning-yao",
         "char.old-man-yang",
         "char.song-changjing",
         "char.song-jixin",
@@ -12845,6 +12890,7 @@
         "cult.demon-tribe",
         "loc.lizhu-grotto-heaven",
         "loc.niping-alley",
+        "loc.old-dragon-city",
         "loc.white-jade-capital"
       ],
       "referenced_by": [
@@ -12857,8 +12903,10 @@
         "char.liu-xianyang",
         "char.ma-kuxuan",
         "char.ma-lanhua",
+        "char.ning-yao",
         "char.ning-yao.relationships",
         "char.old-man-yang",
+        "char.qi-jingchun",
         "char.song-changjing",
         "char.song-jixin",
         "char.xie-shi",
@@ -13305,7 +13353,7 @@
       "ru_aliases": [
         "Цзо Ю"
       ],
-      "first_chapter": 12,
+      "first_chapter": 151,
       "gender": "male",
       "subtype": null,
       "parent": null,
@@ -13608,6 +13656,7 @@
       "links_to": [
         "char.cai-jinjian",
         "char.fu-nanhua",
+        "char.gu-shi",
         "char.liu-zhimao",
         "concept.currency",
         "concept.mountain-seals",
@@ -14177,7 +14226,6 @@
         "loc.lizhu-grotto-heaven"
       ],
       "referenced_by": [
-        "char.cai-jinjian",
         "char.chen-gong",
         "char.chen-pingan",
         "char.chen-pingan.cultivation",
@@ -15672,6 +15720,7 @@
       "referenced_by": [
         "char.chen-gong",
         "char.li-baozhen",
+        "char.old-man-yao",
         "fac.clans-compendium",
         "loc.dragon-tail-commandery",
         "loc.fortune-street",
@@ -16037,7 +16086,6 @@
         "char.mao-xiaodong",
         "char.master-ruan",
         "char.mohist-gatekeeper",
-        "char.qi-jingchun",
         "char.song-changjing",
         "char.song-he",
         "char.song-jixin",
@@ -18923,6 +18971,7 @@
         "char.fu-yu",
         "char.liu-xianyang",
         "char.song-changjing",
+        "char.zhao-yao",
         "concept.three-mountains-nine-lords",
         "fac.clans-compendium",
         "loc.lizhu-grotto-heaven",
@@ -20154,9 +20203,11 @@
         "loc.qilong-alley"
       ],
       "referenced_by": [
+        "char.cai-jinjian",
         "char.chen-gong",
         "char.chen-pingan",
         "char.chen-pingan.history",
+        "char.fu-nanhua",
         "char.great-li-empress",
         "char.gu-can",
         "char.gu-shi",
@@ -20269,6 +20320,7 @@
       "referenced_by": [
         "art.old-dragon-rain-pendant",
         "art.shanxiao-pot",
+        "char.cai-jinjian",
         "char.fan-er",
         "char.fan-gaoshui",
         "char.fan-junmao",
@@ -20277,6 +20329,7 @@
         "char.old-man-yang",
         "char.sun-jiashu",
         "char.zheng-dafeng",
+        "char.zhigui",
         "concept.cloud-root-stone",
         "concept.currency",
         "fac.azure-phoenix-nation",
@@ -20324,6 +20377,7 @@
         "char.chen-dui",
         "char.chen-pingan",
         "char.liu-xianyang",
+        "char.liu-zhimao",
         "char.qi-jingchun",
         "concept.ancestral-shade-leaves",
         "loc.lizhu-grotto-heaven",
@@ -20938,7 +20992,6 @@
         "char.wu-yuan",
         "char.xie-shi",
         "char.yin-god",
-        "char.zhao-yao",
         "char.zheng-dafeng",
         "char.zhu-he",
         "char.zhu-lu",
@@ -21314,7 +21367,7 @@
       "ru_aliases": [
         "двенадцатиногая арка"
       ],
-      "first_chapter": 23,
+      "first_chapter": 2,
       "gender": null,
       "subtype": null,
       "parent": null,
@@ -21329,6 +21382,7 @@
       ],
       "path": "wiki/locations/twelve-legged-archway.md",
       "links_to": [
+        "char.chen-pingan",
         "char.old-man-yang",
         "char.song-jixin",
         "char.zhao-yao",
@@ -21340,6 +21394,8 @@
       ],
       "referenced_by": [
         "char.dong-hu",
+        "char.qi-jingchun",
+        "char.zhao-yao",
         "fac.great-li-empire",
         "loc.nine-bastion-towers"
       ]

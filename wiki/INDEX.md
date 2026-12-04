@@ -39,13 +39,13 @@
 | [Горный бог Цинь](characters/mountain-god-qin.md) | `秦山神 / 淫祠山神` | 216 |
 | [Господин Рыбак](characters/fisherman-rouge.md) | `渔翁先生` | 233 |
 | [Госпожа Великой Ли](characters/great-li-empress.md) | `大骊娘娘 / 娘娘 / 宋睦之母` | 89 |
-| [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 17 |
+| [Госпожа Гу](characters/gu-shi.md) | `顾氏 / 顾璨的母亲 / 顾璨他娘` | 8 |
 | [Госпожа Скорпион](characters/scorpion-lady.md) | `蛇蝎夫人` | 222 |
 | [Госпожа Сюй](characters/madam-xu.md) | `许夫人 / 清风城算计夫人` | 44 |
 | [Госпожа Цин](characters/qing-niangniang.md) | `青姑娘 / 青娘娘 / 青娘娘庙的鬼魅` | 134 |
 | [Госпожа Цингу](characters/lady-qinggu.md) | `青骨夫人` | 213 |
 | [Госпожа Чу](characters/lady-chu.md) | `楚夫人 / 嫁衣女鬼` | 124 |
-| [Гу Цань](characters/gu-can.md) | `顾璨 / 小璨 / 顾小子` | 243 |
+| [Гу Цань](characters/gu-can.md) | `顾璨 / 小璨 / 顾小子` | 7 |
 | [Даос Белого Оленя](characters/white-deer-daoist.md) | `白鹿道人` | 216 |
 | [Даос Чунмяо](characters/chongmiao-daoist.md) | `崇妙道人 / 崇妙` | 229 |
 | [Дин Ин](characters/ding-ying.md) | `丁婴 / 丁老魔` | 310 |
@@ -94,7 +94,7 @@
 | [Лу Байсян](characters/lu-baixiang.md) | `卢白象 / 魔教开山鼻祖` | 315 |
 | [Лу Тай](characters/lu-tai.md) | `陆台 / 台儿` | 285 |
 | [Лу Чжи](characters/lu-zhi.md) | `陆芝` | 598 |
-| [Лу Чэнь](characters/lu-chen.md) | `陆沉 / 陆道长 / 白玉京三掌教` | 14 |
+| [Лу Чэнь](characters/lu-chen.md) | `陆沉 / 陆道长 / 白玉京三掌教` | 3 |
 | [Луань Чанъе](characters/luan-changye.md) | `栾长野 / 栾巨子 / 巨子栾` | 113 |
 | [Лю Бацяо](characters/liu-baqiao.md) | `刘灞桥 / 灞桥` | 45 |
 | [Лю Гаосинь](characters/liu-gaoxin.md) | `刘高馨` | 227 |
@@ -103,7 +103,7 @@
 | [Лю Сяньян](characters/liu-xianyang.md) | `刘羡阳 / 羡阳` | 1 |
 | [Лю Цзяхуэй](characters/liu-jiahui.md) | `刘嘉卉 / 刘夫人 / 嘉卉` | 138 |
 | [Лю Цянь](characters/liu-qian.md) | `柳倩` | 244 |
-| [Лю Чжимао](characters/liu-zhimao.md) | `刘志茂 / 截江真君 / 刘真君 / 说书先生` | 17 |
+| [Лю Чжимао](characters/liu-zhimao.md) | `刘志茂 / 截江真君 / 刘真君 / 说书先生` | 5 |
 | [Лю Чжэнь](characters/scholar-liu.md) | `刘臻 / 刘兄 / 刘姓书生` | 214 |
 | [Лю Чичэн](characters/liu-chicheng.md) | `柳赤诚` | 226 |
 | [Лю Шилю](characters/liu-shiliu.md) | `刘十六` | 708 |
@@ -124,7 +124,7 @@
 | [Молодой мечник рода Лу](characters/lu-swordsman-crossdresser.md) | `陆氏年轻剑修 / 身着女装的男子` | 269 |
 | [Налань Есин](characters/nalan-yexing.md) | `纳兰夜行 / 纳兰爷爷 / 老管事` | 576 |
 | [Наставник царства Чу](characters/gu-yu-preceptor-chu.md) | `楚国师 / 古榆国国师` | 222 |
-| [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 15 |
+| [Нин Яо](characters/ning-yao.md) | `宁姚 / 宁姑娘 / 小宁 / 宁小姐` | 14 |
 | [Нин Яо](characters/ning-yao/cultivation.md) | `宁姚` | 15 |
 | [Нин Яо](characters/ning-yao/history.md) | `宁姚` | 15 |
 | [Нин Яо](characters/ning-yao/relationships.md) | `宁姚` | 15 |
@@ -217,7 +217,7 @@
 | [Цао Цинлан](characters/cao-qinglang.md) | `曹晴朗 / 晴朗 / 曹小子` | 312 |
 | [Цао Цы](characters/cao-ci.md) | `曹慈 / 武夫曹慈` | 276 |
 | [Цзиньсу](characters/jinsu-osmanthus.md) | `金粟` | 259 |
-| [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 12 |
+| [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 151 |
 | [Цзэн Е](characters/zeng-ye.md) | `曾掖 / 竹刀少年` | 442 |
 | [Цзюэр](characters/jiu-er.md) | `酒儿 / 小酒儿 / 圆脸小姑娘` | 122 |
 | [Цзян Бэйхай](characters/jiang-beihai.md) | `姜北海` | 262 |
@@ -225,7 +225,7 @@
 | [Цзян Шэ](characters/jiang-she.md) | `姜赦` | 1143 |
 | [Ци Тинцзи](characters/qi-tingji.md) | `齐廷济` | 593 |
 | [Ци Цзинлун](characters/qi-jinglong.md) | `齐景龙 / 刘景龙 / 陆地蛟龙` | 526 |
-| [Ци Цзинчунь](characters/qi-jingchun.md) | `齐静春 / 齐先生 / 齐师 / 小齐` | 11 |
+| [Ци Цзинчунь](characters/qi-jingchun.md) | `齐静春 / 齐先生 / 齐师 / 小齐` | 6 |
 | [Ци Чжэнь](characters/qi-zhen.md) | `祁真` | 176 |
 | [Ци Шоу](characters/qi-shou.md) | `齐狩` | 578 |
 | [Цинъин](characters/qing-ying.md) | `青婴` | 175 |
@@ -373,7 +373,7 @@
 | Статья | Китайский | Глава |
 | :--- | :--- | :---: |
 | [Аптека Серой Пыли](locations/huichen-pharmacy.md) | `灰尘药铺` | 252 |
-| [Арка на двенадцати опорах](locations/twelve-legged-archway.md) | `十二脚牌坊楼 / 牌坊楼 / 牌坊` | 23 |
+| [Арка на двенадцати опорах](locations/twelve-legged-archway.md) | `十二脚牌坊楼 / 牌坊楼 / 牌坊` | 2 |
 | [Благословенная земля Цветка Лотоса](locations/lotus-root-blessed-land.md) | `藕花福地 / 莲藕福地` | 315 |
 | [Блаженная земля Чистого Омута](locations/qingtan-blessed-land.md) | `清潭福地` | 176 |
 | [Великая стена мечевой ци](locations/sword-qi-great-wall.md) | `剑气长城` | 112 |
@@ -490,7 +490,7 @@
 | [«Небесная Истина»](artifacts/heavenly-truths-swords.md) | `天真 / 宁姚的剑` | 600 |
 | [«Рассекающая воду круча»](artifacts/shuduan-cliff.md) | `断水大崖 / 蠹鱼 / 书铺孤本` | 106 |
 | [«Свиток, осеняющий благостью духов и чудищ»](artifacts/zebei-scroll.md) | `泽被精怪图 / 《泽被精怪图》` | 133 |
-| [Белая чаша](artifacts/white-bowl.md) | `白碗 / 大白碗` | 18 |
+| [Белая чаша](artifacts/white-bowl.md) | `白碗 / 大白碗` | 5 |
 | [Браслет «Ледяной рис»](artifacts/ice-rice-bracelet.md) | `冰糯` | 228 |
 | [Ветер и снег — малое шило](artifacts/fengxue-xiaozhui.md) | `风雪小锥` | 192 |
 | [Вспышка молнии](artifacts/lightning-flash-sword.md) | `电掣` | 213 |
