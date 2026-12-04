@@ -63,6 +63,15 @@ python3 scripts/typed_claims.py relations/staging/extractions/artifact-owners-00
 
 В начальном прогоне получено 11 предложений из 13 явных строк владельца; 2 неоднозначные строки пропущены. Это число — результат текущего среза, не обещание полноты.
 
+Также можно перенести явно заданную иерархию локаций из frontmatter `parent_location` в предложения `relation.part_of`:
+
+```bash
+python3 scripts/extract_parent_location_proposals.py --overwrite
+python3 scripts/typed_claims.py relations/staging/extractions/location-parent-001/proposals.jsonl
+```
+
+Текущий прогон находит 35 явных полей у 78 локаций; все результаты остаются `proposed`, поскольку сами frontmatter-поля импортированы из вики и ещё не сверены с первоисточником.
+
 Для поиска контекстов в оригинале используется отдельная команда:
 
 ```bash
