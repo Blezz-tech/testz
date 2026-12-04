@@ -45,7 +45,7 @@
 | [Госпожа Цин](characters/qing-niangniang.md) | `青姑娘 / 青娘娘 / 青娘娘庙的鬼魅` | 134 |
 | [Госпожа Цингу](characters/lady-qinggu.md) | `青骨夫人` | 213 |
 | [Госпожа Чу](characters/lady-chu.md) | `楚夫人 / 嫁衣女鬼` | 124 |
-| [Гу Цань](characters/gu-can.md) | `顾璨 / 小璨 / 顾小子` | 243 |
+| [Гу Цань](characters/gu-can.md) | `顾璨 / 小璨 / 顾小子` | 7 |
 | [Даос Белого Оленя](characters/white-deer-daoist.md) | `白鹿道人` | 216 |
 | [Даос Чунмяо](characters/chongmiao-daoist.md) | `崇妙道人 / 崇妙` | 229 |
 | [Дин Ин](characters/ding-ying.md) | `丁婴 / 丁老魔` | 310 |
@@ -103,7 +103,7 @@
 | [Лю Сяньян](characters/liu-xianyang.md) | `刘羡阳 / 羡阳` | 1 |
 | [Лю Цзяхуэй](characters/liu-jiahui.md) | `刘嘉卉 / 刘夫人 / 嘉卉` | 138 |
 | [Лю Цянь](characters/liu-qian.md) | `柳倩` | 244 |
-| [Лю Чжимао](characters/liu-zhimao.md) | `刘志茂 / 截江真君 / 刘真君 / 说书先生` | 17 |
+| [Лю Чжимао](characters/liu-zhimao.md) | `刘志茂 / 截江真君 / 刘真君 / 说书先生` | 5 |
 | [Лю Чжэнь](characters/scholar-liu.md) | `刘臻 / 刘兄 / 刘姓书生` | 214 |
 | [Лю Чичэн](characters/liu-chicheng.md) | `柳赤诚` | 226 |
 | [Лю Шилю](characters/liu-shiliu.md) | `刘十六` | 708 |
@@ -217,7 +217,7 @@
 | [Цао Цинлан](characters/cao-qinglang.md) | `曹晴朗 / 晴朗 / 曹小子` | 312 |
 | [Цао Цы](characters/cao-ci.md) | `曹慈 / 武夫曹慈` | 276 |
 | [Цзиньсу](characters/jinsu-osmanthus.md) | `金粟` | 259 |
-| [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 12 |
+| [Цзо Ю](characters/zuo-you.md) | `左右 / 左师兄` | 151 |
 | [Цзэн Е](characters/zeng-ye.md) | `曾掖 / 竹刀少年` | 442 |
 | [Цзюэр](characters/jiu-er.md) | `酒儿 / 小酒儿 / 圆脸小姑娘` | 122 |
 | [Цзян Бэйхай](characters/jiang-beihai.md) | `姜北海` | 262 |
@@ -225,7 +225,7 @@
 | [Цзян Шэ](characters/jiang-she.md) | `姜赦` | 1143 |
 | [Ци Тинцзи](characters/qi-tingji.md) | `齐廷济` | 593 |
 | [Ци Цзинлун](characters/qi-jinglong.md) | `齐景龙 / 刘景龙 / 陆地蛟龙` | 526 |
-| [Ци Цзинчунь](characters/qi-jingchun.md) | `齐静春 / 齐先生 / 齐师 / 小齐` | 11 |
+| [Ци Цзинчунь](characters/qi-jingchun.md) | `齐静春 / 齐先生 / 齐师 / 小齐` | 6 |
 | [Ци Чжэнь](characters/qi-zhen.md) | `祁真` | 176 |
 | [Ци Шоу](characters/qi-shou.md) | `齐狩` | 578 |
 | [Цинъин](characters/qing-ying.md) | `青婴` | 175 |
