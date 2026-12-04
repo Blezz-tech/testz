@@ -7,7 +7,8 @@ chapters/ast/0001/
 ├── 01-annotated.md       # исходный текст с точными лексическими тегами {{wiki.id|原文}}
 ├── 02-ast.json           # сегменты с точными позициями, ID, SHA-256 источника, неоднозначности
 ├── 03-wiki-subgraph.json # безопасная выжимка сущностей текущей главы, без текста карточек/спойлерной хронологии
-└── 04-review.json        # сводка и очередь ручной/LLM-проверки
+├── 04-review.json        # сводка и очередь ручной/LLM-проверки
+└── 05-translation-brief.md # справка переводчику с анти-спойлерным фильтром (отдельная команда)
 ```
 
 Пример:
@@ -15,6 +16,7 @@ chapters/ast/0001/
 ```bash
 python3 scripts/wiki_tool.py build
 python3 scripts/semantic_ast.py build chapters/zh/0001.md
+python3 scripts/translation_brief.py chapters/zh/0001.md --output chapters/ast/0001/05-translation-brief.md
 # все Markdown-файлы глав, кроме README.md
 python3 scripts/semantic_ast.py build-all
 python3 scripts/semantic_ast.py check-translation \

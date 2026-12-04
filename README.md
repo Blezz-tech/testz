@@ -31,6 +31,10 @@ python3 scripts/wiki_tool.py lookup 落魄山
 
 # построить точный лексический AST и wiki-подграф главы
 python3 scripts/semantic_ast.py build chapters/zh/0001.md
+
+# собрать анти-спойлерную переводческую справку
+python3 scripts/translation_brief.py chapters/zh/0001.md \
+  --output chapters/ast/0001/05-translation-brief.md
 ```
 
 Зависимостей нет: только Python 3.10+ и стандартная библиотека.
@@ -50,6 +54,7 @@ python3 scripts/semantic_ast.py build chapters/zh/0001.md
 | [`scripts/wiki_tool.py`](scripts/wiki_tool.py) | CLI для поиска и проверки собранной вики: `build`, `index`, `check`, `scan`, `lookup` |
 | [`scripts/wiki_records.py`](scripts/wiki_records.py) | Импорт, проверка точного соответствия и сборка `wiki/` из `relations/entities/` |
 | [`scripts/semantic_ast.py`](scripts/semantic_ast.py) | Точный entity-linked AST, wiki-подграф и проверка форм перевода; стадии в `chapters/ast/` |
+| [`scripts/translation_brief.py`](scripts/translation_brief.py) | Переводческая справка по одной главе с точными сущностями и безопасными по главе заметками |
 | [`scripts/split_chapters.py`](scripts/split_chapters.py) | Устаревшая утилита разбивки монолита; не используется для переводов в `chapters/ru/` |
 
 ### Что в вики
