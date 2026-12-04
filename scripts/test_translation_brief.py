@@ -1,3 +1,4 @@
+import hashlib
 import json
 import sys
 import tempfile
@@ -10,6 +11,32 @@ import translation_brief
 
 
 class TranslationBriefTests(unittest.TestCase):
+    def test_chapter_registry_blocks_duplicates_and_missing_stubs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "0749.md"
+            entries = {"entries": [{"file": "0749.md", "status": "duplicate", "duplicate_of": "0748"}]}
+            with self.assertRaisesRegex(ValueError, "дубликат 0748"):
+                translation_brief.chapter_registry_entry(path, entries)
+            entries["entries"][0].update(status="missing_stub", duplicate_of=None)
+            with self.assertRaisesRegex(ValueError, "заглушка"):
+                translation_brief.chapter_registry_entry(path, entries)
+
+    def test_registry_hash_detects_a_changed_source_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "0001.md"
+            path.write_text("original", encoding="utf-8")
+            expected = hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+            translation_brief.validate_chapter_source(path, {"sha256_16": expected})
+            path.write_text("changed", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "не совпадает с реестром"):
+                translation_brief.validate_chapter_source(path, {"sha256_16": expected})
+
+    def test_chapter_number_comes_from_title_not_sequence_filename(self):
+        entry = {"id": "0749", "chapter_number_in_title": 747}
+        self.assertEqual(translation_brief.resolve_chapter_number(entry), 747)
+        self.assertEqual(translation_brief.resolve_chapter_number(entry, override=746), 746)
+        self.assertEqual(translation_brief.resolve_chapter_number({"entry_type": "foreword"}), 0)
+
     def test_markdown_fence_cannot_be_closed_by_source_text(self):
         fence = translation_brief.markdown_fence("source contains ``` and ````")
         self.assertEqual(len(fence), 5)

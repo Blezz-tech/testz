@@ -16,6 +16,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_INDEX = ROOT / "wiki" / "_index.json"
+DEFAULT_CHAPTER_INDEX = ROOT / "chapters" / "zh" / "index.json"
 DEFAULT_RECORDS = ROOT / "relations" / "entities"
 BODY_KINDS = {"markdown_text", "markdown_list_or_quote", "markdown_table", "html_or_spoiler"}
 
@@ -28,6 +29,44 @@ def chapter_number(path: Path) -> int | None:
 def markdown_fence(text: str) -> str:
     longest = max((len(match.group(0)) for match in re.finditer(r"`+", text)), default=0)
     return "`" * max(3, longest + 1)
+
+
+def chapter_registry_entry(chapter_file: Path, registry: dict[str, Any]) -> dict[str, Any]:
+    file_name = chapter_file.name
+    entries = registry.get("entries")
+    if not isinstance(entries, list):
+        raise ValueError("Реестр глав должен содержать список entries")
+    entry = next((item for item in entries if isinstance(item, dict) and item.get("file") == file_name), None)
+    if entry is None:
+        raise ValueError(f"Файл {file_name} отсутствует в реестре глав; возможно, это synopsis или посторонний файл")
+    status = entry.get("status")
+    if status == "duplicate":
+        raise ValueError(f"Глава {file_name} — дубликат {entry.get('duplicate_of')}; подготовьте справку для оригинальной записи")
+    if status == "missing_stub":
+        raise ValueError(f"Глава {file_name} — заглушка без исходного текста; переводческая справка не создана")
+    if status != "ok":
+        raise ValueError(f"Статус главы {file_name} не разрешает перевод: {status!r}")
+    return entry
+
+
+def resolve_chapter_number(entry: dict[str, Any], override: int | None = None) -> int:
+    if override is not None:
+        if override < 0:
+            raise ValueError("Номер главы должен быть неотрицательным")
+        return override
+    value = entry.get("chapter_number_in_title")
+    if isinstance(value, int) and not isinstance(value, bool):
+        return value
+    return 0
+
+
+def validate_chapter_source(chapter_file: Path, entry: dict[str, Any]) -> None:
+    if not chapter_file.is_file():
+        raise FileNotFoundError(f"Не найден исходник главы: {chapter_file}")
+    expected = entry.get("sha256_16")
+    actual = hashlib.sha256(chapter_file.read_bytes()).hexdigest()[:16]
+    if isinstance(expected, str) and expected != actual:
+        raise ValueError(f"Хеш {chapter_file.name} не совпадает с реестром глав; обновите или проверьте источник")
 
 
 def record_is_visible(record: dict[str, Any], chapter: int) -> bool:
@@ -241,7 +280,8 @@ def build_brief(
 def main() -> int:
     parser = argparse.ArgumentParser(description="Собрать безопасную переводческую справку по одной главе")
     parser.add_argument("chapter", type=Path, help="Исходник главы, например chapters/zh/0001.md")
-    parser.add_argument("--chapter-number", type=int, help="Явный номер, если его нельзя взять из имени файла")
+    parser.add_argument("--chapter-number", type=int, help="Явный номер, например для авторской заметки без номера главы")
+    parser.add_argument("--chapter-index", type=Path, default=DEFAULT_CHAPTER_INDEX, help="Реестр глав и статусов источника")
     parser.add_argument("--index", type=Path, default=DEFAULT_INDEX)
     parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS)
     parser.add_argument("--output", type=Path, help="Markdown-файл результата; без него печать в stdout")
@@ -250,14 +290,19 @@ def main() -> int:
     args = parser.parse_args()
     chapter_file = args.chapter if args.chapter.is_absolute() else (ROOT / args.chapter).resolve()
     index_path = args.index if args.index.is_absolute() else (ROOT / args.index).resolve()
+    chapter_index_path = args.chapter_index if args.chapter_index.is_absolute() else (ROOT / args.chapter_index).resolve()
     records_dir = args.records if args.records.is_absolute() else (ROOT / args.records).resolve()
     output = args.output
     if output is not None and not output.is_absolute():
         output = (ROOT / output).resolve()
     try:
+        chapter_registry = json.loads(chapter_index_path.read_text(encoding="utf-8"))
+        entry = chapter_registry_entry(chapter_file, chapter_registry)
+        validate_chapter_source(chapter_file, entry)
+        resolved_chapter = resolve_chapter_number(entry, args.chapter_number)
         index_data = json.loads(index_path.read_text(encoding="utf-8"))
         sys.path.insert(0, str(ROOT / "scripts"))
-        brief = build_brief(chapter_file, index_data, records_dir, args.chapter_number,
+        brief = build_brief(chapter_file, index_data, records_dir, resolved_chapter,
                             args.include_unscoped_notes, args.max_notes_per_entity)
         if output:
             output.parent.mkdir(parents=True, exist_ok=True)
