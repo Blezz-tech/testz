@@ -2,12 +2,16 @@
 id: char.chen-pingan.history
 type: character
 zh: 陈平安
+pinyin: Chen Ping'an
+palladius: Чэнь Пинъань
 ru: Чэнь Пинъань
 first_chapter: 1
 parent: char.chen-pingan
 ---
 
 # Чэнь Пинъань — история пути (陈平安)
+
+[← Чэнь Пинъань](../chen-pingan.md) · [Персонажи](../README.md) · [Портал Вики](../../README.md) · [Полный указатель](../../INDEX.md)
 
 > [← Чэнь Пинъань](../chen-pingan.md) · [Портал Вики](../../README.md) · [Указатель](../../INDEX.md)
 
@@ -65,3 +69,7 @@ parent: char.chen-pingan
 Гора Лопо превращается в самостоятельную величину: школа, дом, убежище, политический игрок. Чэнь Пинъань становится не «странником», а **хозяином горы** — и текст меняет его обращения и регистр речи.
 
 </details>
+
+## Перекрёстные ссылки
+
+- [← Чэнь Пинъань](../chen-pingan.md) · [Переулка Глиняных Кувшинов](../../locations/niping-alley.md) · [городке](../../locations/small-town.md) · [Грот-небес Личжу](../../locations/lizhu-grotto-heaven.md) · [натальный фарфор](../../concepts/natal-porcelain.md) · [Старика Яо](../old-man-yao.md) · [Сун Цзисинем](../song-jixin.md) · [Чжигуй](../zhigui.md) · [Лю Сяньяном](../liu-xianyang.md) · [Ци Цзинчуня](../qi-jingchun.md) · [Нин Яо](../ning-yao.md) · [Цай Цзиньцзянь](../cai-jinjian.md)

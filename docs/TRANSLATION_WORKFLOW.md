@@ -158,7 +158,9 @@ python3 scripts/wiki_tool.py scan chapters/zh/NNNN.md --max-chapter NNNN
 | Локация | `location.md` | `wiki/locations/` |
 | Ступень / техника | `cultivation.md` | `wiki/cultivation/` |
 | Идиома | `idiom_allusion.md` | `wiki/idioms/` |
-| Фракция / артефакт / концепт | `general_entity.md` | `wiki/factions/`, `wiki/artifacts/`, `wiki/concepts/` |
+| Фракция | `faction.md` | `wiki/factions/` |
+| Артефакт | `artifact.md` | `wiki/artifacts/` |
+| Концепт | `concept.md` | `wiki/concepts/` |
 
 Обязательный минимум карточки: **инфобокс**, **«Правила перевода»**, **описание без спойлеров**, **три перекрёстные ссылки**.
 

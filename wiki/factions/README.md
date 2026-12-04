@@ -37,7 +37,7 @@
 
 ## Правила создания карточек
 
-- Шаблон: [`../_templates/general_entity.md`](../_templates/general_entity.md), `type: faction`.
+- Шаблон: [`../_templates/faction.md`](../_templates/faction.md), `type: faction`.
 - `subtype` обязателен: `empire`, `nation`, `sect`, `academy`, `clan`.
 - Названия династий — транскрипция с величительным префиксом: `大骊` → **Великая Ли**, `大隋` → **Великая Суй**.
 - Названия сект — **по смыслу**: `风雷园` → Сад Ветра и Грома, `日晒山` → Гора Согревающего Солнца. Исключения (`太徽剑宗` → Тайхуэй) фиксируются в [сводке](sects-compendium.md).

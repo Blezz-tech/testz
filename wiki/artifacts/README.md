@@ -16,10 +16,10 @@
 | [«Небесная Истина»](heavenly-truths-swords.md) | 天真 | [Нин Яо](../characters/ning-yao.md) |
 | [Чайник с клеймом «Горный демон»](shanxiao-pot.md) | 山魈壶 / 养心壶 | [Сун Цзисинь](../characters/song-jixin.md) → [Фу Наньхуа](../characters/fu-nanhua.md) |
 | [Нефритовый кулон «Старый дракон проливает дождь»](old-dragon-rain-pendant.md) | 老龙布雨 / 老龙佩 | [Фу Наньхуа](../characters/fu-nanhua.md) |
-| [Фляга для выращивания мечей](sword-nurturing-gourd.md) | 养剑葫 | [Чэнь Пинъань](../characters/chen-pingan.md) |
+| [Горлянка для взращивания меча](sword-nurturing-gourd.md) | 养剑葫 | [Чэнь Пинъань](../characters/chen-pingan.md) |
 | [Белая чаша](white-bowl.md) | 白碗 | [Лю Чжимао](../characters/liu-zhimao.md) |
 | [Колокольчик, что отпугивает нечисть](zhen-yao-bell.md) | 震妖铃 | [Чжу Хэ](../characters/zhu-he.md) |
-| [Тесак «Благой знак»](xiangfu-blade.md) | 祥符 | [Ли Баопинг](../characters/li-baoping.md) |
+| [Тесак «Благой знак»](xiangfu-blade.md) | 祥符 | [Ли Баопин](../characters/li-baoping.md) |
 | [Пилюля «Желчь героя»](hero-gall.md) | 英雄胆 | [Чжу Хэ](../characters/zhu-he.md) → [Чжу Лу](../characters/zhu-lu.md) |
 | [«Книга звона над облаками»](cloud-ringing-book.md) | 云上琅琅书 | [Линь Шоуи](../characters/lin-shouyi.md) |
 | [«Книга пурпурного дыхания»](purple-qi-book.md) | 紫气书 | [Чжу Лу](../characters/zhu-lu.md) |
@@ -30,7 +30,7 @@
 
 ## Правила создания карточек
 
-- Шаблон: [`../_templates/general_entity.md`](../_templates/general_entity.md), `type: artifact`.
+- Шаблон: [`../_templates/artifact.md`](../_templates/artifact.md), `type: artifact`.
 - Именные мечи и артефакты получают **смысловой поэтический перевод**, а не транслитерацию: «Птаха в Клетке», а не «Лунчжунцюэ».
 - Китайский оригинал в `zh` обязателен: вещь могут упомянуть через сотни глав, и узнавание должно быть стопроцентным.
 - Указывать владельца и всех прежних владельцев ссылками на `../characters/*.md`.

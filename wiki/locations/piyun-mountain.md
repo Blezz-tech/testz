@@ -14,7 +14,7 @@ parent_location: loc.dragon-spring-prefecture
 
 # Гора Пиюнь (披云山)
 
-[← Портал Вики](../README.md) · [Полный указатель](../INDEX.md)
+[← Локации](README.md) · [Портал Вики](../README.md) · [Полный указатель](../INDEX.md)
 
 | Параметр | Сведения |
 | :--- | :--- |
@@ -24,10 +24,11 @@ parent_location: loc.dragon-spring-prefecture
 | **Первое упоминание** | Глава 66 |
 
 ## Правила перевода
+
 - **Передача:** `披云` — «накинувшая облака», «одетая тучами»; **Гора Пиюнь**, название не переводится.
 - **Не путать** с [Горой Завесы Облаков](mountains-near-town.md) (`云遮山`) — это другая вершина.
 
-## Что это
+## Описание
 
 Самая большая и самая ценная гора края: когда [грот-небеса](lizhu-grotto-heaven.md) рассыпались, именно её двор Великой Ли оставил за собой, отказав в ней даже [мастеру Жуаню](../characters/master-ruan.md).
 
@@ -54,5 +55,6 @@ parent_location: loc.dragon-spring-prefecture
 </details>
 
 ## Перекрёстные ссылки
+
 - Место: [Грот-небеса Личжу](lizhu-grotto-heaven.md) · [Горы близ городка](mountains-near-town.md) · [Уезд Драконьего Родника](dragon-spring-prefecture.md)
 - Связанные: [Ци Цзинчунь](../characters/qi-jingchun.md) · [Цуй Минхуан](../characters/cui-minghuang.md) · [мастер Жуань](../characters/master-ruan.md) · [старик Ян](../characters/old-man-yang.md)

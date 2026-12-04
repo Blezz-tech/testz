@@ -472,6 +472,57 @@ def check_index_freshness() -> list[str]:
     return warnings
 
 
+def check_template_compliance(index_data: dict[str, Any]) -> list[str]:
+    """Проверяет соответствие каждой карточки шаблонам из wiki/_templates/."""
+    errors: list[str] = []
+    for ent in index_data["entities"].values():
+        path = Path(ent["path"])
+        text = path.read_text(encoding="utf-8")
+        parts = text.split("---", 2)
+        if len(parts) < 3:
+            errors.append(f"{path}: отсутствует YAML frontmatter")
+            continue
+        fm_text, body = parts[1], parts[2]
+        etype = ent["type"]
+        is_subpage = bool(ent.get("parent"))
+
+        # 1. Навигация
+        if "[← " not in body or "Портал Вики" not in body or "Полный указатель" not in body:
+            errors.append(f"{path}: отсутствует стандартная навигационная строка `[← ...]`")
+
+        # 2. Обязательные поля YAML по типам
+        if etype == "character" and not is_subpage and not re.search(r"^gender:\s*\S", fm_text, re.M):
+            errors.append(f"{path}: отсутствует поле `gender` в YAML")
+        if etype != "media" and not re.search(r"^palladius:\s*\S", fm_text, re.M):
+            errors.append(f"{path}: отсутствует поле `palladius` в YAML")
+        if etype in ("artifact", "faction") and not re.search(r"^subtype:\s*\S", fm_text, re.M):
+            errors.append(f"{path}: отсутствует поле `subtype` в YAML")
+
+        # 3. Заголовки H2 (вне fenced code blocks)
+        h2s: list[str] = []
+        in_code = False
+        for line in body.splitlines():
+            if line.strip().startswith("```"):
+                in_code = not in_code
+                continue
+            if not in_code and re.match(r"^##\s+\S", line):
+                h2s.append(line[3:].strip())
+
+        if any(re.match(r"^(?:Глава|Главы)\s+\d+", h, re.I) for h in h2s):
+            errors.append(f"{path}: `## Глава N` вынесена на верхний уровень вместо `## Хронология по главам (Spoiler-gated)`")
+
+        if "Перекрёстные ссылки" not in h2s:
+            errors.append(f"{path}: отсутствует обязательный раздел `## Перекрёстные ссылки`")
+        elif h2s[-1] != "Перекрёстные ссылки":
+            errors.append(f"{path}: раздел `## Перекрёстные ссылки` должен идти последним (сейчас последний: `## {h2s[-1]}`)")
+
+        if not is_subpage and etype not in ("idiom", "media"):
+            req = "Правила перевода и речи" if etype == "character" else "Правила перевода"
+            if req not in h2s:
+                errors.append(f"{path}: отсутствует обязательный раздел `## {req}`")
+    return errors
+
+
 # --------------------------------------------------------------------------
 # scan
 # --------------------------------------------------------------------------
@@ -648,7 +699,7 @@ def main() -> None:
     elif args.cmd == "check":
         idx = build_index(verbose=False)
         write_human_index(idx)
-        errors = check_all_links()
+        errors = check_all_links() + check_template_compliance(idx)
         warnings = check_duplicate_zh(idx) + check_stubs(idx) + check_index_freshness()
         for warn in warnings:
             print(f"ПРЕДУПРЕЖДЕНИЕ: {warn}", file=sys.stderr)
