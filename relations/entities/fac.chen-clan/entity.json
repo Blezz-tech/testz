@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.chen-clan",
+  "source_path": "wiki/factions/chen-clan.md",
+  "imported_source_sha256": "1aa7b3ebbdece3b98383f00f307d961d2c346c25315b97617650fc95797f6d0f",
+  "frontmatter_raw": "---\nid: fac.chen-clan\ntype: faction\nzh: 陈氏\nzh_aliases: [\"陈家族\"]\npinyin: Chen shi\npalladius: Чэнь ши\nru: Род Чэнь\nru_aliases: [\"род Чэнь\", \"семья Чэнь\"]\nfirst_chapter: 1\ntags: [\"род\", \"фамилия\", \"разные-роды\"]\nsubtype: clan\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.chen-clan",
+    "type": "faction",
+    "zh": "陈氏",
+    "first_chapter": 1,
+    "tags": [
+      "род",
+      "фамилия",
+      "разные-роды"
+    ],
+    "subtype": "clan"
+  },
+  "status": "imported_unreviewed"
+}

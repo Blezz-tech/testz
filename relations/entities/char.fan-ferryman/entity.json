@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.fan-ferryman",
+  "source_path": "wiki/characters/fan-ferryman.md",
+  "imported_source_sha256": "021ef3625562920b4e2ccd1e12c9aa3f074fe3a22d5d17ff14bf6d97e4d374ba",
+  "frontmatter_raw": "---\nid: \"char.fan-ferryman\"\ntype: \"character\"\nzh: \"舟子老汉\"\nzh_aliases: [\"老舟子\"]\npinyin: \"Lao zhouzi\"\npalladius: \"Старый лодочник\"\nru: \"Старый лодочник Фань\"\nru_aliases: [\"лодочник острова Османтуса\"]\ngender: \"male\"\nfirst_chapter: 263\ntags: [\"род-фань\", \"остров-османтуса\", \"главы-263-265\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.fan-ferryman",
+    "type": "character",
+    "zh": "舟子老汉",
+    "gender": "male",
+    "first_chapter": 263,
+    "tags": [
+      "род-фань",
+      "остров-османтуса",
+      "главы-263-265"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

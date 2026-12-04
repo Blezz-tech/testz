@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.mao-xiaodong",
+  "source_path": "wiki/characters/mao-xiaodong.md",
+  "imported_source_sha256": "5adff88a027db09a529c738894ff2a74073d3701ea4734cd677f25f36c094081",
+  "frontmatter_raw": "---\nid: char.mao-xiaodong\ntype: character\nzh: 茅小冬\nzh_aliases: [\"茅先生\"]\npinyin: Mao Xiaodong\npalladius: Мао Сяодун\nru: Мао Сяодун\nru_aliases: []\ngender: male\nfirst_chapter: 160\ntags: [\"конфуцианство\", \"академия\", \"наставник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.mao-xiaodong",
+    "type": "character",
+    "zh": "茅小冬",
+    "gender": "male",
+    "first_chapter": 160,
+    "tags": [
+      "конфуцианство",
+      "академия",
+      "наставник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

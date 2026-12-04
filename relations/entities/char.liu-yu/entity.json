@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.liu-yu",
+  "source_path": "wiki/characters/liu-yu.md",
+  "imported_source_sha256": "75907d0a4b3660e1d1d25360f44f46ec7e1d4dfc0f53536588a0845c0c0bffcf",
+  "frontmatter_raw": "---\nid: char.liu-yu\ntype: character\nzh: 刘狱\nzh_aliases: [\"刘彧\"]\npinyin: Liu Yu\npalladius: Лю Юй\nru: Лю Юй\nru_aliases: [\"великолиский мастер Лю\"]\ngender: male\nfirst_chapter: 119\ntags: [\"великая-ли\", \"воинский-храм\", \"грубость\", \"долг\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.liu-yu",
+    "type": "character",
+    "zh": "刘狱",
+    "gender": "male",
+    "first_chapter": 119,
+    "tags": [
+      "великая-ли",
+      "воинский-храм",
+      "грубость",
+      "долг"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

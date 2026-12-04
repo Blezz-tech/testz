@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.baoxi-stream",
+  "source_path": "wiki/locations/baoxi-stream.md",
+  "imported_source_sha256": "ee36fa1baafd7742de938854a1da9f352bfb7842f1594e19318545dca87bfac9",
+  "frontmatter_raw": "---\nid: loc.baoxi-stream\ntype: location\nzh: 宝溪\nzh_aliases: []\npinyin: Baoxi\npalladius: Баоси\nru: Ручей Сокровищ\nru_aliases: []\nfirst_chapter: 4\ntags: [\"ручей\", \"гончарные-печи\", \"окрестности\"]\nparent_location: loc.small-town\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.baoxi-stream",
+    "type": "location",
+    "zh": "宝溪",
+    "first_chapter": 4,
+    "tags": [
+      "ручей",
+      "гончарные-печи",
+      "окрестности"
+    ],
+    "parent_location": "loc.small-town"
+  },
+  "status": "imported_unreviewed"
+}

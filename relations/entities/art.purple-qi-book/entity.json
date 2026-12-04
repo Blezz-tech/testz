@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "art.purple-qi-book",
+  "source_path": "wiki/artifacts/purple-qi-book.md",
+  "imported_source_sha256": "ff2c44e94b119d075e3a44bb0016941c4d30a3091c05871fc378af92095633ca",
+  "frontmatter_raw": "---\nid: art.purple-qi-book\ntype: artifact\nzh: 紫气书\nzh_aliases: [\"仙家秘籍\", \"武学秘籍\"]\npinyin: Ziqi Shu\npalladius: Цзыци шу\nru: «Книга пурпурного дыхания»\nru_aliases: [\"«Книга пурпурного дыхания»\", \"наставление пурпурного дыхания\"]\nfirst_chapter: 104\ntags: [\"книга\", \"боевое-искусство\", \"чжу-лу\", \"сокровище\", \"пятый-предел\"]\nsubtype: book\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "art.purple-qi-book",
+    "type": "artifact",
+    "zh": "紫气书",
+    "first_chapter": 104,
+    "tags": [
+      "книга",
+      "боевое-искусство",
+      "чжу-лу",
+      "сокровище",
+      "пятый-предел"
+    ],
+    "subtype": "book"
+  },
+  "status": "imported_unreviewed"
+}

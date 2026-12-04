@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.dragon-spring-prefecture",
+  "source_path": "wiki/locations/dragon-spring-prefecture.md",
+  "imported_source_sha256": "898963ee688b702e5abd0c44413dc1dfed4d69f10f85ca7600d2df4a6432f7ee",
+  "frontmatter_raw": "---\nid: loc.dragon-spring-prefecture\ntype: location\nzh: 龙泉郡\nzh_aliases: [\"龙泉县\"]\npinyin: Longquan Jun\npalladius: Лунцюань цзюнь\nru: Префектура Драконьего Родника\nru_aliases: [\"уезд Драконьего Родника\"]\nfirst_chapter: 179\ntags: [\"префектура\", \"великая-ли\", \"администрация\"]\nparent_location: loc.eastern-treasured-vial-continent\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.dragon-spring-prefecture",
+    "type": "location",
+    "zh": "龙泉郡",
+    "first_chapter": 179,
+    "tags": [
+      "префектура",
+      "великая-ли",
+      "администрация"
+    ],
+    "parent_location": "loc.eastern-treasured-vial-continent"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,4 +1,3 @@
-import json
 import sys
 import unittest
 from pathlib import Path
@@ -27,18 +26,31 @@ class WikiRecordsTests(unittest.TestCase):
         self.assertEqual(wiki_records.spoiler_gate(parts[4]), {"known_from_chapter": 11, "source": "explicit_details_summary"})
 
     def test_all_imported_cards_round_trip_exactly(self):
-        records_dir = ROOT / "relations" / "cards"
+        records_dir = ROOT / "relations" / "entities"
         if not records_dir.is_dir():
             self.skipTest("Run scripts/wiki_records.py import first")
         count, errors = wiki_records.check_parity(records_dir)
         self.assertEqual(errors, [])
-        self.assertEqual(count, len(list(records_dir.glob("*.json"))))
+        self.assertEqual(count, len(list(records_dir.glob("*/entity.json"))))
+
+    def test_entity_is_split_into_type_specific_ledgers(self):
+        folder = ROOT / "relations" / "entities" / "char.chen-pingan"
+        if not folder.is_dir():
+            self.skipTest("Run scripts/wiki_records.py import first")
+        self.assertTrue((folder / "entity.json").is_file())
+        for filename in ("aliases.jsonl", "translation.jsonl", "facts.jsonl", "relations.jsonl", "content.jsonl"):
+            self.assertTrue((folder / filename).is_file(), filename)
+        self.assertFalse((ROOT / "relations" / "cards").exists())
 
     def test_entity_attribute_change_updates_generated_frontmatter(self):
-        path = ROOT / "relations" / "cards" / "char.chen-pingan.json"
+        records_dir = ROOT / "relations" / "entities"
+        path = records_dir / "char.chen-pingan" / "entity.json"
         if not path.is_file():
             self.skipTest("Run scripts/wiki_records.py import first")
-        card = json.loads(path.read_text(encoding="utf-8"))
+        _, card = next(
+            item for item in wiki_records.load_all_records(records_dir)
+            if item[1]["entity_id"] == "char.chen-pingan"
+        )
         ru = next(record for record in card["statements"] if record.get("field") == "ru")
         ru["value"] = "Тестовое имя"
         rendered = wiki_records.render_card(card)

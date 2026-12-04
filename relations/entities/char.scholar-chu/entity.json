@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.scholar-chu",
+  "source_path": "wiki/characters/scholar-chu.md",
+  "imported_source_sha256": "639840fd1e783d4219db5baee93847036376df1bc790ff2c419966a306bc864a",
+  "frontmatter_raw": "---\nid: char.scholar-chu\ntype: character\nzh: 楚姓书生\nzh_aliases: [\"楚兄\"]\npinyin: Chu Xingshusheng\npalladius: Книжник Чу\nru: Книжник Чу\nru_aliases: [\"брат Чу\"]\ngender: male\nfirst_chapter: 214\ntags: [\"книжник\", \"путешествие\", \"царство-цветных-одежд\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.scholar-chu",
+    "type": "character",
+    "zh": "楚姓书生",
+    "gender": "male",
+    "first_chapter": 214,
+    "tags": [
+      "книжник",
+      "путешествие",
+      "царство-цветных-одежд"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

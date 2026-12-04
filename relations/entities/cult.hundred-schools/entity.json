@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.hundred-schools",
+  "source_path": "wiki/cultivation/hundred-schools.md",
+  "imported_source_sha256": "e34983f1c871a801a2979d4e0f0d38c377d9a009eac6a9a4ea74542cd7d2abdd",
+  "frontmatter_raw": "---\nid: cult.hundred-schools\ntype: cultivation\nzh: 诸子百家\nzh_aliases: [\"百家\", \"阴阳家\", \"法家\", \"墨家\", \"农家\", \"纵横家\", \"小说家\", \"杂家\"]\npinyin: Zhuzi Baijia\npalladius: Чжуцзы байцзя\nru: Сто школ мысли (Чжуцзы байцзя)\nru_aliases: [\"Сто школ\", \"философские школы\"]\nbranch: hundred_schools\nfirst_chapter: 11\ntags: [\"сто-школ\", \"философия\", \"система-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.hundred-schools",
+    "type": "cultivation",
+    "zh": "诸子百家",
+    "branch": "hundred_schools",
+    "first_chapter": 11,
+    "tags": [
+      "сто-школ",
+      "философия",
+      "система-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

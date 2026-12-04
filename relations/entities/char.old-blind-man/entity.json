@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.old-blind-man",
+  "source_path": "wiki/characters/old-blind-man.md",
+  "imported_source_sha256": "fd508e7242133f443ab475a09b2e1fae373a42ae02279f42aeb875af237753bf",
+  "frontmatter_raw": "---\nid: \"char.old-blind-man\"\ntype: \"character\"\nzh: \"老瞎子\"\nzh_aliases: []\npinyin: \"Lao Xiazi\"\npalladius: \"Лао Сяцзы\"\nru: \"Старый Слепец\"\nru_aliases: []\ngender: \"male\"\nfirst_chapter: 123\ntags: [\"даосизм\", \"прозвище\", \"горные духи\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.old-blind-man",
+    "type": "character",
+    "zh": "老瞎子",
+    "gender": "male",
+    "first_chapter": 123,
+    "tags": [
+      "даосизм",
+      "прозвище",
+      "горные духи"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

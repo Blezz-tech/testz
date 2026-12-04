@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.sects-compendium",
+  "source_path": "wiki/factions/sects-compendium.md",
+  "imported_source_sha256": "f5ea4fc470cd90f04a8a48c9b9fb472665cafedef1e513be3716be5c21445f23",
+  "frontmatter_raw": "---\nid: fac.sects-compendium\ntype: faction\nzh: 山上仙家\nzh_aliases: [\"宗门\", \"仙家\"]\npinyin: Zongmen\npalladius: цзунмэнь\nru: Сводка великих сект\nru_aliases: [\"секты\", \"горные школы\"]\nfirst_chapter: 7\ntags: [\"секты\", \"справочник\", \"секты-материка\"]\nsubtype: sect\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.sects-compendium",
+    "type": "faction",
+    "zh": "山上仙家",
+    "first_chapter": 7,
+    "tags": [
+      "секты",
+      "справочник",
+      "секты-материка"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

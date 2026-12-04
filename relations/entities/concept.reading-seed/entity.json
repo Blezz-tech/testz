@@ -1,0 +1,33 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "concept.reading-seed",
+  "source_path": "wiki/concepts/reading-seed.md",
+  "imported_source_sha256": "274058b042673679fff4a966f2bf2ca7bf6e43ddc81512a5f29c4314406d0127",
+  "frontmatter_raw": "---\nid: concept.reading-seed\ntype: concept\nzh: 读书种子\nzh_aliases: [\"读书人\", \"君子贤人\"]\npinyin: Dushu zhongzi\npalladius: Душу чжунцзы\nru: Книжное семя\nru_aliases: [\"книжное семя\", \"книжники\", \"благородные мужи и достойные\"]\nfirst_chapter: 123\ntags: [конфуцианство, книги, нравственность, обида]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "needs_endnote": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "concept.reading-seed",
+    "type": "concept",
+    "zh": "读书种子",
+    "first_chapter": 123,
+    "tags": "[конфуцианство, книги, нравственность, обида]",
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

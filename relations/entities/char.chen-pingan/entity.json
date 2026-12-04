@@ -1,0 +1,43 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.chen-pingan",
+  "source_path": "wiki/characters/chen-pingan.md",
+  "imported_source_sha256": "f47defabafe75f5b088e19abdd3a7a8044c939c4adb30d086efdd8b307043045",
+  "frontmatter_raw": "---\nid: char.chen-pingan\ntype: character\nzh: 陈平安\nzh_aliases: [\"平安\", \"陈公子\", \"隐官\", \"陈山主\"]\npinyin: Chen Ping'an\npalladius: Чэнь Пинъань\nru: Чэнь Пинъань\nru_aliases: [\"Пинъань\"]\ngender: male\nfirst_chapter: 1\ntags: [\"главный-герой\", \"нипинсян\", \"гончар\", \"мечник\", \"гора-лопо\"]\nscan_hints:\n  - \"`小师叔` — титул, который до появления Ли Баопин в тексте может относиться к другим ученикам; проверять контекст.\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.chen-pingan",
+    "type": "character",
+    "zh": "陈平安",
+    "gender": "male",
+    "first_chapter": 1,
+    "tags": [
+      "главный-герой",
+      "нипинсян",
+      "гончар",
+      "мечник",
+      "гора-лопо"
+    ],
+    "scan_hints": [
+      "`小师叔` — титул, который до появления Ли Баопин в тексте может относиться к другим ученикам; проверять контекст."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

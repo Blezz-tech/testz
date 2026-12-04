@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.chundan-river",
+  "source_path": "wiki/locations/chundan-river.md",
+  "imported_source_sha256": "b6f3ac5857f39c260b9a18ee2bdd48524b984f3276ed972024c7839684cca6d4",
+  "frontmatter_raw": "---\nid: loc.chundan-river\ntype: location\nzh: 冲澹江\nzh_aliases: [\"绣花江\", \"玉液江\", \"馒头山\", \"石林\"]\npinyin: Chongdan Jiang\npalladius: Чундань цзян\nru: Река Чундань\nru_aliases: [\"Чундань\", \"река Вышитых цветов\", \"река Яшмовой влаги\"]\nfirst_chapter: 102\ntags: [\"река\", \"три-реки\", \"красные-свечи\", \"каменный-лес\", \"без-бога\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.chundan-river",
+    "type": "location",
+    "zh": "冲澹江",
+    "first_chapter": 102,
+    "tags": [
+      "река",
+      "три-реки",
+      "красные-свечи",
+      "каменный-лес",
+      "без-бога"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.yellow-millet-wine-shop",
+  "source_path": "wiki/locations/yellow-millet-wine-shop.md",
+  "imported_source_sha256": "12968ef4cd219b833491cf0258ffffd06f953b75565cafbc7e9cb206ec84837d",
+  "frontmatter_raw": "---\nid: \"loc.yellow-millet-wine-shop\"\ntype: \"location\"\nzh: \"黄粱酒铺\"\nzh_aliases: [\"黄粱福地\"]\npinyin: \"Huangliang jiupu; Huangliang fudi\"\npalladius: \"лавка Хуанлян; благословенная земля Хуанлян\"\nru: \"Винная лавка Жёлтого проса\"\nru_aliases: [\"благословенная земля Жёлтого проса\"]\nfirst_chapter: 273\ntags: [\"перевёрнутая-гора\", \"вино\", \"главы-272-274\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.yellow-millet-wine-shop",
+    "type": "location",
+    "zh": "黄粱酒铺",
+    "first_chapter": 273,
+    "tags": [
+      "перевёрнутая-гора",
+      "вино",
+      "главы-272-274"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

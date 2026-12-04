@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.guozijian",
+  "source_path": "wiki/factions/guozijian.md",
+  "imported_source_sha256": "51a197410a2d44d20e384ff4b20e74d32e455d50a6d7d48df6a75e87d28bd29d",
+  "frontmatter_raw": "---\nid: fac.guozijian\ntype: faction\nzh: 国子监\nzh_aliases: [\"国子监\"]\npinyin: Guozijian\npalladius: Гоцзыцзянь\nru: Гоцзыцзянь\nru_aliases: [\"Гоцзыцзянь\", \"Столичная академия\"]\nfirst_chapter: 131\ntags: [\"великая-ли\", \"академия\", \"конфуцианство\", \"чиновники\", \"учёность\"]\nsubtype: academy\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.guozijian",
+    "type": "faction",
+    "zh": "国子监",
+    "first_chapter": 131,
+    "tags": [
+      "великая-ли",
+      "академия",
+      "конфуцианство",
+      "чиновники",
+      "учёность"
+    ],
+    "subtype": "academy"
+  },
+  "status": "imported_unreviewed"
+}

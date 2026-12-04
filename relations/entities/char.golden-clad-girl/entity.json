@@ -1,0 +1,43 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.golden-clad-girl",
+  "source_path": "wiki/characters/golden-clad-girl.md",
+  "imported_source_sha256": "239bfdfbd25d633cd3323b8a712c0e8d91eab96cdb6cc9b2a5db0034b8e5407f",
+  "frontmatter_raw": "---\nid: \"char.golden-clad-girl\"\ntype: \"character\"\nzh: \"金衣女童\"\nzh_aliases: [\"金衣童女\"]\npinyin: \"Jin Yi Nü Tong\"\npalladius: \"Цзинь И Нюй Тун\"\nru: \"Золотая девочка\"\nru_aliases: [\"девочка в золотой одежде\"]\ngender: \"female\"\nfirst_chapter: 149\ntags: [\"дух-меча\", \"меч-софора\", \"безымянный\", \"дебют-149\"]\nscan_hints:\n  - \"`金衣女童` — крошечная (в палец) девочка в золотой одежде; в 158/164 появляется снова, контекст — древний меч-спутник.\"\n  - \"В 149 её путают с летящим мечом: она прячется под софоровый меч и в него же ныряет.\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.golden-clad-girl",
+    "type": "character",
+    "zh": "金衣女童",
+    "gender": "female",
+    "first_chapter": 149,
+    "tags": [
+      "дух-меча",
+      "меч-софора",
+      "безымянный",
+      "дебют-149"
+    ],
+    "scan_hints": [
+      "`金衣女童` — крошечная (в палец) девочка в золотой одежде; в 158/164 появляется снова, контекст — древний меч-спутник.",
+      "В 149 её путают с летящим мечом: она прячется под софоровый меч и в него же ныряет."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.mohist-gatekeeper",
+  "source_path": "wiki/characters/mohist-gatekeeper.md",
+  "imported_source_sha256": "2039f2b122b07815a689d7126bbdd0bd8e554b7d12663d9e397ebd6f12335d13",
+  "frontmatter_raw": "---\nid: char.mohist-gatekeeper\ntype: character\nzh: 许弱\nzh_aliases: [\"墨家游侠\", \"年轻剑客\", \"京城守门人\"]\npinyin: Xu Ruo\npalladius: Сюй Жо\nru: Сюй Жо\nru_aliases: [\"мечник-моист\", \"молодой мечник\", \"страж столичных ворот\"]\ngender: male\nfirst_chapter: 119\ntags: [\"великая-ли\", \"школа-мо\", \"меч\", \"страж\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.mohist-gatekeeper",
+    "type": "character",
+    "zh": "许弱",
+    "gender": "male",
+    "first_chapter": 119,
+    "tags": [
+      "великая-ли",
+      "школа-мо",
+      "меч",
+      "страж"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

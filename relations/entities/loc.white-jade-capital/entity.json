@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.white-jade-capital",
+  "source_path": "wiki/locations/white-jade-capital.md",
+  "imported_source_sha256": "c212922ffae187577b00cbbfc9346b844323f96d88f930d169610441a6bcb20b",
+  "frontmatter_raw": "---\nid: loc.white-jade-capital\ntype: location\nzh: 白玉京\nzh_aliases: []\npinyin: Baiyu Jing\npalladius: Байюй цзин\nru: Столица Белого Нефрита\nru_aliases: [\"Белый Нефрит\"]\nfirst_chapter: 208\ntags: [\"столица\", \"даосизм\", \"башня\", \"владыки-учения\"]\nparent_location: loc.heavenly-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.white-jade-capital",
+    "type": "location",
+    "zh": "白玉京",
+    "first_chapter": 208,
+    "tags": [
+      "столица",
+      "даосизм",
+      "башня",
+      "владыки-учения"
+    ],
+    "parent_location": "loc.heavenly-world"
+  },
+  "status": "imported_unreviewed"
+}

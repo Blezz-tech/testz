@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zhisheng-xianshi",
+  "source_path": "wiki/characters/zhisheng-xianshi.md",
+  "imported_source_sha256": "2c33786b19d12896653fc3858d7c05ddc7245a069557ff09d42550fbfbe96cdf",
+  "frontmatter_raw": "---\nid: \"char.zhisheng-xianshi\"\ntype: \"character\"\nzh: \"至圣先师\"\nzh_aliases: []\npinyin: \"Zhisheng Xianshi\"\npalladius: \"Чжишэн Сяньши\"\nru: \"Высший Святой — Первый Учитель\"\nru_aliases: [\"Высший Святой\", \"Первый Учитель\"]\ngender: \"male\"\nfirst_chapter: 11\ntags: [\"конфуцианство\", \"святые\", \"титул\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zhisheng-xianshi",
+    "type": "character",
+    "zh": "至圣先师",
+    "gender": "male",
+    "first_chapter": 11,
+    "tags": [
+      "конфуцианство",
+      "святые",
+      "титул"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

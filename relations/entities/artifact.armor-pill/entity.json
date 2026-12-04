@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "artifact.armor-pill",
+  "source_path": "wiki/artifacts/armor-pill.md",
+  "imported_source_sha256": "84d735b02e3480b23e1b9663e82cc63b99cae92d0ee25811bcf91956e11e56c5",
+  "frontmatter_raw": "---\nid: artifact.armor-pill\ntype: artifact\nzh: 甲丸\nzh_aliases: [\"光明铠\"]\npinyin: Jiawan\npalladius: Цзявань\nru: Доспешная пилюля\nru_aliases: [\"доспешная пилюля\", \"сияющие доспехи\"]\nfirst_chapter: 217\ntags: [\"доспехи\", \"школа-военных\", \"артефакт\"]\nsubtype: armor\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "artifact.armor-pill",
+    "type": "artifact",
+    "zh": "甲丸",
+    "first_chapter": 217,
+    "tags": [
+      "доспехи",
+      "школа-военных",
+      "артефакт"
+    ],
+    "subtype": "armor"
+  },
+  "status": "imported_unreviewed"
+}

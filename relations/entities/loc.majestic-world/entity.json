@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.majestic-world",
+  "source_path": "wiki/locations/majestic-world.md",
+  "imported_source_sha256": "017b911c7c0dc4f95f46e090d3685326d9519dfac4a3f32c9ff8f0e0d8324042",
+  "frontmatter_raw": "---\nid: loc.majestic-world\ntype: location\nzh: 浩然天下\nzh_aliases: [\"浩然\"]\npinyin: Haoran Tianxia\npalladius: Хаожань тянься\nru: Поднебесная Необъятного Света\nru_aliases: [\"Необъятный Свет\", \"мир Необъятного Света\"]\nfirst_chapter: 15\ntags: [\"мир\", \"космология\", \"главный-театр\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.majestic-world",
+    "type": "location",
+    "zh": "浩然天下",
+    "first_chapter": 15,
+    "tags": [
+      "мир",
+      "космология",
+      "главный-театр"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -13,12 +13,19 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sys
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_RECORDS = ROOT / "relations" / "cards"
+DEFAULT_RECORDS = ROOT / "relations" / "entities"
+ENTITY_ATTRIBUTE_FIELDS = {"ru", "pinyin", "palladius"}
+ALIAS_FIELDS = {"zh_aliases", "ru_aliases"}
+TRANSLATION_SECTION_RE = re.compile(r"перевод|речев|translation|voice", re.IGNORECASE)
+RELATION_SECTION_RE = re.compile(r"отношен|регистр|собеседник|relationship", re.IGNORECASE)
+FACT_SECTION_RE = re.compile(r"хронолог|истори[яи]|timeline", re.IGNORECASE)
+DATA_FILES = ("aliases.jsonl", "translation.jsonl", "facts.jsonl", "relations.jsonl", "content.jsonl")
 
 # Same basic Markdown-link syntax used by wiki_tool.py; source text is preserved
 # verbatim regardless of whether a link can be resolved to an entity ID.
@@ -55,18 +62,12 @@ def split_document(text: str, path: Path, wiki_tool: Any) -> tuple[dict[str, Any
 
 
 def split_body_parts(body: str) -> list[str]:
-    """Split into readable blocks while preserving every source character.
-
-    Paragraphs stay whole; headings, list items, and details tags become their
-    own records so chapter and spoiler boundaries can be attached accurately.
-    Blank lines are retained as layout records.
-    """
+    """Split into lossless semantic blocks, including one Markdown table row per record."""
     if not body:
         return []
     lines = body.splitlines(keepends=True)
     parts: list[str] = []
     paragraph = ""
-    table = ""
     blanks = ""
 
     def flush_paragraph() -> None:
@@ -75,16 +76,9 @@ def split_body_parts(body: str) -> list[str]:
             parts.append(paragraph)
             paragraph = ""
 
-    def flush_table() -> None:
-        nonlocal table
-        if table:
-            parts.append(table)
-            table = ""
-
     for line in lines:
         if not line.strip():
             flush_paragraph()
-            flush_table()
             blanks += line
             continue
         if blanks:
@@ -93,21 +87,19 @@ def split_body_parts(body: str) -> list[str]:
         stripped = line.strip()
         if stripped.startswith("|"):
             flush_paragraph()
-            table += line
-            continue
-        flush_table()
-        if (HEADING_RE.match(stripped) or stripped.startswith("<details")
-                or stripped.startswith("</details")
-                or re.match(r"^(?:[-*+]\s|\d+[.)]\s|>\s)", stripped)):
+            parts.append(line)
+        elif (HEADING_RE.match(stripped) or stripped.startswith("<details")
+              or stripped.startswith("</details")
+              or re.match(r"^(?:[-*+]\s|\d+[.)]\s|>\s)", stripped)):
             flush_paragraph()
             parts.append(line)
         else:
             paragraph += line
     flush_paragraph()
-    flush_table()
     if blanks:
         parts.append(blanks)
     return parts
+
 
 def slugify(value: str) -> str:
     value = value.strip().lower().replace("ё", "е")
@@ -336,11 +328,122 @@ def render_card(card: dict[str, Any]) -> str:
             output.append(statement["text"])
     return "".join(output)
 
+def classify_storage(statement: dict[str, Any]) -> str:
+    section = str(statement.get("section", ""))
+    scope = statement.get("chapter_scope", {})
+    if RELATION_SECTION_RE.search(section):
+        return "relations.jsonl"
+    if TRANSLATION_SECTION_RE.search(section):
+        return "translation.jsonl"
+    if FACT_SECTION_RE.search(section) or scope.get("temporal_status") in {
+        "explicit_chapter_heading", "spoiler_gated", "spoiler_gate_unparsed"
+    }:
+        return "facts.jsonl"
+    return "content.jsonl"
+
+
+def write_jsonl(path: Path, records: list[dict[str, Any]]) -> None:
+    if records:
+        path.write_text("".join(json.dumps(record, ensure_ascii=False) + "\n" for record in records),
+                        encoding="utf-8")
+
+
+def write_entity_bundle(records_dir: Path, card: dict[str, Any]) -> None:
+    entity_id = card["entity_id"]
+    if not re.fullmatch(r"[A-Za-z0-9._-]+", entity_id):
+        raise ValueError(f"Недопустимый entity_id для пути: {entity_id!r}")
+    folder = records_dir / entity_id
+    folder.mkdir(parents=True, exist_ok=True)
+    statements = sorted(card["statements"], key=lambda item: item["order"])
+    header = statements[0]
+    if header.get("kind") != "frontmatter":
+        raise ValueError(f"{entity_id}: нет исходного frontmatter")
+
+    base_metadata: dict[str, Any] = {}
+    aliases: list[dict[str, Any]] = []
+    translations: list[dict[str, Any]] = []
+    field_order: dict[str, int] = {}
+    alias_fields: list[str] = []
+    for statement in statements:
+        if statement.get("kind") != "entity_attribute":
+            continue
+        field = statement["field"]
+        value = statement.get("value")
+        original_order = int(statement["order"]) - 1
+        field_order[field] = original_order
+        if field in ALIAS_FIELDS:
+            alias_fields.append(field)
+            values = value if isinstance(value, list) else [value]
+            for alias_order, alias in enumerate(values):
+                aliases.append({
+                    "record_id": f"{entity_id}/alias/{slugify(field)}/{alias_order:04d}",
+                    "subject": entity_id,
+                    "field": field,
+                    "language": "zh" if field == "zh_aliases" else "ru",
+                    "value": alias,
+                    "order": alias_order,
+                    "frontmatter_order": original_order,
+                    "status": "imported_unreviewed",
+                })
+        elif field in ENTITY_ATTRIBUTE_FIELDS:
+            translations.append({
+                "record_id": f"{entity_id}/translation/metadata/{slugify(field)}",
+                "subject": entity_id,
+                "kind": "frontmatter_attribute",
+                "field": field,
+                "value": value,
+                "order": original_order,
+                "status": "imported_unreviewed",
+            })
+        else:
+            base_metadata[field] = value
+
+    body_records: dict[str, list[dict[str, Any]]] = {name: [] for name in DATA_FILES}
+    for statement in statements:
+        if statement.get("kind") in {"frontmatter", "entity_attribute"}:
+            continue
+        filename = classify_storage(statement)
+        # Storage is per entity, so subject is implicit in the directory. Keep
+        # record_id stable and explicit target IDs in extracted wiki links.
+        body_records[filename].append({key: value for key, value in statement.items() if key != "subject"})
+        if filename == "translation.jsonl":
+            body_records[filename][-1]["record_type"] = "translation_note"
+        elif filename == "relations.jsonl":
+            body_records[filename][-1]["record_type"] = "relation_section_note"
+        elif filename == "facts.jsonl":
+            body_records[filename][-1]["record_type"] = "chapter_fact_text"
+        else:
+            body_records[filename][-1]["record_type"] = "content_block"
+
+    entity_doc = {
+        "schema": "wiki-entity-record/v2",
+        "entity_id": entity_id,
+        "source_path": card["source_path"],
+        "imported_source_sha256": card["source_sha256"],
+        "frontmatter_raw": header["text"],
+        "frontmatter_field_order": field_order,
+        "alias_fields": sorted(set(alias_fields)),
+        "metadata": base_metadata,
+        "status": "imported_unreviewed",
+    }
+    (folder / "entity.json").write_text(
+        json.dumps(entity_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    write_jsonl(folder / "aliases.jsonl", aliases)
+    # Translation fields and body notes share the file but remain different
+    # record types, so the renderer and retrieval layer can treat them apart.
+    write_jsonl(folder / "translation.jsonl", translations + body_records["translation.jsonl"])
+    for filename in ("facts.jsonl", "relations.jsonl", "content.jsonl"):
+        write_jsonl(folder / filename, body_records[filename])
+
+
 def import_cards(records_dir: Path, overwrite: bool = False) -> tuple[int, list[str]]:
     wiki_tool = load_wiki_tool()
     files = wiki_tool.iter_entity_files()
     if records_dir.exists() and any(records_dir.iterdir()) and not overwrite:
         raise FileExistsError(f"{records_dir} уже содержит данные; для повторного импорта укажите --overwrite")
+    if overwrite and records_dir.exists():
+        shutil.rmtree(records_dir)
     records_dir.mkdir(parents=True, exist_ok=True)
     meta_by_path: dict[Path, tuple[dict[str, Any], str]] = {}
     path_to_id: dict[str, str] = {}
@@ -352,36 +455,154 @@ def import_cards(records_dir: Path, overwrite: bool = False) -> tuple[int, list[
     for path, (meta, text) in meta_by_path.items():
         try:
             card = make_card_record(path, str(meta["id"]), meta, text, path_to_id, wiki_tool)
-            target = records_dir / f"{meta['id']}.json"
-            target.write_text(json.dumps(card, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        except (ValueError, OSError, TypeError) as exc:
+            write_entity_bundle(records_dir, card)
+        except (ValueError, OSError, TypeError, KeyError) as exc:
             errors.append(f"{path}: {exc}")
     return len(files) - len(errors), errors
+
+
+def read_jsonl(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    records = []
+    for line_number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+        if not line.strip():
+            continue
+        try:
+            record = json.loads(line)
+        except json.JSONDecodeError as exc:
+            raise ValueError(f"{path}:{line_number}: некорректный JSONL: {exc}") from exc
+        if not isinstance(record, dict):
+            raise ValueError(f"{path}:{line_number}: запись должна быть JSON-объектом")
+        records.append(record)
+    return records
+
+
+def load_entity_bundle(folder: Path) -> dict[str, Any]:
+    entity_path = folder / "entity.json"
+    entity = read_records(entity_path)
+    entity_id = entity.get("entity_id")
+    if entity.get("schema") != "wiki-entity-record/v2" or not isinstance(entity_id, str):
+        raise ValueError(f"{entity_path}: неверная схема или нет entity_id")
+    metadata = dict(entity.get("metadata", {}))
+    statements: list[dict[str, Any]] = []
+    wiki_tool = load_wiki_tool()
+    original_metadata, _ = wiki_tool.parse_frontmatter(entity["frontmatter_raw"], Path(entity["source_path"]))
+    header_statement = {
+        "record_id": f"{entity_id}/frontmatter/0001",
+        "subject": entity_id,
+        "predicate": "wiki.frontmatter",
+        "kind": "frontmatter",
+        "original_metadata": original_metadata,
+        "section": "frontmatter",
+        "order": 0,
+        "text": entity["frontmatter_raw"],
+    }
+    statements.append(header_statement)
+    seen_fields: set[str] = set()
+
+    alias_records = read_jsonl(folder / "aliases.jsonl")
+    aliases_by_field: dict[str, list[dict[str, Any]]] = {}
+    for record in alias_records:
+        if record.get("subject") != entity_id:
+            raise ValueError(f"{folder}: alias с чужим subject")
+        aliases_by_field.setdefault(str(record.get("field")), []).append(record)
+    for field in entity.get("alias_fields", []):
+        records = sorted(aliases_by_field.get(field, []), key=lambda item: int(item.get("order", 0)))
+        metadata[field] = [record["value"] for record in records]
+
+    translation_records = read_jsonl(folder / "translation.jsonl")
+    for record in translation_records:
+        if record.get("subject", entity_id) != entity_id:
+            raise ValueError(f"{folder}: translation запись с чужим subject")
+        if record.get("kind") == "frontmatter_attribute":
+            field = str(record["field"])
+            if field in seen_fields:
+                raise ValueError(f"{folder}: повтор frontmatter-поля {field}")
+            seen_fields.add(field)
+            metadata[field] = record.get("value")
+            statements.append({
+                "record_id": record["record_id"], "subject": entity_id,
+                "predicate": f"entity.attribute.{slugify(field)}", "kind": "entity_attribute",
+                "field": field, "value": record.get("value"),
+                "order": int(record["order"]) + 1,
+                "chapter_scope": {"status": "not_applicable"},
+                "text": f"{field}: {json.dumps(record.get('value'), ensure_ascii=False)}",
+            })
+        else:
+            statement = {key: value for key, value in record.items() if key != "record_type"}
+            statement["subject"] = entity_id
+            statements.append(statement)
+
+    # Restore original frontmatter order for fields moved to typed files.
+    field_order = entity.get("frontmatter_field_order", {})
+    for field, value in metadata.items():
+        if field in seen_fields or field in entity.get("alias_fields", []):
+            continue
+        statements.append({
+            "record_id": f"{entity_id}/attribute/{slugify(field)}",
+            "subject": entity_id, "predicate": f"entity.attribute.{slugify(field)}",
+            "kind": "entity_attribute", "field": field, "value": value,
+            "order": int(field_order.get(field, len(field_order))) + 1,
+            "chapter_scope": {"status": "not_applicable"},
+            "text": f"{field}: {json.dumps(value, ensure_ascii=False)}",
+        })
+    # Alias fields are attribute statements too; the list value is reconstructed
+    # from the alias ledger and retains its original YAML position.
+    for field in entity.get("alias_fields", []):
+        statements.append({
+            "record_id": f"{entity_id}/attribute/{slugify(field)}",
+            "subject": entity_id, "predicate": f"entity.attribute.{slugify(field)}",
+            "kind": "entity_attribute", "field": field, "value": metadata[field],
+            "order": int(field_order.get(field, len(field_order))) + 1,
+            "chapter_scope": {"status": "not_applicable"},
+            "text": f"{field}: {json.dumps(metadata[field], ensure_ascii=False)}",
+        })
+
+    for filename in ("facts.jsonl", "relations.jsonl", "content.jsonl"):
+        for record in read_jsonl(folder / filename):
+            if record.get("subject", entity_id) != entity_id:
+                raise ValueError(f"{folder}: запись в {filename} с чужим subject")
+            statement = {key: value for key, value in record.items() if key != "record_type"}
+            statement["subject"] = entity_id
+            statements.append(statement)
+
+    # Sort and re-number after combining typed files. The original `order` is
+    # stable across files and is what ensures exact page rendering.
+    statements.sort(key=lambda item: int(item.get("order", 0)))
+    return {
+        "schema": "wiki-knowledge-records/v1",
+        "entity_id": entity_id,
+        "source_path": entity["source_path"],
+        "statements": statements,
+    }
 
 
 def load_all_records(records_dir: Path) -> list[tuple[Path, dict[str, Any]]]:
     if not records_dir.is_dir():
         raise FileNotFoundError(f"Нет каталога записей {records_dir}; сначала выполните import")
-    files = sorted(records_dir.glob("*.json"))
-    if not files:
-        raise ValueError(f"В каталоге нет JSON-записей: {records_dir}")
+    folders = sorted(path.parent for path in records_dir.glob("*/entity.json"))
+    if not folders:
+        raise ValueError(f"В каталоге нет entity.json: {records_dir}")
     result: list[tuple[Path, dict[str, Any]]] = []
     seen: set[str] = set()
-    for path in files:
-        card = read_records(path)
-        entity_id = card.get("entity_id")
-        if not isinstance(entity_id, str) or not entity_id:
-            raise ValueError(f"{path}: отсутствует entity_id")
+    all_record_ids: set[str] = set()
+    for folder in folders:
+        card = load_entity_bundle(folder)
+        entity_id = card["entity_id"]
         if entity_id in seen:
             raise ValueError(f"Повтор entity_id: {entity_id}")
         seen.add(entity_id)
-        expected_name = f"{entity_id}.json"
-        if path.name != expected_name:
-            raise ValueError(f"{path}: имя файла должно быть {expected_name}")
-        render_card(card)  # structural validation
-        result.append((path, card))
+        for statement in card["statements"]:
+            record_id = statement.get("record_id")
+            if record_id in all_record_ids:
+                raise ValueError(f"Повтор record_id: {record_id}")
+            all_record_ids.add(record_id)
+        if folder.name != entity_id:
+            raise ValueError(f"{folder}: имя каталога должно совпадать с entity_id={entity_id}")
+        render_card(card)
+        result.append((folder / "entity.json", card))
     return result
-
 
 def check_parity(records_dir: Path, write: bool = False) -> tuple[int, list[str]]:
     wiki_tool = load_wiki_tool()
@@ -426,7 +647,7 @@ def rebuild_indexes() -> None:
 def main() -> int:
     os.chdir(ROOT)
     parser = argparse.ArgumentParser(description="Машиночитаемые записи вики и детерминированная сборка Markdown-карточек")
-    parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS, help="Каталог записей (по умолчанию relations/cards)")
+    parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS, help="Каталог записей (по умолчанию relations/entities)")
     sub = parser.add_subparsers(dest="command", required=True)
     imp = sub.add_parser("import", help="Однократно перенести существующие карточки в записи с сохранением текста")
     imp.add_argument("--overwrite", action="store_true", help="Перезаписать существующий импорт")

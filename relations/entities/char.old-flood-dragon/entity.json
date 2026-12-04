@@ -1,0 +1,44 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.old-flood-dragon",
+  "source_path": "wiki/characters/old-flood-dragon.md",
+  "imported_source_sha256": "07e483033a2d6e3b3fdcd2ac89664357c0c62f581d14309141694bb6745e7f70",
+  "frontmatter_raw": "---\nid: \"char.old-flood-dragon\"\ntype: \"character\"\nzh: \"老蛟\"\nzh_aliases: [\"古稀老人\", \"黄庭国前户部侍郎\", \"程水东\"]\npinyin: \"Lao Jiao\"\npalladius: \"Лао Цзяо\"\nru: \"Старый цзяо\"\nru_aliases: [\"старый дракон\", \"старик в семьдесят лет\", \"Чэн Шуйдун\"]\ngender: \"male\"\nfirst_chapter: 135\ntags: [\"драконы\", \"жо\", \"хуантинго\", \"небеса-вне-небес\", \"мудрец\"]\nscan_hints:\n  - \"`老蛟` — старый водяной дракон; имя его мирского обличья — Чэн Шуйдун (глава 178); в тексте его маска — «старик лет семидесяти, бывший помощник министра податей Жёлтого Двора».\"\n  - \"В 142 `老蛟砚` — грубый шлифованный камень с крошечным драконом: это ДРУГОЙ объект, карточка не эта.\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.old-flood-dragon",
+    "type": "character",
+    "zh": "老蛟",
+    "gender": "male",
+    "first_chapter": 135,
+    "tags": [
+      "драконы",
+      "жо",
+      "хуантинго",
+      "небеса-вне-небес",
+      "мудрец"
+    ],
+    "scan_hints": [
+      "`老蛟` — старый водяной дракон; имя его мирского обличья — Чэн Шуйдун (глава 178); в тексте его маска — «старик лет семидесяти, бывший помощник министра податей Жёлтого Двора».",
+      "В 142 `老蛟砚` — грубый шлифованный камень с крошечным драконом: это ДРУГОЙ объект, карточка не эта."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

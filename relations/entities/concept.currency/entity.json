@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "concept.currency",
+  "source_path": "wiki/concepts/currency.md",
+  "imported_source_sha256": "a33c084acaffc12ba6e052de8619b76932f2a87dd6704cbd561544b506673b98",
+  "frontmatter_raw": "---\nid: concept.currency\ntype: concept\nzh: 神仙钱\nzh_aliases: [\"谷雨钱\", \"小暑钱\", \"雪花钱\", \"金精铜钱\", \"迎春钱\", \"吉祥钱\", \"斋醮钱\", \"压胜钱\", \"供养钱\", \"金精供养钱\"]\npinyin: Shenxianqian\npalladius: Шэньсяньцянь\nru: Денежная система и монеты бессмертных\nru_aliases: [\"монеты бессмертных\", \"монета Снежинки\", \"монета Малого Зноя\", \"монета Хлебных Дождей\", \"медная монета золотой эссенции\"]\nfirst_chapter: 12\ntags: [\"экономика\", \"монеты\", \"артефакты\", \"система-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "concept.currency",
+    "type": "concept",
+    "zh": "神仙钱",
+    "first_chapter": 12,
+    "tags": [
+      "экономика",
+      "монеты",
+      "артефакты",
+      "система-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

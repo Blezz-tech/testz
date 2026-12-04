@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.cui-chan",
+  "source_path": "wiki/characters/cui-chan.md",
+  "imported_source_sha256": "7a1d6c1d03816553241cc68bcb05e8201f98a18c99266d11fca1c70051c4e381",
+  "frontmatter_raw": "---\nid: char.cui-chan\ntype: character\nzh: 崔瀺\nzh_aliases: []\npinyin: Cui Chan\npalladius: Цуй Чань\nru: Цуй Чань\nru_aliases: [\"Цуй Чань\"]\ngender: male\nfirst_chapter: 81\ntags: [\"конфуцианство\", \"интриган\", \"великая-ли\", \"отступник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.cui-chan",
+    "type": "character",
+    "zh": "崔瀺",
+    "gender": "male",
+    "first_chapter": 81,
+    "tags": [
+      "конфуцианство",
+      "интриган",
+      "великая-ли",
+      "отступник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

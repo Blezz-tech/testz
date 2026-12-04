@@ -1,0 +1,42 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.confucianism",
+  "source_path": "wiki/cultivation/confucianism.md",
+  "imported_source_sha256": "cb5a1188e6787f21d01d479a56b25d9c1dbf4649589322d4d944288d3b5726e6",
+  "frontmatter_raw": "---\nid: cult.confucianism\ntype: cultivation\nzh: 儒家\nzh_aliases: [\"文庙\", \"七十二书院\", \"君子\", \"贤人\", \"圣人\", \"浩然正气\", \"本命字\"]\npinyin: Rujia / Wenmiao\npalladius: Жуцзя / Вэньмяо\nru: Конфуцианство и Храм Культуры\nru_aliases: [\"конфуцианцы\", \"Храм Культуры\", \"учёные мужи\"]\nbranch: confucian\nfirst_chapter: 11\ntags: [\"три-учения\", \"конфуцианство\", \"академии\", \"система-мира\"]\nscan_hints:\n  - \"`圣人` / `君子` / `贤人` — в романе это и ранги, и просто похвала: омонимия намеренная.\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.confucianism",
+    "type": "cultivation",
+    "zh": "儒家",
+    "branch": "confucian",
+    "first_chapter": 11,
+    "tags": [
+      "три-учения",
+      "конфуцианство",
+      "академии",
+      "система-мира"
+    ],
+    "scan_hints": [
+      "`圣人` / `君子` / `贤人` — в романе это и ранги, и просто похвала: омонимия намеренная."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

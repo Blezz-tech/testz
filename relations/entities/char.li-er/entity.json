@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.li-er",
+  "source_path": "wiki/characters/li-er.md",
+  "imported_source_sha256": "17eadd5d8fe8895181b7a4eb351535d281d661241b28ac0f38e28547cf120938",
+  "frontmatter_raw": "---\nid: char.li-er\ntype: character\nzh: 李二\nzh_aliases: []\npinyin: Li Er\npalladius: Ли Эр\nru: Ли Эр\nru_aliases: [\"Ли Эр\"]\ngender: male\nfirst_chapter: 50\ntags: [\"кулак\", \"сосед\", \"мастер\", \"скрытая-сила\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.li-er",
+    "type": "character",
+    "zh": "李二",
+    "gender": "male",
+    "first_chapter": 50,
+    "tags": [
+      "кулак",
+      "сосед",
+      "мастер",
+      "скрытая-сила"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

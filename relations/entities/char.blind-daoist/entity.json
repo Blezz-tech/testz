@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.blind-daoist",
+  "source_path": "wiki/characters/blind-daoist.md",
+  "imported_source_sha256": "d7356531c182136e84d94fe27448c141682ff7ba575ada53264a03f85d943a95",
+  "frontmatter_raw": "---\nid: char.blind-daoist\ntype: character\nzh: 目盲老道\nzh_aliases: [\"目盲道人\", \"老道人\", \"牛鼻子老道\", \"徐莹震\", \"玄谷子\"]\npinyin: Mumang laodao\npalladius: Ман лаодао\nru: Слепой даос\nru_aliases: [\"слепой старик\", \"даос с бычьим носом\"]\ngender: male\nfirst_chapter: 122\ntags: [\"даос\", \"бродяга\", \"громовое-искусство\", \"жестокость\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.blind-daoist",
+    "type": "character",
+    "zh": "目盲老道",
+    "gender": "male",
+    "first_chapter": 122,
+    "tags": [
+      "даос",
+      "бродяга",
+      "громовое-искусство",
+      "жестокость"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

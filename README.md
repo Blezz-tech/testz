@@ -48,7 +48,7 @@ python3 scripts/semantic_ast.py build chapters/zh/0001.md
 | [`docs/TRANSLATION_BEST_PRACTICES.md`](docs/TRANSLATION_BEST_PRACTICES.md) | Методика: имена, обращения, регистр, сноски, синтаксис, запреты |
 | [`docs/TRANSLATION_WORKFLOW.md`](docs/TRANSLATION_WORKFLOW.md) | Пайплайн перевода главы: от реестра до обновления вики |
 | [`scripts/wiki_tool.py`](scripts/wiki_tool.py) | CLI для поиска и проверки собранной вики: `build`, `index`, `check`, `scan`, `lookup` |
-| [`scripts/wiki_records.py`](scripts/wiki_records.py) | Импорт, проверка точного соответствия и сборка `wiki/` из `relations/cards/` |
+| [`scripts/wiki_records.py`](scripts/wiki_records.py) | Импорт, проверка точного соответствия и сборка `wiki/` из `relations/entities/` |
 | [`scripts/semantic_ast.py`](scripts/semantic_ast.py) | Точный entity-linked AST, wiki-подграф и проверка форм перевода; стадии в `chapters/ast/` |
 | [`scripts/split_chapters.py`](scripts/split_chapters.py) | Устаревшая утилита разбивки монолита; не используется для переводов в `chapters/ru/` |
 
@@ -86,7 +86,7 @@ needs_endnote: true
 ---
 ```
 
-Машиночитаемый заголовок + текст с перекрёстными Markdown-ссылками отображаются в сгенерированной карточке. Источник для сборки — `relations/cards/*.json`; `scripts/wiki_records.py build` генерирует Markdown, затем `wiki/_index.json`, по которому `scan` находит сущности китайской главы и отсекает карточки с `first_chapter` позже переводимой главы. Правки вносятся в `relations/`, а не в сгенерированные файлы `wiki/`.
+Машиночитаемый заголовок + текст с перекрёстными Markdown-ссылками отображаются в сгенерированной карточке. Источник для сборки — `relations/entities/<entity-id>/*.jsonl`; `scripts/wiki_records.py build` генерирует Markdown, затем `wiki/_index.json`, по которому `scan` находит сущности китайской главы и отсекает карточки с `first_chapter` позже переводимой главы. Правки вносятся в `relations/`, а не в сгенерированные файлы `wiki/`.
 
 Подробная схема полей — [wiki/README.md](wiki/README.md).
 

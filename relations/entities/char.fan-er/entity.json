@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.fan-er",
+  "source_path": "wiki/characters/fan-er.md",
+  "imported_source_sha256": "16b0cb7c3d296a9236e07e237a35a1fc64cba4a6ea59f5d992fce977e3703ee5",
+  "frontmatter_raw": "---\nid: char.fan-er\ntype: character\nzh: 范二\nzh_aliases: [\"范二郎\"]\npinyin: Fan Er\npalladius: Фань Эр\nru: Фань Эр\nru_aliases: []\ngender: male\nfirst_chapter: 256\ntags: [\"старый-драконий-город\", \"друг\", \"кулак\", \"наследник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.fan-er",
+    "type": "character",
+    "zh": "范二",
+    "gender": "male",
+    "first_chapter": 256,
+    "tags": [
+      "старый-драконий-город",
+      "друг",
+      "кулак",
+      "наследник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

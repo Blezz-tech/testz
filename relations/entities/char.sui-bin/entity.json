@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.sui-bin",
+  "source_path": "wiki/characters/sui-bin.md",
+  "imported_source_sha256": "5fcb9c98efb2b4e16af5da5117988f75e7c8c7042b6c1cbd65ae908d64f973fd",
+  "frontmatter_raw": "---\nid: char.sui-bin\ntype: character\nzh: 隋彬\nzh_aliases: [\"河伯文士\", \"儒衫军师\"]\npinyin: Sui Bin\npalladius: Суй Бинь\nru: Суй Бинь\nru_aliases: [\"речной владыка Суй Бинь\"]\ngender: male\nfirst_chapter: 141\nneeds_endnote: false\ntags: [\"советник\", \"призрак\", \"жёлтый-двор\", \"река\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "needs_endnote": 10,
+    "tags": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.sui-bin",
+    "type": "character",
+    "zh": "隋彬",
+    "gender": "male",
+    "first_chapter": 141,
+    "needs_endnote": false,
+    "tags": [
+      "советник",
+      "призрак",
+      "жёлтый-двор",
+      "река"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.sword-cultivator",
+  "source_path": "wiki/cultivation/sword-cultivator.md",
+  "imported_source_sha256": "3f5baf2301fbf80a899745cdaa8a69dbafe12b09d34fe15e74d32e8603e439e1",
+  "frontmatter_raw": "---\nid: cult.sword-cultivator\ntype: cultivation\nzh: 剑客\nzh_aliases: [\"剑修\", \"剑仙\", \"大剑仙\", \"飞剑\", \"本命飞剑\", \"剑气\", \"剑意\"]\npinyin: Jianke / Jianxiu / Jianxian\npalladius: Цзянькэ / Цзяньсю / Цзяньсянь\nru: Мечник и Культиватор меча\nru_aliases: [\"мечник\", \"культиватор меча\", \"бессмертный меча\", \"великий бессмертный меча\"]\nbranch: sword\nfirst_chapter: 0\ntags: [\"путь-меча\", \"ранги\", \"эталон\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.sword-cultivator",
+    "type": "cultivation",
+    "zh": "剑客",
+    "branch": "sword",
+    "first_chapter": 0,
+    "tags": [
+      "путь-меча",
+      "ранги",
+      "эталон"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

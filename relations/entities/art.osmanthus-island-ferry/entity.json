@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "art.osmanthus-island-ferry",
+  "source_path": "wiki/artifacts/osmanthus-island-ferry.md",
+  "imported_source_sha256": "56c64da0715852a91b2663ef58e97b349217f68656e8123dd746803bafb2a6d8",
+  "frontmatter_raw": "---\nid: \"art.osmanthus-island-ferry\"\ntype: \"artifact\"\nzh: \"桂花岛\"\nzh_aliases: []\npinyin: \"Guihua Dao\"\npalladius: \"Гуйхуа дао\"\nru: \"Переправа «Остров Османтуса»\"\nru_aliases: [\"Корабль-остров Гуйхуа\"]\nfirst_chapter: 253\ntags: [\"межконтинентальная-переправа\", \"семья-Фань\", \"островной-корабль\"]\nsubtype: \"vessel\"\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "art.osmanthus-island-ferry",
+    "type": "artifact",
+    "zh": "桂花岛",
+    "first_chapter": 253,
+    "tags": [
+      "межконтинентальная-переправа",
+      "семья-Фань",
+      "островной-корабль"
+    ],
+    "subtype": "vessel",
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

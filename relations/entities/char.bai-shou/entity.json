@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.bai-shou",
+  "source_path": "wiki/characters/bai-shou.md",
+  "imported_source_sha256": "2d3b521aee1cc277b8c3ccdc4ef254b8a1cc0316eb808e7ed2de5dd2d82d1102",
+  "frontmatter_raw": "---\nid: char.bai-shou\ntype: character\nzh: 白首\nzh_aliases: [\"小剑仙\"]\npinyin: Bai Shou\npalladius: Бай Шоу\nru: Бай Шоу\nru_aliases: []\ngender: male\nfirst_chapter: 539\ntags: [\"гора-оленьего-резака\", \"убийца\", \"меч\", \"хвастун\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.bai-shou",
+    "type": "character",
+    "zh": "白首",
+    "gender": "male",
+    "first_chapter": 539,
+    "tags": [
+      "гора-оленьего-резака",
+      "убийца",
+      "меч",
+      "хвастун"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.wang-shanhu",
+  "source_path": "wiki/characters/wang-shanhu.md",
+  "imported_source_sha256": "30e8452fcfdb9414808a4e14bf375e89b9e5cbf17664787a514224a5c3948a6c",
+  "frontmatter_raw": "---\nid: \"char.wang-shanhu\"\ntype: \"character\"\nzh: \"珊瑚\"\nzh_aliases: []\npinyin: \"Shanhu\"\npalladius: \"Шаньху\"\nru: \"Шаньху\"\nru_aliases: []\ngender: \"female\"\nfirst_chapter: 241\ntags: [\"главы-239-241\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.wang-shanhu",
+    "type": "character",
+    "zh": "珊瑚",
+    "gender": "female",
+    "first_chapter": 241,
+    "tags": [
+      "главы-239-241"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

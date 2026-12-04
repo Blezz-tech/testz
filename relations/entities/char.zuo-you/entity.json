@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zuo-you",
+  "source_path": "wiki/characters/zuo-you.md",
+  "imported_source_sha256": "9ea9015a4d107794541ade3452b6ee2aa64a2635a0ce082c993dbd3349dd5a33",
+  "frontmatter_raw": "---\nid: char.zuo-you\ntype: character\nzh: 左右\nzh_aliases: [\"左师兄\"]\npinyin: Zuo You\npalladius: Цзо Ю\nru: Цзо Ю\nru_aliases: [\"Цзо Ю\"]\ngender: male\nfirst_chapter: 12\ntags: [\"меч\", \"конфуцианство\", \"ученик\", \"великий-меченосец\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zuo-you",
+    "type": "character",
+    "zh": "左右",
+    "gender": "male",
+    "first_chapter": 12,
+    "tags": [
+      "меч",
+      "конфуцианство",
+      "ученик",
+      "великий-меченосец"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

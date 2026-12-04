@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.demon-tribe",
+  "source_path": "wiki/cultivation/demon-tribe.md",
+  "imported_source_sha256": "6a1c193b736d11c9439cab9111e46be4f4cdb62792c4d1763fd9648c348f8179",
+  "frontmatter_raw": "---\nid: cult.demon-tribe\ntype: cultivation\nzh: 妖族\nzh_aliases: [\"大妖\", \"精怪\", \"山精水怪\", \"化形\", \"王座大妖\"]\npinyin: Yaozu\npalladius: Яоцзу\nru: Племя демонов и горные духи\nru_aliases: [\"демоны\", \"великий демон\", \"горные и водные духи\"]\nbranch: demon\nfirst_chapter: 43\ntags: [\"демоны\", \"маньхуан\", \"духи\", \"система-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.demon-tribe",
+    "type": "cultivation",
+    "zh": "妖族",
+    "branch": "demon",
+    "first_chapter": 43,
+    "tags": [
+      "демоны",
+      "маньхуан",
+      "духи",
+      "система-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

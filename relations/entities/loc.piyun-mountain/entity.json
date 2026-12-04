@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.piyun-mountain",
+  "source_path": "wiki/locations/piyun-mountain.md",
+  "imported_source_sha256": "ff44f6f0d5b2bb0992155af002291a5b1d447850e9fa1e3173c9e8e96a6cedd1",
+  "frontmatter_raw": "---\nid: loc.piyun-mountain\ntype: location\nzh: 披云山\nzh_aliases: [\"披云峰\"]\npinyin: Piyun Shan\npalladius: Пиюнь шань\nru: Гора Пиюнь\nru_aliases: [\"Пиюнь\", \"гора Пиюнь\"]\nfirst_chapter: 66\ntags: [\"гора\", \"личжу\", \"академия\", \"святое место\"]\nparent_location: loc.dragon-spring-prefecture\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.piyun-mountain",
+    "type": "location",
+    "zh": "披云山",
+    "first_chapter": 66,
+    "tags": [
+      "гора",
+      "личжу",
+      "академия",
+      "святое место"
+    ],
+    "parent_location": "loc.dragon-spring-prefecture"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.small-town",
+  "source_path": "wiki/locations/small-town.md",
+  "imported_source_sha256": "1061d873b6aad4fac562a4d4e3ba2e259266b749a33c0204d63bef5a115c60e9",
+  "frontmatter_raw": "---\nid: loc.small-town\ntype: location\nzh: 小镇\nzh_aliases: []\npinyin: Xiaozhen\npalladius: Сяо чжэнь\nru: Городок\nru_aliases: [\"городок\", \"поселение гончаров\"]\nfirst_chapter: 1\ntags: [\"городок\", \"стартовая-локация\", \"гончары\", \"четыре-рода\"]\nparent_location: loc.lizhu-grotto-heaven\nscan_hints:\n  - \"`小镇` — нарицательное «городок» до того, как имя собственное закреплено; в ранних главах это ещё не топоним.\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.small-town",
+    "type": "location",
+    "zh": "小镇",
+    "first_chapter": 1,
+    "tags": [
+      "городок",
+      "стартовая-локация",
+      "гончары",
+      "четыре-рода"
+    ],
+    "parent_location": "loc.lizhu-grotto-heaven",
+    "scan_hints": [
+      "`小镇` — нарицательное «городок» до того, как имя собственное закреплено; в ранних главах это ещё не топоним."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

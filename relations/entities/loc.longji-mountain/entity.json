@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.longji-mountain",
+  "source_path": "wiki/locations/longji-mountain.md",
+  "imported_source_sha256": "2b46c9516b95b23b32083aa0cc78bb562f47340ac0d77a50299a4d4af3473d7b",
+  "frontmatter_raw": "---\nid: loc.longji-mountain\ntype: location\nzh: 龙脊山\nzh_aliases: [\"甲六山\", \"斩龙台\"]\npinyin: Longji Shan\npalladius: Лунцзи шань\nru: Гора Драконьего Хребта\nru_aliases: [\"Драконий хребет\"]\nfirst_chapter: 75\ntags: [\"гора\", \"уезд-драконьего-родника\", \"помост-для-рубки-драконов\", \"оселок\", \"ветер-и-снег\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.longji-mountain",
+    "type": "location",
+    "zh": "龙脊山",
+    "first_chapter": 75,
+    "tags": [
+      "гора",
+      "уезд-драконьего-родника",
+      "помост-для-рубки-драконов",
+      "оселок",
+      "ветер-и-снег"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

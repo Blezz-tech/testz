@@ -1,0 +1,42 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.scholarly-sage",
+  "source_path": "wiki/characters/scholarly-sage.md",
+  "imported_source_sha256": "ecc397d69ccbdb98e34f999165d6d8caf1b99785cc63d37105d36ae9ca04e7e8",
+  "frontmatter_raw": "---\nid: char.scholarly-sage\ntype: character\nzh: 文圣\nzh_aliases: [\"老秀才\", \"文圣老爷\"]\npinyin: Wen Sheng\npalladius: Вэнь Шэн\nru: Святой Словесности\nru_aliases: [\"Старый сюцай\", \"Святой Письменности\"]\ngender: male\nfirst_chapter: 82\ntags: [\"конфуцианство\", \"наставник\", \"храм-культуры\", \"линия-учеников\"]\nscan_hints:\n  - \"`先生` — 1733 вхождения в корпусе: это почти всегда нейтральное обращение «господин / учитель», а не имя Святого Словесности. Ложные срабатывания отбрасывать вручную.\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "scan_hints": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.scholarly-sage",
+    "type": "character",
+    "zh": "文圣",
+    "gender": "male",
+    "first_chapter": 82,
+    "tags": [
+      "конфуцианство",
+      "наставник",
+      "храм-культуры",
+      "линия-учеников"
+    ],
+    "scan_hints": [
+      "`先生` — 1733 вхождения в корпусе: это почти всегда нейтральное обращение «господин / учитель», а не имя Святого Словесности. Ложные срабатывания отбрасывать вручную."
+    ]
+  },
+  "status": "imported_unreviewed"
+}

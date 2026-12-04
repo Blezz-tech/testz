@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.sui-mountain",
+  "source_path": "wiki/locations/sui-mountain.md",
+  "imported_source_sha256": "3bc7e683c24424ceb94ec6743f9c82ecb263e77e1febda1ccfab888e670dc77a",
+  "frontmatter_raw": "---\nid: loc.sui-mountain\ntype: location\nzh: 穗山\nzh_aliases: [\"穗山之巅\", \"东岳\"]\npinyin: Sui Shan\npalladius: Суйшань\nru: Гора Суйшань\nru_aliases: [\"Суйшань\", \"гора Суйшань\"]\nparent_location: loc.middle-earth-continent\nfirst_chapter: 151\ntags: [\"гора\", \"пять-пиков\", \"божество\", \"срединный-материк\", \"меч-приписка\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "parent_location": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.sui-mountain",
+    "type": "location",
+    "zh": "穗山",
+    "parent_location": "loc.middle-earth-continent",
+    "first_chapter": 151,
+    "tags": [
+      "гора",
+      "пять-пиков",
+      "божество",
+      "срединный-материк",
+      "меч-приписка"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

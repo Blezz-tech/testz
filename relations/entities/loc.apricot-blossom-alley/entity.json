@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.apricot-blossom-alley",
+  "source_path": "wiki/locations/apricot-blossom-alley.md",
+  "imported_source_sha256": "e7d662a51bc70851e6c8554bd5a03dfe54669f3313407b345e8aca477b03ecec",
+  "frontmatter_raw": "---\nid: loc.apricot-blossom-alley\ntype: location\nzh: 杏花巷\nzh_aliases: []\npinyin: Xinghua Xiang\npalladius: Синхуа сян\nru: Переулок Абрикосовых Цветов\nru_aliases: [\"Синхуасян\"]\nfirst_chapter: 2\ntags: [\"переулок\", \"бедность\"]\nparent_location: loc.small-town\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.apricot-blossom-alley",
+    "type": "location",
+    "zh": "杏花巷",
+    "first_chapter": 2,
+    "tags": [
+      "переулок",
+      "бедность"
+    ],
+    "parent_location": "loc.small-town"
+  },
+  "status": "imported_unreviewed"
+}

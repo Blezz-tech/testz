@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.northern-jin-nation",
+  "source_path": "wiki/factions/northern-jin-nation.md",
+  "imported_source_sha256": "376d3987dfafde30ddd19b1d1b2d67a3e4af890b994ac668b7ff3ebcab1c8c71",
+  "frontmatter_raw": "---\nid: fac.northern-jin-nation\ntype: faction\nzh: 北晋\nzh_aliases: []\npinyin: Bei Jin\npalladius: Бэй Цзинь\nru: Северный Цзинь\nru_aliases: [\"Бэйцзинь\"]\nfirst_chapter: 304\ntags: [\"держава\", \"благословенная-земля\", \"падение-лу\"]\nsubtype: nation\nparent_faction: fac.lotus-root-blessed-land\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10,
+    "parent_faction": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.northern-jin-nation",
+    "type": "faction",
+    "zh": "北晋",
+    "first_chapter": 304,
+    "tags": [
+      "держава",
+      "благословенная-земля",
+      "падение-лу"
+    ],
+    "subtype": "nation",
+    "parent_faction": "fac.lotus-root-blessed-land"
+  },
+  "status": "imported_unreviewed"
+}

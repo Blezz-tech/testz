@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.old-dragon-city",
+  "source_path": "wiki/locations/old-dragon-city.md",
+  "imported_source_sha256": "8ae4ea09f9f0989ceba526bea7e9c2018eed0761abe1a55a80046e75f2bb21d8",
+  "frontmatter_raw": "---\nid: loc.old-dragon-city\ntype: location\nzh: 老龙城\nzh_aliases: []\npinyin: Lao Long Cheng\npalladius: Лао Лун чэн\nru: Старый Драконий Город\nru_aliases: [\"Драконий город\"]\nfirst_chapter: 9\ntags: [\"город-государство\", \"торговля\", \"корабли\", \"роды\"]\nparent_location: loc.eastern-treasured-vial-continent\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.old-dragon-city",
+    "type": "location",
+    "zh": "老龙城",
+    "first_chapter": 9,
+    "tags": [
+      "город-государство",
+      "торговля",
+      "корабли",
+      "роды"
+    ],
+    "parent_location": "loc.eastern-treasured-vial-continent"
+  },
+  "status": "imported_unreviewed"
+}

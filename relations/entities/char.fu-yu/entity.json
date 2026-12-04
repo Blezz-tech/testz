@@ -1,0 +1,41 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.fu-yu",
+  "source_path": "wiki/characters/fu-yu.md",
+  "imported_source_sha256": "8eda98311bcfccac3c837b72ab824ec90e2546f2690d052aaecba6374775e9c3",
+  "frontmatter_raw": "---\nid: char.fu-yu\ntype: character\nzh: 傅玉\nzh_aliases: [\"傅大人\", \"小傅\"]\npinyin: Fu Yu\npalladius: Фу Юй\nru: Фу Юй\nru_aliases: [\"Фу Юй\", \"писарь Фу\"]\ngender: male\nfirst_chapter: 131\nneeds_endnote: false\ntags: [\"великая-ли\", \"чиновник\", \"писарь\", \"род-фу\", \"друг\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "needs_endnote": 10,
+    "tags": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.fu-yu",
+    "type": "character",
+    "zh": "傅玉",
+    "gender": "male",
+    "first_chapter": 131,
+    "needs_endnote": false,
+    "tags": [
+      "великая-ли",
+      "чиновник",
+      "писарь",
+      "род-фу",
+      "друг"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

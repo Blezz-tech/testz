@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.true-realm-sect",
+  "source_path": "wiki/factions/true-realm-sect.md",
+  "imported_source_sha256": "b3818317a4ddc5b1dc5ba9f29e969036ea5feda8191add74ab1be5394e1ab4e7",
+  "frontmatter_raw": "---\nid: \"fac.true-realm-sect\"\ntype: \"faction\"\nzh: \"真境宗\"\nzh_aliases: []\npinyin: \"Zhenjing Zong\"\npalladius: \"Чжэньцзин цзун\"\nru: \"Секта Истинного Предела\"\nru_aliases: [\"Чжэньцзин цзун\"]\nfirst_chapter: 533\ntags: [\"секта\", \"Озеро-Бамбуковых-Свитков\", \"Великая-Ли\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.true-realm-sect",
+    "type": "faction",
+    "zh": "真境宗",
+    "first_chapter": 533,
+    "tags": [
+      "секта",
+      "Озеро-Бамбуковых-Свитков",
+      "Великая-Ли"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.middle-earth-continent",
+  "source_path": "wiki/locations/middle-earth-continent.md",
+  "imported_source_sha256": "0dab3501bdae28f4a94814f9484bb5620140ba2ddaab57d5da440c81b82a3e92",
+  "frontmatter_raw": "---\nid: loc.middle-earth-continent\ntype: location\nzh: 中土神洲\nzh_aliases: [\"中土\"]\npinyin: Zhongtu Shenzhou\npalladius: Чжунту шэньчжоу\nru: Срединный Божественный материк\nru_aliases: [\"Срединный материк\", \"Срединная земля\"]\nfirst_chapter: 127\ntags: [\"материк\", \"центр\", \"конфуцианство\", \"империи\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.middle-earth-continent",
+    "type": "location",
+    "zh": "中土神洲",
+    "first_chapter": 127,
+    "tags": [
+      "материк",
+      "центр",
+      "конфуцианство",
+      "империи"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

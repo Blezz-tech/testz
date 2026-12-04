@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.wind-snow-temple",
+  "source_path": "wiki/factions/wind-snow-temple.md",
+  "imported_source_sha256": "393d113e9c75989273758262fbc8a1310d68372bba719a22975b7239663b82e0",
+  "frontmatter_raw": "---\nid: \"fac.wind-snow-temple\"\ntype: \"faction\"\nzh: \"风雪庙\"\nzh_aliases: []\npinyin: \"Fengxue Miao\"\npalladius: \"Фэнсюэ мяо\"\nru: \"Храм Ветра и Снега\"\nru_aliases: [\"Фэнсюэ мяо\"]\nfirst_chapter: 75\ntags: [\"секта\", \"школа-военных\", \"мечи\"]\nsubtype: \"sect\"\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.wind-snow-temple",
+    "type": "faction",
+    "zh": "风雪庙",
+    "first_chapter": 75,
+    "tags": [
+      "секта",
+      "школа-военных",
+      "мечи"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

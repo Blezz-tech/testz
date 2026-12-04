@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.aliang",
+  "source_path": "wiki/characters/aliang.md",
+  "imported_source_sha256": "204da5e1ea14127b669cad61c535653d6a99c560018ee833ae5faec973087977",
+  "frontmatter_raw": "---\nid: char.aliang\ntype: character\nzh: 阿良\nzh_aliases: [\"阿良哥\", \"梁上君子\"]\npinyin: A'Liang\npalladius: А-Лян\nru: А-Лян\nru_aliases: [\"А-Лян\"]\ngender: male\nfirst_chapter: 87\ntags: [\"меч\", \"наставник\", \"великая-стена\", \"пьяница\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.aliang",
+    "type": "character",
+    "zh": "阿良",
+    "gender": "male",
+    "first_chapter": 87,
+    "tags": [
+      "меч",
+      "наставник",
+      "великая-стена",
+      "пьяница"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

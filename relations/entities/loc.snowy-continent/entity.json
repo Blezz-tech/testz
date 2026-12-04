@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.snowy-continent",
+  "source_path": "wiki/locations/snowy-continent.md",
+  "imported_source_sha256": "3574045340460c66eca9cd7949f8c4c9c3d9e247b02a77de1e70226af1cf0620",
+  "frontmatter_raw": "---\nid: loc.snowy-continent\ntype: location\nzh: 皑皑洲\nzh_aliases: []\npinyin: Aiai Zhou\npalladius: Айай чжоу\nru: Материк Белых Снегов\nru_aliases: [\"Айай\"]\nfirst_chapter: 210\ntags: [\"материк\", \"север\", \"снег\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.snowy-continent",
+    "type": "location",
+    "zh": "皑皑洲",
+    "first_chapter": 210,
+    "tags": [
+      "материк",
+      "север",
+      "снег"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

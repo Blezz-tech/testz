@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.han-langzhong",
+  "source_path": "wiki/characters/han-langzhong.md",
+  "imported_source_sha256": "3630b5dba9d17c9d50f78eee5fab568fb27a5738e465bd1582a86db961bc4dae",
+  "frontmatter_raw": "---\nid: char.han-langzhong\ntype: character\nzh: 韩郎中\nzh_aliases: [\"老灯笼\", \"青衫老人\", \"礼部郎中\"]\npinyin: Han Langzhong\npalladius: Хань ланчжун\nru: Ланчжун Хань\nru_aliases: [\"Старый фонарь\", \"старик в синем халате\"]\ngender: male\nfirst_chapter: 124\ntags: [\"великая-ли\", \"ведомство-обрядов\", \"чиновник\", \"фонарь\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.han-langzhong",
+    "type": "character",
+    "zh": "韩郎中",
+    "gender": "male",
+    "first_chapter": 124,
+    "tags": [
+      "великая-ли",
+      "ведомство-обрядов",
+      "чиновник",
+      "фонарь"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

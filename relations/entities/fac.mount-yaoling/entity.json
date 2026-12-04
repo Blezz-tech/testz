@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.mount-yaoling",
+  "source_path": "wiki/factions/mount-yaoling.md",
+  "imported_source_sha256": "ac814bca268aa41fbe1af36251026141152b59858e18bf12cc4a3a0b96514e78",
+  "frontmatter_raw": "---\nid: fac.mount-yaoling\ntype: faction\nzh: 摇铃山\nzh_aliases: [\"丰城楚家\"]\npinyin: Yaoling Shan\npalladius: Яолин шань\nru: Гора Яолин\nru_aliases: [\"Звонящая гора\", \"род Чу из Фэнчэна\"]\nfirst_chapter: 94\ntags: [\"горная-сила\", \"великая-ли\", \"покупка-гор\", \"род-чу\"]\nsubtype: mountain-sect\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.mount-yaoling",
+    "type": "faction",
+    "zh": "摇铃山",
+    "first_chapter": 94,
+    "tags": [
+      "горная-сила",
+      "великая-ли",
+      "покупка-гор",
+      "род-чу"
+    ],
+    "subtype": "mountain-sect"
+  },
+  "status": "imported_unreviewed"
+}

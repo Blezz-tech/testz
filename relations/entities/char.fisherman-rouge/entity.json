@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.fisherman-rouge",
+  "source_path": "wiki/characters/fisherman-rouge.md",
+  "imported_source_sha256": "73188088de1fa4265d2972049a3907f6695d717b1bf402b80c31a9aaeb3e4328",
+  "frontmatter_raw": "---\nid: char.fisherman-rouge\ntype: character\nzh: 渔翁先生\nzh_aliases: []\npinyin: Yuweng Xiansheng\npalladius: Господин Рыбак\nru: Господин Рыбак\nru_aliases: [\"старый практик с серебряной кистью\"]\ngender: male\nfirst_chapter: 233\ntags: [\"практик-ци\", \"префектура-румян\", \"наставник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.fisherman-rouge",
+    "type": "character",
+    "zh": "渔翁先生",
+    "gender": "male",
+    "first_chapter": 233,
+    "tags": [
+      "практик-ци",
+      "префектура-румян",
+      "наставник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

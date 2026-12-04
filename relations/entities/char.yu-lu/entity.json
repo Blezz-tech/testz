@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.yu-lu",
+  "source_path": "wiki/characters/yu-lu.md",
+  "imported_source_sha256": "9204503c59bd115912644e52a8b9cb7ca1d5f3615e6a5af755466022a05eb15d",
+  "frontmatter_raw": "---\nid: char.yu-lu\ntype: character\nzh: 于禄\nzh_aliases: [\"余士禄\", \"卢氏太子\"]\npinyin: Yu Lu\npalladius: Юй Лу\nru: Юй Лу\nru_aliases: []\ngender: male\nfirst_chapter: 131\ntags: [\"падение-лу\", \"принц\", \"покорность\", \"стыд\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.yu-lu",
+    "type": "character",
+    "zh": "于禄",
+    "gender": "male",
+    "first_chapter": 131,
+    "tags": [
+      "падение-лу",
+      "принц",
+      "покорность",
+      "стыд"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

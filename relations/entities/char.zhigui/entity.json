@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zhigui",
+  "source_path": "wiki/characters/zhigui.md",
+  "imported_source_sha256": "3ec7ec745431ce6466406d5b0a55d8dc982e37a3cae0db5d6e243e0d761de5ef",
+  "frontmatter_raw": "---\nid: char.zhigui\ntype: character\nzh: 稚圭\nzh_aliases: [\"王朱\", \"朱珠\"]\npinyin: Zhigui\npalladius: Чжигуй\nru: Чжигуй\nru_aliases: [\"Ван Чжу\"]\ngender: female\nfirst_chapter: 1\ntags: [\"нипинсян\", \"истинный-дракон\", \"служанка\", \"личжу\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zhigui",
+    "type": "character",
+    "zh": "稚圭",
+    "gender": "female",
+    "first_chapter": 1,
+    "tags": [
+      "нипинсян",
+      "истинный-дракон",
+      "служанка",
+      "личжу"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

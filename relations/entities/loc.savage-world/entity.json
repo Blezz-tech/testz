@@ -1,0 +1,35 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.savage-world",
+  "source_path": "wiki/locations/savage-world.md",
+  "imported_source_sha256": "9cc7a2563eb2fabb163188465d0fb8d6db3195c450a90435b2e69d1135810736",
+  "frontmatter_raw": "---\nid: loc.savage-world\ntype: location\nzh: 蛮荒天下\nzh_aliases: [\"蛮荒\"]\npinyin: Manhuang Tianxia\npalladius: Маньхуан тянься\nru: Первобытная Пустошь\nru_aliases: [\"Пустошь\"]\nfirst_chapter: 189\ntags: [\"мир\", \"демоны\", \"война\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.savage-world",
+    "type": "location",
+    "zh": "蛮荒天下",
+    "first_chapter": 189,
+    "tags": [
+      "мир",
+      "демоны",
+      "война"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

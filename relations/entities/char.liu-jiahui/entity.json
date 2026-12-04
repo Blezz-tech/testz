@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.liu-jiahui",
+  "source_path": "wiki/characters/liu-jiahui.md",
+  "imported_source_sha256": "ec87cb5a41fc32f2381d3be5676cfd0258d64b6ad20b38b76e1153205aa83c45",
+  "frontmatter_raw": "---\nid: char.liu-jiahui\ntype: character\nzh: 刘嘉卉\nzh_aliases: [\"刘夫人\", \"嘉卉\"]\npinyin: Liu Jiahui\npalladius: Лю Цзяхуэй\nru: Лю Цзяхуэй\nru_aliases: [\"госпожа Лю\", \"вторая хозяйка\", \"наставница Лю\"]\ngender: female\nfirst_chapter: 138\nneeds_endnote: false\ntags: [\"хозяйка\", \"постоялый-двор\", \"жёлтый-двор\", \"наставница\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "needs_endnote": 10,
+    "tags": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.liu-jiahui",
+    "type": "character",
+    "zh": "刘嘉卉",
+    "gender": "female",
+    "first_chapter": 138,
+    "needs_endnote": false,
+    "tags": [
+      "хозяйка",
+      "постоялый-двор",
+      "жёлтый-двор",
+      "наставница"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

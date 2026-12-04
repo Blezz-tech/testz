@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.martial-arts",
+  "source_path": "wiki/cultivation/martial-arts.md",
+  "imported_source_sha256": "de1d53688a32c074040281e2b97648a945b8e8a03df7ff685950fecfb102ca0b",
+  "frontmatter_raw": "---\nid: cult.martial-arts\ntype: cultivation\nzh: 纯粹武夫\nzh_aliases: [\"武夫\", \"武道\", \"一口真气\", \"武道气魄\", \"拳意\", \"武神\"]\npinyin: Chuncui Wufu\npalladius: Чуньцуй уфу\nru: Чистые мастера боевых искусств\nru_aliases: [\"чистый воин\", \"мастер боевых искусств\", \"воинский путь\"]\nbranch: martial\nfirst_chapter: 13\ntags: [\"боевые-искусства\", \"система-мира\", \"путь-кулака\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.martial-arts",
+    "type": "cultivation",
+    "zh": "纯粹武夫",
+    "branch": "martial",
+    "first_chapter": 13,
+    "tags": [
+      "боевые-искусства",
+      "система-мира",
+      "путь-кулака"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

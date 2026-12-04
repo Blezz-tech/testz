@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zhou-mili",
+  "source_path": "wiki/characters/zhou-mili.md",
+  "imported_source_sha256": "94f2fbf1a50f6e94f5561217f6b5ffb83cf21936348f076e0e56072df81b712c",
+  "frontmatter_raw": "---\nid: char.zhou-mili\ntype: character\nzh: 周米粒\nzh_aliases: [\"小米粒\", \"卖报小姑娘\"]\npinyin: Zhou Mili\npalladius: Чжоу Мили\nru: Чжоу Мили\nru_aliases: [\"малышка Мили\"]\ngender: female\nfirst_chapter: 514\ntags: [\"гора-лопо\", \"водяной-дух\", \"сирота\", \"милота\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zhou-mili",
+    "type": "character",
+    "zh": "周米粒",
+    "gender": "female",
+    "first_chapter": 514,
+    "tags": [
+      "гора-лопо",
+      "водяной-дух",
+      "сирота",
+      "милота"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

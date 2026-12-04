@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zhou-mi",
+  "source_path": "wiki/characters/zhou-mi.md",
+  "imported_source_sha256": "050e21c42b24ca834c3d54e9032befa25c47a08db5a3b30ae1ee961233f59ceb",
+  "frontmatter_raw": "---\nid: \"char.zhou-mi\"\ntype: \"character\"\nzh: \"周密\"\nzh_aliases: [\"老书虫\"]\npinyin: \"Zhou Mi\"\npalladius: \"Чжоу Ми\"\nru: \"Чжоу Ми\"\nru_aliases: [\"Старый Книжный Червь\"]\ngender: \"male\"\nfirst_chapter: 626\ntags: [\"великий демон\", \"литература\", \"многозначность\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zhou-mi",
+    "type": "character",
+    "zh": "周密",
+    "gender": "male",
+    "first_chapter": 626,
+    "tags": [
+      "великий демон",
+      "литература",
+      "многозначность"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

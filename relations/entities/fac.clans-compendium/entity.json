@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.clans-compendium",
+  "source_path": "wiki/factions/clans-compendium.md",
+  "imported_source_sha256": "389a8fb8fc8360e1cfa2c9f94c3aca1abcd07e0995382155c80b80e3140f8b5c",
+  "frontmatter_raw": "---\nid: fac.clans-compendium\ntype: faction\nzh: 世家\nzh_aliases: [\"家族\"]\npinyin: Shijia\npalladius: шицзя\nru: Кланы и великие роды\nru_aliases: [\"великие роды\"]\nfirst_chapter: 5\ntags: [\"кланы\", \"справочник\", \"роды\"]\nsubtype: clan\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.clans-compendium",
+    "type": "faction",
+    "zh": "世家",
+    "first_chapter": 5,
+    "tags": [
+      "кланы",
+      "справочник",
+      "роды"
+    ],
+    "subtype": "clan"
+  },
+  "status": "imported_unreviewed"
+}

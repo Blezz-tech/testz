@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.realms-overview",
+  "source_path": "wiki/cultivation/realms-overview.md",
+  "imported_source_sha256": "7905bbb54b0641c707b59ab88e733fe8b15bae1de6ef7d0ce04c9ccde192736a",
+  "frontmatter_raw": "---\nid: cult.realms-overview\ntype: cultivation\nzh: 修行境界\nzh_aliases: [\"下五境\", \"登山五境\", \"中五境\", \"上五境\", \"玉璞境\", \"仙人境\", \"飞升境\", \"十四境\", \"十五境\"]\npinyin: Xiuxing Jingjie\npalladius: Сюсин цзинцзе\nru: Иерархия ступеней совершенствования\nru_aliases: [\"ступени культивации\", \"ранги совершенствования\"]\nbranch: system\nfirst_chapter: 0\ntags: [\"система-мира\", \"ранги\", \"эталон\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.realms-overview",
+    "type": "cultivation",
+    "zh": "修行境界",
+    "branch": "system",
+    "first_chapter": 0,
+    "tags": [
+      "система-мира",
+      "ранги",
+      "эталон"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

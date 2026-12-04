@@ -1,0 +1,36 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.peach-leaf-alley",
+  "source_path": "wiki/locations/peach-leaf-alley.md",
+  "imported_source_sha256": "958865b842aed3787486321196bb0570e4e8ca252be90684a6694b384e6964f3",
+  "frontmatter_raw": "---\nid: loc.peach-leaf-alley\ntype: location\nzh: 桃叶巷\nzh_aliases: []\npinyin: Taoye Xiang\npalladius: Таое сян\nru: Переулок Персиковых Листьев\nru_aliases: [\"Таоесян\"]\nfirst_chapter: 3\ntags: [\"переулок\", \"мещане\"]\nparent_location: loc.small-town\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.peach-leaf-alley",
+    "type": "location",
+    "zh": "桃叶巷",
+    "first_chapter": 3,
+    "tags": [
+      "переулок",
+      "мещане"
+    ],
+    "parent_location": "loc.small-town"
+  },
+  "status": "imported_unreviewed"
+}

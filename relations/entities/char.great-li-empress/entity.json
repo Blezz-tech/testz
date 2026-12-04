@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.great-li-empress",
+  "source_path": "wiki/characters/great-li-empress.md",
+  "imported_source_sha256": "3d14eaba4249471d06abb8302623da03d8e2fc88d528b43226695ec45086ed78",
+  "frontmatter_raw": "---\nid: char.great-li-empress\ntype: character\nzh: 大骊娘娘\nzh_aliases: [\"娘娘\", \"宋睦之母\"]\npinyin: Dà Lí Niángniang\npalladius: Дали Няннян\nru: Госпожа Великой Ли\nru_aliases: [\"госпожа\", \"наложница государя\"]\ngender: female\nfirst_chapter: 89\ntags: [\"великая-ли\", \"двор\", \"интрига\", \"мать\", \"натальный-фарфор\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.great-li-empress",
+    "type": "character",
+    "zh": "大骊娘娘",
+    "gender": "female",
+    "first_chapter": 89,
+    "tags": [
+      "великая-ли",
+      "двор",
+      "интрига",
+      "мать",
+      "натальный-фарфор"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

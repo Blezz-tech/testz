@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.mi-yu",
+  "source_path": "wiki/characters/mi-yu.md",
+  "imported_source_sha256": "e8029fdb6d50b10c75bc83ac9df0b58e10781b8f750427f5cf191f556257429c",
+  "frontmatter_raw": "---\nid: char.mi-yu\ntype: character\nzh: 米裕\nzh_aliases: [\"泥瓶巷米裕\"]\npinyin: Mi Yu\npalladius: Ми Юй\nru: Ми Юй\nru_aliases: []\ngender: male\nfirst_chapter: 610\ntags: [\"великая-стена\", \"неогранённый-нефрит\", \"брат\", \"посмешище\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.mi-yu",
+    "type": "character",
+    "zh": "米裕",
+    "gender": "male",
+    "first_chapter": 610,
+    "tags": [
+      "великая-стена",
+      "неогранённый-нефрит",
+      "брат",
+      "посмешище"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

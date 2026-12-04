@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.zhu-lu",
+  "source_path": "wiki/characters/zhu-lu.md",
+  "imported_source_sha256": "3b6a62417be8378da97ef3c794b0cc26d5033e26bebf08b69d29c06b312cc187",
+  "frontmatter_raw": "---\nid: char.zhu-lu\ntype: character\nzh: 朱鹿\nzh_aliases: [\"鹿儿\"]\npinyin: Zhu Lu\npalladius: Чжу Лу\nru: Чжу Лу\nru_aliases: []\ngender: female\nfirst_chapter: 87\ntags: [\"фортуна-стрит\", \"служанка\", \"высокомерие\", \"перевоспитание\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.zhu-lu",
+    "type": "character",
+    "zh": "朱鹿",
+    "gender": "female",
+    "first_chapter": 87,
+    "tags": [
+      "фортуна-стрит",
+      "служанка",
+      "высокомерие",
+      "перевоспитание"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.blusher-prefecture",
+  "source_path": "wiki/locations/blusher-prefecture.md",
+  "imported_source_sha256": "9cd42441102852dc12f84284390278085004f953136c414416e8c1b7623388e0",
+  "frontmatter_raw": "---\nid: loc.blusher-prefecture\ntype: location\nzh: 胭脂郡\nzh_aliases: []\npinyin: Yanzhi Jun\npalladius: Яньчжи цзюнь\nru: Префектура Румян\nru_aliases: [\"Яньчжи\"]\nfirst_chapter: 220\ntags: [\"префектура\", \"彩衣国\", \"чиновники\", \"граница\"]\nparent_location: loc.eastern-treasured-vial-continent\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.blusher-prefecture",
+    "type": "location",
+    "zh": "胭脂郡",
+    "first_chapter": 220,
+    "tags": [
+      "префектура",
+      "彩衣国",
+      "чиновники",
+      "граница"
+    ],
+    "parent_location": "loc.eastern-treasured-vial-continent"
+  },
+  "status": "imported_unreviewed"
+}

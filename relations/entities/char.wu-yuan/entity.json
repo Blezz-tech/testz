@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.wu-yuan",
+  "source_path": "wiki/characters/wu-yuan.md",
+  "imported_source_sha256": "0abfe7687284fff2aa3fedd31e6c9ceb1396627bc86bdad6099d986ca6513a9e",
+  "frontmatter_raw": "---\nid: char.wu-yuan\ntype: character\nzh: 吴鸢\nzh_aliases: [\"小吴大人\", \"督造官\"]\npinyin: Wu Yuan\npalladius: У Юань\nru: У Юань\nru_aliases: [\"господин У\", \"уездный начальник У\"]\ngender: male\nfirst_chapter: 75\ntags: [\"大骊\", \"龙泉县\", \"督造官\", \"县令\", \"чиновник\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.wu-yuan",
+    "type": "character",
+    "zh": "吴鸢",
+    "gender": "male",
+    "first_chapter": 75,
+    "tags": [
+      "大骊",
+      "龙泉县",
+      "督造官",
+      "县令",
+      "чиновник"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

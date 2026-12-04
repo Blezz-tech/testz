@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.small-grotto-heavens",
+  "source_path": "wiki/locations/small-grotto-heavens.md",
+  "imported_source_sha256": "39be638bb09d246457697cf5c03476e0c8087ddb39ed48d64e21754bd0501178",
+  "frontmatter_raw": "---\nid: loc.small-grotto-heavens\ntype: location\nzh: 三十六小洞天\nzh_aliases: [\"小洞天\"]\npinyin: Sanshiliu xiao dongtian\npalladius: Саньшилю сяо дунтянь\nru: Тридцать шесть малых грот-небес\nru_aliases: [\"малые грот-небеса\"]\nfirst_chapter: 65\ntags: [\"космология\", \"грот-небеса\", \"малые-миры\"]\nparent_location: loc.majestic-world\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "parent_location": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.small-grotto-heavens",
+    "type": "location",
+    "zh": "三十六小洞天",
+    "first_chapter": 65,
+    "tags": [
+      "космология",
+      "грот-небеса",
+      "малые-миры"
+    ],
+    "parent_location": "loc.majestic-world"
+  },
+  "status": "imported_unreviewed"
+}

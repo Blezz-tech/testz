@@ -1,0 +1,39 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.wei-bo",
+  "source_path": "wiki/characters/wei-bo.md",
+  "imported_source_sha256": "2b47e39e06e09397f3d5cd3c2f6568d114c70cb5698f8343f6b516b6e550ab43",
+  "frontmatter_raw": "---\nid: char.wei-bo\ntype: character\nzh: 魏檗\nzh_aliases: [\"魏山神\", \"老魏\", \"棋墩山土地\", \"白衣老翁\", \"土地老翁\", \"绿杖男子\"]\npinyin: Wei Bo\npalladius: Вэй Бо\nru: Вэй Бо\nru_aliases: [\"Вэй Бо\", \"дух земли Горы Шашечной Доски\", \"белый старик\"]\ngender: male\nfirst_chapter: 98\ntags: [\"божество\", \"гора\", \"союзник\", \"северный-горный-бог\", \"дух-земли\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.wei-bo",
+    "type": "character",
+    "zh": "魏檗",
+    "gender": "male",
+    "first_chapter": 98,
+    "tags": [
+      "божество",
+      "гора",
+      "союзник",
+      "северный-горный-бог",
+      "дух-земли"
+    ]
+  },
+  "status": "imported_unreviewed"
+}
