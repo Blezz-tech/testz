@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_RECORDS = ROOT / "relations" / "entities"
+DEFAULT_RECORDS = ROOT / ".cache" / "wiki-records"
 DEFAULT_PREDICATES = ROOT / "relations" / "schema" / "predicate_registry.json"
 
 

@@ -11,6 +11,67 @@ import translation_brief
 
 
 class TranslationBriefTests(unittest.TestCase):
+    def test_relation_visibility_requires_temporal_anchor_and_obeys_both_clocks(self):
+        self.assertFalse(translation_brief.relation_active_at({"chapter": None}, chapter=10))
+        self.assertFalse(translation_brief.relation_active_at(
+            {"chapter": 4, "known_from": 2}, chapter=3
+        ))
+        self.assertFalse(translation_brief.relation_active_at(
+            {"chapter": 2, "known_from": 5}, chapter=4
+        ))
+        self.assertTrue(translation_brief.relation_active_at(
+            {"chapter": 2, "until_chapter": 6, "known_from": 3}, chapter=3
+        ))
+        self.assertFalse(translation_brief.relation_active_at(
+            {"chapter": 2, "until_chapter": 6, "known_from": 3}, chapter=7
+        ))
+        self.assertFalse(translation_brief.relation_active_at(
+            {"chapter": "2", "known_from": 1}, chapter=3
+        ))
+        self.assertFalse(translation_brief.relation_active_at(
+            {"chapter": 2, "until_chapter": 1, "known_from": 1}, chapter=3
+        ))
+
+    def test_brief_shows_only_temporally_safe_registered_relations(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            chapter = root / "0003.md"
+            chapter.write_text("甲出现在这里。", encoding="utf-8")
+            index = {
+                "entities": {
+                    "char.alpha": {"id": "char.alpha", "type": "character", "zh": "甲",
+                                   "zh_aliases": [], "ru": "Альфа", "first_chapter": 1,
+                                   "path": "wiki/alpha.md"},
+                    "char.beta": {"id": "char.beta", "type": "character", "zh": "乙",
+                                  "zh_aliases": [], "ru": "Бета", "first_chapter": 1,
+                                  "path": "wiki/beta.md"},
+                    "char.future": {"id": "char.future", "type": "character", "zh": "丙",
+                                    "zh_aliases": [], "ru": "Будущий", "first_chapter": 5,
+                                    "path": "wiki/future.md"},
+                },
+                "zh_lookup": {"甲": ["char.alpha"]},
+                "relation_graph": [
+                    {"subject": "char.alpha", "predicate": "уважает", "target": "char.beta",
+                     "chapter": 2, "until_chapter": 4, "known_from": 3},
+                    {"subject": "char.alpha", "predicate": "боится", "target": "char.beta",
+                     "chapter": 1, "until_chapter": None, "known_from": 4},
+                    {"subject": "char.alpha", "predicate": "связан с", "target": "char.future",
+                     "chapter": 1, "until_chapter": None, "known_from": 1},
+                    {"subject": "char.alpha", "predicate": "UNSCOPED-RELATION", "target": "char.beta",
+                     "chapter": None, "until_chapter": None, "known_from": None},
+                ],
+            }
+            brief = translation_brief.build_brief(
+                chapter, index, root / "entities", chapter=3
+            )
+            self.assertIn("уважает", brief)
+            self.assertIn("wiki/alpha.md", brief)
+            self.assertNotIn("боится", brief)
+            self.assertNotIn("char.future", brief)
+            self.assertIn("Скрыто связей с сущностями", brief)
+            self.assertNotIn("UNSCOPED-RELATION", brief)
+            self.assertIn("не вывод из совместного участия", brief)
+
     def test_chapter_registry_blocks_duplicates_and_missing_stubs(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "0749.md"

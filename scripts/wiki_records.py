@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Losslessly migrate wiki cards into statement records and build them back.
+"""Validate Markdown Wiki sources and build disposable machine-readable indexes.
 
-The records are the editable source representation; Markdown pages are a view.
-Every legacy block is represented as subject-predicate-object data while keeping
-its exact Markdown rendering text. Semantic assertions are not guessed from
-links or prose during import.
+Markdown files in ``wiki/`` are authoritative. The structured entity bundles are
+reproducible local cache materialized from those pages for extraction and
+validation tools; they must never be edited as a second content source.
 """
 from __future__ import annotations
 
 import argparse
+import fcntl
 import hashlib
 import json
 import os
@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_RECORDS = ROOT / "relations" / "entities"
+DEFAULT_RECORDS = ROOT / ".cache" / "wiki-records"
 ENTITY_ATTRIBUTE_FIELDS = {"ru", "pinyin", "palladius"}
 ALIAS_FIELDS = {"zh_aliases", "ru_aliases"}
 TRANSLATION_SECTION_RE = re.compile(r"перевод|речев|translation|voice", re.IGNORECASE)
@@ -165,7 +165,7 @@ def make_card_record(path: Path, entity_id: str, meta: dict[str, Any], text: str
     _, header, body, _ = split_document(text, path, wiki_tool)
     rel_path = path.resolve().relative_to(ROOT).as_posix()
     header_statement = {
-        "record_id": f"{entity_id}/frontmatter/0001",
+        "record_id": f"wiki/{entity_id}/frontmatter/0001",
         "subject": entity_id,
         "predicate": "wiki.frontmatter",
         "kind": "frontmatter",
@@ -182,7 +182,7 @@ def make_card_record(path: Path, entity_id: str, meta: dict[str, Any], text: str
     order = 1
     for key, value in meta.items():
         statements.append({
-            "record_id": f"{entity_id}/attribute/{slugify(str(key))}",
+            "record_id": f"wiki/{entity_id}/attribute/{slugify(str(key))}",
             "subject": entity_id,
             "predicate": f"entity.attribute.{slugify(str(key))}",
             "kind": "entity_attribute",
@@ -227,7 +227,7 @@ def make_card_record(path: Path, entity_id: str, meta: dict[str, Any], text: str
         section = current_section or "Без раздела"
         chapter_scope = local_chapter or current_chapter_range
         statement: dict[str, Any] = {
-            "record_id": f"{entity_id}/content/{order:05d}",
+            "record_id": f"wiki/{entity_id}/content/{order:05d}",
             "subject": entity_id,
             "predicate": f"wiki.content.{slugify(section)}",
             "value_type": "markdown",
@@ -376,7 +376,7 @@ def write_entity_bundle(records_dir: Path, card: dict[str, Any]) -> None:
             values = value if isinstance(value, list) else [value]
             for alias_order, alias in enumerate(values):
                 aliases.append({
-                    "record_id": f"{entity_id}/alias/{slugify(field)}/{alias_order:04d}",
+                    "record_id": f"wiki/{entity_id}/alias/{slugify(field)}/{alias_order:04d}",
                     "subject": entity_id,
                     "field": field,
                     "language": "zh" if field == "zh_aliases" else "ru",
@@ -387,7 +387,7 @@ def write_entity_bundle(records_dir: Path, card: dict[str, Any]) -> None:
                 })
         elif field in ENTITY_ATTRIBUTE_FIELDS:
             translations.append({
-                "record_id": f"{entity_id}/translation/metadata/{slugify(field)}",
+                "record_id": f"wiki/{entity_id}/translation/metadata/{slugify(field)}",
                 "subject": entity_id,
                 "kind": "frontmatter_attribute",
                 "field": field,
@@ -416,7 +416,7 @@ def write_entity_bundle(records_dir: Path, card: dict[str, Any]) -> None:
             body_records[filename][-1]["record_type"] = "content_block"
 
     entity_doc = {
-        "schema": "wiki-entity-record/v2",
+        "schema": "wiki-entity-record/v3",
         "entity_id": entity_id,
         "source_path": card["source_path"],
         "imported_source_sha256": card["source_sha256"],
@@ -482,14 +482,14 @@ def load_entity_bundle(folder: Path) -> dict[str, Any]:
     entity_path = folder / "entity.json"
     entity = read_records(entity_path)
     entity_id = entity.get("entity_id")
-    if entity.get("schema") != "wiki-entity-record/v2" or not isinstance(entity_id, str):
+    if entity.get("schema") != "wiki-entity-record/v3" or not isinstance(entity_id, str):
         raise ValueError(f"{entity_path}: неверная схема или нет entity_id")
     metadata = dict(entity.get("metadata", {}))
     statements: list[dict[str, Any]] = []
     wiki_tool = load_wiki_tool()
     original_metadata, _ = wiki_tool.parse_frontmatter(entity["frontmatter_raw"], Path(entity["source_path"]))
     header_statement = {
-        "record_id": f"{entity_id}/frontmatter/0001",
+        "record_id": f"wiki/{entity_id}/frontmatter/0001",
         "subject": entity_id,
         "predicate": "wiki.frontmatter",
         "kind": "frontmatter",
@@ -540,7 +540,7 @@ def load_entity_bundle(folder: Path) -> dict[str, Any]:
         if field in seen_fields or field in entity.get("alias_fields", []):
             continue
         statements.append({
-            "record_id": f"{entity_id}/attribute/{slugify(field)}",
+            "record_id": f"wiki/{entity_id}/attribute/{slugify(field)}",
             "subject": entity_id, "predicate": f"entity.attribute.{slugify(field)}",
             "kind": "entity_attribute", "field": field, "value": value,
             "order": int(field_order.get(field, len(field_order))) + 1,
@@ -551,7 +551,7 @@ def load_entity_bundle(folder: Path) -> dict[str, Any]:
     # from the alias ledger and retains its original YAML position.
     for field in entity.get("alias_fields", []):
         statements.append({
-            "record_id": f"{entity_id}/attribute/{slugify(field)}",
+            "record_id": f"wiki/{entity_id}/attribute/{slugify(field)}",
             "subject": entity_id, "predicate": f"entity.attribute.{slugify(field)}",
             "kind": "entity_attribute", "field": field, "value": metadata[field],
             "order": int(field_order.get(field, len(field_order))) + 1,
@@ -578,7 +578,43 @@ def load_entity_bundle(folder: Path) -> dict[str, Any]:
     }
 
 
+def _default_cache_is_current() -> bool:
+    wiki_tool = load_wiki_tool()
+    source_files = {str(path.resolve().relative_to(ROOT)) for path in wiki_tool.iter_entity_files()}
+    entity_files = list(DEFAULT_RECORDS.glob("*/entity.json")) if DEFAULT_RECORDS.is_dir() else []
+    if len(entity_files) != len(source_files):
+        return False
+    for entity_path in entity_files:
+        try:
+            entity = read_records(entity_path)
+            rel_path = entity.get("source_path")
+            if entity.get("schema") != "wiki-entity-record/v3" or rel_path not in source_files:
+                return False
+            source_path = ROOT / rel_path
+            if not source_path.is_file() or hashlib.sha256(source_path.read_bytes()).hexdigest() != entity.get("imported_source_sha256"):
+                return False
+        except (OSError, ValueError, TypeError):
+            return False
+    return bool(source_files)
+
+
 def load_all_records(records_dir: Path) -> list[tuple[Path, dict[str, Any]]]:
+    if records_dir.resolve() == DEFAULT_RECORDS.resolve():
+        lock_path = ROOT / ".cache" / "wiki-records.lock"
+        lock_path.parent.mkdir(parents=True, exist_ok=True)
+        with lock_path.open("w", encoding="utf-8") as lock_file:
+            fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
+            if not _default_cache_is_current():
+                count, errors = import_cards(DEFAULT_RECORDS, overwrite=True)
+                if errors:
+                    raise ValueError("Не удалось построить индекс из wiki/: " + "; ".join(errors[:10]))
+                if count == 0:
+                    raise ValueError("В wiki/ нет карточек для построения индекса")
+            return _load_records_from_dir(records_dir)
+    return _load_records_from_dir(records_dir)
+
+
+def _load_records_from_dir(records_dir: Path) -> list[tuple[Path, dict[str, Any]]]:
     if not records_dir.is_dir():
         raise FileNotFoundError(f"Нет каталога записей {records_dir}; сначала выполните import")
     folders = sorted(path.parent for path in records_dir.glob("*/entity.json"))
@@ -646,13 +682,13 @@ def rebuild_indexes() -> None:
 
 def main() -> int:
     os.chdir(ROOT)
-    parser = argparse.ArgumentParser(description="Машиночитаемые записи вики и детерминированная сборка Markdown-карточек")
-    parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS, help="Каталог записей (по умолчанию relations/entities)")
+    parser = argparse.ArgumentParser(description="Проверка канонических Markdown-карточек и создание временного индекса")
+    parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS, help="Каталог временного индекса (по умолчанию .cache/wiki-records)")
     sub = parser.add_subparsers(dest="command", required=True)
-    imp = sub.add_parser("import", help="Однократно перенести существующие карточки в записи с сохранением текста")
-    imp.add_argument("--overwrite", action="store_true", help="Перезаписать существующий импорт")
-    sub.add_parser("check", help="Проверить, что Markdown-карточки точно совпадают с записями")
-    sub.add_parser("build", help="Собрать карточки и производные индексы в wiki/")
+    imp = sub.add_parser("import", help="Создать машинный индекс из текущих карточек wiki/")
+    imp.add_argument("--overwrite", action="store_true", help="Пересоздать временный индекс")
+    sub.add_parser("check", help="Проверить, что карточки wiki/ корректны и полны")
+    sub.add_parser("build", help="Проверить карточки и обновить производные индексы")
     args = parser.parse_args()
     records_dir = args.records if args.records.is_absolute() else (ROOT / args.records).resolve()
     try:
@@ -668,7 +704,7 @@ def main() -> int:
                 for error in errors:
                     print(f"ОШИБКА: {error}", file=sys.stderr)
                 return 1
-            print(f"Проверено: {count} карточек; Markdown в wiki/ полностью совпадает с записями.")
+            print(f"Проверено: {count} карточек Markdown в wiki/; временный индекс успешно пересобран.")
             return 0
         count, errors = check_parity(records_dir, write=True)
         if errors:

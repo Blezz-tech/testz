@@ -5,8 +5,8 @@
 Внутри три вещи, которые работают вместе:
 
 - **`chapters/zh/`** — полный китайский оригинал: 1199 файлов, 12,1 млн знаков, разбитый по главам и очищенный от мусора парсеров. Перевод на русский ведётся в **`chapters/ru/`**.
-- **`relations/`** — машиночитаемый источник всех карточек: записи сущностей и блоков содержимого с ID, разделом, текстом, ссылками и доступными временными метками. Markdown-вики собирается из этих записей скриптом `scripts/wiki_records.py`.
-- **`wiki/`** — сгенерированная Лор-Вики: карточки персонажей, локаций, фракций, культивации, концепций, артефактов, идиом и медиа. С китайским оригиналом, пиньинем, Палладием и правилами перевода. Переводческие справочники лежат в `wiki/dictionaries/`.
+- **`wiki/`** — каноническая Markdown-Лор-Вики: карточки персонажей, локаций, фракций, культивации, концепций, артефактов, идиом и медиа. В них русский текст, китайский оригинал, пиньинь, Палладий и правила перевода. Переводческие справочники лежат в `wiki/dictionaries/`.
+- **`relations/`** — структурированные предложения фактов и связей с доказательствами в `relations/staging/`; компактный `source_record_index.jsonl` сохраняет разрешение старых ссылок evidence на блоки канонических Markdown-карточек.
 - **`docs/`** — методика и рабочий процесс: как переводить, какие сноски ставить, как не потерять канон на 1198 главах.
 
 ---
@@ -51,8 +51,8 @@ python3 scripts/translation_brief.py chapters/zh/0001.md \
 | [`wiki/`](wiki/README.md) | Собранная Лор-Вики, [`INDEX.md`](wiki/INDEX.md), [`_index.json`](wiki/_index.json), переводческие [`словари`](wiki/dictionaries/README.md) |
 | [`docs/TRANSLATION_BEST_PRACTICES.md`](docs/TRANSLATION_BEST_PRACTICES.md) | Методика: имена, обращения, регистр, сноски, синтаксис, запреты |
 | [`docs/TRANSLATION_WORKFLOW.md`](docs/TRANSLATION_WORKFLOW.md) | Пайплайн перевода главы: от реестра до обновления вики |
-| [`scripts/wiki_tool.py`](scripts/wiki_tool.py) | CLI для поиска и проверки собранной вики: `build`, `index`, `check`, `scan`, `lookup` |
-| [`scripts/wiki_records.py`](scripts/wiki_records.py) | Импорт, проверка точного соответствия и сборка `wiki/` из `relations/entities/` |
+| [`scripts/wiki_tool.py`](scripts/wiki_tool.py) | CLI для поиска, проверки и графа связей Wiki: `build`, `index`, `check`, `scan`, `lookup`, `relations` |
+| [`scripts/wiki_records.py`](scripts/wiki_records.py) | Проверка карточек Markdown и создание временного индекса для CLI-инструментов |
 | [`scripts/semantic_ast.py`](scripts/semantic_ast.py) | Точный entity-linked AST, wiki-подграф и проверка форм перевода; стадии в `chapters/ast/` |
 | [`scripts/translation_brief.py`](scripts/translation_brief.py) | Переводческая справка по одной главе с точными сущностями и безопасными по главе заметками |
 | [`scripts/split_chapters.py`](scripts/split_chapters.py) | Устаревшая утилита разбивки монолита; не используется для переводов в `chapters/ru/` |
@@ -91,7 +91,7 @@ needs_endnote: true
 ---
 ```
 
-Машиночитаемый заголовок + текст с перекрёстными Markdown-ссылками отображаются в сгенерированной карточке. Источник для сборки — `relations/entities/<entity-id>/*.jsonl`; `scripts/wiki_records.py build` генерирует Markdown, затем `wiki/_index.json`, по которому `scan` находит сущности китайской главы и отсекает карточки с `first_chapter` позже переводимой главы. Правки вносятся в `relations/`, а не в сгенерированные файлы `wiki/`.
+Markdown-файлы `wiki/**/*.md` — канонический источник содержимого карточек. `scripts/wiki_records.py check` проверяет структуру и полноту карточек, а CLI-инструменты при необходимости создают воспроизводимый локальный индекс в `.cache/wiki-records/`; он не хранится в Git и не редактируется вручную. `wiki/_index.json` — производный индекс, по которому `scan` находит сущности китайской главы и отсекает карточки с `first_chapter` позже переводимой главы. Описательные правки вносятся непосредственно в Markdown; структурированные предложения фактов и связей живут отдельно в `relations/staging/`.
 
 Подробная схема полей — [wiki/README.md](wiki/README.md).
 
