@@ -17,7 +17,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_INDEX = ROOT / "wiki" / "_index.json"
 DEFAULT_CHAPTER_INDEX = ROOT / "chapters" / "zh" / "index.json"
-DEFAULT_RECORDS = ROOT / "relations" / "entities"
+DEFAULT_RECORDS = ROOT / ".cache" / "wiki-records"
 BODY_KINDS = {"markdown_text", "markdown_list_or_quote", "markdown_table", "html_or_spoiler"}
 
 
@@ -110,6 +110,38 @@ def record_is_visible(record: dict[str, Any], chapter: int) -> bool:
 
 def string_list(value: Any) -> list[str]:
     return [item for item in value if isinstance(item, str)] if isinstance(value, list) else []
+
+
+def relation_active_at(edge: dict[str, Any], chapter: int) -> bool:
+    if not isinstance(chapter, int) or isinstance(chapter, bool) or chapter < 0:
+        return False
+    start = edge.get("chapter")
+    end = edge.get("until_chapter")
+    known_from = edge.get("known_from", start)
+    if any(
+        value is not None
+        and (not isinstance(value, int) or isinstance(value, bool) or value < 0)
+        for value in (start, end, known_from)
+    ):
+        return False
+    if (known_from is None and start is None) or (end is not None and start is None):
+        return False
+    if start is not None and end is not None and end < start:
+        return False
+    return (
+        (known_from is None or known_from <= chapter)
+        and (start is None or start <= chapter)
+        and (end is None or chapter <= end)
+    )
+
+
+def visible_relations(index_data: dict[str, Any], entity_id: str, chapter: int) -> list[dict[str, Any]]:
+    return [
+        edge for edge in index_data.get("relation_graph", [])
+        if isinstance(edge, dict)
+        and (edge.get("subject") == entity_id or edge.get("target") == entity_id)
+        and relation_active_at(edge, chapter)
+    ]
 
 
 def load_entity_records(entity_id: str, records_dir: Path) -> list[dict[str, Any]]:
@@ -206,6 +238,10 @@ def build_brief(
     include_unscoped_notes: bool = False,
     max_notes_per_entity: int = 2,
 ) -> str:
+    if records_dir.resolve() == DEFAULT_RECORDS.resolve():
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import wiki_records  # type: ignore
+        wiki_records.load_all_records(DEFAULT_RECORDS)
     chapter_file = chapter_file.resolve()
     if not chapter_file.is_file():
         raise FileNotFoundError(f"Не найден исходник главы: {chapter_file}")
@@ -245,6 +281,7 @@ def build_brief(
         lines.extend(["Совпадений сущностей по текущему словарю не найдено. Это не означает, что в главе нет известных сущностей: возможны отсутствующие алиасы или неразрешённые имена.", ""])
     else:
         lines.extend(["## Сущности, найденные точным поиском", ""])
+    shown_relations: set[tuple[Any, ...]] = set()
     for entity_id in entity_ids:
         metadata = entities[entity_id]
         entity_matches = [item for item in matches if item["ids"][0] == entity_id]
@@ -277,6 +314,55 @@ def build_brief(
                 lines.extend(_format_note(note))
         else:
             lines.extend(["Нет заметок с явной временной областью, безопасной к этой главе.", ""])
+        active_relations = visible_relations(index_data, entity_id, number)
+        relation_lines: list[str] = []
+        withheld_future_relations = 0
+        for edge in active_relations:
+            edge_key = (
+                edge.get("subject"), edge.get("predicate"), edge.get("target"),
+                edge.get("chapter"), edge.get("until_chapter"), edge.get("known_from"),
+            )
+            if edge_key in shown_relations:
+                continue
+            subject_id, target_id = edge.get("subject"), edge.get("target")
+            subject, target = entities.get(subject_id), entities.get(target_id)
+            if not isinstance(subject, dict) or not isinstance(target, dict):
+                continue
+            if any(
+                isinstance(item.get("first_chapter"), int)
+                and item["first_chapter"] > number
+                for item in (subject, target)
+            ):
+                withheld_future_relations += 1
+                continue
+            shown_relations.add(edge_key)
+            start, end = edge.get("chapter"), edge.get("until_chapter")
+            known_from = edge.get("known_from", start)
+            if start is None and end is None:
+                interval = "действие не ограничено"
+            else:
+                interval = f"главы {start if start is not None else '—'}–{end if end is not None else '…'}"
+            if known_from is not None:
+                interval += f", известно с главы {known_from}"
+            relation_source = subject.get("path", "неизвестная Wiki-карточка")
+            relation_lines.append(
+                f"- `{subject_id}` — **{edge.get('predicate', 'relation')}** → "
+                f"`{target_id}` ({interval}; источник: `{relation_source}`)"
+            )
+        if relation_lines or withheld_future_relations:
+            lines.extend([
+                "#### Зарегистрированные связи, доступные к этой главе",
+                "",
+                "> Это структурированные `relations` из Wiki-карточек, а не вывод из совместного участия в событиях. В индексе для них нет первичной цитаты; сверяйте запись по указанной карточке, не считайте её автоматически доказанным каноном.",
+                "",
+            ])
+            lines.extend(relation_lines)
+            if withheld_future_relations:
+                lines.append(
+                    f"- Скрыто связей с сущностями, впервые появляющимися позже этой главы: {withheld_future_relations}."
+                )
+            lines.append("")
+
         withheld_relation_notes = sum(
             1 for record in records
             if record.get("record_type") == "relation_section_note"

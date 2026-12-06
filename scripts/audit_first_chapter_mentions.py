@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_RECORDS = ROOT / "relations" / "entities"
+DEFAULT_RECORDS = ROOT / ".cache" / "wiki-records"
 AMBIGUOUS_SHORT_TERMS = {"初一", "十五", "葫芦", "狭刀"}
 CJK_RE = re.compile(r"[\u3400-\u9fff]")
 PARAGRAPH_RE = re.compile(r"\S.*?(?=\n[ \t]*\n|\Z)", re.DOTALL)

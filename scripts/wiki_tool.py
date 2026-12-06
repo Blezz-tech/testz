@@ -6,8 +6,8 @@
 Команды:
   python3 scripts/wiki_tool.py build
       Собирает поисковый индекс `wiki/_index.json` и словарь карточек
-      `wiki/dictionaries/all_wiki_objects.json`: граф ссылок, китайские ключи
-      и переводческие правила из frontmatter и Markdown-разделов карточек.
+      `wiki/dictionaries/all_wiki_objects.json`: граф Markdown-ссылок и
+      типизированных YAML-связей, китайские ключи и правила перевода.
 
   python3 scripts/wiki_tool.py check
       Проверяет YAML-заголовки, обязательные поля, дубли id и китайских ключей,
@@ -20,13 +20,16 @@
 
   python3 scripts/wiki_tool.py scan chapters/zh/0001.md [--max-chapter N]
       Сканирует китайский текст главы и выводит досье перевода: найденные
-      персонажи, топонимы, термины, ранги и идиомы с защитой от спойлеров.
-      Если `--max-chapter` не указан, номер главы берётся из имени файла.
+      персонажи, топонимы, термины, ранги и идиомы с защитой от спойлеров,
+      плюс активные YAML-связи на главу из имени файла.
 
   python3 scripts/wiki_tool.py lookup 陈平安
   python3 scripts/wiki_tool.py lookup Пинъань
       Быстрый поиск карточки по китайскому, пиньиньскому или русскому имени
       (в том числе по неточному совпадению).
+
+  python3 scripts/wiki_tool.py relations char.chen-pingan --chapter 12
+      Показывает зарегистрированные активные связи на указанную главу.
 """
 
 from __future__ import annotations
@@ -124,24 +127,47 @@ def parse_frontmatter(md_text: str, path: Path) -> tuple[dict[str, Any], str]:
 
     meta: dict[str, Any] = {}
     current_list_key: str | None = None
+    current_mapping_item: dict[str, Any] | None = None
     for raw_line in lines[1:end_idx]:
         stripped = raw_line.strip()
         if not stripped or stripped.startswith("#"):
             continue
-        if stripped.startswith("- ") and current_list_key is not None:
-            meta[current_list_key].append(parse_scalar(stripped[2:]))
+        indent = len(raw_line) - len(raw_line.lstrip())
+        if indent == 0:
+            current_list_key = None
+            current_mapping_item = None
+            if ":" not in raw_line:
+                raise ValueError(f"{path}: некорректная строка frontmatter: {raw_line!r}")
+            key, raw_val = raw_line.split(":", 1)
+            key = key.strip()
+            raw_val = raw_val.strip()
+            if raw_val == "":
+                meta[key] = []
+                current_list_key = key
+            else:
+                meta[key] = parse_scalar(raw_val)
             continue
-        current_list_key = None
-        if ":" not in raw_line:
-            raise ValueError(f"{path}: некорректная строка frontmatter: {raw_line!r}")
-        key, raw_val = raw_line.split(":", 1)
-        key = key.strip()
-        raw_val = raw_val.strip()
-        if raw_val == "":
-            meta[key] = []
-            current_list_key = key
-        else:
-            meta[key] = parse_scalar(raw_val)
+
+        if current_list_key is None:
+            raise ValueError(f"{path}: вложенное поле без списка верхнего уровня: {raw_line!r}")
+        if stripped.startswith("- "):
+            item_text = stripped[2:].strip()
+            mapping_match = (
+                re.match(r"^([A-Za-z_][A-Za-z0-9_-]*):(?:\s|$)(.*)$", item_text)
+                if current_list_key == "relations" else None
+            )
+            if mapping_match:
+                item_key, item_value = mapping_match.groups()
+                current_mapping_item = {item_key: parse_scalar(item_value)}
+                meta[current_list_key].append(current_mapping_item)
+            else:
+                current_mapping_item = None
+                meta[current_list_key].append(parse_scalar(item_text))
+            continue
+        if current_mapping_item is None or ":" not in stripped:
+            raise ValueError(f"{path}: некорректный элемент списка: {raw_line!r}")
+        item_key, item_value = stripped.split(":", 1)
+        current_mapping_item[item_key.strip()] = parse_scalar(item_value)
 
     body = "\n".join(lines[end_idx + 1 :]).strip()
     return meta, body
@@ -179,6 +205,44 @@ def extract_md_links(md_text: str) -> list[tuple[str, str]]:
     return results
 
 
+def validate_relations(value: Any, path: Path) -> list[dict[str, Any]]:
+    if value is None:
+        return []
+    if not isinstance(value, list):
+        raise ValueError(f"{path}: relations должен быть списком")
+    relations: list[dict[str, Any]] = []
+    allowed = {"predicate", "target", "chapter", "until_chapter", "known_from"}
+    for index, relation in enumerate(value):
+        label = f"{path}: relations[{index}]"
+        if not isinstance(relation, dict):
+            raise ValueError(f"{label} должен быть YAML-объектом")
+        unknown = set(relation) - allowed
+        if unknown:
+            raise ValueError(f"{label}: неизвестные поля {sorted(unknown)}")
+        predicate, target = relation.get("predicate"), relation.get("target")
+        if not isinstance(predicate, str) or not predicate.strip():
+            raise ValueError(f"{label}: predicate должен быть непустой строкой")
+        if not isinstance(target, str) or not re.fullmatch(r"[A-Za-z0-9._-]+", target):
+            raise ValueError(f"{label}: target должен быть ID сущности")
+        start, end = relation.get("chapter"), relation.get("until_chapter")
+        known_from = relation.get("known_from", start)
+        for field, chapter in (("chapter", start), ("until_chapter", end), ("known_from", known_from)):
+            if chapter is not None and (not isinstance(chapter, int) or isinstance(chapter, bool) or chapter < 0):
+                raise ValueError(f"{label}: {field} должен быть неотрицательным целым числом")
+        if end is not None and start is None:
+            raise ValueError(f"{label}: until_chapter требует chapter")
+        if start is not None and end is not None and end < start:
+            raise ValueError(f"{label}: until_chapter не может быть меньше chapter")
+        relations.append({
+            "predicate": predicate.strip(),
+            "target": target,
+            "chapter": start,
+            "until_chapter": end,
+            "known_from": known_from,
+        })
+    return relations
+
+
 def read_meta(md_path: Path) -> tuple[dict[str, Any], str]:
     text = md_path.read_text(encoding="utf-8")
     meta, body = parse_frontmatter(text, md_path)
@@ -190,6 +254,8 @@ def read_meta(md_path: Path) -> tuple[dict[str, Any], str]:
             f"{md_path}: неизвестный type={meta.get('type')!r}. "
             f"Допустимо: {', '.join(sorted(TYPE_LABELS))}"
         )
+    if "relations" in meta:
+        meta["relations"] = validate_relations(meta["relations"], md_path)
     return meta, body
 
 
@@ -236,6 +302,39 @@ def build_index(verbose: bool = True) -> dict[str, Any]:
             "referenced_by": [],
             "_raw_links": [(md_path, target) for _, target in raw_links],
         }
+        relations = validate_relations(meta.get("relations"), md_path)
+        if relations:
+            entities_by_id[entity_id]["relations"] = relations
+
+    relation_graph: list[dict[str, Any]] = []
+    seen_relations: set[tuple[str, str, str, int | None, int | None, int | None]] = set()
+    for subject_id, item in entities_by_id.items():
+        for relation in item.get("relations", []):
+            target_id = relation["target"]
+            if target_id not in entities_by_id:
+                raise ValueError(
+                    f"{item['path']}: relation target {target_id!r} отсутствует в wiki/"
+                )
+            edge = {
+                "subject": subject_id,
+                "predicate": relation["predicate"],
+                "target": target_id,
+                "chapter": relation["chapter"],
+                "until_chapter": relation["until_chapter"],
+                "known_from": relation["known_from"],
+            }
+            edge_key = (
+                subject_id, edge["predicate"], target_id, edge["chapter"],
+                edge["until_chapter"], edge["known_from"],
+            )
+            if edge_key in seen_relations:
+                raise ValueError(f"{item['path']}: повтор relation {edge_key!r}")
+            seen_relations.add(edge_key)
+            relation_graph.append(edge)
+    relation_graph.sort(key=lambda edge: (
+        edge["subject"], edge["predicate"], edge["chapter"] if edge["chapter"] is not None else -1,
+        edge["target"], edge["until_chapter"] if edge["until_chapter"] is not None else 10**12,
+    ))
 
     for entity_id, item in entities_by_id.items():
         outgoing_ids: list[str] = []
@@ -267,13 +366,14 @@ def build_index(verbose: bool = True) -> dict[str, Any]:
     sorted_zh_lookup = dict(sorted(zh_lookup.items(), key=lambda kv: (-len(kv[0]), kv[0])))
 
     index_data = {
-        "schema_version": "2.0",
+        "schema_version": "3.0",
         "total_entities": len(entities_by_id),
         "counts_by_type": {
             t: sum(1 for e in entities_by_id.values() if e["type"] == t)
             for t in sorted({e["type"] for e in entities_by_id.values()})
         },
         "entities": dict(sorted(entities_by_id.items())),
+        "relation_graph": relation_graph,
         "zh_lookup": sorted_zh_lookup,
     }
 
@@ -346,6 +446,8 @@ def write_objects_dictionary(index_data: dict[str, Any]) -> None:
             "referenced_by": entity["referenced_by"],
             "card": entity["path"],
         }
+        if entity.get("relations"):
+            entry["relations"] = entity["relations"]
         entries.append(entry)
 
     entries.sort(key=lambda item: (str(item["ru"]).lower().replace("ё", "е"), item["id"]))
@@ -486,12 +588,58 @@ def infer_chapter_number(chapter_path: Path) -> int | None:
     return None
 
 
-def scan_chapter(chapter_path: Path, max_chapter: int | None) -> None:
-    if not INDEX_FILE.exists():
-        build_index(verbose=False)
+def relation_visible_at(edge: dict[str, Any], chapter: int | None) -> bool:
+    start, end = edge.get("chapter"), edge.get("until_chapter")
+    known_from = edge.get("known_from", start)
+    if not isinstance(chapter, int) or isinstance(chapter, bool) or chapter < 0:
+        return False
+    if any(
+        value is not None
+        and (not isinstance(value, int) or isinstance(value, bool) or value < 0)
+        for value in (start, end, known_from)
+    ):
+        return False
+    if (known_from is None and start is None) or (end is not None and start is None):
+        return False
+    if start is not None and end is not None and end < start:
+        return False
+    return (
+        (known_from is None or known_from <= chapter)
+        and (start is None or start <= chapter)
+        and (end is None or chapter <= end)
+    )
 
-    index_data = json.loads(INDEX_FILE.read_text(encoding="utf-8"))
+
+def relations_for_entity(index_data: dict[str, Any], entity_id: str, chapter: int | None) -> list[dict[str, Any]]:
+    return [
+        edge for edge in index_data.get("relation_graph", [])
+        if (edge.get("subject") == entity_id or edge.get("target") == entity_id)
+        and relation_visible_at(edge, chapter)
+    ]
+
+
+def display_relation_edge(edge: dict[str, Any], entities: dict[str, Any]) -> str:
+    subject = entities[edge["subject"]]
+    target = entities[edge["target"]]
+    subject_label = f"{subject['ru']} ({subject['id']})"
+    target_label = f"{target['ru']} ({target['id']})"
+    start, end = edge.get("chapter"), edge.get("until_chapter")
+    known_from = edge.get("known_from", start)
+    if start is None and end is None:
+        interval = "действие не ограничено"
+    else:
+        interval = f"главы {start if start is not None else '—'}–{end if end is not None else '…'}"
+    if known_from is not None:
+        interval += f", известно с главы {known_from}"
+    return f"{subject_label} —[{edge['predicate']}]→ {target_label} ({interval})"
+
+
+def scan_chapter(chapter_path: Path, max_chapter: int | None) -> None:
+    # Relations are time-sensitive; rebuild from Markdown so the chapter view
+    # cannot silently read a stale generated index.
+    index_data = build_index(verbose=False)
     chapter_text = chapter_path.read_text(encoding="utf-8")
+    relation_chapter = infer_chapter_number(chapter_path)
     entities = index_data["entities"]
     zh_lookup = index_data["zh_lookup"]
 
@@ -563,6 +711,12 @@ def scan_chapter(chapter_path: Path, max_chapter: int | None) -> None:
             )
             for hint in ent.get("scan_hints") or []:
                 print(f"    ⚠ {hint}")
+            if relation_chapter is not None:
+                active_relations = relations_for_entity(index_data, ent["id"], relation_chapter)
+                if active_relations:
+                    print(f"    Связи на главу {relation_chapter}:")
+                    for edge in active_relations:
+                        print(f"      - {display_relation_edge(edge, entities)}")
         print()
 
 
@@ -572,6 +726,26 @@ def scan_chapter(chapter_path: Path, max_chapter: int | None) -> None:
 def normalize(text: str) -> str:
     text = unicodedata.normalize("NFKC", text).lower().replace("ё", "е")
     return re.sub(r"[^\w\u4e00-\u9fff]+", "", text)
+
+
+def cmd_relations(entity_id: str, chapter: int) -> None:
+    if chapter < 0:
+        print("Номер главы должен быть неотрицательным", file=sys.stderr)
+        sys.exit(2)
+    # Read the authoritative Markdown, not a potentially stale cached graph.
+    index_data = build_index(verbose=False)
+    entities = index_data["entities"]
+    entity = entities.get(entity_id)
+    if entity is None:
+        print(f"Неизвестный entity id: {entity_id}", file=sys.stderr)
+        sys.exit(1)
+    print(f"Связи {entity['ru']} ({entity_id}) на главу {chapter}:")
+    relations = relations_for_entity(index_data, entity_id, chapter)
+    if not relations:
+        print("  Нет зарегистрированных активных связей.")
+        return
+    for edge in relations:
+        print(f"  - {display_relation_edge(edge, entities)}")
 
 
 def cmd_lookup(query: str) -> None:
@@ -639,6 +813,10 @@ def main() -> None:
     look_p = sub.add_parser("lookup", help="Найти карточку по имени")
     look_p.add_argument("query", help="Китайское, пиньиньское или русское имя")
 
+    relations_p = sub.add_parser("relations", help="Показать связи сущности на указанную главу")
+    relations_p.add_argument("entity_id", help="Идентификатор карточки, например char.chen-pingan")
+    relations_p.add_argument("--chapter", type=int, required=True, help="Глава, на момент которой фильтруются связи")
+
     args = parser.parse_args()
 
     if args.cmd == "build":
@@ -667,6 +845,8 @@ def main() -> None:
         scan_chapter(args.chapter_file, max_ch)
     elif args.cmd == "lookup":
         cmd_lookup(args.query)
+    elif args.cmd == "relations":
+        cmd_relations(args.entity_id, args.chapter)
 
 
 if __name__ == "__main__":

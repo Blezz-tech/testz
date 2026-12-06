@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_RECORDS = ROOT / "relations" / "entities"
+DEFAULT_RECORDS = ROOT / ".cache" / "wiki-records"
 DEFAULT_PREDICATES = ROOT / "relations" / "schema" / "predicate_registry.json"
 ALLOWED_KINDS = {"fact", "relation"}
 ALLOWED_STATUSES = {"proposed", "needs_review", "verified", "rejected", "disputed"}
@@ -28,6 +28,44 @@ def load_registry(path: Path) -> dict[str, Any]:
     if not isinstance(predicates, dict):
         raise ValueError(f"{path}: predicates должен быть объектом")
     return predicates
+
+
+def resolve_source_locator(page: str, locator: dict[str, Any], locator_path: Path) -> str:
+    record_id = locator["record_id"]
+    start, end = locator["start_offset"], locator["end_offset"]
+    expected_length = locator.get("source_length")
+    expected_hash = locator.get("source_sha256")
+    if (not isinstance(expected_length, int) or isinstance(expected_length, bool)
+            or expected_length != end - start or not isinstance(expected_hash, str)):
+        raise ValueError(f"{locator_path}: нет digest/длины исходного блока для {record_id}")
+
+    def matches(offset: int) -> bool:
+        text = page[offset:offset + expected_length]
+        return len(text) == expected_length and hashlib.sha256(text.encode("utf-8")).hexdigest() == expected_hash
+
+    if matches(start):
+        return page[start:end]
+
+    # The frontmatter record spans the complete YAML header. When new relation
+    # metadata is appended, expose the new header while preserving older quote
+    # offsets (edits before a cited quote will still fail exact-span validation).
+    if record_id.endswith("/frontmatter/0001") and page.startswith("---\n"):
+        header_lines = page.splitlines(keepends=True)
+        header_end = next(
+            (index for index, line in enumerate(header_lines[1:], start=1) if line.strip() == "---"),
+            None,
+        )
+        if header_end is not None:
+            return "".join(header_lines[:header_end + 1])
+
+    # Frontmatter edits can shift body offsets. Search only Markdown line starts;
+    # source records are complete YAML/body blocks and begin at a line boundary.
+    candidates = [0] + [index + 1 for index, char in enumerate(page) if char == "\n"]
+    candidates = [offset for offset in candidates if matches(offset)]
+    if not candidates:
+        raise ValueError(f"{locator_path}: блок {record_id} изменился или не найден в Markdown")
+    resolved = min(candidates, key=lambda offset: abs(offset - start))
+    return page[resolved:resolved + expected_length]
 
 
 def load_entity_and_source_indexes(records_dir: Path) -> tuple[dict[str, str], dict[str, str]]:
@@ -48,6 +86,28 @@ def load_entity_and_source_indexes(records_dir: Path) -> tuple[dict[str, str], d
             if isinstance(record_id, str) and isinstance(text, str):
                 source_text[record_id] = text
         entity_types[entity_id] = str(metadata.get("type", "unknown"))
+
+    # Older staged evidence IDs refer to blocks from the pre-Markdown index.
+    # Keep only compact source locators (never copied prose) so existing quotes
+    # remain verifiable after the duplicated entity bundles are retired.
+    locator_path = ROOT / "relations" / "source_record_index.jsonl"
+    locator_pages: dict[str, str] = {}
+    for locator in wiki_records.read_jsonl(locator_path):
+        record_id = locator.get("record_id")
+        rel_path = locator.get("source_path")
+        start, end = locator.get("start_offset"), locator.get("end_offset")
+        if (not isinstance(record_id, str) or not isinstance(rel_path, str)
+                or not rel_path.startswith("wiki/")
+                or not isinstance(start, int) or isinstance(start, bool)
+                or not isinstance(end, int) or isinstance(end, bool)
+                or start < 0 or end <= start):
+            raise ValueError(f"{locator_path}: некорректный locator {locator!r}")
+        source_path = (ROOT / rel_path).resolve()
+        if not source_path.is_relative_to((ROOT / "wiki").resolve()) or not source_path.is_file():
+            raise ValueError(f"{locator_path}: недопустимый путь источника {rel_path!r}")
+        if rel_path not in locator_pages:
+            locator_pages[rel_path] = source_path.read_text(encoding="utf-8")
+        source_text[record_id] = resolve_source_locator(locator_pages[rel_path], locator, locator_path)
     return entity_types, source_text
 
 
@@ -254,7 +314,7 @@ def check_file(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Проверка предложений типизированных фактов и отношений")
-    parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS, help="Каталог канонических записей сущностей")
+    parser.add_argument("--records", type=Path, default=DEFAULT_RECORDS, help="Каталог временного индекса, создаваемого из wiki/")
     parser.add_argument("--predicates", type=Path, default=DEFAULT_PREDICATES, help="Реестр разрешённых предикатов")
     parser.add_argument("proposal_file", type=Path, help="JSONL-файл предложений в relations/staging/")
     args = parser.parse_args()

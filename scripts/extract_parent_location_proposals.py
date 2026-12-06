@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_RECORDS = ROOT / "relations" / "entities"
+DEFAULT_RECORDS = ROOT / ".cache" / "wiki-records"
 DEFAULT_OUTPUT = ROOT / "relations" / "staging" / "extractions" / "location-parent-001" / "proposals.jsonl"
 PARENT_LINE_RE = re.compile(r"^parent_location\s*:\s*([A-Za-z0-9_.-]+)\s*$")
 

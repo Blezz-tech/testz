@@ -6,6 +6,9 @@ __pycache__/
 *.pyc
 .DS_Store
 
+# Временный индекс карточек; всегда воспроизводится из канонических Markdown-файлов wiki/
+/.cache/
+
 # Производные промежуточные представления; воспроизводятся scripts/semantic_ast.py
 /chapters/ast/*
 !/chapters/ast/README.md
