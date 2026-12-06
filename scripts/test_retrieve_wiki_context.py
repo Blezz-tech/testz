@@ -133,6 +133,22 @@ class WikiContextRetrievalTests(unittest.TestCase):
             "неразмеченный фрагмент (включён вручную)",
         )
 
+    def test_slash_separated_chinese_aliases_resolve_entity_independently(self):
+        cards = [(Path("unused"), {
+            "entity_id": "artifact.dual-name",
+            "source_path": "wiki/artifacts/dual-name.md",
+            "statements": [
+                {"kind": "frontmatter", "original_metadata": {"zh": "笼中雀 / 井中月"}},
+                {"kind": "markdown_text", "record_id": "wiki/artifact.dual-name/content/1",
+                 "section": "Описание", "chapter_scope": {"chapter_from": 1, "chapter_to": 1},
+                 "text": "井中月是此物的别称。"},
+            ],
+        })]
+        results = retrieval.search_records(cards, "井中月", chapter=1)
+        self.assertEqual(len(results), 1)
+        self.assertEqual(results[0]["matched_entity_ids"], ["artifact.dual-name"])
+        self.assertEqual(results[0]["entity_relevance"], "entity_card")
+
     def test_limit_and_bad_inputs_are_validated(self):
         with self.assertRaisesRegex(ValueError, "пустым"):
             retrieval.search_records(self.cards, "  ", chapter=1)

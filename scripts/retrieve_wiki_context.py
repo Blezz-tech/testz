@@ -86,7 +86,12 @@ def _entity_aliases(cards: list[tuple[Path, dict[str, Any]]]) -> dict[str, set[s
         for field in ("zh", "ru", "pinyin", "palladius", "zh_aliases", "ru_aliases"):
             raw = metadata.get(field)
             if isinstance(raw, str):
-                values.add(raw.strip())
+                if field == "zh":
+                    # Wiki frontmatter sometimes encodes alternate Chinese names
+                    # as `canonical / alias`; resolve each independently.
+                    values.update(part.strip() for part in re.split(r"\s*/\s*", raw))
+                else:
+                    values.add(raw.strip())
             elif isinstance(raw, list):
                 values.update(item.strip() for item in raw if isinstance(item, str))
         aliases[entity_id] = {value.casefold() for value in values if len(value.strip()) >= 2}
