@@ -178,9 +178,12 @@ def search_records(
                 else:
                     continue
 
+            scope = record.get("chapter_scope")
+            scope_status = scope.get("temporal_status") if isinstance(scope, dict) else None
             results.append({
                 "score": score,
                 "matched_terms": matched_terms,
+                "temporal_scope_basis": scope_status or "unknown_or_unclassified",
                 "entity_relevance": entity_relevance,
                 "matched_entity_ids": sorted(entity_ids),
                 "source_path": source_path,
@@ -207,7 +210,8 @@ def render_results(query: str, chapter: int, results: list[dict[str, Any]], incl
         f"Глава для spoiler-фильтра: **{chapter}**. Найдено: **{len(results)}**.",
         "",
         "> Это лексический поиск по исходным блокам Wiki, а не вывод фактов. Цитаты приведены без пересказа; статус импортированных данных — `imported_unreviewed`, если карточкой не задан иной.",
-        "> Проверяйте фрагмент в указанной карточке. Совпадение слов не доказывает отношение или причинность.",
+        "> Временные метки из импортированной Wiki используются только как предварительный spoiler-фильтр; они не сверены здесь с оригиналом и не доказывают первое появление или момент знания читателя.",
+        "> Проверяйте фрагмент в указанной карточке и сверяйте оригинал. Совпадение слов не доказывает отношение или причинность.",
         "",
     ]
     if include_unscoped:
@@ -229,7 +233,7 @@ def render_results(query: str, chapter: int, results: list[dict[str, Any]], incl
             f"## {rank}. `{item['record_id']}` · эвристический балл `{item['score']}`",
             "",
             f"Источник: `{item['source_path']}`; раздел: `{item.get('section') or '—'}`; статус: `{item['status']}`.",
-            f"Временная разметка: `{item['temporal_visibility']}`.",
+            f"Временная разметка для фильтра: `{item['temporal_visibility']}`; основание в Wiki: `{item['temporal_scope_basis']}` (непроверенная подсказка).",
             *([f"Связь с сущностью: `{item['entity_relevance']}`."] if item.get("entity_relevance") else []),
             f"Совпавшие поисковые элементы: {', '.join(f'`{term}`' for term in item['matched_terms'])}.",
             "",

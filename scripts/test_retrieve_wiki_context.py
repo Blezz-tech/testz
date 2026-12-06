@@ -97,6 +97,8 @@ class WikiContextRetrievalTests(unittest.TestCase):
         self.assertEqual(results[0]["entity_relevance"], "entity_card")
         rendered = retrieval.render_results("泥瓶巷", 3, results, include_unscoped=False)
         self.assertIn("без пересказа", rendered)
+        self.assertIn("не сверены здесь с оригиналом", rendered)
+        self.assertIn("основание в Wiki: `spoiler_gated` (непроверенная подсказка)", rendered)
         self.assertIn("Переулок Глиняных Кувшинов (`泥瓶巷`) — бедная улица.", rendered)
         self.assertNotIn("Поздняя история", rendered)
 
