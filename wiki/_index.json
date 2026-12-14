@@ -8376,9 +8376,12 @@
         "char.liu-xianyang",
         "char.ma-kuxuan",
         "char.madam-xu",
+        "char.ning-yao",
         "char.qi-jingchun",
+        "char.song-changjing",
         "char.tao-zi",
         "fac.sects-compendium",
+        "loc.fortune-street",
         "loc.niping-alley"
       ],
       "referenced_by": [
@@ -8527,6 +8530,7 @@
         "char.ma-kuxuan",
         "char.master-ruan",
         "char.mi-yu",
+        "char.mountain-moving-ape",
         "char.nalan-yexing",
         "char.ning-yao-parents",
         "char.ning-yao.cultivation",
@@ -8550,6 +8554,7 @@
         "loc.daoxuan-mountain",
         "loc.lizhu-grotto-heaven",
         "loc.mountains-near-town",
+        "loc.piyun-mountain",
         "loc.sword-qi-great-wall",
         "loc.sword-reverence-pavilion"
       ]
@@ -10156,6 +10161,7 @@
         "char.li-er",
         "char.liu-baqiao",
         "char.liu-xianyang",
+        "char.mountain-moving-ape",
         "char.qi-jingchun",
         "char.song-he",
         "char.song-jixin",
@@ -16504,7 +16510,8 @@
         "character.li-changying",
         "fac.great-li-empire",
         "fac.mountain-cliff-academy",
-        "faction.deer-forest-academy"
+        "faction.deer-forest-academy",
+        "loc.piyun-mountain"
       ]
     },
     "fac.lingyun-school": {
@@ -16651,8 +16658,7 @@
         "faction.deer-forest-academy",
         "loc.bamboo-scroll-lake",
         "loc.efuguan-pass",
-        "loc.middle-earth-continent",
-        "loc.piyun-mountain"
+        "loc.middle-earth-continent"
       ]
     },
     "fac.northern-jin-nation": {
@@ -19024,6 +19030,7 @@
       "referenced_by": [
         "char.fu-yu",
         "char.liu-xianyang",
+        "char.mountain-moving-ape",
         "char.song-changjing",
         "char.tao-zi",
         "char.zhao-yao",
@@ -20551,7 +20558,7 @@
         "Пиюнь",
         "гора Пиюнь"
       ],
-      "first_chapter": 66,
+      "first_chapter": 54,
       "gender": null,
       "subtype": null,
       "parent": null,
@@ -20568,10 +20575,11 @@
       "links_to": [
         "char.cui-minghuang",
         "char.master-ruan",
+        "char.ning-yao",
         "char.old-man-yang",
         "char.qi-jingchun",
         "char.song-changjing",
-        "fac.mountain-cliff-academy",
+        "fac.lake-view-academy",
         "fac.zhengyang-mountain",
         "loc.dragon-spring-prefecture",
         "loc.lizhu-grotto-heaven",

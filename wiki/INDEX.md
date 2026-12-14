@@ -385,7 +385,7 @@
 | [Гора Драконьего Хребта](locations/longji-mountain.md) | `龙脊山 / 甲六山 / 斩龙台` | 75 |
 | [Гора Железного Дерева](locations/tieshu-mountain.md) | `铁树山 / 铁树山` | 162 |
 | [Гора Лопо](locations/luopo-mountain.md) | `落魄山 / 落落魄山` | 80 |
-| [Гора Пиюнь](locations/piyun-mountain.md) | `披云山 / 披云峰` | 66 |
+| [Гора Пиюнь](locations/piyun-mountain.md) | `披云山 / 披云峰` | 54 |
 | [Гора Прохладного Ветра](locations/fengliang-mountain.md) | `风凉山` | 236 |
 | [Гора Суйшань](locations/sui-mountain.md) | `穗山 / 穗山之巅 / 东岳` | 151 |
 | [Гора Хэншань](locations/hengshan-mountain.md) | `横山 / 横山山巅 / 青娘娘庙` | 133 |
