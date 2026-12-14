@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "loc.guandao-temple",
+  "source_path": "wiki/locations/guandao-temple.md",
+  "imported_source_sha256": "074c5906e77169fa2bac0b5d7b1abf7886aa43a0933f19934f081f991ca40389",
+  "frontmatter_raw": "---\nid: loc.guandao-temple\ntype: location\nzh: 观道观\nzh_aliases: [\"东海观道观\"]\npinyin: Guandao Guan\npalladius: Гуаньдао гуань\nru: Обитель Созерцания Дао\nru_aliases: [\"обитель Созерцания Дао\"]\nparent_location: loc.parasol-leaf-continent\nfirst_chapter: 281\nneeds_endnote: true\ntags: [\"даосизм\", \"тунговый-лист\", \"обитель\", \"главы-281-283\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "parent_location": 8,
+    "first_chapter": 9,
+    "needs_endnote": 10,
+    "tags": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "loc.guandao-temple",
+    "type": "location",
+    "zh": "观道观",
+    "parent_location": "loc.parasol-leaf-continent",
+    "first_chapter": 281,
+    "needs_endnote": true,
+    "tags": [
+      "даосизм",
+      "тунговый-лист",
+      "обитель",
+      "главы-281-283"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

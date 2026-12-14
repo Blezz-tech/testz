@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "artifact.ice-rice-bracelet",
+  "source_path": "wiki/artifacts/ice-rice-bracelet.md",
+  "imported_source_sha256": "a21594f208c5cb12fee49c742b44dbc0d0441b8b9a8dd1482b9b506926f4c863",
+  "frontmatter_raw": "---\nid: artifact.ice-rice-bracelet\ntype: artifact\nsubtype: pendant\nzh: 冰糯\nzh_aliases: []\npinyin: Bingnuo\npalladius: Ледяной рис\nru: Браслет «Ледяной рис»\nru_aliases: [\"Ледяной рис\", \"зелёный браслет\"]\nfirst_chapter: 228\ntags: [\"браслет\", \"духовный-артефакт\", \"префектура-румян\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "subtype": 2,
+    "zh": 3,
+    "zh_aliases": 4,
+    "pinyin": 5,
+    "palladius": 6,
+    "ru": 7,
+    "ru_aliases": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "artifact.ice-rice-bracelet",
+    "type": "artifact",
+    "subtype": "pendant",
+    "zh": "冰糯",
+    "first_chapter": 228,
+    "tags": [
+      "браслет",
+      "духовный-артефакт",
+      "префектура-румян"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

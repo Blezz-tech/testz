@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "concept.entry-thresholds",
+  "source_path": "wiki/concepts/entry-thresholds.md",
+  "imported_source_sha256": "f7b805d051ae4922d08f95aad63599a77a5237cfb61798788ffef3b2cb454fed",
+  "frontmatter_raw": "---\nid: concept.entry-thresholds\ntype: concept\nzh: 门槛\nzh_aliases: [\"开门\", \"登堂\", \"入室\"]\npinyin: Menkan / Kaimen, dengtang, rushi\npalladius: Мэнькань / Кай мэнь, дэн тан, жу ши\nru: Пороги вхождения и три ступени\nru_aliases: [\"два порога\", \"открыть дверь, войти в зал, проникнуть во внутренние покои\"]\nfirst_chapter: 18\nneeds_endnote: true\ntags: [\"культивация\", \"дети\", \"городок\", \"механизм-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "needs_endnote": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "concept.entry-thresholds",
+    "type": "concept",
+    "zh": "门槛",
+    "first_chapter": 18,
+    "needs_endnote": true,
+    "tags": [
+      "культивация",
+      "дети",
+      "городок",
+      "механизм-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}
