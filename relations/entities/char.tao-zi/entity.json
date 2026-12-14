@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.tao-zi",
+  "source_path": "wiki/characters/tao-zi.md",
+  "imported_source_sha256": "f788de32095c0a2cd576423b672cd60d60dd35c015ffb29714f8ffb546d53bfc",
+  "frontmatter_raw": "---\nid: char.tao-zi\ntype: character\nzh: 陶紫\nzh_aliases: [\"紫衣\"]\npinyin: Tao Zi\npalladius: Тао Цзы\nru: Тао Цзы\nru_aliases: []\ngender: female\nfirst_chapter: 34\ntags: [\"гора-истинного-солнца\", \"гений\", \"меч\", \"вражда\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.tao-zi",
+    "type": "character",
+    "zh": "陶紫",
+    "gender": "female",
+    "first_chapter": 34,
+    "tags": [
+      "гора-истинного-солнца",
+      "гений",
+      "меч",
+      "вражда"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

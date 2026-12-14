@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.great-quan-empire",
+  "source_path": "wiki/factions/great-quan-empire.md",
+  "imported_source_sha256": "be59f2b25ce493363835cc4f8320bdc552a9736e86d0656080aab03aa88de5e8",
+  "frontmatter_raw": "---\nid: fac.great-quan-empire\ntype: faction\nzh: 大泉王朝\nzh_aliases: [\"大泉\"]\npinyin: Da Quan Wangchao\npalladius: Да Цюань ванчао\nru: Великая Цюань\nru_aliases: [\"Цюань\"]\nfirst_chapter: 331\ntags: [\"империя\", \"интриги\", \"столица\"]\nsubtype: empire\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.great-quan-empire",
+    "type": "faction",
+    "zh": "大泉王朝",
+    "first_chapter": 331,
+    "tags": [
+      "империя",
+      "интриги",
+      "столица"
+    ],
+    "subtype": "empire"
+  },
+  "status": "imported_unreviewed"
+}

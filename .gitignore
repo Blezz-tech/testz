@@ -7,3 +7,7 @@ __pycache__/
 .DS_Store
 build/
 *.docx
+
+# Производные промежуточные представления; воспроизводятся scripts/semantic_ast.py
+/chapters/ast/*
+!/chapters/ast/README.md

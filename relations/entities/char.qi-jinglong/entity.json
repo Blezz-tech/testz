@@ -1,0 +1,40 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "char.qi-jinglong",
+  "source_path": "wiki/characters/qi-jinglong.md",
+  "imported_source_sha256": "ed5457a5b1d2b37e79ef20c109d5b58abd63e103930c69344923f7d9840581f8",
+  "frontmatter_raw": "---\nid: char.qi-jinglong\ntype: character\nzh: 齐景龙\nzh_aliases: [\"刘景龙\", \"陆地蛟龙\"]\npinyin: Qi Jinglong\npalladius: Ци Цзинлун\nru: Ци Цзинлун\nru_aliases: [\"земной дракон Ци Цзинлун\"]\ngender: male\nfirst_chapter: 526\ntags: [\"тайхуэй\", \"меч\", \"брат-по-вину\", \"рассуждения\"]\nneeds_endnote: true\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "gender": 8,
+    "first_chapter": 9,
+    "tags": 10,
+    "needs_endnote": 11
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "char.qi-jinglong",
+    "type": "character",
+    "zh": "齐景龙",
+    "gender": "male",
+    "first_chapter": 526,
+    "tags": [
+      "тайхуэй",
+      "меч",
+      "брат-по-вину",
+      "рассуждения"
+    ],
+    "needs_endnote": true
+  },
+  "status": "imported_unreviewed"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "cult.militarians",
+  "source_path": "wiki/cultivation/militarians.md",
+  "imported_source_sha256": "0758a100e88aa45ee19cdb2b21f8f73e64d00cc529c5f0a1f538f2bd0b32781b",
+  "frontmatter_raw": "---\nid: cult.militarians\ntype: cultivation\nzh: 兵家\nzh_aliases: [\"兵家祖庭\", \"兵家修士\", \"杀力\"]\npinyin: Bingjia\npalladius: Бинцзя\nru: Школа Военных (Бинцзя)\nru_aliases: [\"военная школа\", \"практики Школы Военных\", \"бинцзя\"]\nbranch: militarian\nfirst_chapter: 11\ntags: [\"сто-школ\", \"бинцзя\", \"армия\", \"система-мира\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "branch": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "cult.militarians",
+    "type": "cultivation",
+    "zh": "兵家",
+    "branch": "militarian",
+    "first_chapter": 11,
+    "tags": [
+      "сто-школ",
+      "бинцзя",
+      "армия",
+      "система-мира"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

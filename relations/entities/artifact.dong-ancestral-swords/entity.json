@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "artifact.dong-ancestral-swords",
+  "source_path": "wiki/artifacts/dong-ancestral-swords.md",
+  "imported_source_sha256": "2cd0796bc9d26a908cacf754f201310feabaac0d946e2965ec049de17a6f4f81",
+  "frontmatter_raw": "---\nid: \"artifact.dong-ancestral-swords\"\ntype: \"artifact\"\nsubtype: sword\nzh: \"三尸、竹箧、一丈高\"\nzh_aliases: [\"三尸\", \"竹箧\", \"一丈高\"]\npinyin: \"Sanshi; Zhuqie; Yizhanggao\"\npalladius: \"Три трупа; Бамбуковый короб; Высотой в чжан\"\nru: \"Мечи предков рода Дун\"\nru_aliases: [\"Три трупа\", \"Бамбуковый короб\", \"Высотой в чжан\"]\nfirst_chapter: 273\ntags: [\"мечи\", \"великая-стена\", \"главы-272-274\"]\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "subtype": 2,
+    "zh": 3,
+    "zh_aliases": 4,
+    "pinyin": 5,
+    "palladius": 6,
+    "ru": 7,
+    "ru_aliases": 8,
+    "first_chapter": 9,
+    "tags": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "artifact.dong-ancestral-swords",
+    "type": "artifact",
+    "subtype": "sword",
+    "zh": "三尸、竹箧、一丈高",
+    "first_chapter": 273,
+    "tags": [
+      "мечи",
+      "великая-стена",
+      "главы-272-274"
+    ]
+  },
+  "status": "imported_unreviewed"
+}

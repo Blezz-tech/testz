@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.zhengyang-mountain",
+  "source_path": "wiki/factions/zhengyang-mountain.md",
+  "imported_source_sha256": "7d6a5ba03a7bdc55440eda29341d6320c69dbba02b6f712247130a19bcd527ef",
+  "frontmatter_raw": "---\nid: \"fac.zhengyang-mountain\"\ntype: \"faction\"\nzh: \"正阳山\"\nzh_aliases: []\npinyin: \"Zhengyang Shan\"\npalladius: \"Чжэнъян шань\"\nru: \"Гора Истинного Солнца\"\nru_aliases: [\"Чжэнъяншань\"]\nfirst_chapter: 7\ntags: [\"секта\", \"меч\", \"Восточный-Драгоценный-Сосуд\"]\nsubtype: sect\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.zhengyang-mountain",
+    "type": "faction",
+    "zh": "正阳山",
+    "first_chapter": 7,
+    "tags": [
+      "секта",
+      "меч",
+      "Восточный-Драгоценный-Сосуд"
+    ],
+    "subtype": "sect"
+  },
+  "status": "imported_unreviewed"
+}

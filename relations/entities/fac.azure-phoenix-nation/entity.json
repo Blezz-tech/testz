@@ -1,0 +1,38 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "fac.azure-phoenix-nation",
+  "source_path": "wiki/factions/azure-phoenix-nation.md",
+  "imported_source_sha256": "084034e82d333f8f606b49b12e56626d431f1c92ef0f7f889eb6998f6d777be5",
+  "frontmatter_raw": "---\nid: fac.azure-phoenix-nation\ntype: faction\nzh: 彩衣国\nzh_aliases: []\npinyin: Caiyi Guo\npalladius: Цайи го\nru: Царство Цветных Одежд\nru_aliases: [\"Царство Пёстрых Одежд\"]\nfirst_chapter: 214\ntags: [\"держава\", \"храмы\", \"буддизм\", \"торговля\"]\nsubtype: nation\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "fac.azure-phoenix-nation",
+    "type": "faction",
+    "zh": "彩衣国",
+    "first_chapter": 214,
+    "tags": [
+      "держава",
+      "храмы",
+      "буддизм",
+      "торговля"
+    ],
+    "subtype": "nation"
+  },
+  "status": "imported_unreviewed"
+}

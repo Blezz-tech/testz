@@ -1,0 +1,37 @@
+{
+  "schema": "wiki-entity-record/v2",
+  "entity_id": "artifact.kun-ship",
+  "source_path": "wiki/artifacts/kun-ship.md",
+  "imported_source_sha256": "eeb561f09692da919529ad3f7b65b80d77a9cd97e03bffa3c5e0b9ff343e7c5d",
+  "frontmatter_raw": "---\nid: artifact.kun-ship\ntype: artifact\nzh: 鲲船\nzh_aliases: [\"鲲鱼\"]\npinyin: Kun Chuan\npalladius: Кунь чуань\nru: Корабль-кунь\nru_aliases: [\"корабль-кунь\", \"рыба-кунь\"]\nfirst_chapter: 205\ntags: [\"переправа\", \"транспорт\", \"мифические-рыбы\"]\nsubtype: transport\n---\n",
+  "frontmatter_field_order": {
+    "id": 0,
+    "type": 1,
+    "zh": 2,
+    "zh_aliases": 3,
+    "pinyin": 4,
+    "palladius": 5,
+    "ru": 6,
+    "ru_aliases": 7,
+    "first_chapter": 8,
+    "tags": 9,
+    "subtype": 10
+  },
+  "alias_fields": [
+    "ru_aliases",
+    "zh_aliases"
+  ],
+  "metadata": {
+    "id": "artifact.kun-ship",
+    "type": "artifact",
+    "zh": "鲲船",
+    "first_chapter": 205,
+    "tags": [
+      "переправа",
+      "транспорт",
+      "мифические-рыбы"
+    ],
+    "subtype": "transport"
+  },
+  "status": "imported_unreviewed"
+}
