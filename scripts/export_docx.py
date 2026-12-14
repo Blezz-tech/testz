@@ -9,8 +9,12 @@ Google Docs и Apple Pages.
   # Собрать все переведённые главы из chapters/ru/ в build/sword_comes_ru.docx
   python3 scripts/export_docx.py
 
-  # Собрать только отполированные главы 0–40
-  python3 scripts/export_docx.py --from 0 --to 40 -o build/sword_comes_00_40.docx
+  # Собрать китайский оригинал из chapters/zh/ в build/sword_comes_zh.docx
+  python3 scripts/export_docx.py --lang zh
+
+  # Собрать главы 1–50 на китайском или русском
+  python3 scripts/export_docx.py --lang zh --from 1 --to 50 -o build/sword_comes_zh_01_50.docx
+  python3 scripts/export_docx.py --lang ru --from 0 --to 50 -o build/sword_comes_ru_00_50.docx
 
   # Оставить примечания в конце каждой главы (вместо нижних сносок Word)
   python3 scripts/export_docx.py --footnotes chapter-end
@@ -44,6 +48,35 @@ UL_RE = re.compile(r"^[-*+]\s+(.*)$")
 OL_RE = re.compile(r"^\d+[.)]\s+(.*)$")
 TABLE_SEP_RE = re.compile(r"^\s*\|?(\s*:?-{3,}:?\s*\|)+\s*:?-{3,}:?\s*\|?\s*$")
 DIVIDER_RE = re.compile(r"^[—–\-*_=\s]{3,}$")
+
+LANG_PRESETS: dict[str, dict[str, str]] = {
+    "ru": {
+        "input": "chapters/ru",
+        "output": "build/sword_comes_ru.docx",
+        "title": "Грядёт Меч",
+        "subtitle": "剑来 (Jiàn Lái) · Русский перевод",
+        "author": "Фэнхо Си Чжухоу (烽火戏诸侯)",
+        "font": "Georgia",
+        "toc_heading": "Содержание",
+        "toc_hint": "Обновите поле (F9 или ПКМ → «Обновить поле»), чтобы построить оглавление.",
+        "notes_heading": "Примечания",
+        "meta_template": "Собрано из {count} файлов · {date}",
+        "word_lang": "ru-RU",
+    },
+    "zh": {
+        "input": "chapters/zh",
+        "output": "build/sword_comes_zh.docx",
+        "title": "剑来",
+        "subtitle": "中文原版",
+        "author": "烽火戏诸侯",
+        "font": "Noto Serif CJK SC",
+        "toc_heading": "目录",
+        "toc_hint": "请更新域（按 F9 或右键 →「更新域」）以生成目录。",
+        "notes_heading": "注释",
+        "meta_template": "共 {count} 篇 · {date}",
+        "word_lang": "zh-CN",
+    },
+}
 
 INLINE_TOKEN_RE = re.compile(
     r"""
@@ -142,6 +175,7 @@ class DocxBuilder:
     title: str
     subtitle: str
     author: str
+    lang: str = "ru"
     font: str = "Georgia"
     font_size_pt: float = 11.5
     indent_body: bool = True
@@ -361,7 +395,8 @@ class DocxBuilder:
                 extra_ppr='<w:spacing w:before="360" w:after="160"/>',
             )
         date_str = dt.date.today().strftime("%Y-%m-%d")
-        meta_line = f"Собрано из {files_count} файлов · {date_str}"
+        preset = LANG_PRESETS.get(self.lang, LANG_PRESETS["ru"])
+        meta_line = preset["meta_template"].format(count=files_count, date=date_str)
         self._append_paragraph(
             self._make_run(meta_line),
             style="BookMeta",
@@ -371,8 +406,9 @@ class DocxBuilder:
     def add_toc_page(self) -> None:
         if not self.include_toc:
             return
+        preset = LANG_PRESETS.get(self.lang, LANG_PRESETS["ru"])
         self._append_paragraph(
-            self._make_run("Содержание"),
+            self._make_run(preset["toc_heading"]),
             style="TocHeading",
             page_break_before=True,
         )
@@ -384,7 +420,7 @@ class DocxBuilder:
             '<w:r><w:instrText xml:space="preserve"> TOC \\o "1-2" \\h \\z \\u </w:instrText></w:r>'
             '<w:r><w:fldChar w:fldCharType="separate"/></w:r>'
             '<w:r><w:rPr><w:i/><w:color w:val="6B7280"/></w:rPr>'
-            '<w:t>Обновите поле (F9 или ПКМ → «Обновить поле»), чтобы построить оглавление.</w:t></w:r>'
+            f'<w:t>{xesc(preset["toc_hint"])}</w:t></w:r>'
             '<w:r><w:fldChar w:fldCharType="end"/></w:r>'
             "</w:p>"
         )
@@ -460,18 +496,47 @@ class DocxBuilder:
 
         lines = body.splitlines()
         has_h1 = any(re.match(r"^#\s+", ln) for ln in lines)
+        is_zh_plain = (
+            not meta
+            and not has_h1
+            and not fn_defs
+            and (self.lang == "zh" or (path.parent.name == "zh" and path.parent.parent.name == "chapters"))
+        )
+
+        i = 0
+        n = len(lines)
         if not has_h1:
-            fallback_title = meta.get("title_ru") or meta.get("ru") or meta.get("title") or path.stem
+            # В китайском оригинале (chapters/zh/*.md) заголовок главы идёт первой непустой строкой без `#`
+            first_idx = next((idx for idx, ln in enumerate(lines) if ln.strip()), None)
+            first_line = lines[first_idx].strip() if first_idx is not None else ""
+            use_first_line_as_h1 = (
+                first_idx is not None
+                and not meta
+                and len(first_line) <= 80
+                and not first_line.startswith(("```", ">", "|", "<details>"))
+                and not UL_RE.match(first_line)
+                and not OL_RE.match(first_line)
+                and not DIVIDER_RE.match(first_line)
+            )
+            if use_first_line_as_h1:
+                h1_text = first_line
+                i = first_idx + 1
+            else:
+                h1_text = (
+                    meta.get("title_ru")
+                    or meta.get("title_zh")
+                    or meta.get("ru")
+                    or meta.get("title")
+                    or path.stem
+                )
             self._append_paragraph(
-                self._make_run(fallback_title),
+                self._make_run(h1_text),
                 style="Heading1",
                 page_break_before=need_page_break,
             )
             self._heading1_count += 1
             first_block_of_file = False
 
-        i = 0
-        n = len(lines)
         while i < n:
             line = lines[i]
             stripped = line.strip()
@@ -609,8 +674,11 @@ class DocxBuilder:
                 i += 1
                 continue
 
-            # Обычный абзац (в chapters/ru каждый абзац и каждая реплика диалога — отдельная строка)
-            runs = self._render_inline(stripped, fn_defs, used_fn_ids=used_fn_ids, fn_num_map=fn_num_map)
+            # Обычный абзац (в chapters/{ru,zh} каждый абзац и каждая реплика диалога — отдельная строка)
+            if is_zh_plain:
+                runs = self._make_run(stripped)
+            else:
+                runs = self._render_inline(stripped, fn_defs, used_fn_ids=used_fn_ids, fn_num_map=fn_num_map)
             self._append_paragraph(
                 runs,
                 style="BookBody" if self.indent_body else "Normal",
@@ -619,13 +687,16 @@ class DocxBuilder:
             first_block_of_file = False
             i += 1
 
+        preset = LANG_PRESETS.get(self.lang, LANG_PRESETS["ru"])
+        notes_heading = preset["notes_heading"]
+
         # Вывод примечаний в конце главы (если выбран режим chapter-end)
         if self.footnotes_mode == "chapter-end" and fn_order:
             # Если в исходнике уже был заголовок "### Примечания", он уже выведен выше;
             # если не было — добавим сами.
-            if not re.search(r"^#{2,4}\s+Примечания\s*$", body, re.M | re.I):
+            if not re.search(r"^#{2,4}\s+(?:Примечания|注释)\s*$", body, re.M | re.I):
                 self._append_paragraph("", style="RuleLine")
-                self._append_paragraph(self._make_run("Примечания"), style="Heading3")
+                self._append_paragraph(self._make_run(notes_heading), style="Heading3")
             for idx, fid in enumerate(fn_order, 1):
                 prefix = self._make_run(f"{idx}. ", bold=True)
                 runs = self._render_inline(fn_defs[fid], fn_defs=None, inside_footnote=True)
@@ -636,7 +707,7 @@ class DocxBuilder:
             unused = [fid for fid in fn_order if fid not in used_fn_ids]
             if unused:
                 self._append_paragraph("", style="RuleLine")
-                self._append_paragraph(self._make_run("Примечания"), style="Heading3")
+                self._append_paragraph(self._make_run(notes_heading), style="Heading3")
                 for fid in unused:
                     prefix = self._make_run(f"[{fid}] ", bold=True)
                     runs = self._render_inline(fn_defs[fid], fn_defs=None, inside_footnote=True)
@@ -652,7 +723,10 @@ class DocxBuilder:
         sz_h3 = sz + 2
         sz_h4 = sz
         f = xesc(self.font)
-        rfonts = f'<w:rFonts w:ascii="{f}" w:hAnsi="{f}" w:cs="{f}" w:eastAsia="Noto Serif CJK SC"/>'
+        preset = LANG_PRESETS.get(self.lang, LANG_PRESETS["ru"])
+        word_lang = preset["word_lang"]
+        east_asia_font = f if self.lang == "zh" else "Noto Serif CJK SC"
+        rfonts = f'<w:rFonts w:ascii="{f}" w:hAnsi="{f}" w:cs="{f}" w:eastAsia="{east_asia_font}"/>'
 
         return f"""<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <w:styles xmlns:w="{W_NS}">
@@ -663,7 +737,7 @@ class DocxBuilder:
         <w:sz w:val="{sz}"/>
         <w:szCs w:val="{sz}"/>
         <w:color w:val="1F2937"/>
-        <w:lang w:val="ru-RU" w:eastAsia="zh-CN"/>
+        <w:lang w:val="{word_lang}" w:eastAsia="zh-CN"/>
       </w:rPr>
     </w:rPrDefault>
     <w:pPrDefault>
@@ -1180,22 +1254,42 @@ def collect_markdown_files(
     return unique
 
 
+def detect_lang_from_inputs(inputs: list[Path] | None) -> str:
+    if not inputs:
+        return "ru"
+    if all(
+        (p.name == "zh" and p.parent.name == "chapters")
+        or (p.parent.name == "zh" and p.parent.parent.name == "chapters")
+        for p in inputs
+    ):
+        return "zh"
+    return "ru"
+
+
 def build_arg_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        description="Собрать Markdown-файлы (.md) в единый документ Word (.docx)."
+        description="Собрать Markdown-файлы (.md) в единый документ Word (.docx) — русский перевод (ru) или китайский оригинал (zh)."
+    )
+    p.add_argument(
+        "-l",
+        "--lang",
+        choices=("ru", "zh"),
+        default=None,
+        help="Язык глав: ru (chapters/ru, по умолчанию) или zh (chapters/zh). "
+        "Автоматически подставляет входную папку, имя выходного файла, титульник, шрифт и язык Word.",
     )
     p.add_argument(
         "-i",
         "--input",
         nargs="+",
-        default=["chapters/ru"],
-        help="Входная папка или список файлов/папок (по умолчанию: chapters/ru).",
+        default=None,
+        help="Входная папка или список файлов/папок (по умолчанию: chapters/ru или chapters/zh по --lang).",
     )
     p.add_argument(
         "-o",
         "--output",
-        default="build/sword_comes_ru.docx",
-        help="Путь к выходному .docx файлу (по умолчанию: build/sword_comes_ru.docx).",
+        default=None,
+        help="Путь к выходному .docx файлу (по умолчанию: build/sword_comes_{lang}.docx).",
     )
     p.add_argument(
         "-p",
@@ -1230,18 +1324,18 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
     p.add_argument(
         "--title",
-        default="Грядёт Меч",
-        help="Название книги на титульной странице.",
+        default=None,
+        help="Название книги на титульной странице (по умолчанию зависит от --lang).",
     )
     p.add_argument(
         "--subtitle",
-        default="剑来 (Jiàn Lái) · Русский перевод",
-        help="Подзаголовок на титульной странице.",
+        default=None,
+        help="Подзаголовок на титульной странице (по умолчанию зависит от --lang).",
     )
     p.add_argument(
         "--author",
-        default="Фэнхо Си Чжухоу (烽火戏诸侯)",
-        help="Автор на титульной странице.",
+        default=None,
+        help="Автор на титульной странице (по умолчанию зависит от --lang).",
     )
     p.add_argument(
         "--footnotes",
@@ -1251,8 +1345,8 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
     p.add_argument(
         "--font",
-        default="Georgia",
-        help="Основной шрифт документа (по умолчанию: Georgia).",
+        default=None,
+        help="Основной шрифт документа (по умолчанию: Georgia для ru, Noto Serif CJK SC для zh).",
     )
     p.add_argument(
         "--font-size",
@@ -1290,7 +1384,17 @@ def build_arg_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = build_arg_parser().parse_args(argv)
-    inputs = [Path(x) for x in args.input]
+    explicit_inputs = [Path(x) for x in args.input] if args.input else None
+    lang = args.lang or detect_lang_from_inputs(explicit_inputs)
+    preset = LANG_PRESETS[lang]
+
+    inputs = explicit_inputs if explicit_inputs else [Path(preset["input"])]
+    output = args.output or preset["output"]
+    title = args.title if args.title is not None else preset["title"]
+    subtitle = args.subtitle if args.subtitle is not None else preset["subtitle"]
+    author = args.author if args.author is not None else preset["author"]
+    font = args.font or preset["font"]
+
     files = collect_markdown_files(
         inputs=inputs,
         pattern=args.pattern,
@@ -1307,14 +1411,15 @@ def main(argv: list[str] | None = None) -> int:
     if args.dry_run:
         for p in files:
             print(p)
-        print(f"Всего файлов: {len(files)}")
+        print(f"Всего файлов ({lang}): {len(files)}")
         return 0
 
     builder = DocxBuilder(
-        title=args.title,
-        subtitle=args.subtitle,
-        author=args.author,
-        font=args.font,
+        title=title,
+        subtitle=subtitle,
+        author=author,
+        lang=lang,
+        font=font,
         font_size_pt=args.font_size,
         indent_body=not args.no_indent,
         footnotes_mode=args.footnotes,
@@ -1327,11 +1432,11 @@ def main(argv: list[str] | None = None) -> int:
     for p in files:
         builder.add_markdown_file(p)
 
-    out_path = Path(args.output)
+    out_path = Path(output)
     builder.write(out_path)
     size_kb = os.path.getsize(out_path) / 1024.0
     print(
-        f"Готово: {out_path} ({size_kb:.1f} КБ) — "
+        f"Готово [{lang}]: {out_path} ({size_kb:.1f} КБ) — "
         f"файлов: {builder._file_count}, разделов H1: {builder._heading1_count}, "
         f"абзацев: {builder._paragraph_count}, Word-сносок: {builder._next_fn_id - 1}"
     )
